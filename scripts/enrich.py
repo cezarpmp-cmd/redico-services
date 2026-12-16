@@ -68,7 +68,7 @@ def run():
         raise RuntimeError('Batch contains duplicate or unexpected URLs')
     dump('product-pages',dict(sorted(records.items())));dump('product-retry',errors)
     folder=ROOT/'products';folder.mkdir(exist_ok=True)
-    links=['# Карточки продукции REDICO','','Заголовки и описания из открытых страниц сайта. Суммы и требования в аннотациях относятся к конкретному примеру. [Полный указатель адресов](../directory/products.md) · [Все данные](../data/product-pages.json)','','| Группа | Страниц |','|---|---:|']
+    links=['# Карточки продукции REDICO','',f'Заполнено {len(targets.intersection(records))} из {len(targets)} карточек очереди. В последней партии добавлено {got}.','','[Последняя партия](../data/product-last-batch.json) · [Прогресс](../data/product-progress.json) · [История выгрузок](../data/product-history.json)','','Заголовки и описания из открытых страниц сайта. Суммы и требования в аннотациях относятся к конкретному примеру. [Полный указатель адресов](../directory/products.md) · [Все данные](../data/product-pages.json)','','| Группа | Страниц |','|---|---:|']
     groups=Counter(urlsplit(u).path.split('/')[2] for u in records)
     for k,n in sorted(groups.items()):
         prefix='https://redico.ru/produkciya/'+k+'/'
