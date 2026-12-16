@@ -1,11 +1,12 @@
 {
-  "total": 6097,
-  "summaries": 5986,
+  "total": 7097,
+  "summaries": 5995,
   "sections": {
     "blog": 13,
     "enciklopediya-sertifikacii-produkcii": 5969,
+    "forms": 9,
     "guides": 59,
-    "produkciya": 39,
+    "produkciya": 1030,
     "regions": 1,
     "resources": 10,
     "tests": 5,

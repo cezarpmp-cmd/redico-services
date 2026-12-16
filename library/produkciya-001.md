@@ -10,11 +10,235 @@
 
 Разделите товары по назначению для человека, животных или растениеводства. Укажите степень переработки и страну происхождения.
 
+## [Агроволокно мульчирующее чёрное](https://redico.ru/produkciya/agro/agrovolokno-mulchiruyuschee-chernoe/)
+
+
+
+## [Бункерные весы](https://redico.ru/produkciya/agro/bunkernye-vesy/)
+
+
+
+## [Декларация ТР ТС 004/2011 и 020/2011 на агропродукцию и корма](https://redico.ru/produkciya/agro/deklaraciya-tr-ts-004-2011-020-2011/)
+
+
+
+## [Декларация ТР ТС 010/2011 на агропродукцию и корма](https://redico.ru/produkciya/agro/deklaraciya-tr-ts-010-2011/)
+
+
+
+## [Декларация ТР ТС 015/2011 на агропродукцию и корма](https://redico.ru/produkciya/agro/deklaraciya-tr-ts-015-2011/)
+
+
+
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/agro/dokumenty-i-ceny/)
+
+
+
+## [Госрегистрация кормовой добавки (Россельхознадзор) на агропродукцию и корма](https://redico.ru/produkciya/agro/gosregistraciya-kormovoy-dobavki-rosselhoznadzor/)
+
+
+
+## [Госрегистрация пестицидов и агрохимикатов на агропродукцию и корма](https://redico.ru/produkciya/agro/gosregistraciya-pesticidov-i-agrohimikatov/)
+
+
+
+## [Грунты, субстраты и органические удобрения](https://redico.ru/produkciya/agro/grunty-substraty-i-organicheskie-udobreniya/)
+
+
+
+## [Холодильное оборудование для сельского хозяйства](https://redico.ru/produkciya/agro/holodilnye-mashiny-dlya-selskogo-hozyaystva/)
+
+
+
+## [Климатическая камера для хранения урожая](https://redico.ru/produkciya/agro/klimaticheskaya-kamera-dlya-hraneniya-urozhaya/)
+
+
+
+## [Комбикорм для бройлеров](https://redico.ru/produkciya/agro/kombikorm-dlya-broylerov/)
+
+
+
+## [Комбикорма для рыб](https://redico.ru/produkciya/agro/kombikorma-dlya-ryb/)
+
+
+
+## [Кормовая добавка-подкислитель](https://redico.ru/produkciya/agro/kormovaya-dobavka-podkislitel/)
+
+
+
+## [Отказное письмо на агропродукцию и корма](https://redico.ru/produkciya/agro/otkaznoe-pismo/)
+
+
+
+## [Продовольственная пшеница](https://redico.ru/produkciya/agro/pshenica-prodovolstvennaya/)
+
+
+
+## [Регистрация ветеринарного препарата (Россельхознадзор) на агропродукцию и корма](https://redico.ru/produkciya/agro/registraciya-veterinarnogo-preparata-rosselhoznadzor/)
+
+
+
+## [Саженцы плодовых и ягодных культур](https://redico.ru/produkciya/agro/sazhency-plodovyh-i-yagodnyh-kultur/)
+
+
+
+## [Документы на семена и посадочный материал](https://redico.ru/produkciya/agro/semena-i-posadochnyy-material/)
+
+
+
+## [Сертификат ТР ТС 010/2011 на агропродукцию и корма](https://redico.ru/produkciya/agro/sertifikat-tr-ts-010-2011/)
+
+
+
+## [СГР Роспотребнадзора на агропродукцию и корма](https://redico.ru/produkciya/agro/sgr-rospotrebnadzora/)
+
+
+
+## [Удобрения и агрохимикаты](https://redico.ru/produkciya/agro/udobreniya-i-agrohimikaty/)
+
+
+
+## [Ветеринарные препараты и кормовые добавки](https://redico.ru/produkciya/agro/veterinarnye-preparaty-i-kormovye-dobavki/)
+
+
+
+## [Ветеринарный сертификат (Меркурий) на агропродукцию и корма](https://redico.ru/produkciya/agro/veterinarnyy-sertifikat-merkuriy/)
+
+
+
 ## [Автотовары и запчасти](https://redico.ru/produkciya/auto/)
 
 Свяжите артикулы с моделями транспортных средств. Расходные жидкости вынесите в отдельный список с составом и назначением.
 
+## [Аккумулятор для электротранспорта](https://redico.ru/produkciya/auto/akkumulyator-dlya-elektrotransporta/)
+
+
+
+## [Амортизатор газомасляный](https://redico.ru/produkciya/auto/amortizator-gazomaslyanyy/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/auto/amortizator-peredniy/)
+
+
+
+## [Автозапчасти и автокомпоненты](https://redico.ru/produkciya/auto/avtokomponenty/)
+
+
+
+## [Автомобильный аккумулятор](https://redico.ru/produkciya/auto/avtomobilnye-akkumulyatory/)
+
+
+
+## [Автомобильные детали и датчики](https://redico.ru/produkciya/auto/avtomobilnye-detali-i-datchiki/)
+
+
+
+## [Автомобильные электрические узлы](https://redico.ru/produkciya/auto/avtomobilnye-elektricheskie-uzly/)
+
+
+
+## [Автомобильные узлы и детали](https://redico.ru/produkciya/auto/avtomobilnye-uzly-i-detali/)
+
+
+
+## [Боковое зеркало заднего вида](https://redico.ru/produkciya/auto/bokovoe-zerkalo-zadnego-vida/)
+
+
+
+## [Цепи, коробки передач и тенты](https://redico.ru/produkciya/auto/cepi-korobki-peredach-kuzovnye-detali-i-tenty/)
+
+
+
+## [Декларация ТР ТС 004/2011 и 020/2011 на автоэлектронику: что оформлять сейчас](https://redico.ru/produkciya/auto/deklaraciya-tr-ts-004-2011-020-2011/)
+
+
+
+## [Декларация ТР ТС 010/2011 на автотовары](https://redico.ru/produkciya/auto/deklaraciya-tr-ts-010-2011/)
+
+
+
+## [Декларация ТР ТС 017/2011 на автотовары](https://redico.ru/produkciya/auto/deklaraciya-tr-ts-017-2011/)
+
+
+
+## [Декларация ТР ТС 018/2011 на автотовары](https://redico.ru/produkciya/auto/deklaraciya-tr-ts-018-2011/)
+
+
+
+## [Декларация ТР ТС 030/2012 на автотовары](https://redico.ru/produkciya/auto/deklaraciya-tr-ts-030-2012/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/auto/derzhateli-i-azu/)
+
+
+
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/auto/dokumenty-i-ceny/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/auto/fara-avtomobilnaya/)
+
+
+
+## [Гаражное оборудование](https://redico.ru/produkciya/auto/garazhnoe-oborudovanie/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/auto/kardannyy-val/)
+
+
+
+## [Кузовные детали](https://redico.ru/produkciya/auto/kuzovnye-detali-karty/)
+
+
+
+## [Летние шины](https://redico.ru/produkciya/auto/letnie-shiny/)
+
+
+
+## [своя карточка](https://redico.ru/produkciya/auto/motoakkumulyatory/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/auto/motornoe-maslo/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/auto/nakonechnik-rulevoy-tyagi/)
+
+
+
+## [Отказное письмо на автотовары](https://redico.ru/produkciya/auto/otkaznoe-pismo/)
+
+
+
+## [Парктроники](https://redico.ru/produkciya/auto/parktroniki-karty/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/auto/pereklyuchatel-avtomobilnyy/)
+
+
+
+## [Сертификат ТР ТС 018/2011 на автотовары](https://redico.ru/produkciya/auto/sertifikat-tr-ts-018-2011/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/auto/shiny-i-diski/)
+
+
+
+## [Тормозные колодки и диски](https://redico.ru/produkciya/auto/tormoznye-kolodki-i-diski/)
+
+
+
 ## [Тормозные колодки передние](https://redico.ru/produkciya/auto/tormoznye-kolodki-perednie/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/auto/transmissionnoe-maslo/)
 
 
 
@@ -22,138 +246,158 @@
 
 Подбор документов на строительные материалы. Помогаем определить объём работ по конкретным моделям и условиям поставки.
 
-## [Химическая продукция](https://redico.ru/produkciya/chem/)
+## [Акриловая ванна](https://redico.ru/produkciya/build/akrilovaya-vanna/)
 
-Отделите промышленные составы от бытовых средств. Проверьте согласованность назначения в SDS и на этикетке.
 
-## [Декларирование косметики](https://redico.ru/produkciya/cosm/)
 
-Декларирование косметики. Помогаем определить объём работ по конкретным моделям и условиям поставки.
+## [Анкер распорный](https://redico.ru/produkciya/build/anker-raspornyy/)
 
-## [СГР на дезинфицирующие средства](https://redico.ru/produkciya/cosm/dezinficiruyuschie-sredstva/)
 
-Проверка назначения, активных веществ и документации средства для определения маршрута оценки.
 
-## [Электроника и электротехника](https://redico.ru/produkciya/elec/)
+## [Асфальтобетонные смеси](https://redico.ru/produkciya/build/asfaltobetonnye-smesi/)
 
-Сравните питание, блоки питания и беспроводные модули. Отдельно укажите различия между аппаратными ревизиями.
 
-## [Подбор документов для аккумуляторов и пауэрбанков](https://redico.ru/produkciya/elec/akkumulyatory/)
 
-Подбор документов для аккумуляторов и пауэрбанков. Помогаем определить объём работ по конкретным моделям и условиям поставки.
+## [О продукции](https://redico.ru/produkciya/build/beton-i-zhbi/)
 
-## [Сертификация бытовой техники](https://redico.ru/produkciya/elec/bytovaya-tehnika/)
 
-Сертификация бытовой техники. Помогаем определить объём работ по конкретным моделям и условиям поставки.
 
-## [Системы накопления энергии](https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/)
+## [Декларация ГОСТ Р (ПП РФ 2425) на строительные материалы](https://redico.ru/produkciya/build/deklaraciya-gost-r-pp-rf-2425/)
 
-Приложите схему шкафа и ведомость модулей. Укажите, какие батареи, инверторы и источники питания поставляются отдельно.
 
-## [Смартфон с NFC](https://redico.ru/produkciya/elec/smartfon-s-nfc/)
 
+## [Акустические панели](https://redico.ru/produkciya/build/dekorativnye-akusticheskie-paneli/)
 
 
-## [Промышленное оборудование](https://redico.ru/produkciya/equip/)
 
-Начните с границ поставки. Укажите, какие узлы продаются отдельно и какие работают только в составе линии.
+## [О продукции](https://redico.ru/produkciya/build/dobavki-v-beton/)
 
-## [Оценка соответствия лабораторных приборов](https://redico.ru/produkciya/equip/laboratornye-pribory-i-rashodniki/)
 
-Оценка соответствия лабораторных приборов. Помогаем определить объём работ по конкретным моделям и условиям поставки.
 
-## [Промышленные измерительные приборы](https://redico.ru/produkciya/equip/promyshlennye-izmeritelnye-pribory/)
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/build/dokumenty-i-ceny/)
 
-Для каждого средства измерений запишите диапазон, погрешность и цель измерения. Приложите сведения о прошлых проверках.
 
-## [Оценка роботизированных производственных линий](https://redico.ru/produkciya/equip/roboty-i-avtomatizaciya/)
 
-Оценка роботизированных производственных линий. Помогаем определить объём работ по конкретным моделям и условиям поставки.
+## [О продукции](https://redico.ru/produkciya/build/emal/)
 
-## [Станок токарный с ЧПУ](https://redico.ru/produkciya/equip/stanok-tokarnyy-s-chpu/)
 
 
+## [О продукции](https://redico.ru/produkciya/build/germetik/)
 
-## [Водоподготовка и фильтрация](https://redico.ru/produkciya/equip/vodopodgotovka-i-filtraciya/)
 
-Разделите станцию, фильтрующие материалы и реагенты. Укажите назначение воды и все поверхности, контактирующие с ней.
 
-## [Пожарная безопасность](https://redico.ru/produkciya/fire/)
+## [Гидроизоляция и пароизоляция](https://redico.ru/produkciya/build/gidroizolyaciya-i-paroizolyaciya/)
 
-Разделите средства пожарной защиты и строительные материалы. Согласуйте, какой показатель требуется подтвердить в конкретном исполнении.
 
-## [Декларирование пищевой продукции](https://redico.ru/produkciya/food/)
 
-Декларирование пищевой продукции. Помогаем определить объём работ по конкретным моделям и условиям поставки.
+## [Гидроизоляция проникающая](https://redico.ru/produkciya/build/gidroizolyaciya-pronikayuschaya/)
 
-## [СГР на БАД и специализированное спортивное питание](https://redico.ru/produkciya/food/bady-i-sportivnoe-pitanie/)
 
-Проверка назначения и состава пищевой продукции для определения применимости госрегистрации.
 
-## [Молоко пастеризованное](https://redico.ru/produkciya/food/moloko-pasterizovannoe/)
+## [О продукции](https://redico.ru/produkciya/build/gruntovka-antikorroziynaya/)
 
 
 
-## [Товары для дома](https://redico.ru/produkciya/home/)
+## [О продукции](https://redico.ru/produkciya/build/kabelnaya-produkciya/)
 
-Для посуды укажите возраст и условия контакта с пищей. Для мебели уточните назначение помещения и пользователя.
 
-## [Кастрюли из нержавеющей стали](https://redico.ru/produkciya/home/kastryuli-iz-nerzhaveyuschey-stali/)
 
+## [Керамогранит, клинкер и облицовка](https://redico.ru/produkciya/build/keramogranit-klinker-i-oblicovka/)
 
 
-## [Сертификация и декларирование мебели](https://redico.ru/produkciya/home/mebel/)
 
-Сертификация и декларирование мебели. Помогаем определить объём работ по конкретным моделям и условиям поставки.
+## [Краски, лаки, грунтовки и шпаклёвки](https://redico.ru/produkciya/build/kraski-laki-gruntovki-i-shpaklevki/)
 
-## [Детские товары и игрушки](https://redico.ru/produkciya/kids/)
 
-Для игрушек укажите возраст и принцип действия, для посуды и одежды опишите материал и характер контакта.
 
-## [Магнитный конструктор](https://redico.ru/produkciya/kids/magnitnyy-konstruktor/)
+## [О продукции](https://redico.ru/produkciya/build/krovelnye-materialy/)
 
 
 
-## [Подъёмное оборудование](https://redico.ru/produkciya/lift/)
+## [О продукции](https://redico.ru/produkciya/build/lak/)
 
-Уточните, что перемещает установка, как она закреплена и в каком составе поставляется. Отдельно опишите запасные части.
 
-## [Оценка соответствия одежды и текстиля для взрослых](https://redico.ru/produkciya/light/)
 
-Оценка соответствия одежды и текстиля для взрослых. Помогаем определить объём работ по конкретным моделям и условиям поставки.
+## [О продукции](https://redico.ru/produkciya/build/lakokrasochnye-materialy/)
 
-## [Классическая рубашка](https://redico.ru/produkciya/light/rubashka-klassicheskaya/)
 
 
+## [Ламинат водостойкий](https://redico.ru/produkciya/build/laminat-vodostoykiy/)
 
-## [Медицинские изделия](https://redico.ru/produkciya/med/)
 
-Сопоставьте назначение в инструкции с описанием на упаковке. Отметьте принадлежности с собственными функциями.
 
-## [Радиооборудование и шифрование](https://redico.ru/produkciya/notif/)
+## [О продукции](https://redico.ru/produkciya/build/laminat/)
 
-Подготовьте сведения о радиомодулях и функциях шифрования по каждой версии. Проверьте охват имеющихся записей.
 
-## [Декларирование упаковки и укупорочных средств](https://redico.ru/produkciya/pack/)
 
-Декларирование упаковки и укупорочных средств. Помогаем определить объём работ по конкретным моделям и условиям поставки.
+## [Напольные покрытия](https://redico.ru/produkciya/build/napolnye-pokrytiya/)
 
-## [Подробнее об испытаниях](https://redico.ru/produkciya/pack/korobka-dlya-piccy/)
 
 
+## [Отказное письмо на строительные материалы](https://redico.ru/produkciya/build/otkaznoe-pismo/)
 
-## [Пищевая упаковка](https://redico.ru/produkciya/pack/pischevaya-upakovka/)
 
-Определите контактирующий слой, тип пищи, температуру фасовки и срок контакта. Крышки и вкладыши перечислите отдельно.
 
-## [Государственная регистрация](https://redico.ru/produkciya/sgr/)
+## [Пенополистирол фасадный](https://redico.ru/produkciya/build/penopolistirol-fasadnyy/)
 
-Сначала определите категорию по назначению и составу. Для проверки действующего документа подготовьте номер и сведения об изготовителе.
 
-## [Средства связи](https://redico.ru/produkciya/svyaz/)
 
-Опишите функцию устройства в сети оператора или предприятия. Сопоставьте интерфейсы и программные версии по моделям.
+## [Плитка керамическая для пола](https://redico.ru/produkciya/build/plitka-keramicheskaya-dlya-pola/)
 
-## [Сертификация и декларирование СИЗ](https://redico.ru/produkciya/tools/sredstva-individualnoy-zashchity/)
 
-Сертификация и декларирование СИЗ. Помогаем определить объём работ по конкретным моделям и условиям поставки.
+
+## [О продукции](https://redico.ru/produkciya/build/podokonniki/)
+
+
+
+## [Пожарные требования к материалам](https://redico.ru/produkciya/build/pozharnaya-bezopasnost/)
+
+
+
+## [Пожарная сертификация отделочных материалов](https://redico.ru/produkciya/build/pozharnye-dokumenty-na-otdelochnye-materialy/)
+
+
+
+## [Сантехнические изделия](https://redico.ru/produkciya/build/santehnicheskie-izdeliya/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/build/sendvich-paneli/)
+
+
+
+## [Сертификат ГОСТ Р (ПП РФ 2425) на строительные материалы](https://redico.ru/produkciya/build/sertifikat-gost-r-pp-rf-2425/)
+
+
+
+## [Сертификат ТР ТС 004/2011 и 020/2011 на строительные материалы](https://redico.ru/produkciya/build/sertifikat-tr-ts-004-2011-020-2011/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/build/shpaklevki/)
+
+
+
+## [Строительное сырьё](https://redico.ru/produkciya/build/stroitelnoe-syre/)
+
+
+
+## [Подоконники, роллеты и водостоки](https://redico.ru/produkciya/build/stroitelnye-izdeliya-podokonniki-rollety-vodostoki/)
+
+
+
+## [Сертификация строительных материалов](https://redico.ru/produkciya/build/stroitelnye-materialy-obschie-kartochki/)
+
+
+
+## [Сертификация строительных материалов](https://redico.ru/produkciya/build/stroitelnye-materialy/)
+
+
+
+## [Сварочные материалы](https://redico.ru/produkciya/build/svarochnye-materialy/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/build/unitaz-kompakt/)
+
+
