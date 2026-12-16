@@ -2,6 +2,7 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [СГР на специализированную продукцию для энтерального питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-produkciyu-dlya-enteralnogo-pitaniya/)
 - [СГР на сухую диетическую смесь: как сверить упаковку и инструкцию по приготовлению](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-suhuyu-dieticheskuyu-smes-upakovka/)
 - [Садово-огородная техника: сертификат по ТР ТС 020 (ЭМС)](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-020-p1-13-sadovo-ogorodnye/)
 - [Сахара в молочной продукции по ГОСТ Р 54667-2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-r-54667-2011-sahara-v-molochnoy-produkcii/)
@@ -151,4 +152,3 @@
 - [Формирователи гофрокоробов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-formirovateli-gofrokorobov/)
 - [Френч-прессы, турки, гейзерные кофеварки и заварочные чайники: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/frenchpressy-turki-i-zavarochnye-chayniki-dokumenty/)
 - [ХАССП и производственный контроль на пищевом производстве](https://redico.ru/enciklopediya-sertifikacii-produkcii/proizvodstvennyy-kontrol-i-haccp/)
-- [Халяль для маркетплейсов и торговых сетей: какой пакет документов просят и что сертификат не заменяет](https://redico.ru/enciklopediya-sertifikacii-produkcii/halyal-dlya-marketpleysov-i-torgovyh-setey/)

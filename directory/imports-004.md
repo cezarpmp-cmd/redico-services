@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Почему таможня не приняла уведомление о целях ввоза запчастей и комплектующих и как это исправить](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhnya-ne-prinyala-uvedomlenie-o-celyah-vvoza/)
 - [Предварительное информирование таможни: кто подаёт сведения, их состав и сроки](https://redico.ru/enciklopediya-sertifikacii-produkcii/predvaritelnoe-informirovanie/)
 - [Прессы пакетирования ПЭТ-тары: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-pressy-paketirovaniya-pet-tary/)
 - [Приостановление и прекращение действия СГР — что проверить по товару](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-priostanovleno-ili-prekrashcheno/)
@@ -151,4 +152,3 @@
 - [ТН ВЭД группа 39: пластмассы и изделия из них — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-39-chto-sertificiruetsya/)
 - [ТН ВЭД группа 40: резина и резиновые изделия — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-40-chto-sertificiruetsya/)
 - [ТН ВЭД группа 44: древесина и изделия из неё — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-44-drevesina-i-izdeliya/)
-- [ТН ВЭД группа 48: бумага и картон — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-48-chto-sertificiruetsya/)

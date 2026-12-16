@@ -2,6 +2,11 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Сертификат ТР ТС 016/2011 на оборудование](https://redico.ru/produkciya/equip/sertifikat-tr-ts-016-2011/)
+- [Сертификат по схеме 9с ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-9s-tr-ts-010/)
+- [Сертификат промышленной безопасности и экспертиза: в чём разница](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-promyshlennoy-bezopasnosti/)
+- [Сертификат связи на оборудование тактовой сетевой синхронизации](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-svyazi-na-oborudovanie-taktovoy-sinhronizacii/)
+- [Сертификация ИСО 55001: система менеджмента активов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-iso-55001/)
 - [Сертификация автоклавов: применимые регламенты, блокировка крышки и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-avtoklavov/)
 - [Сертификация автоматических выключателей и щитового оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-avtomaticheskih-vyklyuchateley/)
 - [Сертификация автосервиса и СТО: обязательна ли и что можно получить](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-avtoservisa-sto/)
@@ -147,8 +152,3 @@
 - [Упаковочное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-upakovochnoe-oborudovanie/)
 - [Уплотнения, сальники и прокладки: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-uplotneniy-i-salnikov/)
 - [Уровни взрывозащиты и группы оборудования по ТР ТС 012](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-012-urovni-i-gruppy/)
-- [Установки дозирования электролита: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnoe-dozirovanie-elektrolita/)
-- [Установки обезжелезивания и аэрации питьевой воды — документы и ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/ustanovki-obezzhelezivaniya-i-aeracii-vody-dokumenty/)
-- [Установки осушки и очистки масел: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ustanovki-osushki-ochistki-masel/)
-- [Установки очистки сухим льдом: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ustanovki-ochistki-suhim-ldom/)
-- [Устройства ISM-диапазона](https://redico.ru/enciklopediya-sertifikacii-produkcii/legalizaciya-ism-diapazona/)

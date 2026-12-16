@@ -2,6 +2,11 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Область применения ТР ТС 004: диапазон напряжений и исключения](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-oblast-primeneniya-i-isklyucheniya/)
+- [Область применения ТР ТС 016: что входит и где границы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-016-oblast-primeneniya-i-granicy/)
+- [Оборудование DECT и радиоудлинители: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-dect-i-radioudlinateli/)
+- [Оборудование FEC, VR-аттракционы и квест-комнаты: что считается аттракционом, а что нет](https://redico.ru/enciklopediya-sertifikacii-produkcii/attrakciony-oborudovanie-fec-vr-kvesty/)
+- [Оборудование АГЗС и газозаправочных станций: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-agzs-i-gazozapravki/)
 - [Оборудование аккумуляторных производств](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-akkumulyatornyh-proizvodstv/)
 - [Оборудование для SMT-монтажа и пайки плат: печи оплавления, волновая пайка, ремонтные станции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-oborudovaniya-dlya-smt-montazha-i-payki-plat/)
 - [Оборудование для аквариумов и садовых водоёмов: сертификация по ТР ТС 004/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-91-14-akvariumy/)
@@ -147,8 +152,3 @@
 - [Сертификат ТР ЕАЭС 038/2016 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/sertifikat-tr-eaes-038-2016/)
 - [Сертификат ТР ТС 010/2011 на оборудование](https://redico.ru/produkciya/equip/sertifikat-tr-ts-010-2011/)
 - [Сертификат ТР ТС 011/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/sertifikat-tr-ts-011-2011/)
-- [Сертификат ТР ТС 016/2011 на оборудование](https://redico.ru/produkciya/equip/sertifikat-tr-ts-016-2011/)
-- [Сертификат по схеме 9с ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-9s-tr-ts-010/)
-- [Сертификат промышленной безопасности и экспертиза: в чём разница](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-promyshlennoy-bezopasnosti/)
-- [Сертификат связи на оборудование тактовой сетевой синхронизации](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-svyazi-na-oborudovanie-taktovoy-sinhronizacii/)
-- [Сертификация ИСО 55001: система менеджмента активов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-iso-55001/)

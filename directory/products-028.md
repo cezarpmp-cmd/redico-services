@@ -91,7 +91,7 @@
 - [/produkciya/fire/zanaves-protivopozharnyy/](https://redico.ru/produkciya/fire/zanaves-protivopozharnyy/)
 - [/produkciya/fire/znak-pozharnoy-bezopasnosti-fotolyuminescentnyy/](https://redico.ru/produkciya/fire/znak-pozharnoy-bezopasnosti-fotolyuminescentnyy/)
 - [Декларирование пищевой продукции](https://redico.ru/produkciya/food/)
-- [/produkciya/food/absent/](https://redico.ru/produkciya/food/absent/)
+- [Декларация на абсент](https://redico.ru/produkciya/food/absent/)
 - [О продукции](https://redico.ru/produkciya/food/alkogolnaya-produkciya/)
 - [/produkciya/food/aperitiv/](https://redico.ru/produkciya/food/aperitiv/)
 - [О продукции](https://redico.ru/produkciya/food/arahis-zharenyy/)

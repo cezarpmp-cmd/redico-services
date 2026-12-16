@@ -2,6 +2,7 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Жестяная банка для напитков](https://redico.ru/produkciya/pack/zhestyanaya-banka-dlya-napitkov/)
 - [Жир в мясных продуктах по ГОСТ 23042-2015](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-23042-2015-zhir-v-myasnyh-produktah/)
 - [Жир ветеринарный из рыбы и морских млекопитающих: декларация по ПП 2425, п. 54.1 (ГОСТ 9393-82)](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-zhir-veterinarnyy-iz-ryby/)
 - [Журнал термологгера при перевозке пищевой партии](https://redico.ru/enciklopediya-sertifikacii-produkcii/zhurnal-termologgera-pri-perevozke-pishchevoy-partii/)
@@ -151,4 +152,3 @@
 - [Лицензия на алкоголь: производство, оборот, розница](https://redico.ru/enciklopediya-sertifikacii-produkcii/licenziya-rar-alkogol/)
 - [Маркировка безалкогольных напитков и соков — Data Matrix, УПД и учёт](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-bezalkogolnyh-napitkov-i-sokov/)
 - [Маркировка консервов и морепродуктов](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-konservov-i-morskih/)
-- [Маркировка молочной продукции в «Честном ЗНАКе»](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-molochnoy-produkcii/)

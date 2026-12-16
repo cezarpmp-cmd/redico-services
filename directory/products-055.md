@@ -97,7 +97,7 @@
 - [Жестяная банка с крышкой Easy Open](https://redico.ru/produkciya/pack/zhestyanaya-banka-s-kryshkoy-easy-open/)
 - [Жестяная банка](https://redico.ru/produkciya/pack/zhestyanaya-banka/)
 - [Государственная регистрация](https://redico.ru/produkciya/sgr/)
-- [/produkciya/sgr/5-gidroksitriptofan/](https://redico.ru/produkciya/sgr/5-gidroksitriptofan/)
+- [5-гидрокситриптофан — проверка состава и статуса](https://redico.ru/produkciya/sgr/5-gidroksitriptofan/)
 - [/produkciya/sgr/aktivirovannyy-ugol-dlya-vodoochistki/](https://redico.ru/produkciya/sgr/aktivirovannyy-ugol-dlya-vodoochistki/)
 - [/produkciya/sgr/akvadistillyator/](https://redico.ru/produkciya/sgr/akvadistillyator/)
 - [/produkciya/sgr/alfa-lipoevaya-kislota/](https://redico.ru/produkciya/sgr/alfa-lipoevaya-kislota/)

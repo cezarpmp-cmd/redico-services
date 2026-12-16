@@ -2,6 +2,9 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [Сертификация устройств умного дома](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-umnogo-doma/)
+- [Сертификация электроники: как проверить питание, радиомодули и комплект](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektroniki/)
+- [Системы вызова персонала, пейджеры для кафе и беспроводные кнопки вызова: какие нужны документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sistemy-vyzova-personala-pejdzhery-i-besprovodnye-knopki-dokumenty/)
 - [Словарь аббревиатур сертификации, охраны труда и промышленной безопасности](https://redico.ru/enciklopediya-sertifikacii-produkcii/slovar-abbreviatur/)
 - [Смартфоны: как сопоставить модель, нотификацию, радиомодули и комплект](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-smartfonov/)
 - [Составной компонент с долей до 2 % включительно на пищевой этикетке](https://redico.ru/enciklopediya-sertifikacii-produkcii/sostavnoy-komponent-do-dvuh-procentov-na-etiketke/)

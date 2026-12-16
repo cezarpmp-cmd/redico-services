@@ -2,6 +2,11 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Доильные аппараты: ТР ТС 010 или 020 — какой документ оформлять](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-doilnye-apparaty-tr-ts-010-ili-020/)
+- [Доильные установки и молочное оборудование ферм: охладители, молочное такси, маслобойки](https://redico.ru/enciklopediya-sertifikacii-produkcii/doilnye-ustanovki-i-molochnoe-oborudovanie-ferm/)
+- [Документы Минцифры на OLT в сети GPON](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-svyazi-na-olt-gpon/)
+- [Документы Минцифры на оборудование DWDM и CWDM](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-svyazi-na-dwdm-cwdm/)
+- [Документы на бытовое и промышленное деревообрабатывающее оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-derevoobrabatyvayushchego-oborudovaniya/)
 - [Документы на вакуумные насосы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnyh-nasosov/)
 - [Документы на веники: банные, хозяйственные и электрические](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-venikov/)
 - [Документы на ветеринарные инструменты и оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-veterinarnyh-instrumentov/)
@@ -147,8 +152,3 @@
 - [Нужна ли нотификация ФСБ при реимпорте оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-pri-reimporte-oborudovaniya/)
 - [Нужно ли СГР на многоразовую ёмкость для пищевого производства](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-emkosti-dlya-pishchevogo-proizvodstva/)
 - [Нужны ли документы на б/у оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-bu-oborudovaniya/)
-- [Область применения ТР ТС 004: диапазон напряжений и исключения](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-oblast-primeneniya-i-isklyucheniya/)
-- [Область применения ТР ТС 016: что входит и где границы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-016-oblast-primeneniya-i-granicy/)
-- [Оборудование DECT и радиоудлинители: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-dect-i-radioudlinateli/)
-- [Оборудование FEC, VR-аттракционы и квест-комнаты: что считается аттракционом, а что нет](https://redico.ru/enciklopediya-sertifikacii-produkcii/attrakciony-oborudovanie-fec-vr-kvesty/)
-- [Оборудование АГЗС и газозаправочных станций: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-agzs-i-gazozapravki/)

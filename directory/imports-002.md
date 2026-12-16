@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Депакеры пищевых отходов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-depakery-pishchevyh-othodov/)
 - [Депаллетизаторы стеклотары: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-depalletizatory-steklotary/)
 - [Детекторы валют, счётчики банкнот, ламинаторы, шредеры и презентеры: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/ofisnaya-i-bankovskaya-tehnika-detektory-valyut/)
 - [Детская зубная паста со щёткой в наборе: как проверить документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-detskaya-pasta-komplekt-s-schetkoy/)
@@ -151,4 +152,3 @@
 - [Креветки и морепродукты: ввоз и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-krevetok-i-moreproduktov/)
 - [Кросс-бордер на маркетплейсах: нужны ли сертификаты с 2026](https://redico.ru/enciklopediya-sertifikacii-produkcii/kross-border-na-marketpleysah-dokumenty/)
 - [Кто выдает сертификаты соответствия и регистрирует декларации: Росаккредитация, органы по сертификации, лаборатории, ФГИС](https://redico.ru/enciklopediya-sertifikacii-produkcii/kto-vydaet-sertifikaty-v-rossii/)
-- [Кто отвечает за несоответствие товара: изготовитель, импортёр или продавец](https://redico.ru/enciklopediya-sertifikacii-produkcii/raspredelenie-otvetstvennosti-izgotovitel-importer-prodavec/)

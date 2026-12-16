@@ -2,6 +2,7 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Маркировка молочной продукции в «Честном ЗНАКе»](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-molochnoy-produkcii/)
 - [Маркировка мясных изделий в «Честном ЗНАКе»: колбасы, готовые изделия и сроки 2026–2028](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-myasnoy-produkcii/)
 - [Маркировка пива и напитков в «Честном ЗНАКе»](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-piva-i-napitkov/)
 - [Маркировка пищевой продукции по ТР ТС 022](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-022-markirovka-pishchevoy-produkcii/)
@@ -151,4 +152,3 @@
 - [СГР на продукты прикорма: возраст, состав, испытания и маркировка детского питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkty-prikorma-detskoe-pitanie/)
 - [СГР на продукцию нового вида: признаки новизны, досье безопасности и порядок регистрации](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-novogo-vida/)
 - [СГР на специализированную пищевую продукцию для питания спортсменов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-pitanie-dlya-sportsmenov/)
-- [СГР на специализированную продукцию для энтерального питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-produkciyu-dlya-enteralnogo-pitaniya/)

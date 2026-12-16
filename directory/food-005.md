@@ -2,6 +2,7 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Халяль для маркетплейсов и торговых сетей: какой пакет документов просят и что сертификат не заменяет](https://redico.ru/enciklopediya-sertifikacii-produkcii/halyal-dlya-marketpleysov-i-torgovyh-setey/)
 - [Хранение пищевой продукции после вскрытия упаковки](https://redico.ru/enciklopediya-sertifikacii-produkcii/hranenie-pishchevoy-produkcii-posle-vskrytiya-upakovki/)
 - [Центрифуги и сепараторы промышленные и лабораторные: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/centrifugi-i-separatory-dokumenty/)
 - [Что проверить, если знак ЕАС есть только на блоке питания?](https://redico.ru/enciklopediya-sertifikacii-produkcii/eac-tolko-na-bloke-pitaniya/)

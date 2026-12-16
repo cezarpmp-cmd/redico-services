@@ -108,7 +108,7 @@
 - [/produkciya/svyaz/zemnaya-stanciya-sputnikovoy-svyazi/](https://redico.ru/produkciya/svyaz/zemnaya-stanciya-sputnikovoy-svyazi/)
 - [Зоновая телефонная станция](https://redico.ru/produkciya/svyaz/zonovaya-telefonnaya-stanciya/)
 - [Инструмент](https://redico.ru/produkciya/tools/)
-- [/produkciya/tools/abrazivnyy-krug/](https://redico.ru/produkciya/tools/abrazivnyy-krug/)
+- [Абразивный круг — декларация и оформление](https://redico.ru/produkciya/tools/abrazivnyy-krug/)
 - [/produkciya/tools/aerator-gazonnyy/](https://redico.ru/produkciya/tools/aerator-gazonnyy/)
 - [/produkciya/tools/akkumulyatornyy-zaklepochnik/](https://redico.ru/produkciya/tools/akkumulyatornyy-zaklepochnik/)
 - [/produkciya/tools/almaznaya-koronka/](https://redico.ru/produkciya/tools/almaznaya-koronka/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Кто отвечает за несоответствие товара: изготовитель, импортёр или продавец](https://redico.ru/enciklopediya-sertifikacii-produkcii/raspredelenie-otvetstvennosti-izgotovitel-importer-prodavec/)
 - [Курс валют для расчёта таможенных платежей: какой применяется и когда](https://redico.ru/enciklopediya-sertifikacii-produkcii/kurs-valyut-pri-rascheta-tamozhennyh-platezhey/)
 - [Кухонные принадлежности из нержавеющей стали: шумовки, дуршлаги, тёрки и половники](https://redico.ru/enciklopediya-sertifikacii-produkcii/kuhonnye-prinadlezhnosti-nerzhaveyushchaya-stal/)
 - [Лабораторная посуда и расходники: документы при ввозе](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-laboratornoy-posudy/)
@@ -151,4 +152,3 @@
 - [Поставщик прислал ECCN 5A992.c вместо нотификации: что проверить до ввоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/eccn-5a992-c-vmesto-notifikacii/)
 - [Поставщик прислал FCC ID или документы CE: каких сведений не хватает для проверки ввоза РЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/fcc-id-ce-dokumenty-proverka-vvoza-res/)
 - [Постконтроль таможни](https://redico.ru/enciklopediya-sertifikacii-produkcii/postkontrol/)
-- [Почему таможня не приняла уведомление о целях ввоза запчастей и комплектующих и как это исправить](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhnya-ne-prinyala-uvedomlenie-o-celyah-vvoza/)

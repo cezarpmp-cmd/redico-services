@@ -15,6 +15,7 @@
 - [Wildberries заблокировал карточку: какой документ загружать — сертификат, декларацию или отметку](https://redico.ru/enciklopediya-sertifikacii-produkcii/wildberries-blokirovka-kartochki-dokumenty/)
 - [Wildberries запросил ДТ на импортный товар. Где взять номер, если вы не импортёр](https://redico.ru/enciklopediya-sertifikacii-produkcii/wildberries-zaprosil-nomer-dt-na-import/)
 - [Абонентское сопровождение сертификации: услуги и расчёт для импортёра](https://redico.ru/enciklopediya-sertifikacii-produkcii/abonentskoe-soprovozhdenie-sertifikacii/)
+- [Абразивный круг — декларация и оформление](https://redico.ru/produkciya/tools/abrazivnyy-krug/)
 - [Авиационное радиооборудование: документы и одобрение](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-aviacionnoe-radiooborudovanie/)
 - [Автоматические заклейщики коробов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-avtomaticheskie-zakleyshchiki-korobov/)
 - [Автоматические линии сборки батарей: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-avtomaticheskie-linii-sborki-batarey/)
@@ -151,4 +152,3 @@
 - [Декларация оформлена на поставщика, а не на вас: можно ли по ней продавать и ввозить товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-oformlena-na-postavshchika/)
 - [Декларирование алкогольной продукции по ТР ЕАЭС 047/2018: кто заявитель, какие схемы и протоколы, как связано с ЕГАИС и марками](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklarirovanie-alkogolya-tr-eaes-047-shemy-zayavitel-protokoly/)
 - [Декларирование торгового и холодильного оборудования по ТР ТС 010](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-torgovoe-i-holodilnoe/)
-- [Депакеры пищевых отходов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-depakery-pishchevyh-othodov/)

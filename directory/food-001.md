@@ -2,6 +2,7 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [3D-ручки — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/3d-ruchki/)
 - [3D-ручки: игрушка, электроприбор или инструмент для творчества — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/3d-ruchki-dokumenty/)
 - [ISO 14001, 45001, 22000 и 27001: что подтверждают и как сертифицируются](https://redico.ru/enciklopediya-sertifikacii-produkcii/iso-standarty-sistem-menedzhmenta/)
 - [IoT-модули LoRa, NB-IoT и Zigbee: сертификация, РЭС и нотификация ФСБ](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-iot-moduley-lora-nb-iot-zigbee/)
@@ -151,4 +152,3 @@
 - [Документы на фены, стайлеры и приборы для укладки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-fenov-i-stayerov/)
 - [Документы на чай, кофе и напитки на их основе](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-chaya-i-kofe/)
 - [Дым-машины, генераторы мыльных пузырей и лазерные проекторы: документы на эффектное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/scenicheskie-effekty-dym-mashiny-lazery/)
-- [Жестяная банка для напитков](https://redico.ru/produkciya/pack/zhestyanaya-banka-dlya-napitkov/)

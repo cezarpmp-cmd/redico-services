@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [ТН ВЭД группа 48: бумага и картон — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-48-chto-sertificiruetsya/)
 - [ТН ВЭД группа 63: готовые текстильные изделия — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-63-tekstilnye-izdeliya/)
 - [ТН ВЭД группа 64: обувь — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-64-chto-sertificiruetsya/)
 - [ТН ВЭД группа 73: изделия из чёрных металлов — какие документы нужны на трубы, ёмкости, радиаторы и посуду](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-73-izdeliya-iz-metalla/)

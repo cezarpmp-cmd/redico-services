@@ -21,7 +21,7 @@
 - [/produkciya/light/zimnie-sapogi/](https://redico.ru/produkciya/light/zimnie-sapogi/)
 - [/produkciya/light/zimnyaya-kurtka/](https://redico.ru/produkciya/light/zimnyaya-kurtka/)
 - [Медицинские изделия](https://redico.ru/produkciya/med/)
-- [/produkciya/med/adgeziv-stomatologicheskiy/](https://redico.ru/produkciya/med/adgeziv-stomatologicheskiy/)
+- [Регистрация стоматологического адгезива](https://redico.ru/produkciya/med/adgeziv-stomatologicheskiy/)
 - [/produkciya/med/amalgama-stomatologicheskaya/](https://redico.ru/produkciya/med/amalgama-stomatologicheskaya/)
 - [/produkciya/med/analizator-biohimicheskiy/](https://redico.ru/produkciya/med/analizator-biohimicheskiy/)
 - [/produkciya/med/analizator-elektrolitov/](https://redico.ru/produkciya/med/analizator-elektrolitov/)
