@@ -1,0 +1,29 @@
+name: REDICO public knowledge library
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/library_sync.py', '.github/workflows/library.yml']
+  schedule:
+    - cron: '35 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: redico-public-sync
+jobs:
+  library:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 scripts/library_sync.py
+      - run: python3 -m unittest discover -s tests
+      - name: Save public index
+        run: |
+          git add library data/library.json data/library-stats.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update public REDICO knowledge library"
+          git push origin HEAD:main
