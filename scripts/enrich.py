@@ -39,6 +39,7 @@ def product(u):
     if not 4<=len(title)<=230 or re.search('страница не найдена|ошибка 404|captcha|access denied|проверка браузера',title,re.I):raise ValueError('title')
     return {'title':title,'summary':desc if 25<=len(desc)<=550 else ''}
 def run():
+    import os
     day=datetime.now(timezone(timedelta(hours=3))).date()
     def load(n):return read(n) if (ROOT/'data'/(n+'.json')).exists() else {}
     records=load('product-pages');errors=load('product-retry')
@@ -78,6 +79,6 @@ def run():
         p=ROOT/f;s=p.read_text()
         if 'products/README.md' not in s:
             i=s.index('- [');p.write_text(s[:i]+'- [Товарные карточки с сайта](products/README.md) · [Ход заполнения](data/product-progress.json)\n'+s[i:])
-    stats=dict(batch=got,total=len(records),with_summary=sum(bool(x['summary']) for x in records.values()),remaining=len(targets-records.keys()),retry=len(errors),groups=len(groups))
+    stats=dict(updated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),workflow_run_id=os.getenv("GITHUB_RUN_ID"),batch=got,total=len(records),with_summary=sum(bool(x['summary']) for x in records.values()),remaining=len(targets-records.keys()),retry=len(errors),groups=len(groups))
     dump('product-progress',stats);print(stats)
 if __name__=='__main__':run()
