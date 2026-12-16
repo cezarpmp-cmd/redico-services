@@ -46,6 +46,7 @@ def run():
     targets={x['url'] for x in read('directory') if x['section']=='products' and not x['in_library'] and x['url'].strip('/').count('/')>=4}
     queue=sorted((u for u in targets if u not in records and errors.get(u,'')<=day.isoformat()),key=lambda u:(u in errors,u.split('/')[-2],u))
     if not queue:return
+    added=[]
     got=0;failures=0
     deadline=time.monotonic()+515
     for u in queue:
@@ -59,7 +60,7 @@ def run():
             failures+=1
             if failures>=5:break
             continue
-        records[u]=dict(**item,observed_on=day.isoformat());errors.pop(u,None);got+=1
+        records[u]=dict(**item,observed_on=day.isoformat());errors.pop(u,None);got+=1;added.append(u)
         if got%25==0:print("Processed",got,flush=True)
     if not got:raise RuntimeError('No valid pages in batch')
     dump('product-pages',dict(sorted(records.items())));dump('product-retry',errors)
@@ -80,5 +81,6 @@ def run():
         if 'products/README.md' not in s:
             i=s.index('- [');p.write_text(s[:i]+'- [Товарные карточки с сайта](products/README.md) · [Ход заполнения](data/product-progress.json)\n'+s[i:])
     stats=dict(updated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),workflow_run_id=os.getenv("GITHUB_RUN_ID"),batch=got,total=len(records),with_summary=sum(bool(x['summary']) for x in records.values()),remaining=len(targets-records.keys()),retry=len(errors),groups=len(groups))
+    dump('product-last-batch',[dict(url=u,**records[u]) for u in added])
     dump('product-progress',stats);print(stats)
 if __name__=='__main__':run()
