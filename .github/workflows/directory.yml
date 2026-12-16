@@ -1,0 +1,29 @@
+name: REDICO topic and sitemap directory
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/discover.py', '.github/workflows/directory.yml']
+  schedule:
+    - cron: '35 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: redico-public-sync
+jobs:
+  library:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 scripts/discover.py
+      - run: python3 -m unittest discover -s tests
+      - name: Save public index
+        run: |
+          git add directory data/directory.json data/directory-stats.json README.md llms.txt
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update REDICO topic and sitemap directory"
+          git push origin HEAD:main
