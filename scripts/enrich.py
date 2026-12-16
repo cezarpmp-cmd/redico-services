@@ -68,12 +68,14 @@ def run():
         raise RuntimeError('Batch contains duplicate or unexpected URLs')
     dump('product-pages',dict(sorted(records.items())));dump('product-retry',errors)
     folder=ROOT/'products';folder.mkdir(exist_ok=True)
-    links=['# Карточки продукции REDICO','',f'Заполнено {len(targets.intersection(records))} из {len(targets)} карточек очереди. В последней партии добавлено {got}.','','[Последняя партия](../data/product-last-batch.json) · [Прогресс](../data/product-progress.json) · [История выгрузок](../data/product-history.json)','','Заголовки и описания из открытых страниц сайта. Суммы и требования в аннотациях относятся к конкретному примеру. [Полный указатель адресов](../directory/products.md) · [Все данные](../data/product-pages.json)','','| Группа | Страниц |','|---|---:|']
+    links=['# Карточки продукции REDICO','',f'Заполнено {len(targets.intersection(records))} из {len(targets)} карточек очереди. В последней партии добавлено {got}.','','[Последняя партия](../data/product-last-batch.json) · [Прогресс](../data/product-progress.json) · [История выгрузок](../data/product-history.json)','','Заголовки и описания из открытых страниц сайта. Суммы и требования в аннотациях относятся к конкретному примеру. [Полный указатель адресов](../directory/products.md) · [Все данные](../data/product-pages.json)','','| Группа | Страниц | В последней партии | Осталось |','|---|---:|---:|---:|']
+    batch_counts=Counter(urlsplit(u).path.split('/')[2] for u in added)
+    pending_counts=Counter(urlsplit(u).path.split('/')[2] for u in targets-records.keys())
     groups=Counter(urlsplit(u).path.split('/')[2] for u in records)
     for k,n in sorted(groups.items()):
         prefix='https://redico.ru/produkciya/'+k+'/'
         label=next((x['name'] for x in read('hubs') if x['url']==prefix),k)
-        links.append(f'| [{label}]({k}.md) | {n} |')
+        links.append(f'| [{label}]({k}.md) | {n} | {batch_counts[k]} | {pending_counts[k]} |')
         lines=['# '+label,'','[К списку групп](README.md)','']
         for u,x in sorted(records.items()):
             if u.startswith(prefix):lines.extend([f'## [{x["title"]}]({u})','',x['summary'],'',f'Дата просмотра — {x["observed_on"]}','',''])
@@ -86,8 +88,8 @@ def run():
     stats=dict(updated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),workflow_run_id=os.getenv("GITHUB_RUN_ID"),batch=got,batch_with_summary=sum(bool(records[u]["summary"]) for u in added),total=len(records),with_summary=sum(bool(x['summary']) for x in records.values()),remaining=len(targets-records.keys()),retry=len(errors),groups=len(groups))
     stats['target_count']=len(targets)
     stats['completed_percent']=round(100*len(targets.intersection(records))/len(targets),2) if targets else 100
-    stats['batch_by_category']=dict(sorted(Counter(urlsplit(u).path.split('/')[2] for u in added).items()))
-    stats['remaining_by_category']=dict(sorted(Counter(urlsplit(u).path.split('/')[2] for u in targets-records.keys()).items()))
+    stats['batch_by_category']=dict(sorted(batch_counts.items()))
+    stats['remaining_by_category']=dict(sorted(pending_counts.items()))
     history=load('product-history')
     if not history:
         previous=load('product-progress')
