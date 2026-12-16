@@ -1,8 +1,10 @@
 {
+  "updated_at": "2026-12-16T12:55:37+00:00",
+  "workflow_run_id": "49800157756",
   "batch": 100,
-  "total": 124,
-  "with_summary": 124,
-  "remaining": 8491,
+  "total": 224,
+  "with_summary": 224,
+  "remaining": 8391,
   "retry": 0,
-  "groups": 20
+  "groups": 21
 }
