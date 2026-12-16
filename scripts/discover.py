@@ -42,6 +42,7 @@ def category(u):
     if p.path.startswith(('/tr-ts/','/perechni-tr-ts/','/obuchenie/','/uslugi/')):return 'other'
 def run():
     lib=read('library');known={x['url']:x for x in lib};found=defaultdict(set);folder=ROOT/'directory';folder.mkdir(exist_ok=True)
+    cards=read('product-pages') if (ROOT/'data/product-pages.json').exists() else {}
     for u in known:
         if category(u):found[category(u)].add(u)
     sources=[]
@@ -83,12 +84,13 @@ def run():
     for k,n in names.items():
         listing=[]
         for u in sorted(found[k]):
-            title=known.get(u,{}).get('title') or titles.get(u)
+            title=cards.get(u,{}).get("title") or known.get(u,{}).get('title') or titles.get(u)
             data.append(dict(url=u,title=title,section=k,in_library=u in known))
             listing.append((title or urlsplit(u).path,u))
         section(k,n,listing)
     if (ROOT/'data/directory.json').exists() and len(data)<len(read('directory'))*.9:raise ValueError('Unexpected directory shrinkage')
     index+=['','## Поиск по темам','','Подборки пересекаются. Темы определены по словам в заголовках и аннотациях. Совпадение не устанавливает обязательность оформления документа.','']
+    lib.extend(dict(url=u,**x) for u,x in cards.items() if u in found['products'] and u not in known)
     stats={}
     for k,(n,pattern) in topics.items():
         rows=sorted((x['title'],x['url']) for x in lib if re.search(pattern,x['title']+' '+x['summary'],re.I))
