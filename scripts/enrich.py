@@ -84,6 +84,8 @@ def run():
         if 'products/README.md' not in s:
             i=s.index('- [');p.write_text(s[:i]+'- [Товарные карточки с сайта](products/README.md) · [Ход заполнения](data/product-progress.json)\n'+s[i:])
     stats=dict(updated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),workflow_run_id=os.getenv("GITHUB_RUN_ID"),batch=got,batch_with_summary=sum(bool(records[u]["summary"]) for u in added),total=len(records),with_summary=sum(bool(x['summary']) for x in records.values()),remaining=len(targets-records.keys()),retry=len(errors),groups=len(groups))
+    stats['target_count']=len(targets)
+    stats['completed_percent']=round(100*len(targets.intersection(records))/len(targets),2) if targets else 100
     stats['batch_by_category']=dict(sorted(Counter(urlsplit(u).path.split('/')[2] for u in added).items()))
     dump('product-last-batch',[dict(url=u,**records[u]) for u in added])
     dump('product-progress',stats);print(stats)
