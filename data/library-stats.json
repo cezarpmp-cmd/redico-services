@@ -1,0 +1,15 @@
+{
+  "total": 6097,
+  "summaries": 5986,
+  "sections": {
+    "blog": 13,
+    "enciklopediya-sertifikacii-produkcii": 5969,
+    "guides": 59,
+    "produkciya": 39,
+    "regions": 1,
+    "resources": 10,
+    "tests": 5,
+    "training": 1
+  },
+  "source": "https://redico.ru/llms-full.txt"
+}
