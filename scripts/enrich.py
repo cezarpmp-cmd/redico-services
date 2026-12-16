@@ -88,6 +88,14 @@ def run():
     stats['completed_percent']=round(100*len(targets.intersection(records))/len(targets),2) if targets else 100
     stats['batch_by_category']=dict(sorted(Counter(urlsplit(u).path.split('/')[2] for u in added).items()))
     stats['remaining_by_category']=dict(sorted(Counter(urlsplit(u).path.split('/')[2] for u in targets-records.keys()).items()))
+    history=load('product-history')
+    if not history:
+        previous=load('product-progress')
+        if previous.get('workflow_run_id'):
+            history[previous['workflow_run_id']]={k:previous[k] for k in ('updated_at','batch','batch_with_summary','total','remaining','retry')}
+    if stats['workflow_run_id']:
+        history[stats['workflow_run_id']]={k:stats[k] for k in ('updated_at','batch','batch_with_summary','total','remaining','retry')}
+        dump('product-history',history)
     dump('product-last-batch',[dict(url=u,**records[u]) for u in added])
     dump('product-progress',stats);print(stats)
 if __name__=='__main__':run()
