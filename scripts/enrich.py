@@ -46,7 +46,9 @@ def run():
     queue=sorted((u for u in targets if u not in records and errors.get(u,'')<=day.isoformat()),key=lambda u:(u in errors,u.split('/')[-2],u))
     if not queue:return
     got=0;failures=0
-    for u in queue[:24]:
+    deadline=time.monotonic()+515
+    for u in queue:
+        if got>=100 or time.monotonic()>=deadline:break
         time.sleep(2)
         try:
             item=product(u)
@@ -57,6 +59,7 @@ def run():
             if failures>=5:break
             continue
         records[u]=dict(**item,observed_on=day.isoformat());errors.pop(u,None);got+=1
+        if got%25==0:print("Processed",got,flush=True)
     if not got:raise RuntimeError('No valid pages in batch')
     dump('product-pages',dict(sorted(records.items())));dump('product-retry',errors)
     folder=ROOT/'products';folder.mkdir(exist_ok=True)
