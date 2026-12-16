@@ -99,7 +99,8 @@ def run():
     if stats['workflow_run_id']:
         history[stats['workflow_run_id']]={k:stats[k] for k in ('updated_at','batch','batch_with_summary','total','remaining','retry')}
         dump('product-history',history)
-    latest=['# Последняя партия товарных карточек','','[Каталог](README.md) · [JSON](../data/product-last-batch.json)','',f'Добавлено {got} карточек. Дата выгрузки — {day.isoformat()}.','']
+    published_msk=datetime.fromisoformat(stats['updated_at']).astimezone(timezone(timedelta(hours=3))).strftime('%d.%m.%Y %H:%M')
+    latest=['# Последняя партия товарных карточек','','[Каталог](README.md) · [JSON](../data/product-last-batch.json)','',f'Добавлено {got} карточек. Время выгрузки — {published_msk} МСК.','']
     labels={x['url']:x['name'] for x in read('hubs')}
     current=None
     for u in sorted(added,key=lambda url:(urlsplit(url).path.split('/')[2],records[url]['title'].casefold())):
