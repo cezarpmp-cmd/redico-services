@@ -108,7 +108,7 @@ def run():
         if current!=key:
             current=key
             title=labels.get('https://redico.ru/produkciya/'+key+'/',key)
-            latest.extend([f'## [{title}]({key}.md) · {batch_counts[key]}',''])
+            latest.extend([f'## [{title}]({key}.md) · добавлено {batch_counts[key]} · осталось {pending_counts[key]}',''])
         item=records[u]
         latest.extend([f'### [{item["title"]}]({u})','',item['summary'],''])
     (folder/'latest.md').write_text('\n'.join(latest))
