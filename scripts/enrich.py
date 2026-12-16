@@ -1,0 +1,80 @@
+"""Read a bounded batch of public REDICO product pages, one at a time."""
+from datetime import datetime,timezone,timedelta
+from html.parser import HTMLParser
+from urllib.parse import urlsplit,urljoin
+from urllib.request import build_opener,Request
+from urllib.error import HTTPError
+from collections import Counter
+import re,time
+from render import read,dump,ROOT
+from sync_redico import SafeRedirect,UA,allowed,MAX_BYTES
+from library_sync import clean
+
+class Product(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.h=[];self.inside=False;self.desc='';self.canon='';self.block=False
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='h1':self.inside=True
+        if tag=='meta':
+            name=(a.get('name') or '').lower()
+            if name=='description':self.desc=a.get('content') or ''
+            if name=='robots' and 'noindex' in (a.get('content') or '').lower():self.block=True
+        if tag=='link' and a.get('rel')=='canonical':self.canon=a.get('href') or ''
+    def handle_endtag(self,t):
+        if t=='h1':self.inside=False
+    def handle_data(self,t):
+        if self.inside:self.h.append(t)
+
+def product(u):
+    if not allowed(u) or not re.fullmatch('https://redico[.]ru/produkciya/[a-z0-9_-]+/[a-z0-9_/-]+/',u):raise ValueError('scope')
+    with build_opener(SafeRedirect()).open(Request(u,headers={'User-Agent':UA,'Accept-Encoding':'identity'}),timeout=15) as r:
+        if r.geturl()!=u or r.status!=200 or r.headers.get_content_type()!='text/html':raise ValueError('redirect')
+        raw=r.read(MAX_BYTES+1)
+        if len(raw)>MAX_BYTES:raise ValueError('size')
+        p=Product();p.feed(raw.decode('utf-8'));p.close()
+    if p.block or (p.canon and urljoin(u,p.canon)!=u):raise ValueError('canonical')
+    title=clean(' '.join(p.h));desc=clean(p.desc)
+    if not 4<=len(title)<=230 or re.search('страница не найдена|ошибка 404|captcha|access denied|проверка браузера',title,re.I):raise ValueError('title')
+    return {'title':title,'summary':desc if 25<=len(desc)<=550 else ''}
+def run():
+    day=datetime.now(timezone(timedelta(hours=3))).date()
+    def load(n):return read(n) if (ROOT/'data'/(n+'.json')).exists() else {}
+    records=load('product-pages');errors=load('product-retry')
+    targets={x['url'] for x in read('directory') if x['section']=='products' and not x['in_library'] and x['url'].strip('/').count('/')>=4}
+    queue=sorted((u for u in targets if u not in records and errors.get(u,'')<=day.isoformat()),key=lambda u:(u in errors,u.split('/')[-2],u))
+    if not queue:return
+    got=0;failures=0
+    for u in queue[:24]:
+        time.sleep(2)
+        try:
+            item=product(u)
+        except (OSError,ValueError) as e:
+            if isinstance(e,HTTPError) and e.code in (403,429,503):print('Backoff',e.code);break
+            errors[u]=(day+timedelta(days=7)).isoformat()
+            failures+=1
+            if failures>=5:break
+            continue
+        records[u]=dict(**item,observed_on=day.isoformat());errors.pop(u,None);got+=1
+    if not got:raise RuntimeError('No valid pages in batch')
+    dump('product-pages',dict(sorted(records.items())));dump('product-retry',errors)
+    folder=ROOT/'products';folder.mkdir(exist_ok=True)
+    links=['# Карточки продукции REDICO','','Заголовки и описания из открытых страниц сайта. Суммы и требования в аннотациях относятся к конкретному примеру. [Полный указатель адресов](../directory/products.md) · [Все данные](../data/product-pages.json)','','| Группа | Страниц |','|---|---:|']
+    groups=Counter(urlsplit(u).path.split('/')[2] for u in records)
+    for k,n in sorted(groups.items()):
+        prefix='https://redico.ru/produkciya/'+k+'/'
+        label=next((x['name'] for x in read('hubs') if x['url']==prefix),k)
+        links.append(f'| [{label}]({k}.md) | {n} |')
+        lines=['# '+label,'','[К списку групп](README.md)','']
+        for u,x in sorted(records.items()):
+            if u.startswith(prefix):lines.extend([f'## [{x["title"]}]({u})','',x['summary'],'',f'Дата просмотра — {x["observed_on"]}','',''])
+        (folder/(k+'.md')).write_text('\n'.join(lines))
+    (folder/'README.md').write_text('\n'.join(links)+'\n')
+    for f in ['README.md','llms.txt']:
+        p=ROOT/f;s=p.read_text()
+        if 'products/README.md' not in s:
+            i=s.index('- [');p.write_text(s[:i]+'- [Товарные карточки с сайта](products/README.md) · [Ход заполнения](data/product-progress.json)\n'+s[i:])
+    stats=dict(batch=got,total=len(records),with_summary=sum(bool(x['summary']) for x in records.values()),remaining=len(targets-records.keys()),retry=len(errors),groups=len(groups))
+    dump('product-progress',stats);print(stats)
+if __name__=='__main__':run()
