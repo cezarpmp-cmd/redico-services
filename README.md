@@ -9,6 +9,8 @@
 
 ## Как пользоваться
 
+- [Библиотека сайта с аннотациями](library/README.md) · [Статистика](data/library-stats.json) · [Данные JSON](data/library.json)
+- [Инструменты, реестры, обучение и бланки](guides/tools.md)
 - [Полный структурированный каталог (67 направлений)](data/services.json)
 - [Примеры стоимости (63 записи)](PRICING.md) · [CSV](data/pricing.csv) · [JSON](data/pricing.json)
 - [Нормативная база: 53 ТР и 29 дополнительных источников](normative/README.md) · [JSON](data/normative.json)

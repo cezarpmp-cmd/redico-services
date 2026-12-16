@@ -53,10 +53,20 @@ def main():
     if len(rows)<100:raise ValueError('Unexpected public feed format')
     for s in read('services'):add(rows,s['service_url'],s['name'],s['description'])
     for h in read('hubs'):add(rows,h['url'],h['name'],h['summary'])
-    for path in ['','blog/','produkciya/','enciklopediya-sertifikacii-produkcii/']:
+    paths=['','blog/','produkciya/','enciklopediya-sertifikacii-produkcii/','dokumenty/','obuchenie/','tr-ts/','perechni-tr-ts/']
+    paths.extend(urlsplit(h['url']).path.lstrip('/') for h in read('hubs'))
+    for path in dict.fromkeys(paths):
         time.sleep(2)
-        p=Links();p.feed(fetch(HOME+path))
+        p=Links()
+        page=fetch(HOME+path)
+        p.feed(page)
         for url,t in p.links:
+            absolute=urljoin(HOME+path,url)
+            u=urlsplit(absolute)
+            if path=='dokumenty/' and u.path.startswith('/wp-content/uploads/') and re.fullmatch(r'/[a-zA-Z0-9_./%-]+',u.path) and u.path.lower().endswith(('.doc','.docx','.xlsx','.pdf','.xls')) and allowed(absolute) and u.netloc=='redico.ru' and not u.query and not u.fragment and '..' not in unquote(u.path) and clean(t):
+                rows[absolute]=dict(title=clean(t)[:150],url=absolute,summary='Публичный шаблон со страницы redico.ru/dokumenty/',section='forms')
+            if path.startswith('produkciya/') and u.path.startswith('/produkciya/') and len(t)<190:
+                add(rows,absolute,t)
             if url.startswith(('/',HOME)) and len(t)<160 and (not path or urlsplit(url).path.startswith('/'+path)):
                 add(rows,url,t)
     folder=ROOT/'library';folder.mkdir(exist_ok=True)
