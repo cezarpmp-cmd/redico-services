@@ -68,7 +68,8 @@ def run():
         raise RuntimeError('Batch contains duplicate or unexpected URLs')
     dump('product-pages',dict(sorted(records.items())));dump('product-retry',errors)
     folder=ROOT/'products';folder.mkdir(exist_ok=True)
-    links=['# Карточки продукции REDICO','',f'Заполнено {len(targets.intersection(records))} из {len(targets)} карточек очереди. В последней партии добавлено {got}.','','[Последняя партия](../data/product-last-batch.json) · [Прогресс](../data/product-progress.json) · [История выгрузок](../data/product-history.json)','','Заголовки и описания из открытых страниц сайта. Суммы и требования в аннотациях относятся к конкретному примеру. [Полный указатель адресов](../directory/products.md) · [Все данные](../data/product-pages.json)','','| Группа | Страниц | В последней партии | Осталось |','|---|---:|---:|---:|']
+    progress=round(100*len(targets.intersection(records))/len(targets),2) if targets else 100
+    links=['# Карточки продукции REDICO','',f'Заполнено {len(targets.intersection(records))} из {len(targets)} карточек очереди ({progress}%). В последней партии добавлено {got}.','','[Последняя партия](../data/product-last-batch.json) · [Прогресс](../data/product-progress.json) · [История выгрузок](../data/product-history.json)','','Заголовки и описания из открытых страниц сайта. Суммы и требования в аннотациях относятся к конкретному примеру. [Полный указатель адресов](../directory/products.md) · [Все данные](../data/product-pages.json)','','| Группа | Страниц | В последней партии | Осталось |','|---|---:|---:|---:|']
     batch_counts=Counter(urlsplit(u).path.split('/')[2] for u in added)
     pending_counts=Counter(urlsplit(u).path.split('/')[2] for u in targets-records.keys())
     groups=Counter(urlsplit(u).path.split('/')[2] for u in records)
@@ -87,7 +88,7 @@ def run():
             i=s.index('- [');p.write_text(s[:i]+'- [Товарные карточки с сайта](products/README.md) · [Ход заполнения](data/product-progress.json)\n'+s[i:])
     stats=dict(updated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),workflow_run_id=os.getenv("GITHUB_RUN_ID"),batch=got,batch_with_summary=sum(bool(records[u]["summary"]) for u in added),total=len(records),with_summary=sum(bool(x['summary']) for x in records.values()),remaining=len(targets-records.keys()),retry=len(errors),groups=len(groups))
     stats['target_count']=len(targets)
-    stats['completed_percent']=round(100*len(targets.intersection(records))/len(targets),2) if targets else 100
+    stats['completed_percent']=progress
     stats['batch_by_category']=dict(sorted(batch_counts.items()))
     stats['remaining_by_category']=dict(sorted(pending_counts.items()))
     history=load('product-history')
