@@ -100,9 +100,16 @@ def run():
         history[stats['workflow_run_id']]={k:stats[k] for k in ('updated_at','batch','batch_with_summary','total','remaining','retry')}
         dump('product-history',history)
     latest=['# Последняя партия товарных карточек','','[Каталог](README.md) · [JSON](../data/product-last-batch.json)','',f'Добавлено {got} карточек. Дата выгрузки — {day.isoformat()}.','']
-    for u in added:
+    labels={x['url']:x['name'] for x in read('hubs')}
+    current=None
+    for u in sorted(added,key=lambda url:(urlsplit(url).path.split('/')[2],records[url]['title'].casefold())):
+        key=urlsplit(u).path.split('/')[2]
+        if current!=key:
+            current=key
+            title=labels.get('https://redico.ru/produkciya/'+key+'/',key)
+            latest.extend([f'## [{title}]({key}.md) · {batch_counts[key]}',''])
         item=records[u]
-        latest.extend([f'## [{item["title"]}]({u})','',item['summary'],''])
+        latest.extend([f'### [{item["title"]}]({u})','',item['summary'],''])
     (folder/'latest.md').write_text('\n'.join(latest))
     dump('product-last-batch',[dict(url=u,**records[u]) for u in added])
     dump('product-progress',stats);print(stats)
