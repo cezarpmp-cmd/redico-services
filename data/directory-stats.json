@@ -1,0 +1,38 @@
+{
+  "total": 9950,
+  "additional": 8901,
+  "sections": {
+    "products": 9645,
+    "regions": 25,
+    "blog": 118,
+    "testing": 3,
+    "other": 159
+  },
+  "topics": {
+    "lab": 2136,
+    "imports": 744,
+    "notification": 182,
+    "registration": 411,
+    "labels": 541,
+    "markets": 136,
+    "industrial": 630,
+    "food": 621,
+    "kids": 531,
+    "beauty": 149,
+    "chem": 147,
+    "electro": 512,
+    "light": 338,
+    "docs": 64,
+    "origin": 151,
+    "fire": 123
+  },
+  "maps": [
+    "https://redico.ru/produkciya-sitemap.xml",
+    "https://redico.ru/commercial-sitemap.xml",
+    "https://redico.ru/geografiya-raboty/sitemap.xml",
+    "https://redico.ru/redico-restored-categories-sitemap.xml",
+    "https://redico.ru/redico-video-sitemap.xml",
+    "https://redico.ru/sitemap-archive-seven.xml",
+    "https://redico.ru/wp-sitemap-posts-rbb_telegram-1.xml"
+  ]
+}

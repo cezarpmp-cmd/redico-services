@@ -9,6 +9,7 @@
 
 ## Как пользоваться
 
+- [Тематический навигатор и разделы сайта](directory/README.md) · [Статистика охвата](data/directory-stats.json)
 - [Библиотека сайта с аннотациями](library/README.md) · [Статистика](data/library-stats.json) · [Данные JSON](data/library.json)
 - [Инструменты, реестры, обучение и бланки](guides/tools.md)
 - [Полный структурированный каталог (67 направлений)](data/services.json)
