@@ -132,7 +132,7 @@ def main():
     reviews, count=reconcile(prices,actual,day)
     old_pending={ (x["kind"],x.get("id"),x.get("source_url")):x for x in pending if x["kind"] not in {"tariff_scope_changed","tariff_large_change","page_unavailable"} }
     for r in reviews:old_pending[(r["kind"],r.get("id"),r.get("source_url"))]=r
-    targets=list(dict.fromkeys([s["service_url"] for s in services]+[CASES]))
+    targets=list(dict.fromkeys([s["service_url"] for s in services]+[CASES]+[h["url"] for h in read("hubs")]))
     pages[HOME]=snapshot(parse(html))
     successes=0
     succeeded=set()

@@ -18,13 +18,27 @@ class Tests(unittest.TestCase):
     def test_links(self):
         services=read("services");prices=read("pricing");legal=read("normative");cases=read("cases")
         for arr in (services,prices,legal,cases):self.assertEqual(len(arr),len({x["id"] for x in arr}))
-        self.assertEqual(len(services),54);self.assertEqual(len(self.prices),30)
+        self.assertEqual(len(services),67);self.assertEqual(len(self.prices),30)
         for s in services:
             self.assertTrue(set(s["normative_ids"])<={x["id"] for x in legal})
             self.assertTrue(set(s["price_examples"])<={x["id"] for x in prices})
             self.assertTrue(set(s["case_ids"])<={x["id"] for x in cases})
             self.assertTrue((ROOT/"services"/(s["id"]+".md")).exists())
             self.assertTrue(allowed(s["service_url"]))
+    def test_hubs(self):
+        hubs=read("hubs")
+        ids={s["id"] for s in read("services")}
+        self.assertEqual(len({h["id"] for h in hubs}),28)
+        for h in hubs:
+            self.assertTrue(allowed(h["url"]))
+            self.assertTrue(set(h["service_ids"])<=ids)
+            self.assertTrue(set(h["case_ids"])<={c["id"] for c in read("cases")})
+        for x in read("services"):
+            self.assertTrue(set(x["related_services"])<=ids)
+        for path in ROOT.rglob("*.md"):
+            for link in re.findall(r'\]\(([^)]+)\)',path.read_text()):
+                if not link.startswith(("https:", "http:", "#")):
+                    self.assertTrue((path.parent/link.split("#")[0]).exists(),link)
     def test_unchanged(self):
         r,c=reconcile(self.prices,extract_cards(fixture(self.prices)),"2026-12-17")
         self.assertEqual((r,c),([],0))

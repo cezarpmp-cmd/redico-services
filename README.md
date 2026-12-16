@@ -9,17 +9,34 @@
 
 ## Как пользоваться
 
-- [Полный структурированный каталог (54 направлений)](data/services.json)
+- [Полный структурированный каталог (67 направлений)](data/services.json)
 - [Примеры стоимости (63 записи)](PRICING.md) · [CSV](data/pricing.csv) · [JSON](data/pricing.json)
 - [Нормативная база: 53 ТР и 29 дополнительных источников](normative/README.md) · [JSON](data/normative.json)
 - [Кейсы из опубликованного портфолио REDICO (23)](cases/README.md) · [JSON](data/cases.json)
 - [Автоматическая синхронизация и очередь проверки](quality/SYNC.md)
-- [54 примера запросов для расчёта](guides/requests.md)
+- [28 товарных хабов](hubs/README.md) · [JSON](data/hubs.json)
+- [67 примеров запросов для расчёта](guides/requests.md)
 - [Частые вопросы](guides/faq.md)
 - [Чек-лист запроса расчёта](guides/request-checklist.md)
 - [Различия между сертификатом, декларацией, СГР и письмом](guides/document-comparison.md)
 - [Сведения о компании](data/company.json)
 - [Источники и метод проверки](SOURCES.md)
+
+## Специализированные услуги
+
+- [Подготовка ответа на запрос Wildberries](services/wildberries.md) · [REDICO](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-wildberries/)
+- [Проверка документов для карточки Ozon](services/ozon.md) · [REDICO](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-ozon/)
+- [Декларирование пищевой продукции](services/food-declaration.md) · [REDICO](https://redico.ru/produkciya/food/)
+- [Оценка соответствия одежды и текстиля для взрослых](services/adult-textile.md) · [REDICO](https://redico.ru/produkciya/light/)
+- [Декларирование косметики](services/cosmetic-declaration.md) · [REDICO](https://redico.ru/produkciya/cosm/)
+- [Подбор документов на строительные материалы](services/building-materials.md) · [REDICO](https://redico.ru/produkciya/build/)
+- [Декларирование упаковки и укупорочных средств](services/packaging.md) · [REDICO](https://redico.ru/produkciya/pack/)
+- [Подбор документов для аккумуляторов и пауэрбанков](services/battery.md) · [REDICO](https://redico.ru/produkciya/elec/akkumulyatory/)
+- [Оценка соответствия лабораторных приборов](services/lab-equipment.md) · [REDICO](https://redico.ru/produkciya/equip/laboratornye-pribory-i-rashodniki/)
+- [Оценка роботизированных производственных линий](services/automation-line.md) · [REDICO](https://redico.ru/produkciya/equip/roboty-i-avtomatizaciya/)
+- [Сертификация и декларирование СИЗ](services/ppe.md) · [REDICO](https://redico.ru/produkciya/tools/sredstva-individualnoy-zashchity/)
+- [Сертификация бытовой техники](services/appliances.md) · [REDICO](https://redico.ru/produkciya/elec/bytovaya-tehnika/)
+- [Сертификация и декларирование мебели](services/furniture.md) · [REDICO](https://redico.ru/produkciya/home/mebel/)
 
 ## Каталог направлений
 

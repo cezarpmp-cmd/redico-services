@@ -1,0 +1,438 @@
+[
+  {
+    "id": "food",
+    "name": "Пищевые продукты",
+    "summary": "Разделите обычные продукты, детское и специализированное питание. Для каждой рецептуры отметьте возраст потребителя и условия хранения.",
+    "service_ids": [
+      "food-declaration",
+      "food-label",
+      "sgr-infant-food",
+      "sgr-diet",
+      "sgr-supplements"
+    ],
+    "case_ids": [
+      "rusagro",
+      "pfahnl"
+    ],
+    "url": "https://redico.ru/produkciya/food/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "industry",
+    "name": "Промышленное оборудование",
+    "summary": "Начните с границ поставки. Укажите, какие узлы продаются отдельно и какие работают только в составе линии.",
+    "service_ids": [
+      "machines",
+      "pressure",
+      "complex-equipment",
+      "safety-justification"
+    ],
+    "case_ids": [
+      "tmk",
+      "gmp"
+    ],
+    "url": "https://redico.ru/produkciya/equip/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "textile",
+    "name": "Одежда, обувь и текстиль",
+    "summary": "Распределите артикулы по возрасту, слою одежды и назначению. Защитные свойства выделите в отдельную группу.",
+    "service_ids": [
+      "adult-textile",
+      "sgr-child",
+      "ppe"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/light/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "kids",
+    "name": "Детские товары и игрушки",
+    "summary": "Для игрушек укажите возраст и принцип действия, для посуды и одежды опишите материал и характер контакта.",
+    "service_ids": [
+      "sgr-child",
+      "certificate",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/kids/",
+    "source_status": "catalog_link_only",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "electronics",
+    "name": "Электроника и электротехника",
+    "summary": "Сравните питание, блоки питания и беспроводные модули. Отдельно укажите различия между аппаратными ревизиями.",
+    "service_ids": [
+      "appliances",
+      "battery",
+      "notification",
+      "radio",
+      "telecom"
+    ],
+    "case_ids": [
+      "sharp",
+      "rubetek"
+    ],
+    "url": "https://redico.ru/produkciya/elec/",
+    "source_status": "catalog_link_only",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "cosmetics",
+    "name": "Косметика и парфюмерия",
+    "summary": "Сведите рецептуры, назначение и заявления на этикетке. Отметьте средства, предназначенные для детей.",
+    "service_ids": [
+      "cosmetic-declaration",
+      "sgr-cosmetic",
+      "sanitary-tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/cosm/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "construction",
+    "name": "Строительные материалы",
+    "summary": "Укажите место применения в здании, состав и способ монтажа. Для покрытий приложите сведения об основании и толщине.",
+    "service_ids": [
+      "building-materials",
+      "fire-tests",
+      "sgr-paint",
+      "gost-r"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/build/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "lifting",
+    "name": "Подъёмное оборудование",
+    "summary": "Уточните, что перемещает установка, как она закреплена и в каком составе поставляется. Отдельно опишите запасные части.",
+    "service_ids": [
+      "machines",
+      "technical-docs",
+      "tests"
+    ],
+    "case_ids": [
+      "metso",
+      "nagel"
+    ],
+    "url": "https://redico.ru/produkciya/lift/",
+    "source_status": "catalog_link_only",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "auto",
+    "name": "Автотовары и запчасти",
+    "summary": "Свяжите артикулы с моделями транспортных средств. Расходные жидкости вынесите в отдельный список с составом и назначением.",
+    "service_ids": [
+      "transport",
+      "tests",
+      "import"
+    ],
+    "case_ids": [
+      "phoenix"
+    ],
+    "url": "https://redico.ru/produkciya/auto/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "medical",
+    "name": "Медицинские изделия",
+    "summary": "Сопоставьте назначение в инструкции с описанием на упаковке. Отметьте принадлежности с собственными функциями.",
+    "service_ids": [
+      "medical-registration",
+      "metrology",
+      "technical-docs"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/med/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "home",
+    "name": "Товары для дома",
+    "summary": "Для посуды укажите возраст и условия контакта с пищей. Для мебели уточните назначение помещения и пользователя.",
+    "service_ids": [
+      "household",
+      "furniture",
+      "sgr-food-contact"
+    ],
+    "case_ids": [
+      "stroilandia"
+    ],
+    "url": "https://redico.ru/produkciya/home/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "chemistry",
+    "name": "Химическая продукция",
+    "summary": "Отделите промышленные составы от бытовых средств. Проверьте согласованность назначения в SDS и на этикетке.",
+    "service_ids": [
+      "sds",
+      "sgr-cleaning",
+      "sgr-disinfect",
+      "sgr-paint",
+      "sgr"
+    ],
+    "case_ids": [
+      "sibur"
+    ],
+    "url": "https://redico.ru/produkciya/chem/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "pack",
+    "name": "Упаковка и тара",
+    "summary": "Укажите, поставляется ли тара пустой или с продукцией. Опишите материал каждого слоя и укупорочное средство.",
+    "service_ids": [
+      "packaging",
+      "sgr-food-contact",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/pack/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "agro",
+    "name": "Агропродукция и корма",
+    "summary": "Разделите товары по назначению для человека, животных или растениеводства. Укажите степень переработки и страну происхождения.",
+    "service_ids": [
+      "import",
+      "brokers",
+      "origin",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/agro/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "registration",
+    "name": "Государственная регистрация",
+    "summary": "Сначала определите категорию по назначению и составу. Для проверки действующего документа подготовьте номер и сведения об изготовителе.",
+    "service_ids": [
+      "sgr",
+      "sgr-child",
+      "sgr-cosmetic",
+      "sgr-supplements",
+      "sgr-water",
+      "sgr-mineral-water"
+    ],
+    "case_ids": [
+      "sibur"
+    ],
+    "url": "https://redico.ru/produkciya/sgr/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "fire",
+    "name": "Пожарная безопасность",
+    "summary": "Разделите средства пожарной защиты и строительные материалы. Согласуйте, какой показатель требуется подтвердить в конкретном исполнении.",
+    "service_ids": [
+      "fire-cert",
+      "fire-tests",
+      "technical-docs"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/fire/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "batteries",
+    "name": "Аккумуляторы и пауэрбанки",
+    "summary": "Различайте элемент питания, батарею, внешнее зарядное устройство и изделие со встроенным аккумулятором. Для перевозки подготовьте отдельный запрос.",
+    "service_ids": [
+      "battery",
+      "tests",
+      "import"
+    ],
+    "case_ids": [
+      "yandex"
+    ],
+    "url": "https://redico.ru/produkciya/elec/akkumulyatory/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "laboratory",
+    "name": "Лабораторное оборудование",
+    "summary": "Уточните, где используется прибор, какие измерения выполняет и заявлено ли медицинское назначение. Разделите приборы и расходники.",
+    "service_ids": [
+      "lab-equipment",
+      "metrology",
+      "medical-registration"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/equip/laboratornye-pribory-i-rashodniki/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "water",
+    "name": "Водоподготовка и фильтрация",
+    "summary": "Разделите станцию, фильтрующие материалы и реагенты. Укажите назначение воды и все поверхности, контактирующие с ней.",
+    "service_ids": [
+      "sgr-water",
+      "machines",
+      "sanitary-tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/equip/vodopodgotovka-i-filtraciya/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "automation",
+    "name": "Промышленная автоматизация",
+    "summary": "Опишите границы роботизированной ячейки, состав линии и распределение ответственности между поставщиком и интегратором.",
+    "service_ids": [
+      "automation-line",
+      "machines",
+      "safety-justification",
+      "passport-manual"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/equip/roboty-i-avtomatizaciya/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "storage",
+    "name": "Системы накопления энергии",
+    "summary": "Приложите схему шкафа и ведомость модулей. Укажите, какие батареи, инверторы и источники питания поставляются отдельно.",
+    "service_ids": [
+      "battery",
+      "complex-equipment",
+      "tests"
+    ],
+    "case_ids": [
+      "softline"
+    ],
+    "url": "https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "food-pack",
+    "name": "Пищевая упаковка",
+    "summary": "Определите контактирующий слой, тип пищи, температуру фасовки и срок контакта. Крышки и вкладыши перечислите отдельно.",
+    "service_ids": [
+      "packaging",
+      "sgr-food-contact",
+      "sanitary-tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/pack/pischevaya-upakovka/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "instruments",
+    "name": "Промышленные измерительные приборы",
+    "summary": "Для каждого средства измерений запишите диапазон, погрешность и цель измерения. Приложите сведения о прошлых проверках.",
+    "service_ids": [
+      "metrology",
+      "tests",
+      "passport-manual"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/equip/promyshlennye-izmeritelnye-pribory/",
+    "source_status": "catalog_link_only",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "protection",
+    "name": "Средства индивидуальной защиты",
+    "summary": "Соберите заявленные защитные свойства и условия применения. Сравните их с маркировкой и эксплуатационной документацией.",
+    "service_ids": [
+      "ppe",
+      "tests",
+      "technical-docs"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/tools/sredstva-individualnoy-zashchity/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "domestic",
+    "name": "Бытовая техника",
+    "summary": "Сгруппируйте приборы по функциям и питанию. Отметьте различия в двигателях, нагревателях и способах управления.",
+    "service_ids": [
+      "appliances",
+      "tests",
+      "import"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/elec/bytovaya-tehnika/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "furnishings",
+    "name": "Мебель",
+    "summary": "Разделите изделия для детей, дома и общественных помещений. Укажите конструкцию и материалы несущих деталей.",
+    "service_ids": [
+      "furniture",
+      "household",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/home/mebel/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "wireless",
+    "name": "Радиооборудование и шифрование",
+    "summary": "Подготовьте сведения о радиомодулях и функциях шифрования по каждой версии. Проверьте охват имеющихся записей.",
+    "service_ids": [
+      "notification",
+      "radio",
+      "fsb",
+      "minpromtorg"
+    ],
+    "case_ids": [
+      "rubetek",
+      "nec"
+    ],
+    "url": "https://redico.ru/produkciya/notif/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "communications",
+    "name": "Средства связи",
+    "summary": "Опишите функцию устройства в сети оператора или предприятия. Сопоставьте интерфейсы и программные версии по моделям.",
+    "service_ids": [
+      "telecom",
+      "radio",
+      "notification",
+      "tests"
+    ],
+    "case_ids": [
+      "softline"
+    ],
+    "url": "https://redico.ru/produkciya/svyaz/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-16"
+  }
+]

@@ -1,12 +1,13 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
+  "hubs": 28,
   "observed_on": "2026-12-16",
-  "services": 54,
+  "services": 67,
   "prices": 63,
   "cases": 23,
   "normative_sources": 82,
   "technical_regulations": 53,
-  "page_retrieved": 54,
+  "page_retrieved": 67,
   "linked_on_homepage_only": 0,
   "automatically_synced_prices": 30
 }
