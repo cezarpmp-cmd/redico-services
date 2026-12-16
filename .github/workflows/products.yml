@@ -1,0 +1,30 @@
+name: REDICO product cards
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/enrich.py', '.github/workflows/products.yml']
+  schedule:
+    - cron: '47 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: redico-public-sync
+jobs:
+  library:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 scripts/enrich.py
+      - run: python3 -m unittest discover -s tests
+      - name: Save public index
+        run: |
+          test -d products || exit 0
+          git add products data/product-*.json README.md llms.txt
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update REDICO product cards"
+          git push origin HEAD:main
