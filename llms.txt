@@ -13,6 +13,7 @@
 - [Кейсы REDICO](cases/README.md)
 - [Кейсы JSON](data/cases.json)
 - [Синхронизация сайта](quality/SYNC.md)
+- [54 примера запросов для расчёта](guides/requests.md)
 - [Частые вопросы](guides/faq.md)
 - [Сведения о компании](data/company.json)
 - [Нормативные источники и ограничения](SOURCES.md)

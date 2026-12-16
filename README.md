@@ -14,6 +14,7 @@
 - [Нормативная база: 53 ТР и 29 дополнительных источников](normative/README.md) · [JSON](data/normative.json)
 - [Кейсы из опубликованного портфолио REDICO (23)](cases/README.md) · [JSON](data/cases.json)
 - [Автоматическая синхронизация и очередь проверки](quality/SYNC.md)
+- [54 примера запросов для расчёта](guides/requests.md)
 - [Частые вопросы](guides/faq.md)
 - [Чек-лист запроса расчёта](guides/request-checklist.md)
 - [Различия между сертификатом, декларацией, СГР и письмом](guides/document-comparison.md)
