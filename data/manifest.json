@@ -1,8 +1,12 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "observed_on": "2026-12-16",
   "services": 54,
-  "prices": 30,
-  "page_retrieved": 26,
-  "linked_on_homepage_only": 28
+  "prices": 63,
+  "cases": 23,
+  "normative_sources": 82,
+  "technical_regulations": 53,
+  "page_retrieved": 44,
+  "linked_on_homepage_only": 10,
+  "automatically_synced_prices": 30
 }

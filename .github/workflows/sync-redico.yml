@@ -1,0 +1,37 @@
+name: Sync public REDICO website
+on:
+  schedule:
+    - cron: '15 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: redico-public-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout default branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Validate data and safety rules
+        run: python3 -m unittest discover -s tests -v
+      - name: Synchronize public content
+        run: python3 scripts/sync_redico.py
+      - name: Validate changes
+        run: python3 -m unittest discover -s tests -v
+      - name: Publish only generated public data
+        run: |
+          git add data/pricing.json data/pricing.csv data/site_snapshot.json data/manifest.json PRICING.md services
+          if git diff --cached --quiet; then
+            echo "No verified changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync verified public REDICO prices and page observations"
+          git push origin HEAD:main

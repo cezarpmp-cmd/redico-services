@@ -10,7 +10,10 @@
 ## Как пользоваться
 
 - [Полный структурированный каталог (54 направлений)](data/services.json)
-- [Примеры стоимости (30 записей)](PRICING.md) · [CSV](data/pricing.csv) · [JSON](data/pricing.json)
+- [Примеры стоимости (63 записи)](PRICING.md) · [CSV](data/pricing.csv) · [JSON](data/pricing.json)
+- [Нормативная база: 53 ТР и 29 дополнительных источников](normative/README.md) · [JSON](data/normative.json)
+- [Кейсы из опубликованного портфолио REDICO (23)](cases/README.md) · [JSON](data/cases.json)
+- [Автоматическая синхронизация и очередь проверки](quality/SYNC.md)
 - [Частые вопросы](guides/faq.md)
 - [Чек-лист запроса расчёта](guides/request-checklist.md)
 - [Различия между сертификатом, декларацией, СГР и письмом](guides/document-comparison.md)

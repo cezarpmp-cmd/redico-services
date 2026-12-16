@@ -1,0 +1,343 @@
+[
+  {
+    "id": "sibur",
+    "company": "СИБУР",
+    "title": "СГР на промышленную химию",
+    "description": "В портфолио REDICO — более 70 СГР для реагентов, адсорбентов и антиоксидантов; примеры охватывают терефталевую кислоту и УФ-абсорбер.",
+    "service_ids": [
+      "sgr",
+      "sgr-water"
+    ],
+    "period_as_published": "2024–2026",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "technopark",
+    "company": "Технопарк-Центр",
+    "title": "Электротехническая продукция",
+    "description": "Публикация о сертификате на электрические устройства по ТР ТС 004 и 020 на 5 лет.",
+    "service_ids": [
+      "certificate",
+      "manufacturer"
+    ],
+    "period_as_published": "2026",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "ural",
+    "company": "Уральский завод нестандартного оборудования",
+    "title": "Промышленное оборудование",
+    "description": "Портфолио включает сертификат типа винтового насоса и протоколы для реактора и смесителя. Сертификат типа не назван обязательным сертификатом соответствия.",
+    "service_ids": [
+      "machines",
+      "complex-equipment",
+      "tests"
+    ],
+    "period_as_published": "2023–2025",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "rusagro",
+    "company": "Русагро",
+    "title": "Испытания пищевой продукции",
+    "description": "Четыре протокола исследования сроков годности и два экспертных заключения на творожный сыр; среди примеров вкусы чили, томаты и авокадо.",
+    "service_ids": [
+      "tests",
+      "sanitary-tests",
+      "food-label"
+    ],
+    "period_as_published": "2025",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "phoenix",
+    "company": "Феникс Лубрикантс",
+    "title": "Испытания смазочных материалов",
+    "description": "Портфолио REDICO содержит протоколы по ТР ТС 030 для масел, смазок и специальных жидкостей; декларации не анализировались.",
+    "service_ids": [
+      "tests",
+      "manufacturer"
+    ],
+    "period_as_published": "2025–2026",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "metso",
+    "company": "Metso Kazakhstan",
+    "title": "Грузоподъёмное оборудование",
+    "description": "Опубликован пример сертификата на краны по ТР ТС 010 на пять лет.",
+    "service_ids": [
+      "machines",
+      "certificate",
+      "import"
+    ],
+    "period_as_published": "2024",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "gusar",
+    "company": "Гусар",
+    "title": "Промышленная арматура",
+    "description": "В портфолио представлены сертификаты типа, заводской протокол и добровольный сертификат.",
+    "service_ids": [
+      "machines",
+      "voluntary",
+      "tests"
+    ],
+    "period_as_published": "2023",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tmk",
+    "company": "ТМК Нефтегазсервис-Бузулук",
+    "title": "Оборудование под давлением",
+    "description": "Опубликован сертификат на элементы оборудования по ТР ТС 032 на пять лет.",
+    "service_ids": [
+      "pressure",
+      "certificate",
+      "complex-equipment"
+    ],
+    "period_as_published": "2024",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "gmp",
+    "company": "Global Machine Power",
+    "title": "Дизельные генераторы и компрессоры",
+    "description": "Четыре протокола испытаний по ТР ТС 010 и 020.",
+    "service_ids": [
+      "machines",
+      "tests",
+      "complex-equipment"
+    ],
+    "period_as_published": "2025",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "niitkd",
+    "company": "НИИТКД",
+    "title": "Диагностические приборы",
+    "description": "Портфолио содержит добровольные сертификаты и протокол на установку индукционного нагрева.",
+    "service_ids": [
+      "voluntary",
+      "tests",
+      "manufacturer"
+    ],
+    "period_as_published": "2024–2025",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "mobilk",
+    "company": "Мобил К",
+    "title": "Садовая техника",
+    "description": "Представлены сертификаты на косилки и культиваторы по ТР ТС 010 и 020.",
+    "service_ids": [
+      "certificate",
+      "machines",
+      "manufacturer"
+    ],
+    "period_as_published": "2026",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "sharp",
+    "company": "Sharp",
+    "title": "Многофункциональные устройства",
+    "description": "Опубликованы сертификаты, протоколы испытаний и инспекционный контроль МФУ.",
+    "service_ids": [
+      "certificate",
+      "tests",
+      "foreign-manufacturer",
+      "import"
+    ],
+    "period_as_published": "2024–2026",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "softline",
+    "company": "Софтлайн Проекты",
+    "title": "ИТ-оборудование",
+    "description": "Сертификат на ИБП, а также протоколы для маршрутизаторов, серверов, ноутбуков и телефонов.",
+    "service_ids": [
+      "certificate",
+      "tests",
+      "import"
+    ],
+    "period_as_published": "2022–2025",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "rubetek",
+    "company": "Рубетек Рус",
+    "title": "Коммутационное оборудование",
+    "description": "Опубликованы два сертификата, два испытания и три нотификации для коммутаторов.",
+    "service_ids": [
+      "notification",
+      "certificate",
+      "tests"
+    ],
+    "period_as_published": "2026",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "nec",
+    "company": "NEC Corporation",
+    "title": "Вычислительная машина",
+    "description": "Опубликованный пример нотификации вычислительного оборудования.",
+    "service_ids": [
+      "notification",
+      "foreign-manufacturer"
+    ],
+    "period_as_published": "2025",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "sandays",
+    "company": "Сандэйс Рус",
+    "title": "Приставки и планшеты",
+    "description": "Примеры сертификатов и инспекционного контроля.",
+    "service_ids": [
+      "certificate",
+      "import",
+      "foreign-manufacturer"
+    ],
+    "period_as_published": "2025–2026",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "engi",
+    "company": "ENGI",
+    "title": "Зарядные станции",
+    "description": "Портфолио включает добровольный сертификат, протокол и сертификат СТ-1.",
+    "service_ids": [
+      "voluntary",
+      "tests",
+      "st1",
+      "origin"
+    ],
+    "period_as_published": "2024–2025",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "yandex",
+    "company": "Яндекс Беспилотные Технологии",
+    "title": "Аккумулятор",
+    "description": "Опубликован пример сертификата происхождения СТ-1 для аккумулятора.",
+    "service_ids": [
+      "st1",
+      "origin"
+    ],
+    "period_as_published": "2022",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "steam",
+    "company": "Зарубежнефтестроймонтаж",
+    "title": "Парогенератор",
+    "description": "Опубликован пример СТ-1 на парогенератор.",
+    "service_ids": [
+      "st1",
+      "origin",
+      "complex-equipment"
+    ],
+    "period_as_published": "2024",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "nagel",
+    "company": "Нагель",
+    "title": "Лифты и комплектующие",
+    "description": "В портфолио представлен сертификат на лифты и отдельные отказные письма на вал и редуктор.",
+    "service_ids": [
+      "certificate",
+      "exemption-letter",
+      "machines"
+    ],
+    "period_as_published": "2024–2025",
+    "source_url": "https://redico.ru/kejsy/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "stroilandia",
+    "company": "Стройландия",
+    "title": "Душевые кабины и садовые светильники",
+    "description": "На главной REDICO представлены примеры проектов по этим категориям; конкретные номера документов здесь не подтверждались.",
+    "service_ids": [
+      "household",
+      "certificate",
+      "marketplace"
+    ],
+    "period_as_published": "Не указан",
+    "source_url": "https://redico.ru/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "pfahnl",
+    "company": "Pfahnl",
+    "title": "Пищевая продукция",
+    "description": "На главной REDICO описаны испытания добавок для выпечки и полуфабрикатов кондитерских изделий.",
+    "service_ids": [
+      "tests",
+      "food-label"
+    ],
+    "period_as_published": "Не указан",
+    "source_url": "https://redico.ru/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tender-furnaces",
+    "company": "Обезличенный проект",
+    "title": "Промышленные печи для закупки",
+    "description": "REDICO описывает сопровождение проекта при нехватке разрешительных документов; компания, сроки и суммы в примере не раскрываются.",
+    "service_ids": [
+      "tenders",
+      "complex-equipment",
+      "import"
+    ],
+    "period_as_published": "Не указан",
+    "source_url": "https://redico.ru/",
+    "source_status": "company_reported_portfolio_not_independently_verified",
+    "observed_on": "2026-12-16"
+  }
+]

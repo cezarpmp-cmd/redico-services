@@ -11,7 +11,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "redico-letter-refusal",
+    "source_label": "Отказное письмо",
+    "source_scope": "",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-02",
@@ -25,7 +29,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "cosmetics-009-declaration",
+    "source_label": "Декларация на косметику",
+    "source_scope": "ТР ТС 009/2011 · Ориентировочно 10 рабочих дней",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-03",
@@ -39,7 +47,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "apparel-017-certificate",
+    "source_label": "Сертификат на одежду для взрослых",
+    "source_scope": "ТР ТС 017/2011 · 30 рабочих дней",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-04",
@@ -53,7 +65,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-industrial-chemistry",
+    "source_label": "СГР на химическую продукцию производственного назначения",
+    "source_scope": "4–5 недель",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-05",
@@ -67,7 +83,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "cert-electric-207-both",
+    "source_label": "Сканеры, принтеры, копировальные аппараты и МФУ · ТР ТС 004 + 020",
+    "source_scope": "ТР ТС 004/2011 + ТР ТС 020/2011",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-06",
@@ -81,7 +101,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "children-007-certificate",
+    "source_label": "Сертификат на детские товары",
+    "source_scope": "ТР ТС 007/2011 · 30 рабочих дней",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-07",
@@ -95,7 +119,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "general-declaration",
+    "source_label": "Декларация: регламент по подбору",
+    "source_scope": "",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-08",
@@ -109,7 +137,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "redico-cert-025-base",
+    "source_label": "Сертификат ТР ТС 025 на мебель",
+    "source_scope": "ТР ТС 025/2012",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-09",
@@ -123,7 +155,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "redico-cert-032-base",
+    "source_label": "Сертификат ТР ТС 032",
+    "source_scope": "ТР ТС 032/2013",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-10",
@@ -137,7 +173,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "redico-cert-012-base",
+    "source_label": "Сертификат ТР ТС 012",
+    "source_scope": "ТР ТС 012/2011",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-11",
@@ -151,7 +191,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "cert-electric-224-004",
+    "source_label": "Кабели, провода и шнуры · ТР ТС 004",
+    "source_scope": "ТР ТС 004/2011",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-12",
@@ -165,7 +209,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "decl010-38-3d",
+    "source_label": "Вентиляторы промышленные · схема 3д",
+    "source_scope": "ТР ТС 010/2011",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-13",
@@ -179,7 +227,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "cert-electric-020-both",
+    "source_label": "Печи микроволновые · ТР ТС 004 + 020",
+    "source_scope": "ТР ТС 004/2011 + ТР ТС 020/2011",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-14",
@@ -193,7 +245,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "cert-electric-041-both",
+    "source_label": "Машины стиральные · ТР ТС 004 + 020",
+    "source_scope": "ТР ТС 004/2011 + ТР ТС 020/2011",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-15",
@@ -207,7 +263,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-dry-mixes",
+    "source_label": "СГР на сухие строительные смеси",
+    "source_scope": "6–7 недель",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-16",
@@ -221,7 +281,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-household-chemistry",
+    "source_label": "СГР на товары бытовой химии",
+    "source_scope": "2–2,5 месяца",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-17",
@@ -235,7 +299,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-child-diapers",
+    "source_label": "СГР на детские подгузники и пелёнки",
+    "source_scope": "2–2,5 месяца",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-18",
@@ -249,7 +317,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-feminine-hygiene",
+    "source_label": "СГР на женские гигиенические изделия",
+    "source_scope": "8 недель",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-19",
@@ -263,7 +335,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-water-reagents",
+    "source_label": "СГР на реагенты для питьевой воды",
+    "source_scope": "3 месяца",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-20",
@@ -277,7 +353,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-supplements-moscow",
+    "source_label": "СГР на БАД в Москве",
+    "source_scope": "4–6 месяцев",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-21",
@@ -291,7 +371,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-child-first-layer",
+    "source_label": "СГР на одежду первого слоя для детей до 3 лет",
+    "source_scope": "2–2,5 месяца с даты старта по согласованному графику",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-22",
@@ -305,7 +389,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-water-pipes-fittings",
+    "source_label": "СГР на трубы и фитинги для питьевой воды",
+    "source_scope": "3 месяца",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-23",
@@ -319,7 +407,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-construction-paints",
+    "source_label": "СГР на строительные лакокрасочные материалы",
+    "source_scope": "2–2,5 месяца",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-24",
@@ -333,7 +425,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-paper-hygiene",
+    "source_label": "СГР на бумажные салфетки и гигиенические изделия",
+    "source_scope": "8 недель",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-25",
@@ -347,7 +443,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "sgr-ru-adult-oral-care",
+    "source_label": "СГР на средства ухода за полостью рта для взрослых",
+    "source_scope": "8 недель",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-26",
@@ -361,7 +461,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "pp2425-ss-17",
+    "source_label": "Краны шаровые из латуни",
+    "source_scope": "ПП РФ № 2425 · Срок испытаний: 45 календарных дней с поступления образцов",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-27",
@@ -375,7 +479,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "pp2425-ss-18-ru",
+    "source_label": "Цемент и клинкеры — российское производство",
+    "source_scope": "ПП РФ № 2425 · Срок испытаний: 60 календарных дней с поступления образцов",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-28",
@@ -389,7 +497,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "pp2425-ss-33",
+    "source_label": "Рудничные светильники",
+    "source_scope": "ПП РФ № 2425 · Срок испытаний: 14 календарных дней с поступления образцов",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-29",
@@ -403,7 +515,11 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "pp2425-ss-36",
+    "source_label": "Плиты бетонные тротуарные (тротуарная плитка)",
+    "source_scope": "ПП РФ № 2425 · Срок испытаний: от 37 календарных дней с поступления образцов",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
   },
   {
     "id": "price-30",
@@ -417,6 +533,505 @@
     "source_url": "https://redico.ru/",
     "source_section": "Примеры стоимости сертификации",
     "observed_on": "2026-12-16",
-    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре."
+    "conditions": "Справочный пример REDICO; применимость, состав работ, налоги и дополнительные расходы уточняются в договоре.",
+    "source_tariff_id": "decl010-01-5d",
+    "source_label": "Турбины и установки газотурбинные · схема 5д",
+    "source_scope": "ТР ТС 010/2011",
+    "update_policy": "automatic_if_identity_and_scope_unchanged"
+  },
+  {
+    "id": "price-31",
+    "service_id": "declaration",
+    "example": "Декларация с одним протоколом",
+    "amount_rub": 17100,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "После согласования схемы",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/deklaraciya/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Один протокол; дополнительные испытания отдельно.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-32",
+    "service_id": "declaration",
+    "example": "Два протокола в примере декларации",
+    "amount_rub": 30300,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "По программе испытаний",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/deklaraciya/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Пример суммарного сценария с двумя протоколами, не базовая цена любого товара.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-33",
+    "service_id": "declaration",
+    "example": "Дополнительный протокол",
+    "amount_rub": 13200,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "По программе испытаний",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/deklaraciya/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Дополнительная позиция к примеру декларации.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-34",
+    "service_id": "sgr",
+    "example": "СГР с испытаниями: опубликованный ориентир",
+    "amount_rub": 36400,
+    "currency": "RUB",
+    "price_type": "from",
+    "term_as_published": "7–8 недель",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/sgr/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Только описанный на странице сценарий; состав испытаний индивидуален.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-35",
+    "service_id": "sgr",
+    "example": "СГР на бытовую химию с контактом с пищей",
+    "amount_rub": 78680,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "2–2,5 месяца",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/sgr/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Без НДС; конкретный опубликованный сценарий.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-36",
+    "service_id": "sgr",
+    "example": "СГР по маршруту РФ",
+    "amount_rub": 67900,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "Около 12 недель",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/sgr/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Сравнительный пример маршрута, не универсальная стоимость.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-37",
+    "service_id": "sgr",
+    "example": "СГР по маршруту Кыргызстана",
+    "amount_rub": 46900,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "Около 12 недель",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/sgr/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Сравнительный пример маршрута, не универсальная стоимость.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-38",
+    "service_id": "sgr-child",
+    "example": "СГР на хлопковую одежду первого слоя для детей",
+    "amount_rub": 58590,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "10–12 недель",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/sgr/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Пример со страницы СГР; декларация дополнительно.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-39",
+    "service_id": "fire-cert",
+    "example": "Оценка средств обеспечения пожарной безопасности ТР ЕАЭС 043/2017",
+    "amount_rub": 238000,
+    "currency": "RUB",
+    "price_type": "from",
+    "term_as_published": "По программе",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/uslugi/pozharnaya-sertifikaciya/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Испытания отдельно; применимость уточняется.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-40",
+    "service_id": "voluntary",
+    "example": "Добровольный сертификат на серийную продукцию",
+    "amount_rub": 18000,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "10–20 рабочих дней",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/dobrovolnaya-sertifikaciya/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Пример на 3 года; условия системы и объём испытаний уточняются.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-41",
+    "service_id": "voluntary",
+    "example": "Добровольная сертификация работ и услуг",
+    "amount_rub": 37800,
+    "currency": "RUB",
+    "price_type": "from",
+    "term_as_published": "7–15 дней",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/dobrovolnaya-sertifikaciya/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Сценарий работ/услуг, не обязательная сертификация продукции.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-42",
+    "service_id": "import",
+    "example": "Временный ввоз образцов, испытания и согласование разрешительного маршрута",
+    "amount_rub": 150000,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "По согласованию",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/sertifikaciya-dlya-importerov/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Пример проекта на странице импортёров; не универсальная цена разрешения.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-43",
+    "service_id": "notification",
+    "example": "Нотификация ФСБ (Россия)",
+    "amount_rub": 30000,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "15 рабочих дней",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/notifikaciya/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "После согласования комплекта; перевод и нотариальные расходы отдельно.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-44",
+    "service_id": "notification",
+    "example": "Нотификация КНБ (Казахстан)",
+    "amount_rub": 100000,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "5 рабочих дней",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/notifikaciya/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "После согласования комплекта; перевод и нотариальные расходы отдельно.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-45",
+    "service_id": "radio",
+    "example": "Сопровождение ввоза РЭС/ВЧУ",
+    "amount_rub": 132300,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "2,5–3 месяца",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/licenziya-res-vchu/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Сопровождение; испытания, перевозка и обязательные платежи отдельно.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-46",
+    "service_id": "radio",
+    "example": "Пошлина, указанная на странице РЭС/ВЧУ",
+    "amount_rub": 7500,
+    "currency": "RUB",
+    "price_type": "fee_as_reported",
+    "term_as_published": "Проверить перед оплатой",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/licenziya-res-vchu/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Сумма по публикации REDICO; не тариф компании, действующий размер требует независимой проверки.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-47",
+    "service_id": "fstec",
+    "example": "Идентификационное заключение, до 10 позиций",
+    "amount_rub": 29600,
+    "currency": "RUB",
+    "price_type": "from",
+    "term_as_published": "По согласованию",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/zaklyuchenie-fstek/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Стандартный сценарий, условия и количество позиций уточняются.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-48",
+    "service_id": "fstec",
+    "example": "Ускоренный сценарий идентификации",
+    "amount_rub": 37500,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "При наличии возможности",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/zaklyuchenie-fstek/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Ускорение после согласования; не гарантированный срок.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-49",
+    "service_id": "fsvts",
+    "example": "Сопровождение получения заключения ФСВТС",
+    "amount_rub": 120000,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "По согласованию",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/zaklyuchenie-fsvts/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Коммерческая услуга, не государственная пошлина.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-50",
+    "service_id": "ozone",
+    "example": "Сопровождение разрешительной цепочки ОРВ",
+    "amount_rub": 255000,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "33–36 рабочих дней",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/licenziya-orv/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Пример: 60 000 + 95 000 + 100 000 руб. за этапы сопровождения; платежи отдельно.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-51",
+    "service_id": "ozone",
+    "example": "Платежи, указанные для примера ОРВ",
+    "amount_rub": 167500,
+    "currency": "RUB",
+    "price_type": "fee_as_reported",
+    "term_as_published": "Проверить перед оплатой",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/licenziya-orv/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Опубликованная сумма обязательных платежей для сценария; не тариф и не подтверждение действующего размера.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-52",
+    "service_id": "ozone",
+    "example": "Сводный бюджет примера ОРВ",
+    "amount_rub": 422500,
+    "currency": "RUB",
+    "price_type": "total_example",
+    "term_as_published": "33–36 рабочих дней",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/licenziya-orv/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "255 000 сопровождение + 167 500 опубликованные платежи; не суммировать повторно с компонентами.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-53",
+    "service_id": "tpp-used",
+    "example": "Экспертиза бывшего в употреблении оборудования",
+    "amount_rub": 28600,
+    "currency": "RUB",
+    "price_type": "from",
+    "term_as_published": "1–3 рабочих дня для простого случая",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/zaklyuchenie-tpp-bu/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "За модель; количество единиц и осмотр могут изменить бюджет.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-54",
+    "service_id": "telecom",
+    "example": "Декларация соответствия средства связи",
+    "amount_rub": 120000,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "10 рабочих дней",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/sertifikaciya-sss/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "При готовности документации и образцов; обязательные платежи отдельно.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-55",
+    "service_id": "telecom",
+    "example": "Сертификат соответствия средства связи",
+    "amount_rub": 441000,
+    "currency": "RUB",
+    "price_type": "from",
+    "term_as_published": "30 рабочих дней, ориентир",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/sertifikaciya-sss/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Применимость формы, испытания и обязательные платежи уточняются.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-56",
+    "service_id": "sgr-cosmetic",
+    "example": "СГР на косметику из приложения 12",
+    "amount_rub": 57727,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "2–2,5 месяца",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-ili-deklaraciya-na-kosmetiku/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Без НДС; один протокол, применимость проверяется.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-57",
+    "service_id": "sgr-cosmetic",
+    "example": "Декларация на косметику",
+    "amount_rub": 18000,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "10 рабочих дней",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-ili-deklaraciya-na-kosmetiku/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Для продукции, подлежащей декларации; не автоматически вместе с СГР.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-58",
+    "service_id": "sgr-child",
+    "example": "СГР на детскую посуду",
+    "amount_rub": 66500,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "2–2,5 месяца",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-detskaya-posuda-i-izdeliya-po-uhodu/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Без НДС, один протокол; декларация отдельно при применимости.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-59",
+    "service_id": "sgr-child",
+    "example": "СГР на соски",
+    "amount_rub": 57727,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "2–2,5 месяца",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-detskaya-posuda-i-izdeliya-po-uhodu/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Без НДС, один протокол; декларация отдельно при применимости.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-60",
+    "service_id": "sgr-infant-food",
+    "example": "Госрегистрация специализированного детского питания",
+    "amount_rub": 196000,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "По согласованию",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkty-prikorma-detskoe-pitanie/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Сценарий страницы; пошлина указана отдельно.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-61",
+    "service_id": "sgr-infant-food",
+    "example": "Пошлина, указанная для регистрации детского питания",
+    "amount_rub": 5000,
+    "currency": "RUB",
+    "price_type": "fee_as_reported",
+    "term_as_published": "Проверить перед оплатой",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkty-prikorma-detskoe-pitanie/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Публикация REDICO; не коммерческая цена и не проверенный действующий размер.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-62",
+    "service_id": "sgr-food-contact",
+    "example": "Декларация на упаковку по ТР ТС 005/2011",
+    "amount_rub": 22500,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "По программе",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-kontaktiruyushchaya-s-pishchey/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Публичный сценарий 3д, применимость уточняется.",
+    "update_policy": "manual_review"
+  },
+  {
+    "id": "price-63",
+    "service_id": "sgr-food-contact",
+    "example": "Декларация на взрослую посуду по ПП 2425",
+    "amount_rub": 22500,
+    "currency": "RUB",
+    "price_type": "example",
+    "term_as_published": "По программе",
+    "regulatory_reference_as_published": null,
+    "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-kontaktiruyushchaya-s-pishchey/",
+    "source_section": "Опубликованный пример или условие на странице направления",
+    "observed_on": "2026-12-16",
+    "conditions": "Публичный сценарий 3д, применимость перечня уточняется.",
+    "update_policy": "manual_review"
   }
 ]

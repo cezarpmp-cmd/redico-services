@@ -1,0 +1,658 @@
+[
+  {
+    "id": "tr-001",
+    "name": "О безопасности железнодорожного подвижного состава (ТР ТС 001/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopJPS.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-002",
+    "name": "О безопасности высокоскоростного железнодорожного транспорта (ТР ТС 002/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopVJT.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-003",
+    "name": "О безопасности инфраструктуры железнодорожного транспорта (ТР ТС 003/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopIJT.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-004",
+    "name": "О безопасности низковольтного оборудования (ТР ТС 004/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/Down_Volt.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-005",
+    "name": "О безопасности упаковки (ТР ТС 005/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopypakovki.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-006",
+    "name": "О безопасности пиротехнических изделий (ТР ТС 006/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopPirotehniki.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-007",
+    "name": "О безопасности продукции, предназначенной для детей и подростков (ТР ТС 007/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopDeti.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-008",
+    "name": "О безопасности игрушек (ТР ТС 008/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopToys.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-009",
+    "name": "О безопасности парфюмерно-косметической продукции (ТР ТС 009/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopParfum.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-010",
+    "name": "О безопасности машин и оборудования (ТР ТС 010/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopMashines.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-011",
+    "name": "Безопасность лифтов (ТР ТС 011/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopLifts.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-012",
+    "name": "О безопасности оборудования для работы во взрывоопасных средах (ТР ТС 012/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopOborydovVzrivredi.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-013",
+    "name": "О требованиях к автомобильному и авиационному бензину, дизельному и судовому топливу, топливу для реактивных двигателей и мазуту (ТР ТС 013/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/trebBenzin.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-014",
+    "name": "Безопасность автомобильных дорог (ТР ТС 014/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopAutodorog.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-015",
+    "name": "О безопасности зерна (ТР ТС 015/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezpoZerna.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-016",
+    "name": "О безопасности аппаратов, работающих на газообразном топливе (ТР ТС 016/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopApparatov.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-017",
+    "name": "О безопасности продукции легкой промышленности (ТР ТС 017/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopProductLegkProm.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-018",
+    "name": "О безопасности колесных транспортных средств (ТР ТС 018/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopKolesnTrS.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-019",
+    "name": "О безопасности средств индивидуальной защиты (ТР ТС 019/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopSIZ.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-020",
+    "name": "Электромагнитная совместимость технических средств (ТР ТС 020/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/EMS.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-021",
+    "name": "О безопасности пищевой продукции (ТР ТС 021/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/PischevayaProd.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-022",
+    "name": "Пищевая продукция в части ее маркировки (ТР ТС 022/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/PischevkaMarkirovka.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-023",
+    "name": "Технический регламент на соковую продукцию из фруктов и овощей (ТР ТС 023/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/SokovayaProd.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-024",
+    "name": "Технический регламент на масложировую продукцию (ТР ТС 024/2011)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/MasloGirov.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-025",
+    "name": "О безопасности мебельной продукции (ТР ТС 025/2012)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopMebelProd.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-026",
+    "name": "О безопасности маломерных судов (ТР ТС 026/2012)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/BezopMalSudov.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-027",
+    "name": "О безопасности отдельных видов специализированной пищевой продукции, в том числе диетического лечебного и диетического профилактического питаний (ТР ТС 027/2012)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopSpecProd.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-028",
+    "name": "О безопасности взрывчатых веществ и изделий на их основе (ТР ТС 028/2012)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopVzriv.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-029",
+    "name": "Требования к безопасности пищевых добавок, ароматизаторов и технологических вспомогательных средств (ТР ТС 029/2012)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopPischDobavok.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-030",
+    "name": "О требованиях к смазочным материалам, маслам и специальным жидкостям (ТР ТС 030/2012)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/SmazMaterials.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-031",
+    "name": "О безопасности сельскохозяйственных и лесохозяйственных тракторов и прицепов к ним (ТР ТС 031/2012)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopSH.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-032",
+    "name": "О безопасности оборудования, работающего под избыточным давлением (ТР ТС 032/2013)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/%D0%A2%D0%A0-%D0%A2%D0%A1-032.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-033",
+    "name": "О безопасности молока и молочной продукции (ТР ТС 033/2013)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/tr-ts-033.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-034",
+    "name": "О безопасности мяса и мясной продукции (ТР ТС 034/2013)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/tr-ts-034.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-035",
+    "name": "Технический регламент на табачную продукцию (ТР ТС 035/2014)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/tabac.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-036",
+    "name": "Требования к сжиженным углеводородным газам для использования их в качестве топлива (ТР ЕАЭС 036/2016)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EEU_036.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-037",
+    "name": "Об ограничении применения опасных веществ в изделиях электротехники и радиоэлектроники (ТР ЕАЭС 037/2016)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EEU_037.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-038",
+    "name": "О безопасности аттракционов (ТР ЕАЭС 038/2016)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EEU_038.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-039",
+    "name": "О требованиях к минеральным удобрениям (ТР ЕАЭС 039/2016)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EEC_039_2016.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-040",
+    "name": "О безопасности рыбы и рыбной продукции (ТР ЕАЭС 040/2016)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EEU_040_2016.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-041",
+    "name": "О безопасности химической продукции (ТР ЕАЭС 041/2017)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EEU_041_2017.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-042",
+    "name": "О безопасности оборудования для детских игровых площадок (ТР ЕАЭС 042/2017)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EEU_042_2017.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-043",
+    "name": "О требованиях к средствам обеспечения пожарной безопасности и пожаротушения (ТР ЕАЭС 043/2017)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EAEU_043-2017.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-044",
+    "name": "О безопасности упакованной питьевой воды, включая природную минеральную воду (ТР ЕАЭС 044/2017)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/tr_EAEU_044-2017.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-045",
+    "name": "О безопасности нефти, подготовленной к транспортировке и (или) использованию (ТР ЕАЭС 045/2017)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EAEU_045.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-046",
+    "name": "О безопасности газа горючего природного, подготовленного к транспортированию и (или) использованию (ТР ЕАЭС 046/2018)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EAEU_046.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-047",
+    "name": "О безопасности алкогольной продукции (ТР ЕАЭС 047/2018)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EAEU_047.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-048",
+    "name": "О требованиях к энергетической эффективности энергопотребляющих устройств (ТР ЕАЭС 048/2019)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EAEU_048.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-049",
+    "name": "О требованиях к магистральным трубопроводам для транспортирования жидких и газообразных углеводородов (ТР ЕАЭС 049/2020)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EAEU_049.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-050",
+    "name": "О безопасности продукции, предназначенной для гражданской обороны и защиты от чрезвычайных ситуаций природного и техногенного характера (ТР ЕАЭС 050/2021)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EAEU_050.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-051",
+    "name": "О безопасности мяса птицы и продукции его переработки (ТР ЕАЭС 051/2021)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EAEU_051.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-052",
+    "name": "О безопасности подвижного состава метрополитена (ТР ЕАЭС 052/2021)",
+    "url": "https://eec.eaeunion.org/comission/department/deptexreg/tr/TR_EAEU_052.php",
+    "status": "official_adopted_list_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tr-053",
+    "name": "О безопасности лакокрасочных материалов (ТР ЕАЭС 053/2026)",
+    "url": "https://docs.eaeunion.org/documents/461/10768/",
+    "status": "adopted_check_effective_date",
+    "source_kind": "technical_regulation",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "scheme44",
+    "name": "Решение Совета ЕЭК № 44 от 18.04.2018 — типовые схемы оценки соответствия",
+    "url": "https://docs.eaeunion.org/documents/326/3727/",
+    "status": "official_document",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "san299",
+    "name": "Решение КТС № 299 от 28.05.2010 — санитарные меры",
+    "url": "https://docs.eaeunion.org/documents/211/8993/",
+    "status": "official_document",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "import130",
+    "name": "Решение Совета ЕЭК № 130 от 12.11.2021 — ввоз продукции, подлежащей обязательной оценке соответствия",
+    "url": "https://docs.eaeunion.org/documents/386/6255/",
+    "status": "official_document",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "nonTariff30",
+    "name": "Решение Коллегии ЕЭК № 30 от 21.04.2015 — меры нетарифного регулирования; разделы и приложения проверять в действующей редакции",
+    "url": "https://docs.eaeunion.org/documents/292/1553/",
+    "status": "official_document",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "crypto",
+    "name": "Приложение к решению о нетарифных мерах — шифровальные (криптографические) средства; сверять актуальную редакцию",
+    "url": "https://eec.eaeunion.org/upload/medialibrary/299/6km9eqf2eu90b49t2r69612x2eean220/pr9_69.pdf",
+    "status": "official_document",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "pp2425",
+    "name": "Постановление Правительства РФ № 2425 от 23.12.2021 — единые перечни продукции РФ",
+    "url": "https://pravo.gov.ru/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "law184",
+    "name": "Федеральный закон № 184-ФЗ от 27.12.2002 «О техническом регулировании»",
+    "url": "https://pravo.gov.ru/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "law412",
+    "name": "Федеральный закон № 412-ФЗ от 28.12.2013 «Об аккредитации в национальной системе аккредитации»",
+    "url": "https://pravo.gov.ru/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "law123",
+    "name": "Федеральный закон № 123-ФЗ от 22.07.2008 — технический регламент о требованиях пожарной безопасности",
+    "url": "https://mchs.gov.ru/dokumenty/bazovye-normativnye-pravovye-akty/federalnye-zakony",
+    "status": "official_legal_index",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "law323",
+    "name": "Федеральный закон № 323-ФЗ от 21.11.2011 «Об основах охраны здоровья граждан в Российской Федерации»",
+    "url": "https://pravo.gov.ru/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "med1684",
+    "name": "Постановление Правительства РФ № 1684 от 30.11.2024 — правила государственной регистрации медицинских изделий",
+    "url": "https://roszdravnadzor.gov.ru/documents/86353",
+    "status": "official_document",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "med_eaeu",
+    "name": "Правила регистрации и экспертизы медицинских изделий ЕАЭС — искать решение Совета ЕЭК № 46 от 12.02.2016 и актуальные переходные положения",
+    "url": "https://docs.eaeunion.org/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "iso9001",
+    "name": "ISO 9001:2026 — системы менеджмента качества, требования; опубликован 16.09.2026",
+    "url": "https://www.iso.org/standard/9001",
+    "status": "official_document",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "iso2015",
+    "name": "ISO 9001:2015 — отозванная редакция; проверять переходные условия",
+    "url": "https://www.iso.org/standard/62085.html",
+    "status": "official_document",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "iso_transition",
+    "name": "ISO/TC 176/SC 2 — разъяснение перехода к ISO 9001:2026",
+    "url": "https://committee.iso.org/sites/tc176sc2/home/news/content-left-area/news-and-updates/news-2.html",
+    "status": "official_document",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "law162",
+    "name": "Федеральный закон № 162-ФЗ от 29.06.2015 «О стандартизации в Российской Федерации»",
+    "url": "https://pravo.gov.ru/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "law126",
+    "name": "Федеральный закон № 126-ФЗ от 07.07.2003 «О связи»",
+    "url": "https://pravo.gov.ru/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "telecom_act",
+    "name": "Действующие перечни средств связи и правила обязательного подтверждения соответствия — официальный поиск",
+    "url": "https://pravo.gov.ru/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "law183",
+    "name": "Федеральный закон № 183-ФЗ от 18.07.1999 «Об экспортном контроле»",
+    "url": "https://pravo.gov.ru/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "exportcontrol",
+    "name": "ФСТЭК России — экспортный контроль и действующие списки",
+    "url": "https://fstec.ru/",
+    "status": "official_portal",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "law114",
+    "name": "Федеральный закон № 114-ФЗ от 19.07.1998 «О военно-техническом сотрудничестве Российской Федерации с иностранными государствами»",
+    "url": "https://pravo.gov.ru/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "deftrade",
+    "name": "ФСВТС России — нормативная информация о военно-техническом сотрудничестве",
+    "url": "https://fsvts.gov.ru/",
+    "status": "official_portal",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "law164",
+    "name": "Федеральный закон № 164-ФЗ от 08.12.2003 «Об основах государственного регулирования внешнеторговой деятельности»",
+    "url": "https://pravo.gov.ru/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "ozone_rf",
+    "name": "Росприроднадзор — действующие требования по озоноразрушающим веществам",
+    "url": "https://rpn.gov.ru/",
+    "status": "official_portal",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "customs",
+    "name": "Таможенный кодекс ЕАЭС и действующие решения — официальный правовой портал ЕАЭС",
+    "url": "https://docs.eaeunion.org/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tpp",
+    "name": "ТПП РФ — оформление сертификатов происхождения",
+    "url": "https://tpprf.ru/ru/legal_provision/ved/certificates/",
+    "status": "official_document",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "tpp_verify",
+    "name": "ТПП РФ — официальный сервис проверки сертификатов и заключений",
+    "url": "https://verification.tpprf.ru/",
+    "status": "official_portal",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "law102",
+    "name": "Федеральный закон № 102-ФЗ от 26.06.2008 «Об обеспечении единства измерений»",
+    "url": "https://pravo.gov.ru/",
+    "status": "portal_lookup_required",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  },
+  {
+    "id": "rosstandart",
+    "name": "Росстандарт — метрология и стандартизация",
+    "url": "https://www.rst.gov.ru/",
+    "status": "official_portal",
+    "source_kind": "normative_reference",
+    "observed_on": "2026-12-16"
+  }
+]

@@ -1,0 +1,48 @@
+import copy
+import re
+import sys
+import unittest
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
+from sync_redico import extract_cards, reconcile, allowed, parse
+from render import read, ROOT
+
+def fixture(prices):
+    rows=[]
+    for p in prices:
+        amount=("от " if p["price_type"]=="from" else "")+format(p["amount_rub"],",").replace(",","&nbsp;")
+        rows.append(f'<a data-ra-tariff="{p["source_tariff_id"]}"><span class="ra-price-subject"><strong>{p["source_label"]}</strong><small>{p["source_scope"]}</small></span><span class="ra-price-value rd-tariff-amount"><span>{amount}</span>&nbsp;₽</span></a>')
+    return '<html><head><title>REDICO</title></head><body><main><h1>REDICO</h1>'+''.join(rows)+'</main></body></html>'
+class Tests(unittest.TestCase):
+    def setUp(self): self.prices=[p for p in read("pricing") if p.get("source_tariff_id")]
+    def test_links(self):
+        services=read("services");prices=read("pricing");legal=read("normative");cases=read("cases")
+        for arr in (services,prices,legal,cases):self.assertEqual(len(arr),len({x["id"] for x in arr}))
+        self.assertEqual(len(services),54);self.assertEqual(len(self.prices),30)
+        for s in services:
+            self.assertTrue(set(s["normative_ids"])<={x["id"] for x in legal})
+            self.assertTrue(set(s["price_examples"])<={x["id"] for x in prices})
+            self.assertTrue(set(s["case_ids"])<={x["id"] for x in cases})
+            self.assertTrue((ROOT/"services"/(s["id"]+".md")).exists())
+            self.assertTrue(allowed(s["service_url"]))
+    def test_unchanged(self):
+        r,c=reconcile(self.prices,extract_cards(fixture(self.prices)),"2026-12-17")
+        self.assertEqual((r,c),([],0))
+    def test_increase(self):
+        actual=extract_cards(fixture(self.prices)); key=self.prices[0]["source_tariff_id"]
+        actual[key]["amount_rub"]+=100
+        self.assertEqual(reconcile(self.prices,actual,"2026-12-17"),([],1))
+    def test_scope_and_large_change(self):
+        actual=extract_cards(fixture(self.prices)); a,b=[p["source_tariff_id"] for p in self.prices[:2]]
+        actual[a]["scope"]="other"; actual[b]["amount_rub"]*=2
+        old=copy.deepcopy(self.prices)
+        r,n=reconcile(self.prices,actual,"2026-12-17")
+        self.assertEqual(n,0);self.assertEqual(len(r),2);self.assertEqual(old,self.prices)
+    def test_missing_duplicate_malformed(self):
+        with self.assertRaises(ValueError):reconcile(self.prices,extract_cards(fixture(self.prices[:-1])),"2026-12-17")
+        with self.assertRaises(ValueError):extract_cards(fixture(self.prices+[self.prices[0]]))
+        with self.assertRaises(ValueError):extract_cards(fixture(self.prices).replace("₽","EUR"))
+        with self.assertRaises(ValueError):parse("<html>challenge</html>")
+    def test_allowlist(self):
+        self.assertFalse(allowed("http://redico.ru/"));self.assertFalse(allowed("https://redico.ru.example.com/"));self.assertFalse(allowed("https://person@redico.ru/"))
+if __name__=="__main__":unittest.main()
