@@ -69,7 +69,7 @@ def run():
     dump('product-pages',dict(sorted(records.items())));dump('product-retry',errors)
     folder=ROOT/'products';folder.mkdir(exist_ok=True)
     progress=round(100*len(targets.intersection(records))/len(targets),2) if targets else 100
-    links=['# Карточки продукции REDICO','',f'Заполнено {len(targets.intersection(records))} из {len(targets)} карточек очереди ({progress}%). В последней партии добавлено {got}.','','[Последняя партия](../data/product-last-batch.json) · [Прогресс](../data/product-progress.json) · [История выгрузок](../data/product-history.json)','','Заголовки и описания из открытых страниц сайта. Суммы и требования в аннотациях относятся к конкретному примеру. [Полный указатель адресов](../directory/products.md) · [Все данные](../data/product-pages.json)','','| Группа | Страниц | В последней партии | Осталось |','|---|---:|---:|---:|']
+    links=['# Карточки продукции REDICO','',f'Заполнено {len(targets.intersection(records))} из {len(targets)} карточек очереди ({progress}%). В последней партии добавлено {got}.','','[Последняя партия](latest.md) · [JSON партии](../data/product-last-batch.json) · [Прогресс](../data/product-progress.json) · [История выгрузок](../data/product-history.json)','','Заголовки и описания из открытых страниц сайта. Суммы и требования в аннотациях относятся к конкретному примеру. [Полный указатель адресов](../directory/products.md) · [Все данные](../data/product-pages.json)','','| Группа | Страниц | В последней партии | Осталось |','|---|---:|---:|---:|']
     batch_counts=Counter(urlsplit(u).path.split('/')[2] for u in added)
     pending_counts=Counter(urlsplit(u).path.split('/')[2] for u in targets-records.keys())
     groups=Counter(urlsplit(u).path.split('/')[2] for u in records)
@@ -99,6 +99,11 @@ def run():
     if stats['workflow_run_id']:
         history[stats['workflow_run_id']]={k:stats[k] for k in ('updated_at','batch','batch_with_summary','total','remaining','retry')}
         dump('product-history',history)
+    latest=['# Последняя партия товарных карточек','','[Каталог](README.md) · [JSON](../data/product-last-batch.json)','',f'Добавлено {got} карточек. Дата выгрузки — {day.isoformat()}.','']
+    for u in added:
+        item=records[u]
+        latest.extend([f'## [{item["title"]}]({u})','',item['summary'],''])
+    (folder/'latest.md').write_text('\n'.join(latest))
     dump('product-last-batch',[dict(url=u,**records[u]) for u in added])
     dump('product-progress',stats);print(stats)
 if __name__=='__main__':run()
