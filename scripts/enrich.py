@@ -87,6 +87,7 @@ def run():
     stats['target_count']=len(targets)
     stats['completed_percent']=round(100*len(targets.intersection(records))/len(targets),2) if targets else 100
     stats['batch_by_category']=dict(sorted(Counter(urlsplit(u).path.split('/')[2] for u in added).items()))
+    stats['remaining_by_category']=dict(sorted(Counter(urlsplit(u).path.split('/')[2] for u in targets-records.keys()).items()))
     dump('product-last-batch',[dict(url=u,**records[u]) for u in added])
     dump('product-progress',stats);print(stats)
 if __name__=='__main__':run()
