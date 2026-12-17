@@ -1,6 +1,6 @@
 # Радиооборудование и шифрование
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/wireless.md)
 
 ## [Абонентские устройства и оборудование связи](https://redico.ru/produkciya/notif/abonentskie-ustroystva-i-oborudovanie-svyazi/)
 

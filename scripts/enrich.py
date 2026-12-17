@@ -40,6 +40,30 @@ def product(u):
     title=clean(' '.join(p.h));desc=clean(p.desc)
     if not 4<=len(title)<=230 or re.search('страница не найдена|ошибка 404|captcha|access denied|проверка браузера',title,re.I):raise ValueError('title')
     return {'title':title,'summary':desc if 25<=len(desc)<=550 else ''}
+
+def render_products(folder, records, targets, added, progress):
+    links=['# Карточки продукции REDICO','',f'Заполнено {len(targets.intersection(records))} из {len(targets)} карточек очереди ({progress}%). В последней партии добавлено {len(added)}.','','[Последняя партия](latest.md) · [JSON партии](../data/product-last-batch.json) · [Прогресс](../data/product-progress.json) · [История выгрузок](../data/product-history.json)','','Заголовки и описания из открытых страниц сайта. Суммы и требования в аннотациях относятся к конкретному примеру. [Полный указатель адресов](../directory/products.md) · [Все данные](../data/product-pages.json)','','| Группа | Страниц | В последней партии | Осталось |','|---|---:|---:|---:|']
+    batch_counts=Counter(urlsplit(u).path.split('/')[2] for u in added)
+    pending_counts=Counter(urlsplit(u).path.split('/')[2] for u in targets-records.keys())
+    groups=Counter(urlsplit(u).path.split('/')[2] for u in records)
+    hubs = {h["url"]: h for h in read("hubs")}
+    for k,n in sorted(groups.items()):
+        prefix='https://redico.ru/produkciya/'+k+'/'
+        hub = hubs.get(prefix)
+        label = hub['name'] if hub else k
+        links.append(f'| [{label}]({k}.md) | {n} | {batch_counts[k]} | {pending_counts[k]} |')
+        navigation = ['[К списку групп](README.md)']
+        if hub:
+            navigation.append(f'[Выбор услуги](../hubs/{hub["id"]}.md)')
+        else:
+            navigation.append('[Все товарные хабы](../hubs/README.md)')
+        lines = ['# '+label, '', ' · '.join(navigation), '']
+        for u,x in sorted(records.items()):
+            if u.startswith(prefix):lines.extend([f'## [{x["title"]}]({u})','',x['summary'],'',f'Дата просмотра — {x["observed_on"]}','',''])
+        (folder/(k+'.md')).write_text('\n'.join(lines))
+    (folder/'README.md').write_text('\n'.join(links)+'\n')
+    return groups, batch_counts, pending_counts
+
 def run():
     import os
     day=datetime.now(timezone(timedelta(hours=3))).date()
@@ -72,19 +96,7 @@ def run():
     dump('product-pages',dict(sorted(records.items())));dump('product-retry',errors)
     folder=ROOT/'products';folder.mkdir(exist_ok=True)
     progress=round(100*len(targets.intersection(records))/len(targets),2) if targets else 100
-    links=['# Карточки продукции REDICO','',f'Заполнено {len(targets.intersection(records))} из {len(targets)} карточек очереди ({progress}%). В последней партии добавлено {got}.','','[Последняя партия](latest.md) · [JSON партии](../data/product-last-batch.json) · [Прогресс](../data/product-progress.json) · [История выгрузок](../data/product-history.json)','','Заголовки и описания из открытых страниц сайта. Суммы и требования в аннотациях относятся к конкретному примеру. [Полный указатель адресов](../directory/products.md) · [Все данные](../data/product-pages.json)','','| Группа | Страниц | В последней партии | Осталось |','|---|---:|---:|---:|']
-    batch_counts=Counter(urlsplit(u).path.split('/')[2] for u in added)
-    pending_counts=Counter(urlsplit(u).path.split('/')[2] for u in targets-records.keys())
-    groups=Counter(urlsplit(u).path.split('/')[2] for u in records)
-    for k,n in sorted(groups.items()):
-        prefix='https://redico.ru/produkciya/'+k+'/'
-        label=next((x['name'] for x in read('hubs') if x['url']==prefix),k)
-        links.append(f'| [{label}]({k}.md) | {n} | {batch_counts[k]} | {pending_counts[k]} |')
-        lines=['# '+label,'','[К списку групп](README.md)','']
-        for u,x in sorted(records.items()):
-            if u.startswith(prefix):lines.extend([f'## [{x["title"]}]({u})','',x['summary'],'',f'Дата просмотра — {x["observed_on"]}','',''])
-        (folder/(k+'.md')).write_text('\n'.join(lines))
-    (folder/'README.md').write_text('\n'.join(links)+'\n')
+    groups, batch_counts, pending_counts = render_products(folder, records, targets, added, progress)
     for f in ['README.md','llms.txt']:
         p=ROOT/f;s=p.read_text()
         if 'products/README.md' not in s:

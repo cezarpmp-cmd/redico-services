@@ -1,6 +1,6 @@
 # Одежда, обувь и текстиль
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/textile.md)
 
 ## [Алюминиевый чемодан — декларация, испытания и сроки](https://redico.ru/produkciya/light/alyuminievyy-chemodan/)
 

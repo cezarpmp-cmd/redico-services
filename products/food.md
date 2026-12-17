@@ -1,6 +1,6 @@
 # Пищевые продукты
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/food.md)
 
 ## [Декларация на абсент](https://redico.ru/produkciya/food/absent/)
 

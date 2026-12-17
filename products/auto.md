@@ -1,6 +1,6 @@
 # Автотовары и запчасти
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/auto.md)
 
 ## [AGM-аккумулятор — сертификация и испытания](https://redico.ru/produkciya/auto/agm-akkumulyator/)
 

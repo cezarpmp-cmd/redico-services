@@ -1,6 +1,6 @@
 # Государственная регистрация
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/registration.md)
 
 ## [5-гидрокситриптофан — проверка состава и статуса](https://redico.ru/produkciya/sgr/5-gidroksitriptofan/)
 

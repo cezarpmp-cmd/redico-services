@@ -1,6 +1,6 @@
 # Подъёмное оборудование
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/lifting.md)
 
 ## [Американские горки — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/amerikanskie-gorki/)
 

@@ -1,6 +1,6 @@
 # Химическая продукция
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/chemistry.md)
 
 ## [Ацетилен растворённый технический — правила идентификации технического газа и оборудования](https://redico.ru/produkciya/chem/acetilen-rastvorennyy-tehnicheskiy/)
 

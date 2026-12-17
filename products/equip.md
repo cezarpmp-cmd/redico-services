@@ -1,6 +1,6 @@
 # Промышленное оборудование
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/industry.md)
 
 ## [Адсорбционный промышленный осушитель — сертификация и оформление](https://redico.ru/produkciya/equip/adsorbcionnyy-promyshlennyy-osushitel/)
 

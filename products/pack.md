@@ -1,6 +1,6 @@
 # Упаковка и тара
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/pack.md)
 
 ## [Аэрозольный баллон для лака — пустой корпус, клапан и покрытие](https://redico.ru/produkciya/pack/aerozolnyy-ballon-dlya-lakov/)
 

@@ -1,6 +1,6 @@
 # Детские товары и игрушки
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/kids.md)
 
 ## [Аксессуары для колясок — сертификация и оформление](https://redico.ru/produkciya/kids/aksessuary-dlya-kolyasok/)
 

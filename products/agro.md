@@ -1,6 +1,6 @@
 # Агропродукция и корма
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/agro.md)
 
 ## [Адсорбент микотоксинов кормовой — сертификация и оформление](https://redico.ru/produkciya/agro/adsorbent-mikotoksinov-kormovoy/)
 

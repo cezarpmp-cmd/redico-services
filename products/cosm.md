@@ -1,6 +1,6 @@
 # Косметика и парфюмерия
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/cosmetics.md)
 
 ## [Альгинатная маска для лица — декларация и испытания](https://redico.ru/produkciya/cosm/alginatnaya-maska-dlya-lica/)
 

@@ -1,6 +1,6 @@
 # Товары для дома
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/home.md)
 
 ## [Аксессуары для пылесосов — требования к сертификации](https://redico.ru/produkciya/home/aksessuary-dlya-pylesosov/)
 

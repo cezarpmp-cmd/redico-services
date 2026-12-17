@@ -1,6 +1,6 @@
 # gostr
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Все товарные хабы](../hubs/README.md)
 
 ## [Аккумулятор для спецтехники — декларация и оформление](https://redico.ru/produkciya/gostr/akkumulyator-dlya-spectehniki/)
 

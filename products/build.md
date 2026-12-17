@@ -1,6 +1,6 @@
 # Строительные материалы
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/construction.md)
 
 ## [Аксессуары для мансардных окон — сертификация и оформление](https://redico.ru/produkciya/build/aksessuary-dlya-mansardnyh-okon/)
 

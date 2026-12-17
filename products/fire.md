@@ -1,6 +1,6 @@
 # Пожарная безопасность
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/fire.md)
 
 ## [Пожарная автоцистерна — декларация и испытания](https://redico.ru/produkciya/fire/avtocisterna-pozharnaya/)
 

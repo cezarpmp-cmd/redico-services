@@ -1,6 +1,6 @@
 # Товарные хабы REDICO
 
-Выберите группу товаров, затем задачу. [Все услуги](../README.md) · [Каталог REDICO](https://redico.ru/produkciya/)
+Выберите группу товаров, затем задачу. [Карточки товаров](../products/README.md) · [Все услуги](../README.md) · [Каталог REDICO](https://redico.ru/produkciya/)
 
 | Группа | С чего начать |
 |---|---|

@@ -1,6 +1,6 @@
 # Медицинские изделия
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/medical.md)
 
 ## [Регистрация стоматологического адгезива](https://redico.ru/produkciya/med/adgeziv-stomatologicheskiy/)
 

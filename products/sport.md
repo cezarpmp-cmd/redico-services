@@ -1,6 +1,6 @@
 # sport
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Все товарные хабы](../hubs/README.md)
 
 ## [Аэрохоккей — сертификация](https://redico.ru/produkciya/sport/aerohokkey/)
 

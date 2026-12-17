@@ -39,6 +39,24 @@ class Tests(unittest.TestCase):
             for link in re.findall(r'\]\(([^)]+)\)',path.read_text()):
                 if not link.startswith(("https:", "http:", "#")):
                     self.assertTrue((path.parent/link.split("#")[0]).exists(),link)
+    def test_hub_navigation(self):
+        from urllib.parse import urljoin
+        hubs = {h["url"]: h["id"] for h in read("hubs")}
+        for url, slug in hubs.items():
+            page = (ROOT / "hubs" / f"{slug}.md").read_text()
+            parent = urljoin(url, "../")
+            if parent in hubs:
+                self.assertIn(f"]({hubs[parent]}.md)", page)
+                main = (ROOT / "hubs" / f"{hubs[parent]}.md").read_text()
+                self.assertIn(f"]({slug}.md)", main)
+            elif parent != "https://redico.ru/produkciya/":
+                self.assertIn("](../products/README.md)", page)
+                continue
+            group = (parent if parent in hubs else url).split("/")[-2]
+            self.assertIn(f"](../products/{group}.md)", page)
+            cards = (ROOT / "products" / f"{group}.md").read_text()
+            self.assertIn(f"](../hubs/{hubs.get(parent, slug)}.md)", cards)
+
     def test_unchanged(self):
         r,c=reconcile(self.prices,extract_cards(fixture(self.prices)),"2026-12-17")
         self.assertEqual((r,c),([],0))

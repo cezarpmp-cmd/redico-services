@@ -1,6 +1,6 @@
 # Средства связи
 
-[К списку групп](README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/communications.md)
 
 ## [Декларация связи на абонентскую точку доступа Wi-Fi](https://redico.ru/produkciya/svyaz/abonentskaya-tochka-dostupa-wi-fi/)
 
