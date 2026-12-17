@@ -39,7 +39,7 @@
 - [/produkciya/elec/smartfon-srednego-segmenta/](https://redico.ru/produkciya/elec/smartfon-srednego-segmenta/)
 - [/produkciya/elec/smartfony-i-planshety/](https://redico.ru/produkciya/elec/smartfony-i-planshety/)
 - [О продукции](https://redico.ru/produkciya/elec/smartfony/)
-- [/produkciya/elec/soedinitelnyy-provod-pvs/](https://redico.ru/produkciya/elec/soedinitelnyy-provod-pvs/)
+- [Соединительный провод ПВС](https://redico.ru/produkciya/elec/soedinitelnyy-provod-pvs/)
 - [/produkciya/elec/solnechnye-fotoelektricheskie-moduli/](https://redico.ru/produkciya/elec/solnechnye-fotoelektricheskie-moduli/)
 - [Сплит-система](https://redico.ru/produkciya/elec/split-sistema/)
 - [/produkciya/elec/sportivnye-naushniki/](https://redico.ru/produkciya/elec/sportivnye-naushniki/)

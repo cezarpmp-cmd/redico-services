@@ -1,6 +1,6 @@
 {
   "total": 9950,
-  "additional": 8901,
+  "additional": 8488,
   "sections": {
     "products": 9645,
     "regions": 25,
@@ -9,22 +9,22 @@
     "other": 159
   },
   "topics": {
-    "lab": 2141,
-    "imports": 745,
-    "notification": 185,
-    "registration": 411,
-    "labels": 541,
-    "markets": 136,
-    "industrial": 635,
-    "food": 622,
-    "kids": 531,
-    "beauty": 149,
-    "chem": 147,
-    "electro": 512,
-    "light": 338,
-    "docs": 64,
-    "origin": 151,
-    "fire": 123
+    "lab": 4281,
+    "imports": 1092,
+    "notification": 263,
+    "registration": 694,
+    "labels": 822,
+    "markets": 139,
+    "industrial": 749,
+    "food": 877,
+    "kids": 865,
+    "beauty": 211,
+    "chem": 193,
+    "electro": 661,
+    "light": 423,
+    "docs": 80,
+    "origin": 164,
+    "fire": 204
   },
   "maps": [
     "https://redico.ru/produkciya-sitemap.xml",
