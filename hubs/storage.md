@@ -4,6 +4,11 @@
 
 Раздел — [Электроника и электротехника](electronics.md) · [Карточки всей группы «Электроника и электротехника»](../products/elec.md)
 
+## Примеры комплектующих
+
+- [Аккумуляторная батарея для ИБП](https://redico.ru/produkciya/gostr/akkumulyatornaya-batareya-dlya-istochnika-bespereboynogo-pitaniya/)
+- [Инвертор напряжения](https://redico.ru/produkciya/elec/invertor-napryazheniya/)
+
 ## Выбор услуги
 
 ### [Подбор документов для аккумуляторов и пауэрбанков](../services/battery.md)

@@ -39,6 +39,21 @@ class Tests(unittest.TestCase):
             for link in re.findall(r'\]\(([^)]+)\)',path.read_text()):
                 if not link.startswith(("https:", "http:", "#")):
                     self.assertTrue((path.parent/link.split("#")[0]).exists(),link)
+    def test_hub_examples(self):
+        cards = read("product-pages")
+        for hub in read("hubs"):
+            with self.subTest(hub=hub["id"]):
+                page = (ROOT / "hubs" / (hub["id"] + ".md")).read_text()
+                section = re.search(
+                    r"^## (?:Карточки по теме|Примеры комплектующих)\n(.*?)(?=^## |\Z)",
+                    page, re.MULTILINE | re.DOTALL,
+                )
+                self.assertIsNotNone(section)
+                urls = re.findall(r"\]\(([^)]+)\)", section.group(1))
+                self.assertGreaterEqual(len(urls), 2)
+                self.assertEqual(len(urls), len(set(urls)))
+                self.assertFalse(set(urls) - cards.keys())
+
     def test_hub_navigation(self):
         from urllib.parse import urljoin
         hubs = {h["url"]: h["id"] for h in read("hubs")}

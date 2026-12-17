@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/chem.md)
 
+## Карточки по теме
+
+- [Автомобильный герметик](https://redico.ru/produkciya/chem/avtomobilnyy-germetik/)
+- [Биозащитный состав для древесины](https://redico.ru/produkciya/chem/biozaschitnyy-sostav-dlya-drevesiny/)
+
 ## Выбор услуги
 
 ### [Паспорт безопасности химической продукции SDS / MSDS](../services/sds.md)

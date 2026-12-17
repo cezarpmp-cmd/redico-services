@@ -4,6 +4,11 @@
 
 Раздел — [Упаковка и тара](pack.md) · [Карточки всей группы «Упаковка и тара»](../products/pack.md)
 
+## Карточки по теме
+
+- [Двухслойный бумажный стакан](https://redico.ru/produkciya/pack/dvuhsloynyy-bumazhnyy-stakan/)
+- [Гладкий вакуумный пакет](https://redico.ru/produkciya/pack/gladkiy-vakuumnyy-paket/)
+
 ## Выбор услуги
 
 ### [Декларирование упаковки и укупорочных средств](../services/packaging.md)

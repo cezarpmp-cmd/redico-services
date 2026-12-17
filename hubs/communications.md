@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/svyaz.md)
 
+## Карточки по теме
+
+- [Абонентский контроллер точек доступа](https://redico.ru/produkciya/svyaz/abonentskiy-kontroller-tochek-dostupa/)
+- [Абонентский смартфон](https://redico.ru/produkciya/svyaz/abonentskiy-smartfon/)
+
 ## Выбор услуги
 
 ### [Сертификация и декларирование средств связи](../services/telecom.md)

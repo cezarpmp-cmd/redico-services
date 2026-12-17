@@ -4,6 +4,11 @@
 
 Раздел — [Промышленное оборудование](industry.md) · [Карточки всей группы «Промышленное оборудование»](../products/equip.md)
 
+## Карточки по теме
+
+- [Автомобильные весы](https://redico.ru/produkciya/equip/avtomobilnye-vesy/)
+- [Анемометр](https://redico.ru/produkciya/tools/anemometr/)
+
 ## Выбор услуги
 
 ### [Метрология и регистрация средств измерений](../services/metrology.md)

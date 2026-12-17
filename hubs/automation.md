@@ -4,6 +4,11 @@
 
 Раздел — [Промышленное оборудование](industry.md) · [Карточки всей группы «Промышленное оборудование»](../products/equip.md)
 
+## Карточки по теме
+
+- [Блоки автоматики](https://redico.ru/produkciya/equip/bloki-avtomatiki/)
+- [Автомат укладки туб в лотки](https://redico.ru/produkciya/equip/avtomat-ukladki-tub-v-lotki/)
+
 ## Выбор услуги
 
 ### [Оценка роботизированных производственных линий](../services/automation-line.md)

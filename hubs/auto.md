@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/auto.md)
 
+## Карточки по теме
+
+- [Антифриз для грузовых автомобилей](https://redico.ru/produkciya/auto/antifriz-dlya-gruzovyh-avtomobiley/)
+- [Автомагнитола с CarPlay](https://redico.ru/produkciya/auto/avtomagnitola-s-carplay/)
+
 ## Выбор услуги
 
 ### [Транспортные средства и компоненты](../services/transport.md)

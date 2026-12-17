@@ -8,6 +8,11 @@
 
 - [Мебель](furnishings.md)
 
+## Карточки по теме
+
+- [Чайные сервизы керамические](https://redico.ru/produkciya/home/chaynye-servizy-keramicheskie/)
+- [Ароматическое саше](https://redico.ru/produkciya/home/aromaticheskoe-sashe/)
+
 ## Выбор услуги
 
 ### [Сертификация хозтоваров и изделий для дома](../services/household.md)

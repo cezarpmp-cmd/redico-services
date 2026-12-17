@@ -4,6 +4,11 @@
 
 Раздел — [Промышленное оборудование](industry.md) · [Карточки всей группы «Промышленное оборудование»](../products/equip.md)
 
+## Карточки по теме
+
+- [Бытовой водоочиститель](https://redico.ru/produkciya/elec/bytovoy-vodoochistitel/)
+- [Фильтр механической очистки воды](https://redico.ru/produkciya/sgr/filtr-mehanicheskoy-ochistki-vody/)
+
 ## Выбор услуги
 
 ### [СГР на материалы для питьевого водоснабжения](../services/sgr-water.md)

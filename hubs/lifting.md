@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/lift.md)
 
+## Карточки по теме
+
+- [Двери шахты лифта](https://redico.ru/produkciya/lift/dveri-shahty-lifta/)
+- [Эскалатор поэтажный](https://redico.ru/produkciya/lift/eskalator-poetazhnyy/)
+
 ## Выбор услуги
 
 ### [Сертификация машин и оборудования](../services/machines.md)

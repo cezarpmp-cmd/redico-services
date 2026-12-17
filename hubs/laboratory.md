@@ -4,6 +4,11 @@
 
 Раздел — [Промышленное оборудование](industry.md) · [Карточки всей группы «Промышленное оборудование»](../products/equip.md)
 
+## Карточки по теме
+
+- [Центрифуга лабораторная](https://redico.ru/produkciya/equip/centrifuga-laboratornaya/)
+- [Буферный раствор лабораторный](https://redico.ru/produkciya/chem/bufernyy-rastvor-laboratornyy/)
+
 ## Выбор услуги
 
 ### [Оценка соответствия лабораторных приборов](../services/lab-equipment.md)

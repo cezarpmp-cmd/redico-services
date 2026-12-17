@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/fire.md)
 
+## Карточки по теме
+
+- [Дымовой экран](https://redico.ru/produkciya/fire/dymovoy-ekran/)
+- [Герметик огнезащитный для швов](https://redico.ru/produkciya/fire/germetik-ognezaschitnyy-dlya-shvov/)
+
 ## Выбор услуги
 
 ### [Пожарная сертификация](../services/fire-cert.md)

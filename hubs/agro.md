@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/agro.md)
 
+## Карточки по теме
+
+- [Адсорбент микотоксинов кормовой](https://redico.ru/produkciya/agro/adsorbent-mikotoksinov-kormovoy/)
+- [Агроволокно укрывное](https://redico.ru/produkciya/agro/agrovolokno-ukryvnoe/)
+
 ## Выбор услуги
 
 ### [Документы для импортёров](../services/import.md)

@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/notif.md)
 
+## Карточки по теме
+
+- [Авиационная радиостанция](https://redico.ru/produkciya/notif/aviacionnaya-radiostanciya/)
+- [Беспроводной датчик давления](https://redico.ru/produkciya/notif/besprovodnoy-datchik-davleniya/)
+
 ## Выбор услуги
 
 ### [Нотификация ФСБ и КНБ](../services/notification.md)

@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/build.md)
 
+## Карточки по теме
+
+- [Арматура композитная](https://redico.ru/produkciya/build/armatura-kompozitnaya/)
+- [Вибролитая брусчатка](https://redico.ru/produkciya/build/bruschatka-vibrolitaya/)
+
 ## Выбор услуги
 
 ### [Подбор документов на строительные материалы](../services/building-materials.md)

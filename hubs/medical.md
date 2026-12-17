@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/med.md)
 
+## Карточки по теме
+
+- [Аппарат магнитотерапии поясной](https://redico.ru/produkciya/med/apparat-magnitoterapii-poyasnoy/)
+- [Бандаж на голеностопный сустав](https://redico.ru/produkciya/med/bandazh-na-golenostopnyy-sustav/)
+
 ## Выбор услуги
 
 ### [Регистрация медицинских изделий](../services/medical-registration.md)

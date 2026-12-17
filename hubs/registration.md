@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/sgr.md)
 
+## Карточки по теме
+
+- [Детская смесь на козьем молоке](https://redico.ru/produkciya/sgr/detskaya-smes-na-kozem-moloke/)
+- [Энергетический гель для спорта](https://redico.ru/produkciya/sgr/energeticheskiy-gel-dlya-sporta/)
+
 ## Выбор услуги
 
 ### [Свидетельство о государственной регистрации (СГР)](../services/sgr.md)

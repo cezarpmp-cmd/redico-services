@@ -4,6 +4,11 @@
 
 Раздел — [Электроника и электротехника](electronics.md) · [Карточки всей группы «Электроника и электротехника»](../products/elec.md)
 
+## Карточки по теме
+
+- [Электрические чайники](https://redico.ru/produkciya/elec/elektricheskie-chayniki-karty/)
+- [Холодильники](https://redico.ru/produkciya/elec/holodilniki-karty/)
+
 ## Выбор услуги
 
 ### [Сертификация бытовой техники](../services/appliances.md)

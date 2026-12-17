@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/cosm.md)
 
+## Карточки по теме
+
+- [Блеск для губ](https://redico.ru/produkciya/cosm/blesk-dlya-gub/)
+- [Детская присыпка](https://redico.ru/produkciya/cosm/detskaya-prisypka/)
+
 ## Выбор услуги
 
 ### [Декларирование косметики](../services/cosmetic-declaration.md)

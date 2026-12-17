@@ -8,6 +8,11 @@
 
 - [Пищевая упаковка](food-pack.md)
 
+## Карточки по теме
+
+- [Аэрозольный баллон](https://redico.ru/produkciya/pack/aerozolnyy-ballon/)
+- [Гофрокороб с крышкой](https://redico.ru/produkciya/pack/gofrokorob-s-kryshkoy/)
+
 ## Выбор услуги
 
 ### [Декларирование упаковки и укупорочных средств](../services/packaging.md)

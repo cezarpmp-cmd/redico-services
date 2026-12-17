@@ -4,6 +4,11 @@
 
 Раздел — [Электроника и электротехника](electronics.md) · [Карточки всей группы «Электроника и электротехника»](../products/elec.md)
 
+## Карточки по теме
+
+- [Аккумулятор литий-ионный промышленный](https://redico.ru/produkciya/gostr/akkumulyator-litiy-ionnyy-promyshlennyy/)
+- [Аккумулятор тяговый](https://redico.ru/produkciya/gostr/akkumulyator-tyagovyy/)
+
 ## Выбор услуги
 
 ### [Подбор документов для аккумуляторов и пауэрбанков](../services/battery.md)

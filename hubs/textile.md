@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/light.md)
 
+## Карточки по теме
+
+- [Брюки классические](https://redico.ru/produkciya/light/bryuki-klassicheskie/)
+- [Футболка женская базовая](https://redico.ru/produkciya/light/futbolka-zhenskaya-bazovaya/)
+
 ## Выбор услуги
 
 ### [Оценка соответствия одежды и текстиля для взрослых](../services/adult-textile.md)

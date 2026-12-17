@@ -10,6 +10,11 @@
 - [Системы накопления энергии](storage.md)
 - [Бытовая техника](domestic.md)
 
+## Карточки по теме
+
+- [Первичные батарейки](https://redico.ru/produkciya/elec/batareyki/)
+- [Инверторный стабилизатор напряжения](https://redico.ru/produkciya/elec/invertornyy-stabilizator-napryazheniya/)
+
 ## Выбор услуги
 
 ### [Сертификация бытовой техники](../services/appliances.md)

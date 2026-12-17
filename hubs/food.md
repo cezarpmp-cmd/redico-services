@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/food.md)
 
+## Карточки по теме
+
+- [Багет](https://redico.ru/produkciya/food/baget/)
+- [Джерки мясные](https://redico.ru/produkciya/food/dzherki-myasnye/)
+
 ## Выбор услуги
 
 ### [Декларирование пищевой продукции](../services/food-declaration.md)

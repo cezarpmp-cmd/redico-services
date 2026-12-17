@@ -4,6 +4,11 @@
 
 [Все группы товаров](../products/README.md)
 
+## Карточки по теме
+
+- [Диэлектрические перчатки](https://redico.ru/produkciya/light/dielektricheskie-perchatki/)
+- [Альпинистская каска](https://redico.ru/produkciya/sport/alpinistskaya-kaska/)
+
 ## Выбор услуги
 
 ### [Сертификация и декларирование СИЗ](../services/ppe.md)

@@ -11,6 +11,11 @@
 - [Промышленная автоматизация](automation.md)
 - [Промышленные измерительные приборы](instruments.md)
 
+## Карточки по теме
+
+- [Аппарат окрасочный безвоздушный](https://redico.ru/produkciya/equip/apparat-okrasochnyy-bezvozdushnyy/)
+- [Центрифуга вакуум-фильтр](https://redico.ru/produkciya/equip/centrifuga-vakuum-filtr/)
+
 ## Выбор услуги
 
 ### [Сертификация машин и оборудования](../services/machines.md)

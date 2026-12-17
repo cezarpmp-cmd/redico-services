@@ -4,6 +4,11 @@
 
 [Карточки товаров](../products/kids.md)
 
+## Карточки по теме
+
+- [Акварель детская](https://redico.ru/produkciya/kids/akvarel-detskaya/)
+- [Ботинки детские зимние](https://redico.ru/produkciya/kids/botinki-detskie-zimnie/)
+
 ## Выбор услуги
 
 ### [СГР на отдельные детские товары](../services/sgr-child.md)

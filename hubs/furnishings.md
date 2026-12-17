@@ -4,6 +4,11 @@
 
 Раздел — [Товары для дома](home.md) · [Карточки всей группы «Товары для дома»](../products/home.md)
 
+## Карточки по теме
+
+- [Банкетки](https://redico.ru/produkciya/home/banketki/)
+- [Диваны-аккордеоны](https://redico.ru/produkciya/home/divany-akkordeony/)
+
 ## Выбор услуги
 
 ### [Сертификация и декларирование мебели](../services/furniture.md)
