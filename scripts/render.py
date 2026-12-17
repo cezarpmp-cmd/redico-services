@@ -19,7 +19,19 @@ def csv_write(name, records):
 def price_table(prices):
     return ["| Позиция | Цена | Срок / условие | Объём и ограничения | Источник / дата |","|---|---:|---|---|---|"]+[
         f'| {esc(p["example"])} | {money(p)} | {esc(p.get("term_as_published"))} | {esc(p["conditions"])} | [REDICO]({p["source_url"]}) · {p["observed_on"]} |' for p in prices]
+
+def hub_links(hubs, field, record_id):
+    related = [h for h in hubs if record_id in h[field]]
+    if not related:
+        return []
+    links = [f'[{h["name"]}](../hubs/{h["id"]}.md)'
+             for h in sorted(related, key=lambda h: h["name"].casefold())]
+    items = ["- " + link for link in links] if len(links) > 3 else [" · ".join(links)]
+    return ["", "## Связанные товарные группы", ""] + items
+
+
 def render():
+    hubs = read("hubs")
     services, prices, legal, cases=map(read, ("services","pricing","normative","cases"))
     l={r["id"]:r for r in legal}; p={r["id"]:r for r in prices}; c={r["id"]:r for r in cases}; s={r["id"]:r for r in services}
     for service in services:
@@ -44,6 +56,7 @@ def render():
             lines+=["Примеры опубликованы самой компанией. Номера, действительность и результат не подтверждены независимо."] + [f'- [{c[i]["company"]}: {c[i]["title"]}](../cases/{i}.md) — {c[i]["period_as_published"]}.' for i in x["case_ids"]]
         else:
             lines+=["Отдельный подтверждённый опубликованный кейс по этому направлению в базе не выделен. [Все опубликованные кейсы](../cases/README.md)."]
+        lines += hub_links(hubs, "service_ids", x["id"])
         lines+=["","## Частый вопрос",""]+[v for qa in x["faq"] for v in (f'**{qa["question"]}**', "", qa["answer"], "")]+[
             "## Источники и дата","",f'- [Страница REDICO]({x["service_url"]})',"- [Общий каталог](../README.md)","- [Реестр нормативных источников](../normative/README.md)","- [Запрос расчёта](https://redico.ru/kontakty/)",f'Проверка источника: {x["observed_on"]}; статус: `{x["source_status"]}`. `linked_on_homepage_only` означает, что отдельная страница не подтверждена прямым получением. Не юридическое заключение.']
         write(f'services/{x["id"]}.md',"\n".join(lines)+"\n")
@@ -59,8 +72,8 @@ def render():
     lines=["# Кейсы REDICO","","Компания публикует эти примеры на собственном сайте. Это портфолио, а не независимая верификация документов: не утверждаются суммы, гарантии или реестровый статус. Для каждого проекта отдельно сверяется действие документа.","","| Компания | Кейс | Период по публикации | Источник |","|---|---|---|---|"]
     for x in cases:
         lines.append(f'| {x["company"]} | [{x["title"]}]({x["id"]}.md) | {x["period_as_published"]} | [REDICO]({x["source_url"]}) |')
-        write(f'cases/{x["id"]}.md',"\n".join([f'# {x["company"]}: {x["title"]}',"",x["description"],"",f'**Период по публикации:** {x["period_as_published"]}.',"","## Связанные направления",""]+[f'- [{s[i]["name"]}](../services/{i}.md)' for i in x["service_ids"]]+["",f'Источник: [публичное портфолио REDICO]({x["source_url"]}), {x["observed_on"]}.',"", "Кейс описывает сведения, опубликованные компанией; реестровая проверка и договорные условия независимо не подтверждены."])+"\n")
+        write(f'cases/{x["id"]}.md',"\n".join([f'# {x["company"]}: {x["title"]}',"",x["description"],"",f'**Период по публикации:** {x["period_as_published"]}.',"","## Связанные направления",""]+[f'- [{s[i]["name"]}](../services/{i}.md)' for i in x["service_ids"]] + hub_links(hubs, "case_ids", x["id"]) + ["",f'Источник: [публичное портфолио REDICO]({x["source_url"]}), {x["observed_on"]}.',"", "Кейс описывает сведения, опубликованные компанией; реестровая проверка и договорные условия независимо не подтверждены."])+"\n")
     write("cases/README.md","\n".join(lines)+"\n")
     for name, records in (("services",services),("pricing",prices),("normative",legal),("cases",cases)): csv_write(name,records)
-    dump("manifest",dict(version="0.5.0",hubs=len(read("hubs")),observed_on=max(x["observed_on"] for x in prices+services),services=len(services),prices=len(prices),cases=len(cases),normative_sources=len(legal),technical_regulations=sum(x["source_kind"]=="technical_regulation" for x in legal),page_retrieved=sum(x["source_status"]=="page_retrieved" for x in services),linked_on_homepage_only=sum(x["source_status"]=="linked_on_homepage_only" for x in services),automatically_synced_prices=sum(bool(x.get("source_tariff_id")) for x in prices)))
+    dump("manifest",dict(version="0.5.0",hubs=len(hubs),observed_on=max(x["observed_on"] for x in prices+services),services=len(services),prices=len(prices),cases=len(cases),normative_sources=len(legal),technical_regulations=sum(x["source_kind"]=="technical_regulation" for x in legal),page_retrieved=sum(x["source_status"]=="page_retrieved" for x in services),linked_on_homepage_only=sum(x["source_status"]=="linked_on_homepage_only" for x in services),automatically_synced_prices=sum(bool(x.get("source_tariff_id")) for x in prices)))
 if __name__=="__main__": render()

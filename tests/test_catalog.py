@@ -44,6 +44,19 @@ class Tests(unittest.TestCase):
             for link in re.findall(r'\]\(([^)]+)\)',path.read_text()):
                 if not link.startswith(("https:", "http:", "#")):
                     self.assertTrue((path.parent/link.split("#")[0]).exists(),link)
+    def test_bidirectional_hub_links(self):
+        hubs = read("hubs")
+        for folder, field in (("services", "service_ids"), ("cases", "case_ids")):
+            for hub in hubs:
+                page = (ROOT / "hubs" / (hub["id"] + ".md")).read_text()
+                links = re.findall(rf"\]\(\.\./{folder}/([^/)]+)\.md\)", page)
+                self.assertCountEqual(links, hub[field], hub["id"])
+            for record in read(folder):
+                page = (ROOT / folder / (record["id"] + ".md")).read_text()
+                links = re.findall(r"\]\(\.\./hubs/([^/)]+)\.md\)", page)
+                expected = [h["id"] for h in hubs if record["id"] in h[field]]
+                self.assertCountEqual(links, expected, record["id"])
+
     def test_hub_examples(self):
         cards = read("product-pages")
         for hub in read("hubs"):
