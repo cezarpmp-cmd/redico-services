@@ -10,6 +10,8 @@ from render import read,dump,ROOT
 from sync_redico import SafeRedirect,UA,allowed,MAX_BYTES
 from library_sync import clean
 
+BATCH_SIZE=500
+RUN_BUDGET_SECONDS=2700
 PRODUCT_URL=re.compile(r'https://redico[.]ru/produkciya/[a-z0-9_-]+/[a-z0-9_/-]+/')
 
 class Product(HTMLParser):
@@ -76,9 +78,9 @@ def run():
     previous_urls=set(records)
     added=[]
     got=0;failures=0
-    deadline=time.monotonic()+515
+    deadline=time.monotonic()+RUN_BUDGET_SECONDS
     for u in queue:
-        if got>=100 or time.monotonic()>=deadline:break
+        if got>=BATCH_SIZE or time.monotonic()>=deadline:break
         time.sleep(2)
         try:
             item=product(u)
