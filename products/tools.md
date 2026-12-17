@@ -1,6 +1,6 @@
-# tools
+# Инструмент и оснастка
 
-[К списку групп](README.md) · [Все товарные хабы](../hubs/README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/tools.md)
 
 ## [Абразивный круг — декларация и оформление](https://redico.ru/produkciya/tools/abrazivnyy-krug/)
 

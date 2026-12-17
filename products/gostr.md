@@ -1,6 +1,6 @@
-# gostr
+# Продукция по ПП РФ № 2425
 
-[К списку групп](README.md) · [Все товарные хабы](../hubs/README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/gostr.md)
 
 ## [Аккумулятор для спецтехники — декларация и оформление](https://redico.ru/produkciya/gostr/akkumulyator-dlya-spectehniki/)
 

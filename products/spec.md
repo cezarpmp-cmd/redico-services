@@ -1,6 +1,6 @@
-# spec
+# Транспорт, спецтехника и навесное оборудование
 
-[К списку групп](README.md) · [Все товарные хабы](../hubs/README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/spec.md)
 
 ## [Аппарат поглощающий автосцепного устройства — сертификация и оформление](https://redico.ru/produkciya/spec/apparat-pogloschayuschiy-avtoscepnogo-ustroystva/)
 

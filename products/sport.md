@@ -1,6 +1,6 @@
-# sport
+# Спортивные товары и инвентарь
 
-[К списку групп](README.md) · [Все товарные хабы](../hubs/README.md)
+[К списку групп](README.md) · [Выбор услуги](../hubs/sport.md)
 
 ## [Аэрохоккей — сертификация](https://redico.ru/produkciya/sport/aerohokkey/)
 

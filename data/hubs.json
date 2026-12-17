@@ -434,5 +434,61 @@
     "url": "https://redico.ru/produkciya/svyaz/",
     "source_status": "page_retrieved",
     "observed_on": "2026-12-16"
+  },
+  {
+    "id": "gostr",
+    "name": "Продукция по ПП РФ № 2425",
+    "summary": "Для проверки по российским перечням укажите назначение, материал и код товара, если он известен. Отметьте, какие технические регламенты ЕАЭС уже проверили.",
+    "service_ids": [
+      "gost-r",
+      "tests",
+      "exemption-letter"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/gostr/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17"
+  },
+  {
+    "id": "spec",
+    "name": "Транспорт, спецтехника и навесное оборудование",
+    "summary": "Уточните, что поставляется отдельно от базовой машины. Для навесного оборудования опишите крепление, привод и совместимые модели.",
+    "service_ids": [
+      "transport",
+      "machines",
+      "safety-justification"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/spec/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17"
+  },
+  {
+    "id": "sport",
+    "name": "Спортивные товары и инвентарь",
+    "summary": "Укажите вид спорта, возраст пользователя и допустимую нагрузку. Отдельно отметьте изделия, которые защищают от падения или удара.",
+    "service_ids": [
+      "ppe",
+      "tests",
+      "exemption-letter"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/sport/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17"
+  },
+  {
+    "id": "tools",
+    "name": "Инструмент и оснастка",
+    "summary": "Разделите ручной инструмент, модели с приводом и сменную оснастку. Для аккумуляторных комплектов перечислите батареи и зарядные устройства.",
+    "service_ids": [
+      "machines",
+      "tests",
+      "passport-manual"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/tools/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17"
   }
 ]

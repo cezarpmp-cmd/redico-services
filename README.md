@@ -18,7 +18,7 @@
 - [Нормативная база: 53 ТР и 29 дополнительных источников](normative/README.md) · [JSON](data/normative.json)
 - [Кейсы из опубликованного портфолио REDICO (23)](cases/README.md) · [JSON](data/cases.json)
 - [Автоматическая синхронизация и очередь проверки](quality/SYNC.md)
-- [28 товарных хабов](hubs/README.md) · [JSON](data/hubs.json)
+- [32 товарных хаба](hubs/README.md) · [JSON](data/hubs.json)
 - [67 примеров запросов для расчёта](guides/requests.md)
 - [Частые вопросы](guides/faq.md)
 - [Чек-лист запроса расчёта](guides/request-checklist.md)

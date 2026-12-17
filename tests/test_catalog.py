@@ -28,7 +28,12 @@ class Tests(unittest.TestCase):
     def test_hubs(self):
         hubs=read("hubs")
         ids={s["id"] for s in read("services")}
-        self.assertEqual(len({h["id"] for h in hubs}),28)
+        self.assertEqual(len(hubs), read("manifest")["hubs"])
+        self.assertEqual(len({h["id"] for h in hubs}), len(hubs))
+        self.assertEqual(len({h["url"] for h in hubs}), len(hubs))
+        index = (ROOT / "hubs/README.md").read_text()
+        for hub in hubs:
+            self.assertIn(f'[{hub["name"]}]({hub["id"]}.md)', index)
         for h in hubs:
             self.assertTrue(allowed(h["url"]))
             self.assertTrue(set(h["service_ids"])<=ids)
@@ -53,6 +58,17 @@ class Tests(unittest.TestCase):
                 self.assertGreaterEqual(len(urls), 2)
                 self.assertEqual(len(urls), len(set(urls)))
                 self.assertFalse(set(urls) - cards.keys())
+
+    def test_product_groups_have_hubs(self):
+        groups = {url.split("/")[4] for url in read("product-pages")}
+        hubs = {h["url"]: h for h in read("hubs")}
+        index = (ROOT / "products/README.md").read_text()
+        for group in groups:
+            with self.subTest(group=group):
+                hub = hubs[f"https://redico.ru/produkciya/{group}/"]
+                self.assertIn(f'[{hub["name"]}]({group}.md)', index)
+                page = (ROOT / "products" / f"{group}.md").read_text()
+                self.assertIn(f'[Выбор услуги](../hubs/{hub["id"]}.md)', page)
 
     def test_hub_navigation(self):
         from urllib.parse import urljoin
