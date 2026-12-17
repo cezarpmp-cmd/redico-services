@@ -16,7 +16,29 @@
     ],
     "url": "https://redico.ru/produkciya/food/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/food/baget/",
+      "https://redico.ru/produkciya/food/dzherki-myasnye/"
+    ],
+    "keywords": [
+      "декларирование пищевой продукции",
+      "проверка маркировки продуктов"
+    ],
+    "product_labels": [
+      "Багет",
+      "Джерки мясные"
+    ],
+    "icon": "wheat",
+    "guidance": {
+      "food-declaration": "Сравните рецептуры и условия хранения. Отдельно обозначьте специализированное питание и возрастные ограничения.",
+      "food-label": "Вид пищи, состав, аллергены, условия хранения, масса, срок, специальные заявления и отраслевой ТР.",
+      "sgr-infant-food": "Возрастная группа, вид прикорма или смеси, ингредиенты, способ приготовления и отраслевые ограничения.",
+      "sgr-diet": "Категория лечебного/профилактического питания, состав, целевая группа, назначение и заявления.",
+      "sgr-supplements": "Категория БАД или специализированной пищи, дозировка, состав активных веществ и заявления."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "industry",
@@ -34,7 +56,28 @@
     ],
     "url": "https://redico.ru/produkciya/equip/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/equip/apparat-okrasochnyy-bezvozdushnyy/",
+      "https://redico.ru/produkciya/equip/centrifuga-vakuum-filtr/"
+    ],
+    "keywords": [
+      "сертификация промышленного оборудования",
+      "обоснование безопасности машин"
+    ],
+    "product_labels": [
+      "Аппарат окрасочный безвоздушный",
+      "Центрифуга вакуум-фильтр"
+    ],
+    "icon": "factory",
+    "guidance": {
+      "machines": "Функция, механические риски, питание, среда эксплуатации, давление, комплектность и возможные пересечения ТР.",
+      "pressure": "Рабочие параметры, расчётное давление, объём/диаметр, группа среды, тип и категории оборудования.",
+      "complex-equipment": "Границы комплектной установки, опасные среды, давление, электрооборудование, монтаж и режим применения.",
+      "safety-justification": "Применимость обоснования, жизненный цикл, опасности, меры защиты, остаточные риски и границы использования."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "textile",
@@ -48,7 +91,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/light/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/light/bryuki-klassicheskie/",
+      "https://redico.ru/produkciya/light/futbolka-zhenskaya-bazovaya/"
+    ],
+    "keywords": [
+      "декларация на одежду",
+      "испытания текстиля"
+    ],
+    "product_labels": [
+      "Брюки классические",
+      "Футболка женская базовая"
+    ],
+    "icon": "shirt",
+    "guidance": {
+      "adult-textile": "Укажите контакт с кожей и способ использования по артикулу. Отдельно перечислите изделия с защитными функциями.",
+      "sgr-child": "Возраст, назначение, материал, контакт с пищей/кожей, разновидность продукции и перечень процедур.",
+      "ppe": "Сопоставьте конкретные защитные свойства с документацией производителя и критериями испытаний."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "kids",
@@ -62,7 +125,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/kids/",
     "source_status": "catalog_link_only",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/kids/akvarel-detskaya/",
+      "https://redico.ru/produkciya/kids/botinki-detskie-zimnie/"
+    ],
+    "keywords": [
+      "сертификация детских товаров",
+      "документы на детскую обувь"
+    ],
+    "product_labels": [
+      "Акварель детская",
+      "Ботинки детские зимние"
+    ],
+    "icon": "toy-brick",
+    "guidance": {
+      "sgr-child": "Возраст, назначение, материал, контакт с пищей/кожей, разновидность продукции и перечень процедур.",
+      "certificate": "Назначение, область применения, исключения, серия/партия и перечень моделей; совместимость нескольких регламентов.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "electronics",
@@ -81,7 +164,29 @@
     ],
     "url": "https://redico.ru/produkciya/elec/",
     "source_status": "catalog_link_only",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/elec/batareyki/",
+      "https://redico.ru/produkciya/elec/invertornyy-stabilizator-napryazheniya/"
+    ],
+    "keywords": [
+      "сертификация электроники",
+      "испытания электротехники"
+    ],
+    "product_labels": [
+      "Первичные батарейки",
+      "Инверторный стабилизатор напряжения"
+    ],
+    "icon": "cpu",
+    "guidance": {
+      "appliances": "Сравните компоненты и режимы работы. Отметьте модели с радиомодулями и отдельными адаптерами.",
+      "battery": "Покажите состав комплекта и функции изделия. Отдельно перечислите источники питания и требования перевозчика.",
+      "notification": "Наличие криптографии, версии ПО, алгоритмы, функции устройства, модельный ряд, производитель и исключения раздела 2.19.",
+      "radio": "Частоты, мощность, стандарты связи, тип РЭС/ВЧУ, режим временного/постоянного ввоза, исключения раздела 2.16.",
+      "telecom": "Назначение средства связи, интерфейсы, функции в сетях связи, обязательные перечни и дополнительные режимы."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "cosmetics",
@@ -95,7 +200,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/cosm/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/cosm/blesk-dlya-gub/",
+      "https://redico.ru/produkciya/cosm/detskaya-prisypka/"
+    ],
+    "keywords": [
+      "декларация на косметику",
+      "регистрация парфюмерной продукции"
+    ],
+    "product_labels": [
+      "Блеск для губ",
+      "Детская присыпка"
+    ],
+    "icon": "spray-can",
+    "guidance": {
+      "cosmetic-declaration": "Составьте таблицу отличий в рецептурах и назначении. Перед расчётом проверьте категории госрегистрации.",
+      "sgr-cosmetic": "Назначение, возраст, состав, область нанесения, тип косметики и перечень госрегистрации в приложении 12.",
+      "sanitary-tests": "Виды контакта, состав, назначение, показатели санитарной безопасности и план отбора."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "construction",
@@ -110,7 +235,28 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/build/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/build/armatura-kompozitnaya/",
+      "https://redico.ru/produkciya/build/bruschatka-vibrolitaya/"
+    ],
+    "keywords": [
+      "сертификация стройматериалов",
+      "испытания строительных изделий"
+    ],
+    "product_labels": [
+      "Арматура композитная",
+      "Вибролитая брусчатка"
+    ],
+    "icon": "brick-wall",
+    "guidance": {
+      "building-materials": "Разделите исполнения по монтажу и области применения. Приложите требования проекта к материалам.",
+      "fire-tests": "Материал, область использования, толщина, монтаж, необходимая пожарная характеристика.",
+      "sgr-paint": "Состав, область использования, тип растворителя, внутреннее/наружное применение, контакт; статус новых ТР.",
+      "gost-r": "Точное наименование и код, признаки из действующего перечня РФ, отсутствие или наличие применимого ТР ЕАЭС."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "lifting",
@@ -127,7 +273,27 @@
     ],
     "url": "https://redico.ru/produkciya/lift/",
     "source_status": "catalog_link_only",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/lift/dveri-shahty-lifta/",
+      "https://redico.ru/produkciya/lift/eskalator-poetazhnyy/"
+    ],
+    "keywords": [
+      "сертификация подъёмного оборудования",
+      "документы на компоненты лифта"
+    ],
+    "product_labels": [
+      "Двери шахты лифта",
+      "Эскалатор поэтажный"
+    ],
+    "icon": "arrow-up-down",
+    "guidance": {
+      "machines": "Функция, механические риски, питание, среда эксплуатации, давление, комплектность и возможные пересечения ТР.",
+      "technical-docs": "Определить требуемый комплект по конкретному товару, форму оценки и потребность в переводе.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "auto",
@@ -143,7 +309,27 @@
     ],
     "url": "https://redico.ru/produkciya/auto/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/auto/antifriz-dlya-gruzovyh-avtomobiley/",
+      "https://redico.ru/produkciya/auto/avtomagnitola-s-carplay/"
+    ],
+    "keywords": [
+      "сертификация автозапчастей",
+      "документы на автомобильные компоненты"
+    ],
+    "product_labels": [
+      "Антифриз для грузовых автомобилей",
+      "Автомагнитола с CarPlay"
+    ],
+    "icon": "car-front",
+    "guidance": {
+      "transport": "Категория ТС или компонента, тип, модель, назначение, серийность и применимость конкретного регламента.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "import": "Страна отправления, изготовитель, роль импортёра, назначение, серия/партия; разрешения и сроки ввоза образцов."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "medical",
@@ -157,7 +343,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/med/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/med/apparat-magnitoterapii-poyasnoy/",
+      "https://redico.ru/produkciya/med/bandazh-na-golenostopnyy-sustav/"
+    ],
+    "keywords": [
+      "регистрация медицинских изделий",
+      "испытания медицинской техники"
+    ],
+    "product_labels": [
+      "Аппарат магнитотерапии поясной",
+      "Бандаж на голеностопный сустав"
+    ],
+    "icon": "heart-pulse",
+    "guidance": {
+      "medical-registration": "Медицинское назначение, класс потенциального риска, комплектность, ПО и выбранный регистрационный маршрут.",
+      "metrology": "Назначение измерений, диапазон, погрешность, применение в сфере госрегулирования и тип средства измерений.",
+      "technical-docs": "Определить требуемый комплект по конкретному товару, форму оценки и потребность в переводе."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "home",
@@ -173,7 +379,27 @@
     ],
     "url": "https://redico.ru/produkciya/home/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/home/chaynye-servizy-keramicheskie/",
+      "https://redico.ru/produkciya/home/aromaticheskoe-sashe/"
+    ],
+    "keywords": [
+      "сертификация товаров для дома",
+      "документы на бытовые изделия"
+    ],
+    "product_labels": [
+      "Чайные сервизы керамические",
+      "Ароматическое саше"
+    ],
+    "icon": "house",
+    "guidance": {
+      "household": "Материал, контакт с пищей/кожей, возраст, назначение, комплектность и перечни.",
+      "furniture": "Разделите модели по назначению и конструкции. Приложите сведения о материалах, креплениях и вариантах отделки.",
+      "sgr-food-contact": "Тип контакта с пищей, материал, время, температура, возраст потребителя, упаковка или изделие."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "chemistry",
@@ -191,7 +417,29 @@
     ],
     "url": "https://redico.ru/produkciya/chem/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/chem/avtomobilnyy-germetik/",
+      "https://redico.ru/produkciya/chem/biozaschitnyy-sostav-dlya-drevesiny/"
+    ],
+    "keywords": [
+      "паспорт безопасности химической продукции",
+      "регистрация бытовой химии"
+    ],
+    "product_labels": [
+      "Автомобильный герметик",
+      "Биозащитный состав для древесины"
+    ],
+    "icon": "flask-conical",
+    "guidance": {
+      "sds": "Состав, идентификаторы, концентрации, физические свойства и правила классификации химических опасностей.",
+      "sgr-cleaning": "Назначение моющего средства, состав и концентрации, поверхность, условия контакта; отличить косметику и дезсредства.",
+      "sgr-disinfect": "Заявленная дезинфекция, активные вещества, концентрации, объекты и условия использования.",
+      "sgr-paint": "Состав, область использования, тип растворителя, внутреннее/наружное применение, контакт; статус новых ТР.",
+      "sgr": "Состав, назначение, возраст, условия контакта, санитарный перечень и специальные требования."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "pack",
@@ -205,7 +453,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/pack/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/pack/aerozolnyy-ballon/",
+      "https://redico.ru/produkciya/pack/gofrokorob-s-kryshkoy/"
+    ],
+    "keywords": [
+      "декларация на упаковку",
+      "испытания тары"
+    ],
+    "product_labels": [
+      "Аэрозольный баллон",
+      "Гофрокороб с крышкой"
+    ],
+    "icon": "package",
+    "guidance": {
+      "packaging": "Опишите каждую часть упаковки и контакт с содержимым. Укажите изготовителей и условия повторного использования.",
+      "sgr-food-contact": "Тип контакта с пищей, материал, время, температура, возраст потребителя, упаковка или изделие.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "agro",
@@ -220,7 +488,28 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/agro/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/agro/adsorbent-mikotoksinov-kormovoy/",
+      "https://redico.ru/produkciya/agro/agrovolokno-ukryvnoe/"
+    ],
+    "keywords": [
+      "документы на корма",
+      "испытания агропродукции"
+    ],
+    "product_labels": [
+      "Адсорбент микотоксинов кормовой",
+      "Агроволокно укрывное"
+    ],
+    "icon": "sprout",
+    "guidance": {
+      "import": "Страна отправления, изготовитель, роль импортёра, назначение, серия/партия; разрешения и сроки ввоза образцов.",
+      "brokers": "Коды и описания каждой позиции, режим ввоза, документация, происхождение, лицензируемые категории.",
+      "origin": "Страна происхождения, критерии переработки, назначение сертификата, страна покупателя и режим преференции.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "registration",
@@ -239,7 +528,30 @@
     ],
     "url": "https://redico.ru/produkciya/sgr/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/sgr/detskaya-smes-na-kozem-moloke/",
+      "https://redico.ru/produkciya/sgr/energeticheskiy-gel-dlya-sporta/"
+    ],
+    "keywords": [
+      "свидетельство о государственной регистрации",
+      "оформление СГР"
+    ],
+    "product_labels": [
+      "Детская смесь на козьем молоке",
+      "Энергетический гель для спорта"
+    ],
+    "icon": "clipboard-check",
+    "guidance": {
+      "sgr": "Состав, назначение, возраст, условия контакта, санитарный перечень и специальные требования.",
+      "sgr-child": "Возраст, назначение, материал, контакт с пищей/кожей, разновидность продукции и перечень процедур.",
+      "sgr-cosmetic": "Назначение, возраст, состав, область нанесения, тип косметики и перечень госрегистрации в приложении 12.",
+      "sgr-supplements": "Категория БАД или специализированной пищи, дозировка, состав активных веществ и заявления.",
+      "sgr-water": "Назначение для питьевого водоснабжения, материал, контакт, температура, реагент/изделие, условия применения.",
+      "sgr-mineral-water": "Вид воды, месторождение, минерализация, назначение, лечебная или лечебно-столовая категория."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "fire",
@@ -253,7 +565,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/fire/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/fire/dymovoy-ekran/",
+      "https://redico.ru/produkciya/fire/germetik-ognezaschitnyy-dlya-shvov/"
+    ],
+    "keywords": [
+      "пожарный сертификат",
+      "испытания на огнестойкость"
+    ],
+    "product_labels": [
+      "Дымовой экран",
+      "Герметик огнезащитный для швов"
+    ],
+    "icon": "flame",
+    "guidance": {
+      "fire-cert": "Назначение средства пожарной безопасности или материала, условия применения, классификация и перечни.",
+      "fire-tests": "Материал, область использования, толщина, монтаж, необходимая пожарная характеристика.",
+      "technical-docs": "Определить требуемый комплект по конкретному товару, форму оценки и потребность в переводе."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "batteries",
@@ -269,7 +601,27 @@
     ],
     "url": "https://redico.ru/produkciya/elec/akkumulyatory/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/gostr/akkumulyator-litiy-ionnyy-promyshlennyy/",
+      "https://redico.ru/produkciya/gostr/akkumulyator-tyagovyy/"
+    ],
+    "keywords": [
+      "сертификация аккумуляторов",
+      "документы на пауэрбанк"
+    ],
+    "product_labels": [
+      "Аккумулятор литий-ионный промышленный",
+      "Аккумулятор тяговый"
+    ],
+    "icon": "battery-charging",
+    "guidance": {
+      "battery": "Покажите состав комплекта и функции изделия. Отдельно перечислите источники питания и требования перевозчика.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "import": "Страна отправления, изготовитель, роль импортёра, назначение, серия/партия; разрешения и сроки ввоза образцов."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": "electronics"
   },
   {
     "id": "laboratory",
@@ -283,7 +635,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/equip/laboratornye-pribory-i-rashodniki/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/equip/centrifuga-laboratornaya/",
+      "https://redico.ru/produkciya/chem/bufernyy-rastvor-laboratornyy/"
+    ],
+    "keywords": [
+      "сертификация лабораторного оборудования",
+      "испытания центрифуг"
+    ],
+    "product_labels": [
+      "Центрифуга лабораторная",
+      "Буферный раствор лабораторный"
+    ],
+    "icon": "microscope",
+    "guidance": {
+      "lab-equipment": "Сопоставьте назначение производителя и различия в функциях. Выделите измерения и диагностические заявления.",
+      "metrology": "Назначение измерений, диапазон, погрешность, применение в сфере госрегулирования и тип средства измерений.",
+      "medical-registration": "Медицинское назначение, класс потенциального риска, комплектность, ПО и выбранный регистрационный маршрут."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": "industry"
   },
   {
     "id": "water",
@@ -297,7 +669,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/equip/vodopodgotovka-i-filtraciya/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/elec/bytovoy-vodoochistitel/",
+      "https://redico.ru/produkciya/sgr/filtr-mehanicheskoy-ochistki-vody/"
+    ],
+    "keywords": [
+      "СГР на фильтры для воды",
+      "испытания водоочистителей"
+    ],
+    "product_labels": [
+      "Бытовой водоочиститель",
+      "Фильтр механической очистки воды"
+    ],
+    "icon": "droplets",
+    "guidance": {
+      "sgr-water": "Назначение для питьевого водоснабжения, материал, контакт, температура, реагент/изделие, условия применения.",
+      "machines": "Функция, механические риски, питание, среда эксплуатации, давление, комплектность и возможные пересечения ТР.",
+      "sanitary-tests": "Виды контакта, состав, назначение, показатели санитарной безопасности и план отбора."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": "industry"
   },
   {
     "id": "automation",
@@ -312,7 +704,28 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/equip/roboty-i-avtomatizaciya/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/equip/bloki-avtomatiki/",
+      "https://redico.ru/produkciya/equip/avtomat-ukladki-tub-v-lotki/"
+    ],
+    "keywords": [
+      "сертификация автоматизированной линии",
+      "безопасность промышленных роботов"
+    ],
+    "product_labels": [
+      "Блоки автоматики",
+      "Автомат укладки туб в лотки"
+    ],
+    "icon": "workflow",
+    "guidance": {
+      "automation-line": "Определите состав готовой линии и самостоятельные изделия. Укажите, кто выпускает итоговую эксплуатационную документацию.",
+      "machines": "Функция, механические риски, питание, среда эксплуатации, давление, комплектность и возможные пересечения ТР.",
+      "safety-justification": "Применимость обоснования, жизненный цикл, опасности, меры защиты, остаточные риски и границы использования.",
+      "passport-manual": "Тип изделия, функции, безопасная эксплуатация, комплектность, язык и необходимые предупреждения."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": "industry"
   },
   {
     "id": "storage",
@@ -328,7 +741,27 @@
     ],
     "url": "https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/gostr/akkumulyatornaya-batareya-dlya-istochnika-bespereboynogo-pitaniya/",
+      "https://redico.ru/produkciya/elec/invertor-napryazheniya/"
+    ],
+    "keywords": [
+      "документы на системы накопления энергии",
+      "испытания батарейных модулей"
+    ],
+    "product_labels": [
+      "Аккумуляторная батарея для ИБП",
+      "Инвертор напряжения"
+    ],
+    "icon": "battery-full",
+    "guidance": {
+      "battery": "Покажите состав комплекта и функции изделия. Отдельно перечислите источники питания и требования перевозчика.",
+      "complex-equipment": "Границы комплектной установки, опасные среды, давление, электрооборудование, монтаж и режим применения.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": "electronics"
   },
   {
     "id": "food-pack",
@@ -342,7 +775,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/pack/pischevaya-upakovka/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/pack/dvuhsloynyy-bumazhnyy-stakan/",
+      "https://redico.ru/produkciya/pack/gladkiy-vakuumnyy-paket/"
+    ],
+    "keywords": [
+      "декларация на пищевую упаковку",
+      "испытания упаковки для продуктов"
+    ],
+    "product_labels": [
+      "Двухслойный бумажный стакан",
+      "Гладкий вакуумный пакет"
+    ],
+    "icon": "package-open",
+    "guidance": {
+      "packaging": "Опишите каждую часть упаковки и контакт с содержимым. Укажите изготовителей и условия повторного использования.",
+      "sgr-food-contact": "Тип контакта с пищей, материал, время, температура, возраст потребителя, упаковка или изделие.",
+      "sanitary-tests": "Виды контакта, состав, назначение, показатели санитарной безопасности и план отбора."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": "pack"
   },
   {
     "id": "instruments",
@@ -356,7 +809,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/equip/promyshlennye-izmeritelnye-pribory/",
     "source_status": "catalog_link_only",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/equip/avtomobilnye-vesy/",
+      "https://redico.ru/produkciya/tools/anemometr/"
+    ],
+    "keywords": [
+      "утверждение типа средств измерений",
+      "поверка промышленных приборов"
+    ],
+    "product_labels": [
+      "Автомобильные весы",
+      "Анемометр"
+    ],
+    "icon": "gauge",
+    "guidance": {
+      "metrology": "Назначение измерений, диапазон, погрешность, применение в сфере госрегулирования и тип средства измерений.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "passport-manual": "Тип изделия, функции, безопасная эксплуатация, комплектность, язык и необходимые предупреждения."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": "industry"
   },
   {
     "id": "protection",
@@ -370,7 +843,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/tools/sredstva-individualnoy-zashchity/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/light/dielektricheskie-perchatki/",
+      "https://redico.ru/produkciya/sport/alpinistskaya-kaska/"
+    ],
+    "keywords": [
+      "сертификация СИЗ",
+      "испытания защитных перчаток"
+    ],
+    "product_labels": [
+      "Диэлектрические перчатки",
+      "Альпинистская каска"
+    ],
+    "icon": "hard-hat",
+    "guidance": {
+      "ppe": "Сопоставьте конкретные защитные свойства с документацией производителя и критериями испытаний.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "technical-docs": "Определить требуемый комплект по конкретному товару, форму оценки и потребность в переводе."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": "tools"
   },
   {
     "id": "domestic",
@@ -384,7 +877,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/elec/bytovaya-tehnika/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/elec/elektricheskie-chayniki-karty/",
+      "https://redico.ru/produkciya/elec/holodilniki-karty/"
+    ],
+    "keywords": [
+      "сертификация бытовой техники",
+      "испытания электроприборов"
+    ],
+    "product_labels": [
+      "Электрические чайники",
+      "Холодильники"
+    ],
+    "icon": "washing-machine",
+    "guidance": {
+      "appliances": "Сравните компоненты и режимы работы. Отметьте модели с радиомодулями и отдельными адаптерами.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "import": "Страна отправления, изготовитель, роль импортёра, назначение, серия/партия; разрешения и сроки ввоза образцов."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": "electronics"
   },
   {
     "id": "furnishings",
@@ -398,7 +911,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/home/mebel/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/home/banketki/",
+      "https://redico.ru/produkciya/home/divany-akkordeony/"
+    ],
+    "keywords": [
+      "декларация на мебель",
+      "испытания мебельных изделий"
+    ],
+    "product_labels": [
+      "Банкетки",
+      "Диваны-аккордеоны"
+    ],
+    "icon": "armchair",
+    "guidance": {
+      "furniture": "Разделите модели по назначению и конструкции. Приложите сведения о материалах, креплениях и вариантах отделки.",
+      "household": "Материал, контакт с пищей/кожей, возраст, назначение, комплектность и перечни.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": "home"
   },
   {
     "id": "wireless",
@@ -416,7 +949,28 @@
     ],
     "url": "https://redico.ru/produkciya/notif/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/notif/aviacionnaya-radiostanciya/",
+      "https://redico.ru/produkciya/notif/besprovodnoy-datchik-davleniya/"
+    ],
+    "keywords": [
+      "нотификация ФСБ",
+      "ввоз радиоэлектронных средств"
+    ],
+    "product_labels": [
+      "Авиационная радиостанция",
+      "Беспроводной датчик давления"
+    ],
+    "icon": "radio",
+    "guidance": {
+      "notification": "Наличие криптографии, версии ПО, алгоритмы, функции устройства, модельный ряд, производитель и исключения раздела 2.19.",
+      "radio": "Частоты, мощность, стандарты связи, тип РЭС/ВЧУ, режим временного/постоянного ввоза, исключения раздела 2.16.",
+      "fsb": "Вид средств шифрования, назначение, режим ввоза/вывоза, исключения и наличие регистрации нотификации.",
+      "minpromtorg": "Товар, страна, направление сделки, вид ограничений, перечни и компетентные органы; исключения."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "communications",
@@ -433,7 +987,28 @@
     ],
     "url": "https://redico.ru/produkciya/svyaz/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "product_urls": [
+      "https://redico.ru/produkciya/svyaz/abonentskiy-kontroller-tochek-dostupa/",
+      "https://redico.ru/produkciya/svyaz/abonentskiy-smartfon/"
+    ],
+    "keywords": [
+      "декларация на средства связи",
+      "сертификация оборудования связи"
+    ],
+    "product_labels": [
+      "Абонентский контроллер точек доступа",
+      "Абонентский смартфон"
+    ],
+    "icon": "network",
+    "guidance": {
+      "telecom": "Назначение средства связи, интерфейсы, функции в сетях связи, обязательные перечни и дополнительные режимы.",
+      "radio": "Частоты, мощность, стандарты связи, тип РЭС/ВЧУ, режим временного/постоянного ввоза, исключения раздела 2.16.",
+      "notification": "Наличие криптографии, версии ПО, алгоритмы, функции устройства, модельный ряд, производитель и исключения раздела 2.19.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Передайте перечень моделей, назначение и сведения об изготовителях.",
+    "parent": null
   },
   {
     "id": "gostr",
@@ -447,7 +1022,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/gostr/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-17"
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/gostr/kastryulya-alyuminievaya/",
+      "https://redico.ru/produkciya/gostr/akkumulyator-svincovo-kislotnyy-agm/"
+    ],
+    "keywords": [
+      "сертификация по ПП РФ 2425",
+      "декларация ГОСТ Р"
+    ],
+    "product_labels": [
+      "Алюминиевая кастрюля",
+      "Свинцово-кислотный аккумулятор AGM"
+    ],
+    "icon": "file-check-2",
+    "guidance": {
+      "gost-r": "Сопоставьте описание изделия с действующей редакцией обоих перечней. Проверьте наименование позиции, коды и исключения, прежде чем выбирать между сертификатом и декларацией.",
+      "tests": "Если позиция найдена, уточните, какие характеристики и методы испытаний указаны для неё. Передайте имеющиеся протоколы с обозначением модели.",
+      "exemption-letter": "Если обязательная оценка не требуется, уточните, кому нужно пояснение и какие артикулы в нём перечислить."
+    },
+    "request": "Приложите фотографии маркировки, описание состава и назначения. Для партии укажите количество изделий и реквизиты поставки.",
+    "parent": null
   },
   {
     "id": "spec",
@@ -461,7 +1056,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/spec/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-17"
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/spec/avtokrany/",
+      "https://redico.ru/produkciya/spec/borona-diskovaya/"
+    ],
+    "keywords": [
+      "сертификация спецтехники",
+      "документы на навесное оборудование"
+    ],
+    "product_labels": [
+      "Автокраны",
+      "Дисковая борона"
+    ],
+    "icon": "truck",
+    "guidance": {
+      "transport": "Для техники на шасси укажите категорию транспортного средства, условия движения по дорогам и изменения конструкции после монтажа.",
+      "machines": "Для рабочего оборудования опишите операции, источник энергии и способ управления. Уточните, может ли узел работать самостоятельно.",
+      "safety-justification": "Для анализа рисков приложите схему опасных зон и описание защитных устройств при работе и обслуживании."
+    },
+    "request": "Приложите паспорт базовой машины, схему монтажа и перечень модификаций. Укажите изготовителя каждой части комплекта.",
+    "parent": null
   },
   {
     "id": "sport",
@@ -475,7 +1090,27 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/sport/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-17"
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/sport/alpinistskie-verevki/",
+      "https://redico.ru/produkciya/sport/agressivnye-roliki/"
+    ],
+    "keywords": [
+      "сертификация спортинвентаря",
+      "испытания спортивных товаров"
+    ],
+    "product_labels": [
+      "Альпинистские верёвки",
+      "Ролики для трюкового катания"
+    ],
+    "icon": "dumbbell",
+    "guidance": {
+      "ppe": "Если изготовитель заявляет защиту от конкретного риска, приложите инструкцию и маркировку для проверки применимости требований к СИЗ.",
+      "tests": "Для проверки прочности укажите нагрузку, точки крепления и условия эксплуатации. Для тренажёров приложите схему сборки.",
+      "exemption-letter": "Если продавец запрашивает подтверждение отсутствия обязательных требований, приложите его запрос и перечень артикулов для проверки."
+    },
+    "request": "Покажите различия моделей по размерам, материалам и нагрузке. Для детских изделий приложите возрастную маркировку.",
+    "parent": null
   },
   {
     "id": "tools",
@@ -489,6 +1124,638 @@
     "case_ids": [],
     "url": "https://redico.ru/produkciya/tools/",
     "source_status": "page_retrieved",
-    "observed_on": "2026-12-17"
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/tools/abrazivnyy-krug/",
+      "https://redico.ru/produkciya/tools/akkumulyatornyy-zaklepochnik/"
+    ],
+    "keywords": [
+      "сертификация электроинструмента",
+      "документы на оснастку"
+    ],
+    "product_labels": [
+      "Абразивный круг",
+      "Аккумуляторный заклёпочник"
+    ],
+    "icon": "drill",
+    "guidance": {
+      "machines": "Для механизированного инструмента укажите тип привода, мощность, режим работы и способ защиты оператора.",
+      "tests": "Для сменной оснастки укажите размеры, материал, совместимое оборудование и предельную частоту вращения, если она применима.",
+      "passport-manual": "Сверьте обозначения моделей на шильдике и в инструкции. Опишите порядок смены оснастки и безопасного отключения питания."
+    },
+    "request": "Приложите фотографии шильдиков и список комплектаций. Отметьте, какие принадлежности продаются под собственными артикулами.",
+    "parent": null
+  },
+  {
+    "id": "car-batteries",
+    "name": "Автомобильные аккумуляторы",
+    "summary": "Подготовьте сведения о типе батареи, напряжении и ёмкости. Укажите пусковой ток и модели автомобилей, для которых подходит аккумулятор.",
+    "service_ids": [
+      "battery",
+      "transport",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/auto/avtomobilnye-akkumulyatory/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/auto/avtomobilnyy-akkumulyator-agm/",
+      "https://redico.ru/produkciya/auto/avtomobilnyy-akkumulyator-efb/"
+    ],
+    "keywords": [
+      "сертификация автомобильных аккумуляторов",
+      "испытания стартерных батарей"
+    ],
+    "product_labels": [
+      "Автомобильный аккумулятор AGM",
+      "Автомобильный аккумулятор EFB"
+    ],
+    "icon": "battery-charging",
+    "guidance": {
+      "battery": "Покажите состав комплекта и функции изделия. Отдельно перечислите источники питания и требования перевозчика.",
+      "transport": "Категория ТС или компонента, тип, модель, назначение, серийность и применимость конкретного регламента.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "auto"
+  },
+  {
+    "id": "asphalt",
+    "name": "Асфальтобетонные смеси",
+    "summary": "Укажите температуру укладки, состав смеси и марку вяжущего. Приложите требования проекта к покрытию и протоколы на заполнители.",
+    "service_ids": [
+      "building-materials",
+      "tests",
+      "tu"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/build/asfaltobetonnye-smesi/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/build/asfaltobetonnaya-smes-goryachaya/",
+      "https://redico.ru/produkciya/build/asfaltobetonnaya-smes-holodnaya/"
+    ],
+    "keywords": [
+      "документы на асфальтобетонную смесь",
+      "испытания дорожного асфальта"
+    ],
+    "product_labels": [
+      "Горячая асфальтобетонная смесь",
+      "Холодная асфальтобетонная смесь"
+    ],
+    "icon": "construction",
+    "guidance": {
+      "building-materials": "Разделите исполнения по монтажу и области применения. Приложите требования проекта к материалам.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "tu": "Границы продукции, показатели качества и безопасности, производственные ресурсы и методы контроля."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "construction"
+  },
+  {
+    "id": "concrete",
+    "name": "Бетон и железобетонные изделия",
+    "summary": "Разделите товарный бетон и готовые конструкции. Для смеси укажите класс прочности, для изделий приложите чертежи и схему армирования.",
+    "service_ids": [
+      "building-materials",
+      "tests",
+      "tu"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/build/beton-i-zhbi/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/build/beton-tovarnyy/",
+      "https://redico.ru/produkciya/build/blok-fundamentnyy/"
+    ],
+    "keywords": [
+      "сертификация бетона и ЖБИ",
+      "протокол испытаний бетона"
+    ],
+    "product_labels": [
+      "Бетон товарный",
+      "Бетонный фундаментный блок"
+    ],
+    "icon": "blocks",
+    "guidance": {
+      "building-materials": "Разделите исполнения по монтажу и области применения. Приложите требования проекта к материалам.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "tu": "Границы продукции, показатели качества и безопасности, производственные ресурсы и методы контроля."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "construction"
+  },
+  {
+    "id": "membranes",
+    "name": "Гидроизоляция и пароизоляция",
+    "summary": "Опишите основание и способ нанесения материала. Укажите, где будет работать покрытие и возможен ли контакт с питьевой водой.",
+    "service_ids": [
+      "building-materials",
+      "fire-tests",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/build/gidroizolyaciya-i-paroizolyaciya/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/build/gidroizolyaciya-membrannaya/",
+      "https://redico.ru/produkciya/build/gidroizolyaciya-obmazochnaya/"
+    ],
+    "keywords": [
+      "сертификация гидроизоляции",
+      "испытания строительных мембран"
+    ],
+    "product_labels": [
+      "Мембранная гидроизоляция",
+      "Гидроизоляция обмазочная"
+    ],
+    "icon": "layers",
+    "guidance": {
+      "building-materials": "Разделите исполнения по монтажу и области применения. Приложите требования проекта к материалам.",
+      "fire-tests": "Материал, область использования, толщина, монтаж, необходимая пожарная характеристика.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "construction"
+  },
+  {
+    "id": "baby-care",
+    "name": "Детская косметика",
+    "summary": "Подготовьте рецептуру и макет этикетки с возрастом ребёнка. Отметьте средства, которые остаются на коже после нанесения.",
+    "service_ids": [
+      "sgr-cosmetic",
+      "sanitary-tests",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/cosm/detskaya-kosmetika/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/cosm/detskiy-krem/",
+      "https://redico.ru/produkciya/cosm/detskiy-shampun/"
+    ],
+    "keywords": [
+      "СГР на детскую косметику",
+      "регистрация детского шампуня"
+    ],
+    "product_labels": [
+      "Детский крем",
+      "Детский шампунь"
+    ],
+    "icon": "droplet",
+    "guidance": {
+      "sgr-cosmetic": "Назначение, возраст, состав, область нанесения, тип косметики и перечень госрегистрации в приложении 12.",
+      "sanitary-tests": "Виды контакта, состав, назначение, показатели санитарной безопасности и план отбора.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "cosmetics"
+  },
+  {
+    "id": "lip-care",
+    "name": "Помады и блески для губ",
+    "summary": "Составьте таблицу оттенков и красителей. Отдельно укажите различия в составе основы, назначение средства и возраст потребителей.",
+    "service_ids": [
+      "cosmetic-declaration",
+      "sgr-cosmetic",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/cosm/pomady-i-bleski-dlya-gub/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/cosm/bleski-i-tinty/",
+      "https://redico.ru/produkciya/cosm/glyancevaya-pomada/"
+    ],
+    "keywords": [
+      "декларация на помаду",
+      "документы на блеск для губ"
+    ],
+    "product_labels": [
+      "Блеск и тинт для губ",
+      "Глянцевая помада"
+    ],
+    "icon": "paintbrush",
+    "guidance": {
+      "cosmetic-declaration": "Составьте таблицу отличий в рецептурах и назначении. Перед расчётом проверьте категории госрегистрации.",
+      "sgr-cosmetic": "Назначение, возраст, состав, область нанесения, тип косметики и перечень госрегистрации в приложении 12.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "cosmetics"
+  },
+  {
+    "id": "bread",
+    "name": "Хлеб и выпечка",
+    "summary": "Перечислите ингредиенты, начинки и аллергены. Сравните сроки годности изделий без упаковки и в упаковке, укажите условия хранения.",
+    "service_ids": [
+      "food-declaration",
+      "food-label",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/food/hleb-i-vypechka/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/food/hleb-borodinskiy/",
+      "https://redico.ru/produkciya/food/izdeliya-hlebobulochnye-sdobnye/"
+    ],
+    "keywords": [
+      "декларация на хлеб",
+      "маркировка хлебобулочных изделий"
+    ],
+    "product_labels": [
+      "Хлеб бородинский",
+      "Изделия хлебобулочные сдобные"
+    ],
+    "icon": "croissant",
+    "guidance": {
+      "food-declaration": "Сравните рецептуры и условия хранения. Отдельно обозначьте специализированное питание и возрастные ограничения.",
+      "food-label": "Вид пищи, состав, аллергены, условия хранения, масса, срок, специальные заявления и отраслевой ТР.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "food"
+  },
+  {
+    "id": "toys",
+    "name": "Детские игрушки",
+    "summary": "Укажите возраст ребёнка, материалы и принцип действия игрушки. Приложите фото мелких деталей, отсека питания и предупреждений на упаковке.",
+    "service_ids": [
+      "certificate",
+      "tests",
+      "technical-docs"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/kids/igrushki/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/kids/derevyannaya-igrushka-katalka/",
+      "https://redico.ru/produkciya/kids/igrushka-dlya-vannoy/"
+    ],
+    "keywords": [
+      "сертификация детских игрушек",
+      "испытания игрушек на безопасность"
+    ],
+    "product_labels": [
+      "Деревянная игрушка-каталка",
+      "Игрушка для ванной"
+    ],
+    "icon": "puzzle",
+    "guidance": {
+      "certificate": "Назначение, область применения, исключения, серия/партия и перечень моделей; совместимость нескольких регламентов.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "technical-docs": "Определить требуемый комплект по конкретному товару, форму оценки и потребность в переводе."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "kids"
+  },
+  {
+    "id": "car-seats",
+    "name": "Коляски и детские автокресла",
+    "summary": "Разделите коляски и удерживающие устройства. Для автокресла укажите рост и вес ребёнка, способ крепления и направление установки.",
+    "service_ids": [
+      "transport",
+      "tests",
+      "technical-docs"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/kids/kolyaski-i-avtokresla/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/kids/avtokreslo-detskoe-gruppy-0/",
+      "https://redico.ru/produkciya/kids/avtokreslo-detskoe-povorotnoe/"
+    ],
+    "keywords": [
+      "сертификация детских автокресел",
+      "документы на детскую коляску"
+    ],
+    "product_labels": [
+      "Автокресло детское группы 0+",
+      "Автокресло детское поворотное"
+    ],
+    "icon": "baby",
+    "guidance": {
+      "transport": "Категория ТС или компонента, тип, модель, назначение, серийность и применимость конкретного регламента.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "technical-docs": "Определить требуемый комплект по конкретному товару, форму оценки и потребность в переводе."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "kids"
+  },
+  {
+    "id": "baby-dishes",
+    "name": "Детская посуда и соски",
+    "summary": "Укажите возраст ребёнка и состав каждого материала, который касается пищи или рта. Опишите способы нагрева и стерилизации.",
+    "service_ids": [
+      "sgr-child",
+      "sanitary-tests",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/kids/detskaya-posuda-i-soski/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/kids/bumazhnaya-odnorazovaya-posuda-detskaya/",
+      "https://redico.ru/produkciya/kids/keramicheskaya-posuda-detskaya/"
+    ],
+    "keywords": [
+      "документы на детскую посуду",
+      "испытания детских сосок"
+    ],
+    "product_labels": [
+      "Детская одноразовая посуда из бумаги и картона",
+      "Детская керамическая посуда"
+    ],
+    "icon": "milk",
+    "guidance": {
+      "sgr-child": "Возраст, назначение, материал, контакт с пищей/кожей, разновидность продукции и перечень процедур.",
+      "sanitary-tests": "Виды контакта, состав, назначение, показатели санитарной безопасности и план отбора.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "kids"
+  },
+  {
+    "id": "knitwear",
+    "name": "Трикотаж и футболки",
+    "summary": "Укажите состав полотна и характер контакта с кожей. Разделите модели для взрослых и детей, отметьте принты и декоративные вставки.",
+    "service_ids": [
+      "adult-textile",
+      "tests",
+      "technical-docs"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/light/trikotazh-i-futbolki/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/light/futbolka-hlopkovaya/",
+      "https://redico.ru/produkciya/light/futbolka-polo/"
+    ],
+    "keywords": [
+      "сертификация футболок",
+      "документы на трикотаж"
+    ],
+    "product_labels": [
+      "Футболка хлопковая",
+      "Футболка поло"
+    ],
+    "icon": "shirt",
+    "guidance": {
+      "adult-textile": "Укажите контакт с кожей и способ использования по артикулу. Отдельно перечислите изделия с защитными функциями.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "technical-docs": "Определить требуемый комплект по конкретному товару, форму оценки и потребность в переводе."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "textile"
+  },
+  {
+    "id": "hoodies",
+    "name": "Худи и свитшоты",
+    "summary": "Сравните состав основного полотна, подкладки и манжет. Укажите возраст покупателя и способ ношения изделия относительно других слоёв одежды.",
+    "service_ids": [
+      "adult-textile",
+      "tests",
+      "declaration"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/light/hudi-i-svitshoty/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/light/hudi-dvuhsloynoe/",
+      "https://redico.ru/produkciya/light/hudi-na-flise/"
+    ],
+    "keywords": [
+      "декларация на худи",
+      "испытания ткани свитшота"
+    ],
+    "product_labels": [
+      "Худи двухслойное",
+      "Худи на флисе"
+    ],
+    "icon": "layers-2",
+    "guidance": {
+      "adult-textile": "Укажите контакт с кожей и способ использования по артикулу. Отдельно перечислите изделия с защитными функциями.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "declaration": "Идентификация каждой модели, регламент, допустимая схема и полномочия заявителя; кто принимает декларацию."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "textile"
+  },
+  {
+    "id": "coats",
+    "name": "Верхняя одежда",
+    "summary": "Опишите верх, подкладку и утеплитель каждой модели. Укажите сезон, возраст и наличие заявленных защитных свойств.",
+    "service_ids": [
+      "adult-textile",
+      "tests",
+      "ppe"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/light/verhnyaya-odezhda/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/light/dublenka-iskusstvennaya/",
+      "https://redico.ru/produkciya/light/dublenka-muzhskaya/"
+    ],
+    "keywords": [
+      "декларация на верхнюю одежду",
+      "сертификация дублёнок"
+    ],
+    "product_labels": [
+      "Дублёнка искусственная",
+      "Дублёнка мужская"
+    ],
+    "icon": "snowflake",
+    "guidance": {
+      "adult-textile": "Укажите контакт с кожей и способ использования по артикулу. Отдельно перечислите изделия с защитными функциями.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "ppe": "Сопоставьте конкретные защитные свойства с документацией производителя и критериями испытаний."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "textile"
+  },
+  {
+    "id": "dishes",
+    "name": "Посуда и кухонные принадлежности",
+    "summary": "Перечислите материалы основы и покрытия. Укажите виды пищи, предельную температуру и допустимость использования в духовке.",
+    "service_ids": [
+      "gost-r",
+      "sanitary-tests",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/home/posuda-i-kuhonnye-prinadlezhnosti/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/home/chaynye-servizy-farforovye/",
+      "https://redico.ru/produkciya/home/formy-dlya-vypechki-silikonovye/"
+    ],
+    "keywords": [
+      "сертификация посуды",
+      "испытания форм для выпечки"
+    ],
+    "product_labels": [
+      "Чайные сервизы фарфоровые",
+      "Формы для выпечки силиконовые"
+    ],
+    "icon": "cooking-pot",
+    "guidance": {
+      "gost-r": "Точное наименование и код, признаки из действующего перечня РФ, отсутствие или наличие применимого ТР ЕАЭС.",
+      "sanitary-tests": "Виды контакта, состав, назначение, показатели санитарной безопасности и план отбора.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "home"
+  },
+  {
+    "id": "glasses",
+    "name": "Стаканы и бокалы",
+    "summary": "Уточните состав стекла и место нанесения декора. Укажите, соприкасается ли рисунок с напитком или краем губ при использовании.",
+    "service_ids": [
+      "gost-r",
+      "tests",
+      "sanitary-tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/home/stakany-i-bokaly/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/home/bokaly-dlya-kokteyley/",
+      "https://redico.ru/produkciya/home/bokaly-dlya-piva/"
+    ],
+    "keywords": [
+      "декларация на стеклянную посуду",
+      "испытания бокалов"
+    ],
+    "product_labels": [
+      "Бокалы для коктейлей",
+      "Бокалы для пива"
+    ],
+    "icon": "glass-water",
+    "guidance": {
+      "gost-r": "Точное наименование и код, признаки из действующего перечня РФ, отсутствие или наличие применимого ТР ЕАЭС.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели.",
+      "sanitary-tests": "Виды контакта, состав, назначение, показатели санитарной безопасности и план отбора."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "home"
+  },
+  {
+    "id": "cables",
+    "name": "Кабель и провод",
+    "summary": "Подготовьте марки кабеля, сечения жил и рабочее напряжение. Отметьте тип изоляции, условия прокладки и заявленные пожарные характеристики.",
+    "service_ids": [
+      "certificate",
+      "fire-tests",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/elec/kabel-i-provod/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/elec/kabel-avvg/",
+      "https://redico.ru/produkciya/elec/kabel-nym/"
+    ],
+    "keywords": [
+      "сертификация кабеля",
+      "испытания изоляции проводов"
+    ],
+    "product_labels": [
+      "Силовой кабель АВВГ и АВВГ-П",
+      "Кабель NYM"
+    ],
+    "icon": "cable",
+    "guidance": {
+      "certificate": "Назначение, область применения, исключения, серия/партия и перечень моделей; совместимость нескольких регламентов.",
+      "fire-tests": "Материал, область использования, толщина, монтаж, необходимая пожарная характеристика.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "electronics"
+  },
+  {
+    "id": "generators",
+    "name": "Генераторы и электростанции",
+    "summary": "Укажите топливо, номинальную мощность и способ подключения. Приложите схему автоматики и опишите исполнение корпуса или шасси.",
+    "service_ids": [
+      "machines",
+      "safety-justification",
+      "passport-manual"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/equip/generatory-i-elektrostancii/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/equip/benzinovyy-generator/",
+      "https://redico.ru/produkciya/equip/dizel-generator-v-kozhuhe/"
+    ],
+    "keywords": [
+      "декларация на генератор",
+      "документы на дизельную электростанцию"
+    ],
+    "product_labels": [
+      "Бензиновый генератор",
+      "Дизель-генератор в кожухе"
+    ],
+    "icon": "zap",
+    "guidance": {
+      "machines": "Функция, механические риски, питание, среда эксплуатации, давление, комплектность и возможные пересечения ТР.",
+      "safety-justification": "Применимость обоснования, жизненный цикл, опасности, меры защиты, остаточные риски и границы использования.",
+      "passport-manual": "Тип изделия, функции, безопасная эксплуатация, комплектность, язык и необходимые предупреждения."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "industry"
+  },
+  {
+    "id": "pumps",
+    "name": "Насосное оборудование",
+    "summary": "Назовите рабочую среду, температуру, расход и давление. Уточните, поставляется насос отдельно или в составе установки с приводом.",
+    "service_ids": [
+      "machines",
+      "pressure",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/equip/nasosnoe-oborudovanie/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/equip/cirkulyacionnye-nasosy/",
+      "https://redico.ru/produkciya/equip/dozirovochnye-nasosy/"
+    ],
+    "keywords": [
+      "сертификация насосов",
+      "испытания насосного оборудования"
+    ],
+    "product_labels": [
+      "Циркуляционные насосы",
+      "Дозировочные насосы"
+    ],
+    "icon": "waves",
+    "guidance": {
+      "machines": "Функция, механические риски, питание, среда эксплуатации, давление, комплектность и возможные пересечения ТР.",
+      "pressure": "Рабочие параметры, расчётное давление, объём/диаметр, группа среды, тип и категории оборудования.",
+      "tests": "Показатели, методы, представительность образцов, область аккредитации и пригодность протокола для цели."
+    },
+    "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
+    "parent": "industry"
   }
 ]

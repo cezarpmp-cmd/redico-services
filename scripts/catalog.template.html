@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Товарные хабы REDICO</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#102e39;font:17px/1.53 Arial,sans-serif}
+header{background:#102e39;color:#fff}main,nav{max-width:1320px;margin:auto;padding:0 5%}
+nav,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+nav{height:80px}a{color:#10604e;text-underline-offset:4px}nav a,.tile,.action{text-decoration:none}
+nav a{color:inherit}nav a:first-child{font:bold 26px Arial;letter-spacing:-1px}nav b{color:#bef277}
+main{padding-bottom:70px}h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,5vw,68px);line-height:1.04;letter-spacing:-.045em;max-width:980px;overflow-wrap:anywhere}
+h2{font-size:26px;letter-spacing:-.03em;line-height:1.15;margin:36px 0 16px}
+.intro{padding:50px 0 28px}.intro p{max-width:740px;font-size:19px;margin:17px 0 0}
+input{width:100%;padding:19px 22px;background:white;border:1px solid #78918a;border-radius:8px;font:inherit;color:inherit}
+:focus-visible{outline:3px solid #199376;outline-offset:3px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,315px),1fr));gap:16px}
+.tile{border:1px solid #c9d4cd;color:inherit;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:15px;background:#fff;transition:background .16s}
+.tile:hover{background:#e2fac3;border-color:#548a53}.tile h3{font-size:23px;line-height:1.15;letter-spacing:-.02em;overflow-wrap:anywhere}
+.tile p{color:#405c60;font-size:15px}.tile img{width:49px;height:49px;background:#bef277;border-radius:50%;padding:10px}
+small,.count{font:14px monospace;color:#45645d}.tile small{margin-top:auto;padding-top:6px}
+.action{display:inline-block;background:#bef277;color:#102e39;font-weight:bold;padding:11px 18px;border-radius:6px}
+.action:hover{background:#99df5d}.crumb{padding:32px 0 0}.detail{display:grid;grid-template-columns:1.15fr 1fr;gap:4vw;align-items:start}
+video{width:100%;aspect-ratio:16/9;display:block;background:#102e39;border-radius:12px}
+.line{padding:15px 0;border-top:1px solid #c5d2cd}.line p{margin-top:7px}.line a{font-weight:bold}
+.chips{display:flex;gap:10px;flex-wrap:wrap}.chips a{background:#e3eae2;border-radius:6px;padding:9px 13px;text-decoration:none}
+#results{margin:24px 0 18px}.note{margin:22px 0;color:#425b57}footer{margin-top:48px;border-top:1px solid #aebfb7;padding-top:22px}
+@media(max-width:780px){.detail{display:block}.intro{padding:32px 0 22px}nav{height:66px;font-size:14px}nav a:first-child{font-size:22px}.tile{padding:18px}.intro p{font-size:17px}h2{font-size:23px}}
+</style>
+<header><nav><a href="#catalog">REDICO<b>.</b></a><a href="https://redico.ru/kontakty/">Запросить расчёт →</a></nav></header>
+<main id="main"></main>
+<script>
+const data=/*DATA*/;
+const main=document.querySelector('main'), hubs=data.hubs;
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const a=(url,text)=>'<a href="'+esc(url)+'">'+esc(text)+'</a>';
+const local=h=>a('#'+h.id,h.name);
+const norm=s=>s.toLowerCase().replaceAll('ё','е').replace(/[^а-яa-z0-9]+/g,' ').trim();
+const asset=url=>url;
+let query='',scrollPos=0;
+function catalog(){
+ document.title='Товарные хабы REDICO';
+ main.innerHTML='<div class="intro"><h1>Документы на продукцию</h1><p>Выберите товар, чтобы узнать, что подготовить для расчёта, посмотреть видеопамятку и найти подходящую услугу.</p></div><input type="search" aria-label="Поиск по товарам и услугам" placeholder="Поиск по товару или услуге"><div id="results" class="count" aria-live="polite"></div><div class="tiles"></div>';
+ const input=main.querySelector('input'); input.value=query;
+ function filter(){
+  query=input.value;
+  const words=norm(query).split(' ');
+  const matches=hubs.filter(h=>{const txt=norm([h.name,...h.keywords,...h.product_labels,...h.service_ids.map(k=>data.services[k][0])].join(' '));return words.every(w=>txt.includes(w))});
+  document.querySelector('#results').textContent=matches.length?'Найдено разделов — '+matches.length+' из '+hubs.length:'Совпадений нет. Попробуйте часть названия товара.';
+  document.querySelector('.tiles').innerHTML=matches.map(h=>`<a class="tile" href="#${h.id}"><div class="row"><img alt="" src="${asset('media/icons/'+h.icon+'.svg')}"><span aria-hidden="true">→</span></div><h3>${esc(h.name)}</h3><p>${h.product_labels.map(esc).join(' · ')}</p><small>▶ 00:35　 /　 Услуг — ${h.service_ids.length}</small></a>`).join('');
+ }
+ input.oninput=filter;filter();
+ main.querySelector('.tiles').onclick=()=>{scrollPos=scrollY};
+ window.scrollTo(0,scrollPos);
+}
+function view(){
+ const h=hubs.find(t=>t.id===location.hash.slice(1));
+ if(!h){catalog();return}
+ document.title=h.name+' · REDICO';
+ const parent=hubs.find(t=>t.id===h.parent),children=hubs.filter(t=>t.parent===h.id);
+ const line=(url,name,note='')=>'<div class="line">'+a(url,name)+(note?'<p>'+esc(note)+'</p>':'')+'</div>';
+ const path='media/hubs/'+h.id;
+ main.innerHTML=`<div class="crumb">${a('#catalog','← Все разделы')}${parent?'　/　'+local(parent):''}</div>
+ <div class="intro"><h1>${esc(h.name)}</h1><p>${esc(h.summary)}</p></div>
+ <div class="detail"><section><video controls playsinline preload="metadata" poster="${asset(path+'.png')}" src="${asset(path+'.mp4')}" aria-label="Видеопамятка"></video>
+ <h2>${h.id==='storage'?'Примеры комплектующих':'Примеры продукции'}</h2>${h.product_urls.map((u,i)=>line(u,h.product_labels[i])).join('')}
+ ${children.length?'<h2>Подразделы</h2><div class="chips">'+children.map(local).join('')+'</div>':''}
+ ${h.case_ids.length?'<h2>Кейсы REDICO</h2>'+h.case_ids.map(k=>line(data.cases[k][1],data.cases[k][0])).join(''):''}</section>
+ <section><h2 style="margin-top:12px">Выбор услуги</h2>${h.service_ids.map(k=>line(data.services[k][1],data.services[k][0],h.guidance[k])).join('')}
+ <h2>Для расчёта</h2><p>${esc(h.request)}</p><p class="note">Применимость требований зависит от назначения и характеристик конкретного изделия.</p>
+ <a class="action" href="https://redico.ru/kontakty/">Запросить расчёт →</a></section></div>
+ <footer>${a(h.url,'Открыть раздел REDICO →')}<p class="note">${h.keywords.map(esc).join(' · ')}</p></footer>`;
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',view);view();
+</script></html>

@@ -4,7 +4,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit,urljoin
 from urllib.request import build_opener,Request
 from urllib.error import HTTPError
-from collections import Counter
+from collections import Counter, defaultdict
 import re,time
 from render import read,dump,ROOT
 from sync_redico import SafeRedirect,UA,allowed,MAX_BYTES
@@ -47,6 +47,10 @@ def render_products(folder, records, targets, added, progress):
     pending_counts=Counter(urlsplit(u).path.split('/')[2] for u in targets-records.keys())
     groups=Counter(urlsplit(u).path.split('/')[2] for u in records)
     hubs = {h["url"]: h for h in read("hubs")}
+    examples = defaultdict(list)
+    for topic in hubs.values():
+        for url in topic["product_urls"]:
+            examples[url].append(f'[{topic["name"]}](../hubs/{topic["id"]}.md)')
     for k,n in sorted(groups.items()):
         prefix='https://redico.ru/produkciya/'+k+'/'
         hub = hubs.get(prefix)
@@ -59,7 +63,12 @@ def render_products(folder, records, targets, added, progress):
             navigation.append('[Все товарные хабы](../hubs/README.md)')
         lines = ['# '+label, '', ' · '.join(navigation), '']
         for u,x in sorted(records.items()):
-            if u.startswith(prefix):lines.extend([f'## [{x["title"]}]({u})','',x['summary'],'',f'Дата просмотра — {x["observed_on"]}','',''])
+            if not u.startswith(prefix):
+                continue
+            lines.extend([f'## [{x["title"]}]({u})', '', x['summary'], ''])
+            if u in examples:
+                lines.extend(['Выбор услуги по товару — ' + ' · '.join(examples[u]), ''])
+            lines.extend([f'Дата просмотра — {x["observed_on"]}', '', ''])
         (folder/(k+'.md')).write_text('\n'.join(lines))
     (folder/'README.md').write_text('\n'.join(links)+'\n')
     return groups, batch_counts, pending_counts

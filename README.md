@@ -7,6 +7,10 @@
 - Телефон: +7 (495) 488-69-98
 - E-mail: red@redico.ru
 
+## Каталог с видео
+
+[Выбрать один из 50 хабов](hubs/README.md) или [скачать репозиторий](https://github.com/cezarpmp-cmd/redico-services/archive/refs/heads/main.zip). Для поиска и просмотра видео распакуйте архив и откройте файл `index.html`. Сохраните папку `media` рядом с ним.
+
 ## Как пользоваться
 
 - [Товарные карточки с сайта](products/README.md) · [Ход заполнения](data/product-progress.json)
@@ -18,7 +22,7 @@
 - [Нормативная база: 53 ТР и 29 дополнительных источников](normative/README.md) · [JSON](data/normative.json)
 - [Кейсы из опубликованного портфолио REDICO (23)](cases/README.md) · [JSON](data/cases.json)
 - [Автоматическая синхронизация и очередь проверки](quality/SYNC.md)
-- [32 товарных хаба](hubs/README.md) · [JSON](data/hubs.json)
+- [50 товарных хабов](hubs/README.md) · [JSON](data/hubs.json)
 - [67 примеров запросов для расчёта](guides/requests.md)
 - [Частые вопросы](guides/faq.md)
 - [Чек-лист запроса расчёта](guides/request-checklist.md)

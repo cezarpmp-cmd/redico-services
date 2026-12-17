@@ -57,6 +57,28 @@ class Tests(unittest.TestCase):
                 expected = [h["id"] for h in hubs if record["id"] in h[field]]
                 self.assertCountEqual(links, expected, record["id"])
 
+    def test_hub_media_and_search(self):
+        hubs = read("hubs")
+        narration = read("hub-narration")
+        self.assertGreaterEqual(len(hubs), 50)
+        self.assertEqual(set(narration), {h["id"] for h in hubs})
+        for h in hubs:
+            with self.subTest(hub=h["id"]):
+                slug = h["id"]
+                page = (ROOT / "hubs" / f"{slug}.md").read_text()
+                self.assertEqual(narration[slug], [
+                    h["name"] + ".", h["summary"], "Примеры. " + ". ".join(h["product_labels"]) + "."
+                ])
+                self.assertEqual(len(h["product_labels"]), len(h["product_urls"]))
+                self.assertGreaterEqual(len(set(h["keywords"])), 2)
+                for phrase in h["keywords"]:
+                    self.assertIn(phrase, page)
+                self.assertTrue((ROOT / "media/icons" / (h["icon"] + ".svg")).is_file())
+                for ext in ("mp4", "png"):
+                    path = f"media/hubs/{slug}.{ext}"
+                    self.assertIn(path, page)
+                    self.assertGreater((ROOT / path).stat().st_size, 1000)
+
     def test_hub_examples(self):
         cards = read("product-pages")
         for hub in read("hubs"):
@@ -68,9 +90,29 @@ class Tests(unittest.TestCase):
                 )
                 self.assertIsNotNone(section)
                 urls = re.findall(r"\]\(([^)]+)\)", section.group(1))
+                self.assertCountEqual(urls, hub["product_urls"])
                 self.assertGreaterEqual(len(urls), 2)
                 self.assertEqual(len(urls), len(set(urls)))
                 self.assertFalse(set(urls) - cards.keys())
+
+    def test_product_example_backlinks(self):
+        expected = {}
+        for hub in read("hubs"):
+            for url in hub["product_urls"]:
+                expected.setdefault(url, set()).add(hub["id"])
+        actual = {}
+        for path in (ROOT / "products").glob("*.md"):
+            if path.name in {"README.md", "latest.md"}:
+                continue
+            for card in path.read_text().split("\n## ")[1:]:
+                heading, _, body = card.partition("\n")
+                links = re.findall(r"\]\(\.\./hubs/([^/)]+)\.md\)", body)
+                if links:
+                    url = heading.rsplit("](", 1)[1].removesuffix(")")
+                    self.assertEqual(path.stem, url.split("/")[4])
+                    self.assertEqual(len(links), len(set(links)))
+                    actual[url] = set(links)
+        self.assertEqual(actual, expected)
 
     def test_product_groups_have_hubs(self):
         groups = {url.split("/")[4] for url in read("product-pages")}
