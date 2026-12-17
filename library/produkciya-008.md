@@ -2,402 +2,402 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
-## [Детская посуда и соски](https://redico.ru/produkciya/kids/detskaya-posuda-i-soski/)
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/food/dokumenty-i-ceny/)
 
 
 
-## [Детские горшки](https://redico.ru/produkciya/kids/detskie-gorshki/)
+## [О продукции](https://redico.ru/produkciya/food/dzhin/)
 
 
 
-## [Детские книги и издания](https://redico.ru/produkciya/kids/detskie-knigi-i-izdaniya/)
+## [О продукции](https://redico.ru/produkciya/food/hleb-chiabatta/)
 
 
 
-## [Детские комбинезоны](https://redico.ru/produkciya/kids/detskie-kombinezony/)
+## [Хлеб и выпечка](https://redico.ru/produkciya/food/hleb-i-vypechka/)
 
+Перечислите ингредиенты, начинки и аллергены. Сравните сроки годности изделий без упаковки и в упаковке, укажите условия хранения.
 
+## [Хлеб пшеничный](https://redico.ru/produkciya/food/hleb-pshenichnyy/)
 
-## [Детские кроватки](https://redico.ru/produkciya/kids/detskie-krovatki/)
 
 
+## [Хлеб ржаной и ржано-пшеничный Соотношение сырья и варианты смешанного помола](https://redico.ru/produkciya/food/hleb-rzhanoy-i-rzhano-pshenichnyy/)
 
-## [Детские матрасы](https://redico.ru/produkciya/kids/detskie-matrasy/)
 
 
+## [О продукции](https://redico.ru/produkciya/food/hlebobulochnye-izdeliya-s-nachinkami/)
 
-## [Детские автокресла, автолюльки и бустеры](https://redico.ru/produkciya/kids/detskie-uderzhivayuschie-ustroystva/)
 
 
+## [Хлопья овсяные](https://redico.ru/produkciya/food/hlopya-ovsyanye/)
 
-## [Детские ванночки](https://redico.ru/produkciya/kids/detskie-vannochki/)
 
 
+## [«Изотонические напитки»](https://redico.ru/produkciya/food/izotoniki/)
 
-## [О продукции](https://redico.ru/produkciya/kids/detskie-velosipedy-i-samokaty/)
 
 
+## [О продукции](https://redico.ru/produkciya/food/kakao-maslo/)
 
-## [Документы, стоимость и сроки оформления](https://redico.ru/produkciya/kids/dokumenty-i-ceny/)
 
 
+## [Кофе и чай](https://redico.ru/produkciya/food/kofe-i-chay/)
 
-## [Электронные игрушки](https://redico.ru/produkciya/kids/elektronnye-igrushki/)
+Разделите чай, кофе и смеси с добавками. Укажите состав, степень обработки, форму выпуска и способ заваривания.
 
+## [Растворимый кофе Растворимый кофе и смеси с добавками](https://redico.ru/produkciya/food/kofe-rastvorimyy/)
 
 
-## [Детские фломастеры](https://redico.ru/produkciya/kids/flomastery-detskie/)
 
+## [Кофе в капсулах и дрип-пакетах Капсула, дрип-пакет и контактные слои](https://redico.ru/produkciya/food/kofe-v-kapsulah-i-drip-paketah/)
 
 
-## [Игрушки](https://redico.ru/produkciya/kids/igrushki/)
 
+## [Кофе жареный в зёрнах и молотый Обжарка и форма жареного кофе](https://redico.ru/produkciya/food/kofe-zharenyy-v-zernah-i-molotyy/)
 
 
-## [Цветные карандаши](https://redico.ru/produkciya/kids/karandashi-cvetnye/)
 
+## [О продукции](https://redico.ru/produkciya/food/kolbasy-syrokopchenye/)
 
 
-## [Коляски 3 в 1](https://redico.ru/produkciya/kids/kolyaska-detskaya-tri-v-odnom/)
 
+## [О продукции](https://redico.ru/produkciya/food/konditerskie-izdeliya-muchnye/)
 
 
-## [Прогулочные коляски](https://redico.ru/produkciya/kids/kolyaska-progulochnaya/)
 
+## [О продукции](https://redico.ru/produkciya/food/konditerskie-izdeliya/)
 
 
-## [О продукции](https://redico.ru/produkciya/kids/kolyaski-i-avtokresla/)
 
+## [Конфеты драже Сердцевина и нанесённые слои](https://redico.ru/produkciya/food/konfety-drazhe/)
 
 
-## [Комбинезон для новорождённых](https://redico.ru/produkciya/kids/kombinezon-dlya-novorozhdennyh/)
 
+## [Конфеты и драже](https://redico.ru/produkciya/food/konfety-i-drazhe/)
 
+Опишите начинку, глазурь и корпус конфеты по отдельности. Отметьте орехи, молочные ингредиенты и другие аллергены.
 
-## [Постельное бельё в детскую кроватку](https://redico.ru/produkciya/kids/komplekt-postelnogo-belya-v-detskuyu-krovatku/)
+## [Конфеты карамельные Карамельный корпус и риски разных начинок](https://redico.ru/produkciya/food/konfety-karamelnye/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/kids/konstruktory-i-nastolnye-igry/)
+## [Конфеты шоколадные](https://redico.ru/produkciya/food/konfety-shokoladnye/)
 
 
 
-## [Детские конструкторы](https://redico.ru/produkciya/kids/konstruktory/)
+## [«Консервы для детского питания»](https://redico.ru/produkciya/food/konservy-dlya-detskogo-pitaniya/)
 
 
 
-## [Кроссовки](https://redico.ru/produkciya/kids/krossovki-detskie/)
+## [«Крафтовые лимонады»](https://redico.ru/produkciya/food/kraftovye-limonady/)
 
 
 
-## [Приставные кроватки](https://redico.ru/produkciya/kids/krovatka-detskaya-pristavnaya/)
+## [«Крупа гречневая»](https://redico.ru/produkciya/food/krupa-grechnevaya/)
 
 
 
-## [Кукла классическая](https://redico.ru/produkciya/kids/kukla-klassicheskaya/)
+## [О продукции](https://redico.ru/produkciya/food/krupa-risovaya/)
 
 
 
-## [Силиконовые ложки](https://redico.ru/produkciya/kids/lozhka-detskaya-silikonovaya/)
+## [О продукции](https://redico.ru/produkciya/food/maslo-olivkovoe/)
 
 
 
-## [Магнитный конструктор](https://redico.ru/produkciya/kids/magnitnyy-konstruktor/)
+## [О продукции](https://redico.ru/produkciya/food/maslo-slivochnoe/)
 
 
 
-## [Детские манежи-кровати](https://redico.ru/produkciya/kids/manezh-krovat-detskiy/)
+## [Молочные продукты ↗ Уточните долю молочных компонентов, технологию и условия хранения.](https://redico.ru/produkciya/food/molochnaya-produkciya/)
 
 
 
-## [Мягкие игрушки](https://redico.ru/produkciya/kids/myagkie-igrushki/)
+## [Молоко пастеризованное](https://redico.ru/produkciya/food/moloko-pasterizovannoe/)
 
 
 
-## [Носочки для новорождённых](https://redico.ru/produkciya/kids/nosochki-dlya-novorozhdennyh/)
+## [Мука пшеничная](https://redico.ru/produkciya/food/muka-pshenichnaya/)
 
 
 
-## [Одежда для новорождённых](https://redico.ru/produkciya/kids/odezhda-dlya-novorozhdennyh/)
+## [Мясо и полуфабрикаты ↗ Опишите вид сырья, степень готовности и состав полуфабриката.](https://redico.ru/produkciya/food/myasnaya-produkciya/)
 
 
 
-## [Отказное письмо на детские товары](https://redico.ru/produkciya/kids/otkaznoe-pismo/)
+## [О продукции](https://redico.ru/produkciya/food/napitki-bezalkogolnye-gazirovannye/)
 
 
 
-## [Парта школьная](https://redico.ru/produkciya/kids/parta-shkolnaya/)
+## [Отказное письмо на пищевую продукцию](https://redico.ru/produkciya/food/otkaznoe-pismo/)
 
 
 
-## [Пелёнки и распашонки](https://redico.ru/produkciya/kids/pelenki-i-raspashonki/)
+## [О продукции](https://redico.ru/produkciya/food/ovoschi-i-frukty/)
 
 
 
-## [Пинетки](https://redico.ru/produkciya/kids/pinetki-detskie/)
+## [Пищевые добавки и ароматизаторы](https://redico.ru/produkciya/food/pischevye-dobavki-i-aromatizatory/)
 
 
 
-## [Пластиковые игрушки](https://redico.ru/produkciya/kids/plastikovye-igrushki/)
+## [Питьевая вода ↗ Опишите источник, обработку и назначение, в том числе возраст потребителя.](https://redico.ru/produkciya/food/pitevaya-i-mineralnaya-voda/)
 
 
 
-## [Подгузники для новорождённых](https://redico.ru/produkciya/kids/podguzniki-dlya-novorozhdennyh/)
+## [Полуфабрикаты хлебобулочные замороженные Стадия готовности и холодовая цепь](https://redico.ru/produkciya/food/polufabrikaty-hlebobulochnye-zamorozhennye/)
 
 
 
-## [Подгузники и детская гигиена](https://redico.ru/produkciya/kids/podguzniki-i-detskaya-gigiena/)
+## [О продукции](https://redico.ru/produkciya/food/polufabrikaty-i-gotovye-blyuda/)
 
 
 
-## [Многоразовые подгузники](https://redico.ru/produkciya/kids/podguzniki-mnogorazovye/)
+## [О продукции](https://redico.ru/produkciya/food/preservy-rybnye/)
 
 
 
-## [Подгузники-трусики](https://redico.ru/produkciya/kids/podguzniki-trusiki/)
+## [О продукции](https://redico.ru/produkciya/food/produkty-kislomolochnye/)
 
 
 
-## [Погремушки](https://redico.ru/produkciya/kids/pogremushki/)
+## [Продукты питания и напитки](https://redico.ru/produkciya/food/produkty-pitaniya-i-napitki/)
 
 
 
-## [Поильники](https://redico.ru/produkciya/kids/poilnik-detskiy/)
+## [«Ряженка классическая»](https://redico.ru/produkciya/food/ryazhenka-klassicheskaya/)
 
 
 
-## [Силиконовые прорезыватели](https://redico.ru/produkciya/kids/prorezyvatel-silikonovyy/)
+## [«Ряженка обезжиренная»](https://redico.ru/produkciya/food/ryazhenka-obezzhirennaya/)
 
 
 
-## [Радиоуправляемые игрушки](https://redico.ru/produkciya/kids/radioupravlyaemye-igrushki/)
+## [«Ряженка термостатная»](https://redico.ru/produkciya/food/ryazhenka-termostatnaya/)
 
 
 
-## [Школьные ранцы и рюкзаки](https://redico.ru/produkciya/kids/rancy-i-ryukzaki-shkolnye/)
+## [Рыба и морепродукты ↗ Укажите вид рыбы, разделку, способ консервирования и упаковку.](https://redico.ru/produkciya/food/ryba-i-moreprodukty/)
 
 
 
-## [Школьные ранцы](https://redico.ru/produkciya/kids/ranec-shkolnyy/)
+## [СГР Роспотребнадзора на пищевую продукцию](https://redico.ru/produkciya/food/sgr-rospotrebnadzora/)
 
 
 
-## [Детские самокаты](https://redico.ru/produkciya/kids/samokat-detskiy/)
+## [О продукции](https://redico.ru/produkciya/food/sok-vinogradnyy/)
 
 
 
-## [Сандалии](https://redico.ru/produkciya/kids/sandalii-detskie/)
+## [Соки и напитки ↗ Пришлите долю сока, состав, способ обработки и данные об упаковке.](https://redico.ru/produkciya/food/soki-i-bezalkogolnye-napitki/)
 
 
 
-## [Резиновые сапоги](https://redico.ru/produkciya/kids/sapogi-rezinovye-detskie/)
+## [О продукции](https://redico.ru/produkciya/food/soki-i-nektary-fruktovye/)
 
 
 
-## [Сертификат ТР ЕАЭС 042/2017 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-eaes-042-2017/)
+## [О продукции](https://redico.ru/produkciya/food/sousy-i-ketchupy/)
 
 
 
-## [Сертификат ТР ТС 007/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-007-2011/)
+## [О продукции](https://redico.ru/produkciya/food/specii-i-pischevye-dobavki/)
 
 
 
-## [Сертификат ТР ТС 008/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-008-2011/)
+## [О продукции](https://redico.ru/produkciya/food/syr-gauda/)
 
 
 
-## [Сертификат ТР ТС 018/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-018-2011/)
+## [О продукции](https://redico.ru/produkciya/food/syr-parmezan/)
 
 
 
-## [Сертификат ТР ТС 025/2012 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-025-2012/)
+## [О продукции](https://redico.ru/produkciya/food/syry-i-molochnye-delikatesy/)
 
 
 
-## [СГР и последующая декларация](https://redico.ru/produkciya/kids/sgr-tr-ts-007-2011/)
+## [О продукции](https://redico.ru/produkciya/food/syry-plavlenye/)
 
 
 
-## [Школьная форма](https://redico.ru/produkciya/kids/shkolnaya-forma/)
+## [О продукции](https://redico.ru/produkciya/food/tvorog-i-tvorozhnye-izdeliya/)
 
 
 
-## [Школьная мебель](https://redico.ru/produkciya/kids/shkolnaya-mebel/)
+## [Творог зернёный](https://redico.ru/produkciya/food/tvorog-zernenyy/)
 
 
 
-## [Соски и пустышки](https://redico.ru/produkciya/kids/soski-i-pustyshki/)
+## [О продукции](https://redico.ru/produkciya/food/uksus-yablochnyy/)
 
 
 
-## [Стульчики для кормления](https://redico.ru/produkciya/kids/stulchiki-dlya-kormleniya/)
+## [О продукции](https://redico.ru/produkciya/food/vino-igristoe/)
 
 
 
-## [Тарелки на присоске](https://redico.ru/produkciya/kids/tarelka-detskaya-na-prisoske/)
+## [О продукции](https://redico.ru/produkciya/food/viski/)
 
 
 
-## [Валенки и сапоги](https://redico.ru/produkciya/kids/valenki-i-sapogi-detskie/)
+## [Йогурт с наполнителем](https://redico.ru/produkciya/food/yogurt-s-napolnitelem/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/kids/velosiped-detskiy-dvuhkolesnyy/)
+## [Документы на зерно и крупы](https://redico.ru/produkciya/food/zerno-i-krupy/)
 
 
 
-## [Трёхколёсные велосипеды](https://redico.ru/produkciya/kids/velosiped-detskiy-trehkolesnyy/)
+## [Продукция по ПП РФ № 2425](https://redico.ru/produkciya/gostr/)
 
+Для проверки по российским перечням укажите назначение, материал и код товара, если он известен. Отметьте, какие технические регламенты ЕАЭС уже проверили.
 
+## [Анкерный болт](https://redico.ru/produkciya/gostr/ankernyy-bolt/)
 
-## [Верхняя одежда](https://redico.ru/produkciya/kids/verhnyaya-detskaya-odezhda/)
 
 
+## [Автотрансформатор силовой](https://redico.ru/produkciya/gostr/avtotransformator-silovoy/)
 
-## [Подъёмное оборудование](https://redico.ru/produkciya/lift/)
 
-Уточните, что перемещает установка, как она закреплена и в каком составе поставляется. Отдельно опишите запасные части.
 
-## [Аквапарк — комплекс водных аттракционов](https://redico.ru/produkciya/lift/akvapark-kompleks-vodnyh-attrakcionov/)
+## [Банка для сыпучих продуктов](https://redico.ru/produkciya/gostr/banka-dlya-sypuchih-produktov/)
 
 
 
-## [Аттракцион «Мельница»](https://redico.ru/produkciya/lift/attrakcion-melnica/)
+## [Батарейка солевая](https://redico.ru/produkciya/gostr/batareyka-solevaya/)
 
 
 
-## [Блок аварийного питания лифта](https://redico.ru/produkciya/lift/blok-avariynogo-pitaniya-lifta/)
+## [Болт с шестигранной головкой](https://redico.ru/produkciya/gostr/bolt-s-shestigrannoy-golovkoy/)
 
 
 
-## [Декларация ТР ЕАЭС 038/2016 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-eaes-038-2016/)
+## [Декларация ГОСТ Р (ПП РФ 2425) на продукцию из перечней ПП РФ № 2425](https://redico.ru/produkciya/gostr/deklaraciya-gost-r-pp-rf-2425/)
 
 
 
-## [Декларация ТР ТС 004/2011 и 020/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-ts-004-2011-020-2011/)
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/gostr/dokumenty-i-ceny/)
 
 
 
-## [Декларация ТР ТС 010/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-ts-010-2011/)
+## [Френч-пресс](https://redico.ru/produkciya/gostr/french-press/)
 
 
 
-## [Комплектующие лифтов и эскалаторов: какие документы нужны](https://redico.ru/produkciya/lift/deklaraciya-tr-ts-011-2011/)
+## [Посуда из нержавеющей стали](https://redico.ru/produkciya/gostr/kastryulya-iz-nerzhaveyuschey-stali/)
 
 
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/lift/dokumenty-i-ceny/)
+## [Комплектная трансформаторная подстанция](https://redico.ru/produkciya/gostr/komplektnaya-transformatornaya-podstanciya/)
 
 
 
-## [Гидростанция аттракциона](https://redico.ru/produkciya/lift/gidrostanciya-attrakciona/)
+## [Комплектное распределительное устройство](https://redico.ru/produkciya/gostr/komplektnye-raspredelitelnye-ustroystva-kru/)
 
 
 
-## [Документы на карусель](https://redico.ru/produkciya/lift/karusel/)
+## [Контейнер пищевой пластиковый](https://redico.ru/produkciya/gostr/konteyner-pischevoy-plastikovyy/)
 
 
 
-## [Лебёдка лифтовая](https://redico.ru/produkciya/lift/lebedka-liftovaya/)
+## [Нефтепродукты, топливо и сырьё](https://redico.ru/produkciya/gostr/nefteprodukty-toplivo-i-syre/)
 
 
 
-## [Лестничный подъёмник гусеничный](https://redico.ru/produkciya/lift/lestnichnyy-podemnik-gusenichnyy/)
+## [Отказное письмо на продукцию из перечней ПП РФ № 2425](https://redico.ru/produkciya/gostr/otkaznoe-pismo/)
 
 
 
-## [Пассажирский лифт](https://redico.ru/produkciya/lift/lift-passazhirskiy/)
+## [Полиэтиленовый отвод](https://redico.ru/produkciya/gostr/polietilenovyy-otvod/)
 
 
 
-## [Сертификат ТР ЕАЭС 038/2016 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/sertifikat-tr-eaes-038-2016/)
+## [никель-кадмиевых батарей](https://redico.ru/produkciya/gostr/schelochnoy-nikel-kadmievyy-akkumulyator/)
 
 
 
-## [Сертификат ТР ТС 011/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/sertifikat-tr-ts-011-2011/)
+## [Сертификат ГОСТ Р (ПП РФ 2425) на продукцию из перечней ПП РФ № 2425](https://redico.ru/produkciya/gostr/sertifikat-gost-r-pp-rf-2425/)
 
 
 
-## [Оценка соответствия одежды и текстиля для взрослых](https://redico.ru/produkciya/light/)
+## [Масляный трансформатор](https://redico.ru/produkciya/gostr/transformator-silovoy-maslyanyy/)
 
-Оценка соответствия одежды и текстиля для взрослых. Помогаем определить объём работ по конкретным моделям и условиям поставки.
 
-## [Бижутерия, заколки и аксессуары](https://redico.ru/produkciya/light/aksessuary-bizhuteriya-zakolki-uhod-za-obuvyu/)
 
+## [Сухой силовой трансформатор](https://redico.ru/produkciya/gostr/transformator-silovoy-suhoy/)
 
 
-## [Банное полотенце](https://redico.ru/produkciya/light/bannoe-polotence/)
 
+## [О продукции](https://redico.ru/produkciya/gostr/transformator-toka/)
 
 
-## [О продукции](https://redico.ru/produkciya/light/bryuki-dzhoggery/)
 
+## [Товары для дома](https://redico.ru/produkciya/home/)
 
+Для посуды укажите возраст и условия контакта с пищей. Для мебели уточните назначение помещения и пользователя.
 
-## [О продукции](https://redico.ru/produkciya/light/chulochno-nosochnye-izdeliya/)
+## [Антибактериальные средства для мытья посуды](https://redico.ru/produkciya/home/antibakterialnye-sredstva-dlya-mytya-posudy/)
 
 
 
-## [Декларация ТР ТС 007/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-007-2011/)
+## [Бальзамы для мытья посуды](https://redico.ru/produkciya/home/balzamy-dlya-mytya-posudy/)
 
 
 
-## [Декларация ТР ТС 017/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-017-2011/)
+## [Банки для хранения керамические](https://redico.ru/produkciya/home/banki-dlya-hraneniya-keramicheskie/)
 
 
 
-## [Детский плед](https://redico.ru/produkciya/light/detskiy-pled/)
+## [Банки для хранения пластиковые](https://redico.ru/produkciya/home/banki-dlya-hraneniya-plastikovye/)
 
 
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/light/dokumenty-i-ceny/)
+## [Банки для хранения стеклянные с крышкой](https://redico.ru/produkciya/home/banki-dlya-hraneniya-steklyannye-s-kryshkoy/)
 
 
 
-## [Гольфы следки](https://redico.ru/produkciya/light/golfy-sledki/)
+## [Банки для хранения вакуумные](https://redico.ru/produkciya/home/banki-dlya-hraneniya-vakuumnye/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/light/golovnye-ubory-i-aksessuary/)
+## [Банки для сыпучих продуктов](https://redico.ru/produkciya/home/banki-dlya-sypuchih-produktov/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/light/hudi-i-svitshoty/)
+## [Банки герметичные](https://redico.ru/produkciya/home/banki-germetichnye/)
 
 
 
-## [Майки](https://redico.ru/produkciya/light/mayki/)
+## [Банки с дозатором](https://redico.ru/produkciya/home/banki-s-dozatorom/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/light/noski/)
+## [О продукции](https://redico.ru/produkciya/home/bespruzhinnye-matrasy/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/light/obuv-povsednevnaya/)
+## [Блинные сковороды](https://redico.ru/produkciya/home/blinnye-skovorody/)
 
 
 
-## [Одежда для взрослых](https://redico.ru/produkciya/light/odezhda-dlya-vzroslyh/)
+## [Бокалы для коктейлей](https://redico.ru/produkciya/home/bokaly-dlya-kokteyley/)
 
 
 
-## [Условия для повседневной одежды](https://redico.ru/produkciya/light/odezhda-povsednevnaya/)
+## [Бокалы для пива](https://redico.ru/produkciya/home/bokaly-dlya-piva/)
 
 
 
-## [Отказное письмо на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/otkaznoe-pismo/)
+## [О продукции](https://redico.ru/produkciya/home/bokaly-dlya-shampanskogo/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/light/polotenca/)
+## [Бокалы для вина](https://redico.ru/produkciya/home/bokaly-dlya-vina/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/light/postelnoe-bele/)
-
-
-
-## [Классическая рубашка](https://redico.ru/produkciya/light/rubashka-klassicheskaya/)
+## [Чайные сервизы детские](https://redico.ru/produkciya/home/chaynye-servizy-detskie/)
 
 

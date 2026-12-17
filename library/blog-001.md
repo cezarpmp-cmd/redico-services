@@ -6,6 +6,26 @@
 
 
 
+## [ГОСТ Р 50962-96 отменён: как подготовить декларацию на пластиковую посуду](https://redico.ru/blog/material/%d0%b3%d0%be%d1%81%d1%82-%d1%80-50962-96-%d0%be%d1%82%d0%bc%d0%b5%d0%bd%d1%91%d0%bd-%d0%ba%d0%b0%d0%ba-%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%b8%d1%82%d1%8c-%d0%b4%d0%b5%d0%ba%d0%bb/)
+
+
+
+## [Детские карнавальные костюмы с обувью: какие сертификаты нужны](https://redico.ru/blog/material/%d0%b4%d0%b5%d1%82%d1%81%d0%ba%d0%b8%d0%b5-%d0%ba%d0%b0%d1%80%d0%bd%d0%b0%d0%b2%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d0%ba%d0%be%d1%81%d1%82%d1%8e%d0%bc%d1%8b-%d1%81-%d0%be%d0%b1%d1%83%d0%b2%d1%8c/)
+
+
+
+## [Сертификация увлажнителей воздуха: какие регламенты ЕАЭС применяются](https://redico.ru/blog/material/%d1%81%d0%b5%d1%80%d1%82%d0%b8%d1%84%d0%b8%d0%ba%d0%b0%d1%86%d0%b8%d1%8f-%d1%83%d0%b2%d0%bb%d0%b0%d0%b6%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d0%b5%d0%b9-%d0%b2%d0%be%d0%b7%d0%b4%d1%83%d1%85%d0%b0-%d0%ba/)
+
+
+
+## [ТР ТС 017/2011: новые стандарты для одежды, текстиля и обуви с 2027 года](https://redico.ru/blog/material/%d1%82%d1%80-%d1%82%d1%81-017-2011-%d0%bd%d0%be%d0%b2%d1%8b%d0%b5-%d1%81%d1%82%d0%b0%d0%bd%d0%b4%d0%b0%d1%80%d1%82%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%be%d0%b4%d0%b5%d0%b6%d0%b4%d1%8b-%d1%82%d0%b5%d0%ba/)
+
+
+
+## [Электрическая безопасность оборудования по ТР ТС 004/2011: требования и испытания](https://redico.ru/blog/material/%d1%8d%d0%bb%d0%b5%d0%ba%d1%82%d1%80%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d0%b0%d1%8f-%d0%b1%d0%b5%d0%b7%d0%be%d0%bf%d0%b0%d1%81%d0%bd%d0%be%d1%81%d1%82%d1%8c-%d0%be%d0%b1%d0%be%d1%80%d1%83%d0%b4%d0%be%d0%b2/)
+
+
+
 ## [ЕАЭС обновляет перечень веществ, для ввоза которых нужна лицензия](https://redico.ru/blog/material/eek-158-licenziya-na-vvoz-2027/)
 
 
@@ -18,27 +38,7 @@
 
 
 
-## [Найти сертификат или декларацию стало проще](https://redico.ru/blog/material/rediconsult-5480/)
-
-
-
-## [ПРОТОКОЛ ИСПЫТАНИЙ ОКАЗАЛСЯ ПОДДЕЛЬНЫМ. ВОЗБУЖДЕНО УГОЛОВНОЕ ДЕЛО](https://redico.ru/blog/material/rediconsult-5481/)
-
-
-
-## [Знакомьтесь, R2D2 — умный поиск по всему сайту REDICO](https://redico.ru/blog/material/rediconsult-5482/)
-
-
-
-## [Приостановлена аккредитация ИЦ ООО «ИЛ им. Максвелл»](https://redico.ru/blog/material/rediconsult-5483/)
-
-
-
-## [Декларации по поддельным протоколам — в Пензенской области возбудили 9 уголовных дел](https://redico.ru/blog/material/rediconsult-5484/)
-
-
-
-## [Сертификаты и декларации с 1 марта 2027 года. Что изменится для импортёров](https://redico.ru/blog/material/rediconsult-5485/)
+## [Постановление № 1531: новые правила для сертификатов и деклараций с 2027 года](https://redico.ru/blog/material/rediconsult-5485/)
 
 
 
