@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['data/hub-narration.json', '.github/workflows/hub-voice.yml']
+    paths: ['data/hub-voice-text.json', '.github/workflows/hub-voice.yml']
 permissions:
   contents: write
 concurrency: redico-hub-voice
@@ -23,20 +23,21 @@ jobs:
           SPEECHKIT_KEY: ${{ secrets.YANDEX_SPEECHKIT_API_KEY }}
         run: |
           if [ -z "$SPEECHKIT_KEY" ]; then
-            echo "::warning::YANDEX_SPEECHKIT_API_KEY is unavailable. Keeping captioned clips."
+            echo "::error::YANDEX_SPEECHKIT_API_KEY is unavailable."
+            exit 1
           else
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Install video tools
-        if: steps.config.outputs.ready == 'true' && hashFiles('data/hub-narration.json') != ''
+        if: steps.config.outputs.ready == 'true' && hashFiles('data/hub-voice-text.json') != ''
         run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
       - name: Record and merge narration
-        if: steps.config.outputs.ready == 'true' && hashFiles('data/hub-narration.json') != ''
+        if: steps.config.outputs.ready == 'true' && hashFiles('data/hub-voice-text.json') != ''
         env:
           SPEECHKIT_KEY: ${{ secrets.YANDEX_SPEECHKIT_API_KEY }}
         run: python3 scripts/hub_voice.py
       - name: Save narrated videos
-        if: steps.config.outputs.ready == 'true' && hashFiles('data/hub-narration.json') != ''
+        if: steps.config.outputs.ready == 'true' && hashFiles('data/hub-voice-text.json') != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
