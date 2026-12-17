@@ -10,6 +10,8 @@ from render import read,dump,ROOT
 from sync_redico import SafeRedirect,UA,allowed,MAX_BYTES
 from library_sync import clean
 
+PRODUCT_URL=re.compile(r'https://redico[.]ru/produkciya/[a-z0-9_-]+/[a-z0-9_/-]+/')
+
 class Product(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -28,7 +30,7 @@ class Product(HTMLParser):
         if self.inside:self.h.append(t)
 
 def product(u):
-    if not allowed(u) or not re.fullmatch('https://redico[.]ru/produkciya/[a-z0-9_-]+/[a-z0-9_/-]+/',u):raise ValueError('scope')
+    if not allowed(u) or not PRODUCT_URL.fullmatch(u):raise ValueError('scope')
     with build_opener(SafeRedirect()).open(Request(u,headers={'User-Agent':UA,'Accept-Encoding':'identity'}),timeout=15) as r:
         if r.geturl()!=u or r.status!=200 or r.headers.get_content_type()!='text/html':raise ValueError('redirect')
         raw=r.read(MAX_BYTES+1)
@@ -43,7 +45,8 @@ def run():
     day=datetime.now(timezone(timedelta(hours=3))).date()
     def load(n):return read(n) if (ROOT/'data'/(n+'.json')).exists() else {}
     records=load('product-pages');errors=load('product-retry')
-    targets={x['url'] for x in read('directory') if x['section']=='products' and not x['in_library'] and x['url'].strip('/').count('/')>=4}
+    targets={x['url'] for x in read('directory') if x['section']=='products' and not x['in_library'] and PRODUCT_URL.fullmatch(x['url'])}
+    errors={u:retry_on for u,retry_on in errors.items() if u in targets}
     queue=sorted((u for u in targets if u not in records and errors.get(u,'')<=day.isoformat()),key=lambda u:(u in errors,u.split('/')[-2],u))
     if not queue:return
     previous_urls=set(records)
