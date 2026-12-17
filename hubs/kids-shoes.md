@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Детская обувь»](../media/hubs/kids-shoes.png)](../media/hubs/kids-shoes.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/kids-shoes.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/kids/detskaya-obuv/)
+**[Видеопамятка · 35 секунд](../media/hubs/kids-shoes.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/kids/detskaya-obuv/)
 
 ## Карточки по теме
 

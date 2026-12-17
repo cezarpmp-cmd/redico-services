@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Строительные материалы»](../media/hubs/construction.png)](../media/hubs/construction.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/construction.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/build/)
+**[Видеопамятка · 35 секунд](../media/hubs/construction.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/build/)
 
 ## Подразделы
 

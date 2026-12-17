@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Пищевые продукты»](../media/hubs/food.png)](../media/hubs/food.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/food.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/food/)
+**[Видеопамятка · 35 секунд](../media/hubs/food.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/food/)
 
 ## Подразделы
 

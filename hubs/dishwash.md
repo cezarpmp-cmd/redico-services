@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Средства для мытья посуды»](../media/hubs/dishwash.png)](../media/hubs/dishwash.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/dishwash.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/home/sredstva-dlya-mytya-posudy/)
+**[Видеопамятка · 35 секунд](../media/hubs/dishwash.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/home/sredstva-dlya-mytya-posudy/)
 
 ## Карточки по теме
 

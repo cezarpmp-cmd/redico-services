@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Системы накопления энергии»](../media/hubs/storage.png)](../media/hubs/storage.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/storage.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/)
+**[Видеопамятка · 35 секунд](../media/hubs/storage.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/)
 
 ## Примеры комплектующих
 

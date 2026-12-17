@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Детские игрушки»](../media/hubs/toys.png)](../media/hubs/toys.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/toys.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/kids/igrushki/)
+**[Видеопамятка · 35 секунд](../media/hubs/toys.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/kids/igrushki/)
 
 ## Карточки по теме
 

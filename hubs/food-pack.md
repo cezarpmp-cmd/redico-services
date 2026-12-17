@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Пищевая упаковка»](../media/hubs/food-pack.png)](../media/hubs/food-pack.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/food-pack.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/pack/pischevaya-upakovka/)
+**[Видеопамятка · 35 секунд](../media/hubs/food-pack.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/pack/pischevaya-upakovka/)
 
 ## Карточки по теме
 

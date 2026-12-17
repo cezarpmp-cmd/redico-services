@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Кофе и чай»](../media/hubs/coffee.png)](../media/hubs/coffee.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/coffee.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/food/kofe-i-chay/)
+**[Видеопамятка · 35 секунд](../media/hubs/coffee.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/food/kofe-i-chay/)
 
 ## Карточки по теме
 

@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Автомобильные электрические узлы»](../media/hubs/auto-electric.png)](../media/hubs/auto-electric.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/auto-electric.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/auto/avtomobilnye-elektricheskie-uzly/)
+**[Видеопамятка · 35 секунд](../media/hubs/auto-electric.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/auto/avtomobilnye-elektricheskie-uzly/)
 
 ## Карточки по теме
 

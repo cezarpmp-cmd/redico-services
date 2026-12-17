@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Кабель и провод»](../media/hubs/cables.png)](../media/hubs/cables.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/cables.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/elec/kabel-i-provod/)
+**[Видеопамятка · 35 секунд](../media/hubs/cables.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/elec/kabel-i-provod/)
 
 ## Карточки по теме
 

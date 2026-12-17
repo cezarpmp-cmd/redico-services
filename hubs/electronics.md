@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Электроника и электротехника»](../media/hubs/electronics.png)](../media/hubs/electronics.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/electronics.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/elec/)
+**[Видеопамятка · 35 секунд](../media/hubs/electronics.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/elec/)
 
 ## Подразделы
 

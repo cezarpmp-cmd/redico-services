@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Химическая продукция»](../media/hubs/chemistry.png)](../media/hubs/chemistry.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/chemistry.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/chem/)
+**[Видеопамятка · 35 секунд](../media/hubs/chemistry.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/chem/)
 
 ## Подразделы
 

@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Одежда, обувь и текстиль»](../media/hubs/textile.png)](../media/hubs/textile.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/textile.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/light/)
+**[Видеопамятка · 35 секунд](../media/hubs/textile.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/light/)
 
 ## Подразделы
 

@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Посуда и кухонные принадлежности»](../media/hubs/dishes.png)](../media/hubs/dishes.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/dishes.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/home/posuda-i-kuhonnye-prinadlezhnosti/)
+**[Видеопамятка · 35 секунд](../media/hubs/dishes.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/home/posuda-i-kuhonnye-prinadlezhnosti/)
 
 ## Карточки по теме
 

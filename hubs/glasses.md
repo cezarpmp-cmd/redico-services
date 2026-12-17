@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Стаканы и бокалы»](../media/hubs/glasses.png)](../media/hubs/glasses.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/glasses.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/home/stakany-i-bokaly/)
+**[Видеопамятка · 35 секунд](../media/hubs/glasses.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/home/stakany-i-bokaly/)
 
 ## Карточки по теме
 

@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Генераторы и электростанции»](../media/hubs/generators.png)](../media/hubs/generators.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/generators.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/generatory-i-elektrostancii/)
+**[Видеопамятка · 35 секунд](../media/hubs/generators.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/generatory-i-elektrostancii/)
 
 ## Карточки по теме
 

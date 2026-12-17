@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Трикотаж и футболки»](../media/hubs/knitwear.png)](../media/hubs/knitwear.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/knitwear.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/light/trikotazh-i-futbolki/)
+**[Видеопамятка · 35 секунд](../media/hubs/knitwear.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/light/trikotazh-i-futbolki/)
 
 ## Карточки по теме
 

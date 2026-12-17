@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Сепараторы и промышленные центрифуги»](../media/hubs/centrifuges.png)](../media/hubs/centrifuges.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/centrifuges.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/separatory-i-centrifugi/)
+**[Видеопамятка · 35 секунд](../media/hubs/centrifuges.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/separatory-i-centrifugi/)
 
 ## Карточки по теме
 

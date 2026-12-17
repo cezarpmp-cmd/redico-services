@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Гидроизоляция и пароизоляция»](../media/hubs/membranes.png)](../media/hubs/membranes.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/membranes.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/build/gidroizolyaciya-i-paroizolyaciya/)
+**[Видеопамятка · 35 секунд](../media/hubs/membranes.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/build/gidroizolyaciya-i-paroizolyaciya/)
 
 ## Карточки по теме
 

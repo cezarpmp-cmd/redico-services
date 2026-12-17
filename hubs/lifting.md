@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Подъёмное оборудование»](../media/hubs/lifting.png)](../media/hubs/lifting.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/lifting.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/lift/)
+**[Видеопамятка · 35 секунд](../media/hubs/lifting.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/lift/)
 
 ## Карточки по теме
 

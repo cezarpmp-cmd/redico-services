@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Радиооборудование и шифрование»](../media/hubs/wireless.png)](../media/hubs/wireless.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/wireless.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/notif/)
+**[Видеопамятка · 35 секунд](../media/hubs/wireless.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/notif/)
 
 ## Карточки по теме
 

@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Водоподготовка и фильтрация»](../media/hubs/water.png)](../media/hubs/water.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/water.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/vodopodgotovka-i-filtraciya/)
+**[Видеопамятка · 35 секунд](../media/hubs/water.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/vodopodgotovka-i-filtraciya/)
 
 ## Карточки по теме
 

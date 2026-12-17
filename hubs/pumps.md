@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Насосное оборудование»](../media/hubs/pumps.png)](../media/hubs/pumps.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/pumps.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/nasosnoe-oborudovanie/)
+**[Видеопамятка · 35 секунд](../media/hubs/pumps.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/nasosnoe-oborudovanie/)
 
 ## Карточки по теме
 

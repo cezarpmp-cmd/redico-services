@@ -26,6 +26,12 @@ Workflow [Sync public REDICO website](../.github/workflows/sync-redico.yml): з�
 
 Материалы хабов хранятся в `data/hubs.json`. Поле `product_urls` содержит отобранные примеры из каталога, `keywords` — редакционные поисковые фразы без оценки частотности. Все ролики содержат титры. Иллюстрации взяты из Lucide 0.468.0, [лицензия](../media/icons/LICENSE).
 
-Для изменения титров установите FFmpeg, Pillow, PyMuPDF и шрифты Noto Sans и DejaVu Sans Mono. Команда `python3 scripts/hub_video.py food` пересобирает обложку и видео выбранной темы без звука и обновляет текст титров в `data/hub-narration.json`. Реплики диктора для трёх сцен хранятся отдельно в `data/hub-voice-text.json`. Без аргументов пересобираются все ролики. Для обновления каталога выполните `python3 scripts/hub_catalog.py` и `python3 scripts/render.py`. Проверки запускаются командой `python3 -m unittest discover -s tests`.
+Для изменения титров установите FFmpeg, Pillow и PyMuPDF. Команда `python3 scripts/hub_video.py food` пересобирает обложку и видео выбранной темы с сохранением существующей аудиодорожки и обновляет текст титров в `data/hub-narration.json`. Реплики диктора для трёх сцен хранятся отдельно в `data/hub-voice-text.json`. Без аргументов пересобираются все ролики. Для обновления каталога выполните `python3 scripts/hub_catalog.py` и `python3 scripts/render.py`. Проверки запускаются командой `python3 -m unittest discover -s tests`.
 
 [REDICO hub voiceovers](https://github.com/cezarpmp-cmd/redico-services/actions/workflows/hub-voice.yml) запускается при изменении сценариев в main и вручную. Для озвучки нужен секрет Actions `YANDEX_SPEECHKIT_API_KEY` с ключом сервисного аккаунта с доступом к синтезу речи. Если ключа нет, задание завершается ошибкой до синтеза. После сборки FFmpeg декодирует звук каждого ролика и проверяет длительность, уровень и пиковые значения во всех трёх сценах. Один полный запуск с ключом отправляет 180 фрагментов в Яндекс SpeechKit и может тарифицироваться. Аудиодорожки добавляются в MP4 после успешной обработки всего комплекта. Для ручного запуска выберите Run workflow на ветке main.
+
+## Оформление каталога REDICO
+
+В HTML, обложках и видео используйте Golos Text, графит `#21252B`, светлый фон `#F7F8FA` и акцент `#A93428`. Для наведения используйте `#86271E`. Зелёные оттенки исключены. Шрифт и [лицензия](../media/fonts/OFL.txt) включены в комплект.
+
+После сборки страниц и видео команда `python3 scripts/export_catalog.py ../export` создаёт автономный HTML и архив с локальными файлами.

@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Детская косметика»](../media/hubs/baby-care.png)](../media/hubs/baby-care.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/baby-care.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/cosm/detskaya-kosmetika/)
+**[Видеопамятка · 35 секунд](../media/hubs/baby-care.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/cosm/detskaya-kosmetika/)
 
 ## Карточки по теме
 

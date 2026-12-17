@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Средства связи»](../media/hubs/communications.png)](../media/hubs/communications.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/communications.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/svyaz/)
+**[Видеопамятка · 35 секунд](../media/hubs/communications.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/svyaz/)
 
 ## Карточки по теме
 

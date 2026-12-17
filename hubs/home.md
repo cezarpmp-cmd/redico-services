@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Товары для дома»](../media/hubs/home.png)](../media/hubs/home.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/home.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/home/)
+**[Видеопамятка · 35 секунд](../media/hubs/home.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/home/)
 
 ## Подразделы
 

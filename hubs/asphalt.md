@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Асфальтобетонные смеси»](../media/hubs/asphalt.png)](../media/hubs/asphalt.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/asphalt.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/build/asfaltobetonnye-smesi/)
+**[Видеопамятка · 35 секунд](../media/hubs/asphalt.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/build/asfaltobetonnye-smesi/)
 
 ## Карточки по теме
 

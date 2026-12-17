@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Автотовары и запчасти»](../media/hubs/auto.png)](../media/hubs/auto.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/auto.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/auto/)
+**[Видеопамятка · 35 секунд](../media/hubs/auto.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/auto/)
 
 ## Подразделы
 

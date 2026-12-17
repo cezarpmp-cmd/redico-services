@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Косметика и парфюмерия»](../media/hubs/cosmetics.png)](../media/hubs/cosmetics.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/cosmetics.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/cosm/)
+**[Видеопамятка · 35 секунд](../media/hubs/cosmetics.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/cosm/)
 
 ## Подразделы
 

@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Мебель»](../media/hubs/furnishings.png)](../media/hubs/furnishings.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/furnishings.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/home/mebel/)
+**[Видеопамятка · 35 секунд](../media/hubs/furnishings.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/home/mebel/)
 
 ## Карточки по теме
 

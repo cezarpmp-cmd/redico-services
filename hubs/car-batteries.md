@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Автомобильные аккумуляторы»](../media/hubs/car-batteries.png)](../media/hubs/car-batteries.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/car-batteries.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/auto/avtomobilnye-akkumulyatory/)
+**[Видеопамятка · 35 секунд](../media/hubs/car-batteries.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/auto/avtomobilnye-akkumulyatory/)
 
 ## Карточки по теме
 

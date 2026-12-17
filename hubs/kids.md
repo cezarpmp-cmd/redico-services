@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Детские товары и игрушки»](../media/hubs/kids.png)](../media/hubs/kids.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/kids.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/kids/)
+**[Видеопамятка · 35 секунд](../media/hubs/kids.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/kids/)
 
 ## Подразделы
 

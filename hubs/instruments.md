@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Промышленные измерительные приборы»](../media/hubs/instruments.png)](../media/hubs/instruments.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/instruments.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/promyshlennye-izmeritelnye-pribory/)
+**[Видеопамятка · 35 секунд](../media/hubs/instruments.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/promyshlennye-izmeritelnye-pribory/)
 
 ## Карточки по теме
 

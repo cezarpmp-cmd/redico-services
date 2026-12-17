@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Пожарная безопасность»](../media/hubs/fire.png)](../media/hubs/fire.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/fire.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/fire/)
+**[Видеопамятка · 35 секунд](../media/hubs/fire.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/fire/)
 
 ## Карточки по теме
 

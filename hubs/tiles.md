@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Керамогранит, клинкер и облицовка»](../media/hubs/tiles.png)](../media/hubs/tiles.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/tiles.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/build/keramogranit-klinker-i-oblicovka/)
+**[Видеопамятка · 35 секунд](../media/hubs/tiles.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/build/keramogranit-klinker-i-oblicovka/)
 
 ## Карточки по теме
 

@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Промышленная автоматизация»](../media/hubs/automation.png)](../media/hubs/automation.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/automation.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/roboty-i-avtomatizaciya/)
+**[Видеопамятка · 35 секунд](../media/hubs/automation.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/roboty-i-avtomatizaciya/)
 
 ## Карточки по теме
 

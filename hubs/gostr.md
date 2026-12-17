@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Продукция по ПП РФ № 2425»](../media/hubs/gostr.png)](../media/hubs/gostr.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/gostr.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/gostr/)
+**[Видеопамятка · 35 секунд](../media/hubs/gostr.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/gostr/)
 
 Само присутствие товара в каталоге не подтверждает, что изделие входит в перечень.
 

@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Бетон и железобетонные изделия»](../media/hubs/concrete.png)](../media/hubs/concrete.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/concrete.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/build/beton-i-zhbi/)
+**[Видеопамятка · 35 секунд](../media/hubs/concrete.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/build/beton-i-zhbi/)
 
 ## Карточки по теме
 

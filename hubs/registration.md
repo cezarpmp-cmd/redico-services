@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Государственная регистрация»](../media/hubs/registration.png)](../media/hubs/registration.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/registration.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/sgr/)
+**[Видеопамятка · 35 секунд](../media/hubs/registration.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/sgr/)
 
 ## Карточки по теме
 

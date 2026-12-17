@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Худи и свитшоты»](../media/hubs/hoodies.png)](../media/hubs/hoodies.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/hoodies.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/light/hudi-i-svitshoty/)
+**[Видеопамятка · 35 секунд](../media/hubs/hoodies.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/light/hudi-i-svitshoty/)
 
 ## Карточки по теме
 

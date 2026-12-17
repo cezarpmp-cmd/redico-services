@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Бытовая техника»](../media/hubs/domestic.png)](../media/hubs/domestic.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/domestic.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/elec/bytovaya-tehnika/)
+**[Видеопамятка · 35 секунд](../media/hubs/domestic.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/elec/bytovaya-tehnika/)
 
 ## Карточки по теме
 

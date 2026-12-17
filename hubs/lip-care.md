@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Помады и блески для губ»](../media/hubs/lip-care.png)](../media/hubs/lip-care.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/lip-care.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/cosm/pomady-i-bleski-dlya-gub/)
+**[Видеопамятка · 35 секунд](../media/hubs/lip-care.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/cosm/pomady-i-bleski-dlya-gub/)
 
 ## Карточки по теме
 

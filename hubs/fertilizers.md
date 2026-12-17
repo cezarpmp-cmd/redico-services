@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Удобрения и технические соли»](../media/hubs/fertilizers.png)](../media/hubs/fertilizers.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/fertilizers.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/chem/udobreniya-i-tehnicheskie-soli/)
+**[Видеопамятка · 35 секунд](../media/hubs/fertilizers.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/chem/udobreniya-i-tehnicheskie-soli/)
 
 ## Карточки по теме
 

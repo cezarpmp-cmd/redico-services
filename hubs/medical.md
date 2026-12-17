@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Медицинские изделия»](../media/hubs/medical.png)](../media/hubs/medical.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/medical.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/med/)
+**[Видеопамятка · 35 секунд](../media/hubs/medical.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/med/)
 
 ## Карточки по теме
 

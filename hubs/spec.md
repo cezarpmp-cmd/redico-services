@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Транспорт, спецтехника и навесное оборудование»](../media/hubs/spec.png)](../media/hubs/spec.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/spec.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/spec/)
+**[Видеопамятка · 35 секунд](../media/hubs/spec.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/spec/)
 
 ## Карточки по теме
 

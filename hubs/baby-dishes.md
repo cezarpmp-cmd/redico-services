@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Детская посуда и соски»](../media/hubs/baby-dishes.png)](../media/hubs/baby-dishes.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/baby-dishes.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/kids/detskaya-posuda-i-soski/)
+**[Видеопамятка · 35 секунд](../media/hubs/baby-dishes.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/kids/detskaya-posuda-i-soski/)
 
 ## Карточки по теме
 

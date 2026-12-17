@@ -2,33 +2,49 @@
 <html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Товарные хабы REDICO</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#102e39;font:17px/1.53 Arial,sans-serif}
-header{background:#102e39;color:#fff}main,nav{max-width:1320px;margin:auto;padding:0 5%}
+@font-face{font-family:Golos;src:url("media/fonts/GolosText.ttf") format("truetype");font-weight:400 900;font-display:swap}
+:root{--accent:#a93428;--hover:#86271e;--ink:#21252b;--paper:#f7f8fa;--line:#dee4ec;--muted:#505865;accent-color:var(--accent);color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:#24282e;font:400 17px/1.53 Golos,Arial,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line)}
+main,nav{width:min(1280px,100% - 2 * clamp(16px,4vw,48px));margin:auto}
 nav,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-nav{height:80px}a{color:#10604e;text-underline-offset:4px}nav a,.tile,.action{text-decoration:none}
-nav a{color:inherit}nav a:first-child{font:bold 26px Arial;letter-spacing:-1px}nav b{color:#bef277}
-main{padding-bottom:70px}h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,5vw,68px);line-height:1.04;letter-spacing:-.045em;max-width:980px;overflow-wrap:anywhere}
-h2{font-size:26px;letter-spacing:-.03em;line-height:1.15;margin:36px 0 16px}
-.intro{padding:50px 0 28px}.intro p{max-width:740px;font-size:19px;margin:17px 0 0}
-.filters{display:grid;grid-template-columns:1.55fr 1fr;gap:14px}
-@media(max-width:780px){.filters{grid-template-columns:minmax(0,1fr);gap:10px}}
-#clear{font:inherit;color:#10604e;background:none;border:0;text-decoration:underline;cursor:pointer;padding:10px 0}
-input,select{min-width:0;width:100%;padding:19px 22px;background:white;border:1px solid #78918a;border-radius:8px;font:inherit;color:inherit}
-:focus-visible{outline:3px solid #199376;outline-offset:3px}
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,315px),1fr));gap:16px}
-.tile{border:1px solid #c9d4cd;color:inherit;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:15px;background:#fff;transition:background .16s}
-.tile:hover{background:#e2fac3;border-color:#548a53}.tile h3{font-size:23px;line-height:1.15;letter-spacing:-.02em;overflow-wrap:anywhere}
-.tile p{color:#405c60;font-size:15px}.tile img{width:49px;height:49px;background:#bef277;border-radius:50%;padding:10px}
-small,.count{font:14px monospace;color:#45645d}.tile small{margin-top:auto;padding-top:6px}
-.action{display:inline-block;background:#bef277;color:#102e39;font-weight:bold;padding:11px 18px;border-radius:6px}
-.action:hover{background:#99df5d}.crumb{padding:32px 0 0}.detail{display:grid;grid-template-columns:1.15fr 1fr;gap:4vw;align-items:start}
-video{width:100%;aspect-ratio:16/9;display:block;background:#102e39;border-radius:12px}
-.line{padding:15px 0;border-top:1px solid #c5d2cd}.line p{margin-top:7px}.line a{font-weight:bold}
-.chips{display:flex;gap:10px;flex-wrap:wrap}.chips a{background:#e3eae2;border-radius:6px;padding:9px 13px;text-decoration:none}
-#results{margin:24px 0 18px}.note{margin:22px 0;color:#425b57}footer{margin-top:48px;border-top:1px solid #aebfb7;padding-top:22px}
-@media(max-width:780px){.detail{display:block}.intro{padding:32px 0 22px}nav{height:66px;font-size:14px}nav a:first-child{font-size:22px}.tile{padding:18px}.intro p{font-size:17px}h2{font-size:23px}}
+nav{min-height:75px}a{color:var(--accent);text-underline-offset:4px}a:hover{color:var(--hover)}
+nav a,.tile,.action{text-decoration:none}
+nav a:first-child{color:var(--ink);font-weight:850;font-size:30px;letter-spacing:-.03em}
+nav b{color:var(--accent);font-weight:850}
+.action{display:inline-block;background:var(--accent);color:white;font-weight:600;padding:13px 22px;border-radius:12px;font-size:16px}
+.action:hover{background:var(--hover);color:white}
+main{padding-bottom:64px}h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.16;letter-spacing:-.025em;font-weight:700;color:var(--ink);overflow-wrap:anywhere}
+h1{font-size:clamp(30px,3.6vw,48px)}h2{font-size:clamp(24px,2.1vw,30px);margin:32px 0 16px}
+.intro{padding:32px 0 24px}.intro p{max-width:880px;font-size:18px;margin:12px 0 0;color:var(--muted)}
+.filters{display:grid;grid-template-columns:1.6fr 1fr;gap:14px}
+#clear{font:inherit;color:var(--accent);background:none;border:0;text-decoration:underline;cursor:pointer;padding:10px 0}
+input,select{min-width:0;width:100%;padding:16px 18px;background:white;border:1px solid #b9c0ca;border-radius:12px;font:inherit;color:inherit}
+input{padding-left:52px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23505865' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15l6 6'/%3E%3C/svg%3E") no-repeat 18px center/22px}
+input::placeholder{color:#626b78}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px}
+.tile,.detail section,.summary{border:1px solid var(--line);border-radius:20px;padding:24px;background:#fff;min-width:0}
+.tile{color:inherit;display:flex;flex-direction:column;gap:13px;transition:border-color .16s}
+.tile:hover{border-color:var(--accent)}.tile:hover h3{color:var(--accent)}
+.tile h3{font-size:23px}.tile p{color:var(--muted);font-size:16px}
+.tile img{width:50px;height:50px;background:var(--accent);border-radius:13px;padding:11px}
+.tile .row span{color:var(--accent);font-size:24px}
+small,.count{font-size:15px;color:var(--muted)}.tile small{margin-top:auto;border-top:1px solid var(--line);padding-top:14px;display:flex;justify-content:space-between}
+small b:before{content:"";display:inline-block;border:6px solid transparent;border-left:9px solid var(--accent);vertical-align:-1px}small b{color:var(--accent);font-weight:600}
+.crumb{padding:26px 0 0}.crumb+.intro{padding-top:16px}
+.detail{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;align-items:start}
+video{width:100%;aspect-ratio:16/9;display:block;background:var(--ink);border-radius:12px}
+.line{padding:15px 0;border-top:1px solid var(--line)}.line p{margin-top:7px}.line a{font-weight:600}
+.chips{display:flex;gap:10px;flex-wrap:wrap}.chips a{background:var(--paper);border-radius:10px;padding:9px 13px;text-decoration:none}
+#results{margin:21px 0 16px}.note{margin:18px 0;color:var(--muted)}footer{margin-top:40px;border-top:1px solid var(--line);padding-top:22px}
+.summary{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:24px;margin-bottom:20px}
+.summary b{display:block;color:var(--ink);margin-bottom:5px}.summary div{font-size:16px;color:var(--muted)}
+@media(max-width:780px){.detail,.filters,.summary{grid-template-columns:minmax(0,1fr);gap:12px}.intro{padding:24px 0 18px}nav{min-height:66px;gap:8px}nav a:first-child{font-size:23px}.action{font-size:14px;padding:12px 14px}.tile,.detail section,.summary{padding:18px}.intro p{font-size:16px}.tiles{gap:14px}.summary{margin-bottom:12px}input,select{font-size:16px}.tile h3{font-size:21px}}
 </style>
-<header><nav><a href="#catalog">REDICO<b>.</b></a><a href="https://redico.ru/kontakty/">Запросить расчёт →</a></nav></header>
+<header><nav><a href="#catalog">REDICO<b>.</b></a><a class="action" href="https://redico.ru/kontakty/">Получить расчёт</a></nav></header>
 <main id="main"></main>
 <script>
 const data=/*DATA*/;
@@ -56,7 +72,7 @@ function catalog(){
    if(group && (h.parent||h.id)!==group) return false;
    const txt=norm([h.name,...h.keywords,...h.product_labels,...h.service_ids.map(k=>data.services[k][0])].join(' '));return words.every(w=>txt.includes(w))});
   document.querySelector('#results').textContent=matches.length?'Найдено разделов — '+matches.length+' из '+hubs.length:'Совпадений нет. Попробуйте часть названия товара.';
-  document.querySelector('.tiles').innerHTML=matches.map(h=>`<a class="tile" href="#${h.id}"><div class="row"><img alt="" src="${asset('media/icons/'+h.icon+'.svg')}"><span aria-hidden="true">→</span></div><h3>${esc(h.name)}</h3><p>${h.product_labels.map(esc).join(' · ')}</p><small>▶ 00:35　 /　 Услуг — ${h.service_ids.length}</small></a>`).join('');
+  document.querySelector('.tiles').innerHTML=matches.map(h=>`<a class="tile" href="#${h.id}"><div class="row"><img alt="" src="${asset('media/icons/'+h.icon+'.svg')}"><span aria-hidden="true">→</span></div><h3>${esc(h.name)}</h3><p>${h.product_labels.map(esc).join(' · ')}</p><small><b>00:35</b><span>Услуг — ${h.service_ids.length}</span></small></a>`).join('');
  }
  input.oninput=select.onchange=filter;
  clear.onclick=()=>{input.value=select.value='';filter();input.focus()};
@@ -73,13 +89,16 @@ function view(){
  const path='media/hubs/'+h.id;
  main.innerHTML=`<div class="crumb">${a('#catalog','← Все разделы')}${parent?'　/　'+local(parent):''}</div>
  <div class="intro"><h1>${esc(h.name)}</h1><p>${esc(h.summary)}</p></div>
+ <div class="summary"><div><b>Какие документы нужны</b>Выбор зависит от назначения и характеристик товара. <a href="${esc(h.url)}">Условия для этой продукции</a></div>
+ <div><b>Стоимость</b>Расчёт после идентификации продукции с учётом необходимых испытаний.</div>
+ <div><b>Срок оформления</b>Уточняется по схеме оценки и программе испытаний.</div></div>
  <div class="detail"><section><video controls playsinline preload="metadata" poster="${asset(path+'.png')}" src="${asset(path+'.mp4')}" aria-label="Видеопамятка"></video>
  <h2>${h.id==='storage'?'Примеры комплектующих':'Примеры продукции'}</h2>${h.product_urls.map((u,i)=>line(u,h.product_labels[i])).join('')}
  ${children.length?'<h2>Подразделы</h2><div class="chips">'+children.map(local).join('')+'</div>':''}
  ${h.case_ids.length?'<h2>Кейсы REDICO</h2>'+h.case_ids.map(k=>line(data.cases[k][1],data.cases[k][0])).join(''):''}</section>
  <section><h2 style="margin-top:12px">Выбор услуги</h2>${h.service_ids.map(k=>line(data.services[k][1],data.services[k][0],h.guidance[k])).join('')}
- <h2>Для расчёта</h2><p>${esc(h.request)}</p><p class="note">Применимость требований зависит от назначения и характеристик конкретного изделия.</p>
- <a class="action" href="https://redico.ru/kontakty/">Запросить расчёт →</a></section></div>
+ <h2>Что прислать для расчёта</h2><p>${esc(h.request)}</p><p class="note">Применимость требований зависит от назначения и характеристик конкретного изделия.</p>
+ <a class="action" href="https://redico.ru/kontakty/">Получить расчёт</a></section></div>
  <footer>${a(h.url,'Открыть раздел REDICO →')}<p class="note">${h.keywords.map(esc).join(' · ')}</p></footer>`;
  window.scrollTo(0,0);
 }

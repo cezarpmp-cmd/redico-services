@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Коляски и детские автокресла»](../media/hubs/car-seats.png)](../media/hubs/car-seats.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/car-seats.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/kids/kolyaski-i-avtokresla/)
+**[Видеопамятка · 35 секунд](../media/hubs/car-seats.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/kids/kolyaski-i-avtokresla/)
 
 ## Карточки по теме
 

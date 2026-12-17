@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Конфеты и драже»](../media/hubs/sweets.png)](../media/hubs/sweets.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/sweets.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/food/konfety-i-drazhe/)
+**[Видеопамятка · 35 секунд](../media/hubs/sweets.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/food/konfety-i-drazhe/)
 
 ## Карточки по теме
 

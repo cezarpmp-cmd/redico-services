@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Инструмент и оснастка»](../media/hubs/tools.png)](../media/hubs/tools.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/tools.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/tools/)
+**[Видеопамятка · 35 секунд](../media/hubs/tools.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/tools/)
 
 ## Подразделы
 

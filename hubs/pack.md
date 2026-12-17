@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Упаковка и тара»](../media/hubs/pack.png)](../media/hubs/pack.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/pack.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/pack/)
+**[Видеопамятка · 35 секунд](../media/hubs/pack.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/pack/)
 
 ## Подразделы
 

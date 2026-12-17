@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Аккумуляторы и пауэрбанки»](../media/hubs/batteries.png)](../media/hubs/batteries.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/batteries.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/elec/akkumulyatory/)
+**[Видеопамятка · 35 секунд](../media/hubs/batteries.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/elec/akkumulyatory/)
 
 ## Карточки по теме
 

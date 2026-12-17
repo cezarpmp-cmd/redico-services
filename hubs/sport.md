@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Спортивные товары и инвентарь»](../media/hubs/sport.png)](../media/hubs/sport.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/sport.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/sport/)
+**[Видеопамятка · 35 секунд](../media/hubs/sport.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/sport/)
 
 См. также [Средства индивидуальной защиты](protection.md)
 

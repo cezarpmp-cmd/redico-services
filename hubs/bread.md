@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Хлеб и выпечка»](../media/hubs/bread.png)](../media/hubs/bread.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/bread.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/food/hleb-i-vypechka/)
+**[Видеопамятка · 35 секунд](../media/hubs/bread.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/food/hleb-i-vypechka/)
 
 ## Карточки по теме
 

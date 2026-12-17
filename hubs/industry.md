@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Промышленное оборудование»](../media/hubs/industry.png)](../media/hubs/industry.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/industry.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/)
+**[Видеопамятка · 35 секунд](../media/hubs/industry.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/)
 
 ## Подразделы
 

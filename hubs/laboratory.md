@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Лабораторное оборудование»](../media/hubs/laboratory.png)](../media/hubs/laboratory.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/laboratory.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/laboratornye-pribory-i-rashodniki/)
+**[Видеопамятка · 35 секунд](../media/hubs/laboratory.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/laboratornye-pribory-i-rashodniki/)
 
 ## Карточки по теме
 

@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Дрели и шуруповёрты»](../media/hubs/drills.png)](../media/hubs/drills.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/drills.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/tools/dreli-shurupoverty/)
+**[Видеопамятка · 35 секунд](../media/hubs/drills.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/tools/dreli-shurupoverty/)
 
 ## Карточки по теме
 

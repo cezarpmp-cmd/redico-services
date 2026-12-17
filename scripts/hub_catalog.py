@@ -32,7 +32,7 @@ def build():
         video = f'../media/hubs/{slug}'
         page = [' · '.join(nav), '# '+h['name'], '> **С чего начать**<br>\n> '+h['summary'],
                 f'[![Видеопамятка по теме «{h["name"]}»]({video}.png)]({video}.mp4)',
-                f'**[▶ Видеопамятка · 35 секунд]({video}.mp4)** · [Страница на redico.ru]({h["url"]})']
+                f'**[Видеопамятка · 35 секунд]({video}.mp4)** · [Страница на redico.ru]({h["url"]})']
         if children[slug]:
             page.extend(['## Подразделы',' · '.join(map(link,children[slug]))])
         if slug in ('sport','protection'):

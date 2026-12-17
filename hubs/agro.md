@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Агропродукция и корма»](../media/hubs/agro.png)](../media/hubs/agro.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/agro.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/agro/)
+**[Видеопамятка · 35 секунд](../media/hubs/agro.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/agro/)
 
 ## Карточки по теме
 

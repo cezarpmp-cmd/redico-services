@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Конвейеры и транспортёры»](../media/hubs/conveyors.png)](../media/hubs/conveyors.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/conveyors.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/konveyery-i-transportery/)
+**[Видеопамятка · 35 секунд](../media/hubs/conveyors.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/equip/konveyery-i-transportery/)
 
 ## Карточки по теме
 

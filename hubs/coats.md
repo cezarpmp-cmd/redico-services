@@ -7,7 +7,7 @@
 
 [![Видеопамятка по теме «Верхняя одежда»](../media/hubs/coats.png)](../media/hubs/coats.mp4)
 
-**[▶ Видеопамятка · 35 секунд](../media/hubs/coats.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/light/verhnyaya-odezhda/)
+**[Видеопамятка · 35 секунд](../media/hubs/coats.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/light/verhnyaya-odezhda/)
 
 ## Карточки по теме
 
