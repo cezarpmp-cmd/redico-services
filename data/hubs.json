@@ -1757,5 +1757,325 @@
     },
     "request": "Укажите изготовителя и перечень моделей. Приложите фото маркировки и описание различий между изделиями.",
     "parent": "industry"
+  },
+  {
+    "id": "tiles",
+    "name": "Керамогранит, клинкер и облицовка",
+    "summary": "Укажите место укладки и тип основания. Для фасада опишите крепление плит, для пола укажите ожидаемую нагрузку и условия увлажнения.",
+    "service_ids": [
+      "building-materials",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/build/keramogranit-klinker-i-oblicovka/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/build/keramogranit-krupnoformatnyy/",
+      "https://redico.ru/produkciya/build/keramogranit-polirovannyy/"
+    ],
+    "product_labels": [
+      "Крупноформатный керамогранит",
+      "Полированный керамогранит"
+    ],
+    "keywords": [
+      "сертификация керамогранита",
+      "испытания облицовочной плитки"
+    ],
+    "icon": "grid-2x2",
+    "guidance": {
+      "building-materials": "Уточните, поставляется отдельная плитка или фасадная система в сборе.",
+      "tests": "Согласуйте проверку водопоглощения, прочности и морозостойкости с учётом места применения."
+    },
+    "request": "Приложите чертёж узла крепления, размеры плит и описание поверхности.",
+    "parent": "construction"
+  },
+  {
+    "id": "coffee",
+    "name": "Кофе и чай",
+    "summary": "Разделите чай, кофе и смеси с добавками. Укажите состав, степень обработки, форму выпуска и способ заваривания.",
+    "service_ids": [
+      "food-declaration",
+      "food-label"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/food/kofe-i-chay/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/food/chay-puer/",
+      "https://redico.ru/produkciya/food/kofe-molotyy/"
+    ],
+    "product_labels": [
+      "Чай пуэр",
+      "Молотый кофе"
+    ],
+    "keywords": [
+      "декларация на кофе",
+      "маркировка чая"
+    ],
+    "icon": "coffee",
+    "guidance": {
+      "food-declaration": "Сравните составы и изготовителей по каждой линейке, включая ароматизированные смеси.",
+      "food-label": "Проверьте, как на этикетке обозначены вид продукта, добавки, масса и условия хранения."
+    },
+    "request": "Пришлите рецептуры, макеты упаковки и сведения о производстве и фасовке.",
+    "parent": "food"
+  },
+  {
+    "id": "sweets",
+    "name": "Конфеты и драже",
+    "summary": "Опишите начинку, глазурь и корпус конфеты по отдельности. Отметьте орехи, молочные ингредиенты и другие аллергены.",
+    "service_ids": [
+      "food-declaration",
+      "food-label"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/food/konfety-i-drazhe/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/food/konfety-drazhe/",
+      "https://redico.ru/produkciya/food/konfety-tryufeli/"
+    ],
+    "product_labels": [
+      "Конфеты драже",
+      "Конфеты трюфели"
+    ],
+    "keywords": [
+      "декларирование конфет",
+      "маркировка драже"
+    ],
+    "icon": "candy",
+    "guidance": {
+      "food-declaration": "Сравните технологии изготовления и сроки годности изделий с разными начинками.",
+      "food-label": "Сверьте сведения об аллергенах на индивидуальной обёртке и на коробке ассорти."
+    },
+    "request": "Для набора приложите перечень всех видов конфет и образец этикетки общей упаковки.",
+    "parent": "food"
+  },
+  {
+    "id": "conveyors",
+    "name": "Конвейеры и транспортёры",
+    "summary": "Укажите тип привода, скорость и характер груза. Покажите точки загрузки и выгрузки, ограждения и места аварийной остановки.",
+    "service_ids": [
+      "machines",
+      "safety-justification"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/equip/konveyery-i-transportery/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/equip/cepnoy-konveyer/",
+      "https://redico.ru/produkciya/equip/konveyer-dlya-butylok/"
+    ],
+    "product_labels": [
+      "Цепной конвейер",
+      "Конвейер для бутылок"
+    ],
+    "keywords": [
+      "сертификация конвейеров",
+      "безопасность ленточного транспортёра"
+    ],
+    "icon": "route",
+    "guidance": {
+      "machines": "Уточните, работает ли транспортёр самостоятельно или только в составе линии.",
+      "safety-justification": "Покажите, как исключён доступ к движущимся частям при работе и обслуживании."
+    },
+    "request": "Приложите схему линии с границами поставки, перечень приводов и описание блокировок.",
+    "parent": "industry"
+  },
+  {
+    "id": "centrifuges",
+    "name": "Сепараторы и промышленные центрифуги",
+    "summary": "Укажите состав разделяемой смеси, частоту вращения ротора и предельную загрузку. Отметьте температуру и давление в рабочей камере.",
+    "service_ids": [
+      "machines",
+      "safety-justification"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/equip/separatory-i-centrifugi/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/equip/centrifuga-promyshlennaya/",
+      "https://redico.ru/produkciya/equip/centrifuga-separator/"
+    ],
+    "product_labels": [
+      "Центрифуга промышленная",
+      "Центрифуга-сепаратор"
+    ],
+    "keywords": [
+      "сертификация промышленной центрифуги",
+      "документы на сепаратор"
+    ],
+    "icon": "orbit",
+    "guidance": {
+      "machines": "Опишите режим загрузки, привод и способ удаления осадка.",
+      "safety-justification": "Покажите блокировку крышки, контроль оборотов и порядок остановки при дисбалансе."
+    },
+    "request": "Приложите разрез рабочей камеры и описание контроля вибрации и разбалансировки.",
+    "parent": "industry"
+  },
+  {
+    "id": "dishwash",
+    "name": "Средства для мытья посуды",
+    "summary": "Разделите средства для ручной и машинной мойки. Укажите концентрацию рабочего раствора и способ ополаскивания посуды.",
+    "service_ids": [
+      "sgr-cleaning",
+      "sds"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/home/sredstva-dlya-mytya-posudy/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/home/geli-dlya-mytya-posudy/",
+      "https://redico.ru/produkciya/home/koncentraty-dlya-mytya-posudy/"
+    ],
+    "product_labels": [
+      "Гели для мытья посуды",
+      "Концентраты для мытья посуды"
+    ],
+    "keywords": [
+      "СГР на средство для мытья посуды",
+      "паспорт безопасности моющего средства"
+    ],
+    "icon": "droplets",
+    "guidance": {
+      "sgr-cleaning": "Уточните область применения и наличие заявлений о дезинфекции.",
+      "sds": "Сверьте сведения об опасности концентрата и мерах защиты при разведении."
+    },
+    "request": "Приложите состав с долями компонентов, инструкцию по дозированию и макет этикетки.",
+    "parent": "home"
+  },
+  {
+    "id": "drills",
+    "name": "Дрели и шуруповёрты",
+    "summary": "Разделите сетевые и аккумуляторные модели. Укажите напряжение, частоту вращения и наличие ударного режима.",
+    "service_ids": [
+      "machines",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/tools/dreli-shurupoverty/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/tools/drel-akkumulyatornaya/",
+      "https://redico.ru/produkciya/tools/drel-setevaya/"
+    ],
+    "product_labels": [
+      "Дрель аккумуляторная",
+      "Дрель сетевая"
+    ],
+    "keywords": [
+      "сертификация дрели",
+      "документы на аккумуляторный шуруповёрт"
+    ],
+    "icon": "drill",
+    "guidance": {
+      "machines": "Сравните режимы работы, мощность и устройство патрона по моделям.",
+      "tests": "Уточните, какие комплектации и блоки питания войдут в программу испытаний."
+    },
+    "request": "Приложите фото маркировки инструмента, батареи и зарядного устройства. Отметьте комплекты без аккумулятора.",
+    "parent": "tools"
+  },
+  {
+    "id": "fertilizers",
+    "name": "Удобрения и технические соли",
+    "summary": "Укажите химический состав, содержание действующих веществ и назначение продукта. Разделите удобрения для внесения в почву и соли для промышленных процессов.",
+    "service_ids": [
+      "sds",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/chem/udobreniya-i-tehnicheskie-soli/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/chem/azotnoe-mineralnoe-udobrenie/",
+      "https://redico.ru/produkciya/chem/kaliynoe-mineralnoe-udobrenie/"
+    ],
+    "product_labels": [
+      "Азотное минеральное удобрение",
+      "Калийное минеральное удобрение"
+    ],
+    "keywords": [
+      "документы на минеральные удобрения",
+      "паспорт безопасности технической соли"
+    ],
+    "icon": "leaf",
+    "guidance": {
+      "sds": "Сопоставьте данные о составе с условиями хранения и перевозки.",
+      "tests": "Согласуйте методы определения доли питательных веществ и примесей. Протокол сам по себе не подтверждает регистрацию."
+    },
+    "request": "Передайте спецификацию с примесями, форму выпуска и инструкцию по применению.",
+    "parent": "chemistry"
+  },
+  {
+    "id": "kids-shoes",
+    "name": "Детская обувь",
+    "summary": "Разделите модели по возрасту ребёнка и сезону. Укажите материалы верха, подкладки, стельки и подошвы для каждого артикула.",
+    "service_ids": [
+      "certificate",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/kids/detskaya-obuv/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/kids/akvashuzy-i-obuv-dlya-basseyna-detskie/",
+      "https://redico.ru/produkciya/kids/detskie-krossovki-sandalii-i-botinki/"
+    ],
+    "product_labels": [
+      "Детские аквашузы",
+      "Детские кроссовки, сандалии и ботинки"
+    ],
+    "keywords": [
+      "сертификация детской обуви",
+      "испытания детских кроссовок"
+    ],
+    "icon": "footprints",
+    "guidance": {
+      "certificate": "Проверьте возрастную группу и назначение. Обувь для бассейна выделите отдельно от повседневной.",
+      "tests": "Сравните материалы, способ крепления подошвы и конструкцию задника."
+    },
+    "request": "Приложите размерную сетку, фотографии обуви и образец маркировки с назначением модели.",
+    "parent": "kids"
+  },
+  {
+    "id": "auto-electric",
+    "name": "Автомобильные электрические узлы",
+    "summary": "Укажите назначение узла, напряжение бортовой сети и совместимые модели автомобилей. Отметьте, влияет ли отказ узла на безопасность движения.",
+    "service_ids": [
+      "transport",
+      "tests"
+    ],
+    "case_ids": [],
+    "url": "https://redico.ru/produkciya/auto/avtomobilnye-elektricheskie-uzly/",
+    "source_status": "page_retrieved",
+    "observed_on": "2026-12-17",
+    "product_urls": [
+      "https://redico.ru/produkciya/auto/generator-avtomobilnyy/",
+      "https://redico.ru/produkciya/auto/datchik-abs/"
+    ],
+    "product_labels": [
+      "Генератор автомобильный",
+      "Датчик ABS"
+    ],
+    "keywords": [
+      "сертификация автомобильного генератора",
+      "испытания автомобильных датчиков"
+    ],
+    "icon": "plug-zap",
+    "guidance": {
+      "transport": "Опишите место установки и функцию узла в конкретной системе автомобиля.",
+      "tests": "Согласуйте рабочие режимы, нагрузку и условия испытаний для каждой модификации."
+    },
+    "request": "Приложите схему подключения, каталожные номера и перечень совместимых транспортных средств.",
+    "parent": "auto"
   }
 ]

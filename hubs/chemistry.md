@@ -9,6 +9,10 @@
 
 **[▶ Видеопамятка · 35 секунд](../media/hubs/chemistry.mp4)** · [Страница на redico.ru](https://redico.ru/produkciya/chem/)
 
+## Подразделы
+
+[Удобрения и технические соли](fertilizers.md)
+
 ## Карточки по теме
 
 - [Автомобильный герметик](https://redico.ru/produkciya/chem/avtomobilnyy-germetik/)

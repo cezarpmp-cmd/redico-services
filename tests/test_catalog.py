@@ -60,7 +60,7 @@ class Tests(unittest.TestCase):
     def test_hub_media_and_search(self):
         hubs = read("hubs")
         narration = read("hub-narration")
-        self.assertGreaterEqual(len(hubs), 50)
+        self.assertGreaterEqual(len(hubs), 60)
         self.assertEqual(set(narration), {h["id"] for h in hubs})
         for h in hubs:
             with self.subTest(hub=h["id"]):
