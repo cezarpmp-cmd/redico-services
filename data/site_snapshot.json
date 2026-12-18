@@ -4,13 +4,13 @@
   "pages": {
     "https://redico.ru/": {
       "title": "Сертификация продукции, испытания и лицензии | REDICO",
-      "h1": "Узнайте, какие документы нужны вашему товару",
-      "sha256": "0d976e2e04bdc6e0dd3acb608c38bd1c047269782f28dadfb6609b3c11affd3a"
+      "h1": "Сертификация продукции и услуг",
+      "sha256": "8a25940c07720b89d163b054f51840603b03080468a22dbf52da9bfb64283114"
     },
     "https://redico.ru/deklaraciya/": {
       "title": "Декларация о соответствии ЕАЭС — оформление, цена и сроки в Москве",
       "h1": "Оформление декларации о соответствии ТР ТС и ЕАЭС",
-      "sha256": "3f5d61575c68f7b5b193298fe3b9aa63bbe5c949e9de8f971861e6a496a11c35"
+      "sha256": "8963d8b0d39db7ae0f3efc170c46a973a3855c59a0ae73b6e70328614658da8e"
     },
     "https://redico.ru/dobrovolnaya-sertifikaciya/": {
       "title": "Добровольная сертификация продукции и услуг — цены | REDICO",
@@ -95,7 +95,7 @@
     "https://redico.ru/licenziya-res-vchu/": {
       "title": "Ввоз РЭС и ВЧУ — лицензия Минпромторга и реестр ЕАЭС | REDICO",
       "h1": "Лицензия на ввоз РЭС и ВЧУ",
-      "sha256": "375b025c0d7d123ed9e76919f0d1c318543468f9908ef3d334299a799f539d86"
+      "sha256": "e664eb53c43cee235b3e53979f79241255e65305cf284eca459dbbd358c92a6d"
     },
     "https://redico.ru/markirovka-pishchevoy-produkcii/": {
       "title": "Проверка и разработка маркировки пищевой продукции — REDICO",
@@ -110,7 +110,7 @@
     "https://redico.ru/notifikaciya/": {
       "title": "Нотификация ФСБ и КНБ — реестр ЕАЭС, оформление от 30 000 ₽ | REDICO",
       "h1": "Нотификация ФСБ и КНБ для ввоза товаров в ЕАЭС",
-      "sha256": "7ebec4c44b5c7c78dd556fc4177243e6b121edfaba4d8271ec5482a2e5ceccf2"
+      "sha256": "afdfdc05335cccaf9fa95b70522105372e9147da75933bfd17439637d896de98"
     },
     "https://redico.ru/oformlenie-sertifikata-proishozhdeniya/": {
       "title": "Сертификат происхождения общей формы: оформление | REDICO",
@@ -119,8 +119,8 @@
     },
     "https://redico.ru/otkaznoe-pismo/": {
       "title": "Отказное письмо на продукцию — проверка и оформление от 5 500 ₽",
-      "h1": "Отказное письмо на продукцию",
-      "sha256": "208b401b5c01aa9a894eb089cd67e81aa0b5233e479e655022a6a7a7746f3e1f"
+      "h1": "Оформить отказное письмо на продукцию",
+      "sha256": "7c3cb944207821998357aa97a09ce9a2be2a326c75d7c6ada280560a51fd581c"
     },
     "https://redico.ru/pasport-bezopasnosti-sds/": {
       "title": "Паспорт безопасности химической продукции SDS и MSDS | REDICO",
@@ -475,7 +475,7 @@
     "https://redico.ru/sertifikaciya-dlya-importerov/": {
       "title": "Сертификация импортной продукции для ввоза в ЕАЭС — REDICO",
       "h1": "Сертификация импортной продукции",
-      "sha256": "e88e52c8ae5a44681dfd39349764e5a74e41bbd866335be0566edd8efda70762"
+      "sha256": "fed7798227aa1e43ebdc1bcb65335f1171558d1812cb353a6065bd39ab282fb4"
     },
     "https://redico.ru/sertifikaciya-dlya-inostrannyh-proizvoditeley/": {
       "title": "Сертификация иностранных производителей в ЕАЭС — EAC | REDICO",
@@ -485,7 +485,7 @@
     "https://redico.ru/sertifikaciya-dlya-marketpleysov/": {
       "title": "Сертификация товаров для маркетплейсов — цена и документы | REDICO",
       "h1": "Сертификация товаров для маркетплейсов",
-      "sha256": "50bfd3f884d7b3bb90e2f11a54ad8d75aaa1aa67d180825630e72580c61c8219"
+      "sha256": "9ac804864c4248a5d0c0d0c9efdc05613466ed377472038a2f7906014ae850a5"
     },
     "https://redico.ru/sertifikaciya-dlya-proizvoditeley/": {
       "title": "Сертификация продукции собственного производства — ТУ, цены | REDICO",
@@ -505,7 +505,7 @@
     "https://redico.ru/sertifikaciya-iso-9001/": {
       "title": "Сертификация ISO 9001 — подготовка СМК, аудит и стоимость | REDICO",
       "h1": "Сертификация системы менеджмента качества ISO 9001",
-      "sha256": "807ec4a2f4a6e3621b04ba48e905f09b8445b66d3875220280bafa150ce09996"
+      "sha256": "fe01127f25c7767e3a6a1cb76fe56fc43658a1482f10fbe92572de45d102d8f8"
     },
     "https://redico.ru/sertifikaciya-mashin-i-oborudovaniya/": {
       "title": "Сертификация машин и оборудования по ТР ТС 010/2011 — цена | REDICO",
@@ -515,7 +515,7 @@
     "https://redico.ru/sertifikaciya-oborudovaniya-pod-davleniem/": {
       "title": "Сертификация оборудования под давлением по ТР ТС 032/2013 | REDICO",
       "h1": "Сертификация оборудования под давлением по ТР ТС 032/2013",
-      "sha256": "679cde3bf2540d3337d29f099504cc3cc0f0ce416d6316bc3b5ccdbcf4bb6bfb"
+      "sha256": "e36634ba1b930e8664281c3d407c6d6fcd34e7a6c75eff4c2b95e6ee3f9a3a34"
     },
     "https://redico.ru/sertifikaciya-pod-svoim-brendom/": {
       "title": "Сертификация СТМ и декларация на товар под своим брендом | REDICO",
@@ -525,7 +525,7 @@
     "https://redico.ru/sertifikaciya-sss/": {
       "title": "Сертификация средств связи (ССС) и декларация Минсвязи | REDICO",
       "h1": "Сертификация средств связи и декларация Минсвязи",
-      "sha256": "0b3dbe05c8450086da7be5629b0d6c77a6a0166ec6326afb21b4937bb70e2e15"
+      "sha256": "7c93abebd5a5a1a2c0e224b5daaf1b310e1b3aee651a9873d0762064761f031f"
     },
     "https://redico.ru/sertifikaciya-transportnyh-sredstv-i-komponentov/": {
       "title": "Сертификация автозапчастей и транспорта по ТР ТС 018/2011 | REDICO",
@@ -545,7 +545,7 @@
     "https://redico.ru/sertifikat-tr-ts/": {
       "title": "Сертификат соответствия ТР ТС на продукцию — цена | REDICO",
       "h1": "Сертификат соответствия на продукцию по ТР ТС и ТР ЕАЭС",
-      "sha256": "1af1bf79309518685cfeeab2f2f890b0879c4687bc66741bf4d8057d4376b58d"
+      "sha256": "79c473bd0c6cd27f475144f1a30f31991711742818f0fa5cace96cf9cda71aa4"
     },
     "https://redico.ru/sertifikaty-proishozhdeniya/": {
       "title": "Сертификат происхождения товара — формы, сроки и проверка | REDICO",
@@ -555,7 +555,7 @@
     "https://redico.ru/sgr/": {
       "title": "СГР на продукцию — оформление свидетельства, цена | REDICO",
       "h1": "Свидетельство о государственной регистрации продукции (СГР)",
-      "sha256": "79d8dd00b37ca586c7c5f0e6196cf4e223659973c5ef4dbecaaa68757d51fe34"
+      "sha256": "5e7a1329579e1597a61d10336f3c60f709d6d0102acd224b24670fb1f4ad2b11"
     },
     "https://redico.ru/tamozhennym-brokeram/": {
       "title": "Проверка документов для таможенных брокеров — ввоз в РФ | REDICO",
@@ -580,12 +580,12 @@
     "https://redico.ru/zaklyuchenie-fstek/": {
       "title": "Идентификационное заключение ФСТЭК — цена, сроки и документы | REDICO",
       "h1": "Идентификационное заключение ФСТЭК",
-      "sha256": "c092d553d0e506efe0b4bd4e68ae0287517dafe61f6c29f2f9db0d1ca6a5fcbb"
+      "sha256": "8518ad55ae1eb6c97a7d938ce604035a5de4d75b0f1e5220ab301e0860692a84"
     },
     "https://redico.ru/zaklyuchenie-fsvts/": {
       "title": "Заключение ФСВТС о назначении продукции | REDICO",
       "h1": "Заключение ФСВТС о неотнесении к продукции военного назначения",
-      "sha256": "0a6ecc2aef0d98e71d9476c468637344949b757337433f2590f1ec83291ce40d"
+      "sha256": "ca1d19b4db97bd5c0e2999928ebbb30e46da7d23391912952faf44e3f76c4e4f"
     },
     "https://redico.ru/zaklyuchenie-tpp-bu/": {
       "title": "Акт экспертизы ТПП на б/у оборудование | REDICO",
@@ -596,8 +596,48 @@
   "review_queue": [
     {
       "kind": "page_content_changed",
+      "source_url": "https://redico.ru/deklaraciya/",
+      "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/licenziya-res-vchu/",
+      "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/notifikaciya/",
+      "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/otkaznoe-pismo/",
+      "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/sertifikaciya-dlya-importerov/",
+      "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/sertifikaciya-dlya-marketpleysov/",
+      "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikaciya-dlya-tenderov/",
       "first_observed_on": "2026-12-17"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/sertifikaciya-iso-9001/",
+      "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/sertifikaciya-oborudovaniya-pod-davleniem/",
+      "first_observed_on": "2026-12-18"
     },
     {
       "kind": "page_content_changed",
@@ -606,8 +646,33 @@
     },
     {
       "kind": "page_content_changed",
+      "source_url": "https://redico.ru/sertifikaciya-sss/",
+      "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/sertifikat-tr-ts/",
+      "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/sgr/",
+      "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
       "source_url": "https://redico.ru/tamozhennym-brokeram/",
       "first_observed_on": "2026-12-17"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/zaklyuchenie-fstek/",
+      "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/zaklyuchenie-fsvts/",
+      "first_observed_on": "2026-12-18"
     }
   ]
 }
