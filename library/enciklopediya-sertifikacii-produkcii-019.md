@@ -2,6 +2,14 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Испытания силового кабеля до 3 кВ по ГОСТ 31996-2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-silovogo-kabelya-do-3-kv-gost-31996-2012/)
+
+Проверьте полную марку и напряжение кабеля. Для многожильного исполнения запросите соответствие между номером жилы и зафиксированной толщиной.
+
+## [Испытания силового кабеля напряжением — проверка готового изделия](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-silovogo-kabelya-napryazheniem/)
+
+В тендере указана проверка каждой длины. Запросите таблицу с номерами барабанов и сверьте её с отгрузочной ведомостью.
+
 ## [Испытания силовых трансформаторов по ГОСТ Р 52719-2007](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-silovyh-transformatorov-gost-r-52719-2007/)
 
 Сопоставьте фазность, класс напряжения и номинальную мощность с областью документа. Разделите в отчёте потери холостого хода и нагрузочные потери.
@@ -393,11 +401,3 @@
 ## [Испытания светонепроницаемых штор — светопроницаемость блэкаута](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-svetonepronicaemyh-shtor/)
 
 Если до материала поступало 100 условных единиц света, а прошло 4, коэффициент пропускания в этих условиях составляет 4 %.
-
-## [Испытания световых гирлянд — изоляция и соединение секций](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-svetovyh-girlyand/)
-
-Для цепочки из нескольких комплектов укажите, какие разъёмы остаются открытыми и какие закрывают штатными колпачками.
-
-## [Испытания свежих огурцов для переработки по ГОСТ 1726-2019](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-svezhih-ogurcov-dlya-pererabotki-gost-1726-2019/)
-
-Для линии консервирования важен выход огурцов нужного размера. Попросите распределение по диапазонам и отдельно укажите повреждённые плоды.

@@ -2,6 +2,14 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Испытания распылителей для упаковки — подтекание при перевозке](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-raspyliteley-dlya-upakovki/)
+
+При жалобе на утечку сфотографируйте состояние блокировки сразу при распаковке. Снимок после поворота распылителя не покажет исходное положение.
+
+## [Испытания рассольных сыров по ГОСТ 33959-2016](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-rassolnyh-syrov-gost-33959-2016/)
+
+Проверьте, где определяли соль — в сырной массе или в рассоле. Укажите время нахождения головки в заливке и момент отбора.
+
 ## [Испытания растительного спреда — происхождение жиров](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-rastitel-nogo-spreda/)
 
 Пример. В 100 г спреда 60 г жира, включая 12 г молочного. Доля молочного жира в жировой фазе составляет 20 %.
@@ -393,11 +401,3 @@
 ## [Испытания силового кабеля 10 кВ — частичные разряды в изоляции](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-silovogo-kabelya-10-kv/)
 
 Можно ли оценить такой кабель по испытанию низковольтной модели? Нет. Сверьте класс напряжения и специальные требования к конструкции конкретного кабеля.
-
-## [Испытания силового кабеля до 3 кВ по ГОСТ 31996-2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-silovogo-kabelya-do-3-kv-gost-31996-2012/)
-
-Проверьте полную марку и напряжение кабеля. Для многожильного исполнения запросите соответствие между номером жилы и зафиксированной толщиной.
-
-## [Испытания силового кабеля напряжением — проверка готового изделия](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-silovogo-kabelya-napryazheniem/)
-
-В тендере указана проверка каждой длины. Запросите таблицу с номерами барабанов и сверьте её с отгрузочной ведомостью.

@@ -1,10 +1,10 @@
 # Библиотека REDICO
 
-В каталоге 7515 уникальных ссылок. Аннотации из [публичного индекса REDICO](https://redico.ru/llms-full.txt) отражают содержание сайта на момент выгрузки. Уточняйте актуальность требований по [официальным источникам](../normative/README.md).
+В каталоге 7517 уникальных ссылок. Аннотации из [публичного индекса REDICO](https://redico.ru/llms-full.txt) отражают содержание сайта на момент выгрузки. Уточняйте актуальность требований по [официальным источникам](../normative/README.md).
 
 [Услуги](../README.md) · [Хабы](../hubs/README.md) · [JSON](../data/library.json)
 
-- [Энциклопедия](enciklopediya-sertifikacii-produkcii.md) — 5969
+- [Энциклопедия](enciklopediya-sertifikacii-produkcii.md) — 5971
 - [Каталог продукции](produkciya.md) — 1448
 - [Блог](blog.md) — 13
 - [Испытания](tests.md) — 5
