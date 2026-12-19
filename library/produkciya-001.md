@@ -4,7 +4,7 @@
 
 ## [Все категории продукции](https://redico.ru/produkciya/)
 
-
+Найдите товар в каталоге REDICO по названию или коду ТН ВЭД. Сравните условия оформления сертификата, декларации и СГР, уточните цену и сроки.
 
 ## [Агропродукция и корма](https://redico.ru/produkciya/agro/)
 
@@ -16,7 +16,7 @@
 
 ## [Бункерные весы](https://redico.ru/produkciya/agro/bunkernye-vesy/)
 
-
+Бункерные весы: декларация ТР ТС 004/2011, 020/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Декларация ТР ТС 004/2011 и 020/2011 на агропродукцию и корма](https://redico.ru/produkciya/agro/deklaraciya-tr-ts-004-2011-020-2011/)
 
@@ -40,7 +40,7 @@
 
 ## [Госрегистрация пестицидов и агрохимикатов на агропродукцию и корма](https://redico.ru/produkciya/agro/gosregistraciya-pesticidov-i-agrohimikatov/)
 
-
+Пестициды и агрохимикаты для агроприменения — госрегистрация. Для расчёта нужны культура или состав, назначение, степень переработки, изготовитель и номер партии.
 
 ## [Грунты, субстраты и органические удобрения](https://redico.ru/produkciya/agro/grunty-substraty-i-organicheskie-udobreniya/)
 
@@ -68,7 +68,7 @@
 
 ## [Отказное письмо на агропродукцию и корма](https://redico.ru/produkciya/agro/otkaznoe-pismo/)
 
-
+Отказное письмо для агропродукции и кормов — когда применимо. Для расчёта нужны культура или состав, назначение, степень переработки, изготовитель и номер партии.
 
 ## [Продовольственная пшеница](https://redico.ru/produkciya/agro/pshenica-prodovolstvennaya/)
 
@@ -116,15 +116,15 @@
 
 ## [Аккумулятор для грузовиков](https://redico.ru/produkciya/auto/akkumulyator-dlya-gruzovikov/)
 
-
+Аккумулятор для грузовиков. ТР ТС 018/2011, позиция 71. Схемы для серии и партии, образцы, испытания и стоимость.
 
 ## [Аккумулятор для мототехники](https://redico.ru/produkciya/auto/akkumulyator-dlya-mototehniki/)
 
-
+Аккумулятор для мототехники. ТР ТС 018/2011, позиция 71. Схемы для серии и партии, образцы, испытания и стоимость.
 
 ## [Амортизатор газомасляный](https://redico.ru/produkciya/auto/amortizator-gazomaslyanyy/)
 
-
+Амортизатор газомасляный. ТР ТС 018/2011, позиция 89. Схемы для серии и партии, образцы, испытания и стоимость.
 
 ## [О продукции](https://redico.ru/produkciya/auto/amortizator-peredniy/)
 
@@ -152,15 +152,15 @@
 
 ## [Автомобильный аккумулятор AGM](https://redico.ru/produkciya/auto/avtomobilnyy-akkumulyator-agm/)
 
-
+Автомобильный аккумулятор AGM. ТР ТС 018/2011, позиция 71. Схемы для серии и партии, образцы, испытания и стоимость.
 
 ## [Автомобильный аккумулятор EFB](https://redico.ru/produkciya/auto/avtomobilnyy-akkumulyator-efb/)
 
-
+Автомобильный аккумулятор EFB. ТР ТС 018/2011, позиция 71. Схемы для серии и партии, образцы, испытания и стоимость.
 
 ## [Блок согласования фаркопа](https://redico.ru/produkciya/auto/blok-soglasovaniya-farkopa/)
 
-
+Блок согласования фаркопа. Требования к сертификации для продажи в России и ЕАЭС, отбор образцов, испытания, стоимость и сроки оформления.
 
 ## [Боковое зеркало заднего вида](https://redico.ru/produkciya/auto/bokovoe-zerkalo-zadnego-vida/)
 
@@ -200,7 +200,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/auto/fara-avtomobilnaya/)
 
-
+Фара автомобильная. Требования к сертификации для продажи в России и ЕАЭС, отбор образцов, испытания, стоимость и сроки оформления.
 
 ## [Гаражное оборудование](https://redico.ru/produkciya/auto/garazhnoe-oborudovanie/)
 
@@ -248,7 +248,7 @@
 
 ## [Реле автомобильное](https://redico.ru/produkciya/auto/rele-avtomobilnoe/)
 
-
+Реле автомобильное. Сертификат или декларация на электрическое изделие по исполнению. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [Реле-регулятор напряжения](https://redico.ru/produkciya/auto/rele-regulyator-napryazheniya/)
 
@@ -268,7 +268,7 @@
 
 ## [Тормозные колодки передние](https://redico.ru/produkciya/auto/tormoznye-kolodki-perednie/)
 
-
+Тормозные колодки передние. ТР ТС 018/2011, позиция 7. Схемы для серии и партии, образцы, испытания и стоимость.
 
 ## [О продукции](https://redico.ru/produkciya/auto/transmissionnoe-maslo/)
 
@@ -288,27 +288,27 @@
 
 ## [Асфальтобетонная смесь горячая](https://redico.ru/produkciya/build/asfaltobetonnaya-smes-goryachaya/)
 
-
+Нужна ли сертификация для горячих асфальтобетонных смесей. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Асфальтобетонная смесь холодная](https://redico.ru/produkciya/build/asfaltobetonnaya-smes-holodnaya/)
 
-
+Нужна ли сертификация для холодных асфальтобетонных смесей. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Асфальтобетонная смесь крупнозернистая](https://redico.ru/produkciya/build/asfaltobetonnaya-smes-krupnozernistaya/)
 
-
+Нужна ли сертификация для крупнозернистых асфальтобетонных смесей. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Мелкозернистая асфальтобетонная смесь](https://redico.ru/produkciya/build/asfaltobetonnaya-smes-melkozernistaya/)
 
-
+Нужна ли сертификация для мелкозернистых асфальтобетонных смесей. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Асфальтобетонная смесь песчаная](https://redico.ru/produkciya/build/asfaltobetonnaya-smes-peschanaya/)
 
-
+Нужна ли сертификация для песчаных асфальтобетонных смесей. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Асфальтобетонная смесь пористая](https://redico.ru/produkciya/build/asfaltobetonnaya-smes-poristaya/)
 
-
+Нужна ли сертификация для пористых асфальтобетонных смесей. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Асфальтобетонные смеси](https://redico.ru/produkciya/build/asfaltobetonnye-smesi/)
 
@@ -320,7 +320,7 @@
 
 ## [Брусчатка клинкерная](https://redico.ru/produkciya/build/bruschatka-klinkernaya/)
 
-
+Нужна ли сертификация для клинкерной брусчатки. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Декларация ГОСТ Р (ПП РФ 2425) на строительные материалы](https://redico.ru/produkciya/build/deklaraciya-gost-r-pp-rf-2425/)
 
@@ -344,7 +344,7 @@
 
 ## [Фасадные керамические элементы](https://redico.ru/produkciya/build/fasadnye-keramicheskie-elementy/)
 
-
+Нужна ли сертификация для керамических фасадных элементов. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [О продукции](https://redico.ru/produkciya/build/germetik/)
 
@@ -352,15 +352,15 @@
 
 ## [Гидроизоляционная лента](https://redico.ru/produkciya/build/gidroizolyacionnaya-lenta/)
 
-
+Нужна ли сертификация для гидроизоляционной ленты. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Гидроизоляционная шовная лента](https://redico.ru/produkciya/build/gidroizolyacionnaya-shovnaya-lenta/)
 
-
+Нужна ли сертификация для шовной гидроизоляционной ленты. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Гидроизоляция бентонитовая](https://redico.ru/produkciya/build/gidroizolyaciya-bentonitovaya/)
 
-
+Нужна ли сертификация для бентонитовой гидроизоляции. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Гидроизоляция и пароизоляция](https://redico.ru/produkciya/build/gidroizolyaciya-i-paroizolyaciya/)
 
@@ -368,11 +368,11 @@
 
 ## [Гидроизоляция мембранная](https://redico.ru/produkciya/build/gidroizolyaciya-membrannaya/)
 
-
+Нужна ли сертификация для мембранной гидроизоляции. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Гидроизоляция оклеечная](https://redico.ru/produkciya/build/gidroizolyaciya-okleechnaya/)
 
-
+Нужна ли сертификация для оклеечной гидроизоляции. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Гидроизоляция проникающая](https://redico.ru/produkciya/build/gidroizolyaciya-pronikayuschaya/)
 
@@ -380,11 +380,11 @@
 
 ## [Гидроизоляция рулонная](https://redico.ru/produkciya/build/gidroizolyaciya-rulonnaya/)
 
-
+Нужна ли сертификация для рулонной гидроизоляции. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Гидроизоляция жидкая резина](https://redico.ru/produkciya/build/gidroizolyaciya-zhidkaya-rezina/)
 
-
+Нужна ли сертификация для гидроизоляции «жидкая резина». Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [О продукции](https://redico.ru/produkciya/build/gruntovka-antikorroziynaya/)
 
@@ -400,4 +400,4 @@
 
 ## [Керамогранит крупноформатный](https://redico.ru/produkciya/build/keramogranit-krupnoformatnyy/)
 
-
+Нужна ли сертификация для крупноформатного керамогранита. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.

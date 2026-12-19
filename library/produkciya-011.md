@@ -2,6 +2,18 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Стулья и модели мебели](https://redico.ru/produkciya/home/stulya-karty/)
+
+Мебель для взрослых и мебель для общественных помещений в области ТР ТС 025/2012 декларируют.
+
+## [О продукции](https://redico.ru/produkciya/home/stulya/)
+
+
+
+## [Сушилки для белья электрические](https://redico.ru/produkciya/home/sushilki-dlya-belya-elektricheskie/)
+
+
+
 ## [Сертификация сушилок для белья](https://redico.ru/produkciya/home/sushilki-dlya-belya/)
 
 
@@ -20,7 +32,7 @@
 
 ## [Термоконтейнеры](https://redico.ru/produkciya/home/termokonteynery/)
 
-
+Как проходит сертификация термоконтейнеров. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
 ## [Термокружки](https://redico.ru/produkciya/home/termokruzhki/)
 
@@ -84,11 +96,11 @@
 
 ## [Бизиборд развивающий](https://redico.ru/produkciya/kids/bizibord-razvivayuschiy/)
 
-
+Сертификация развивающих бизибордов. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Блочный конструктор](https://redico.ru/produkciya/kids/blochnyy-konstruktor/)
 
-
+Сертификация блочных конструкторов. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Детское боди](https://redico.ru/produkciya/kids/bodi-detskoe/)
 
@@ -96,11 +108,11 @@
 
 ## [Ботинки детские зимние](https://redico.ru/produkciya/kids/botinki-detskie-zimnie/)
 
-
+Ботинки детские зимние. Сертификат ТР ТС 007/2011 на детскую обувь из применимой группы. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [О продукции](https://redico.ru/produkciya/kids/butylochki-dlya-kormleniya/)
 
-
+Бутылочки для кормления. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
 
 ## [Декларация ТР ТС 004/2011 и 020/2011 на детские товары](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-004-2011-020-2011/)
 
@@ -116,7 +128,7 @@
 
 ## [Деревянные пазлы-вкладыши](https://redico.ru/produkciya/kids/derevyannye-pazly-vkladyshi/)
 
-
+Сертификация деревянных пазлов-вкладышей. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Детская мебель и предметы для детской комнаты](https://redico.ru/produkciya/kids/detskaya-mebel-i-predmety-detskoy-komnaty/)
 
@@ -125,6 +137,10 @@
 ## [О продукции](https://redico.ru/produkciya/kids/detskaya-mebel/)
 
 
+
+## [Детская обувь — выбор документа по типу модели](https://redico.ru/produkciya/kids/detskaya-obuv-karty/)
+
+Детскую обувь в области ТР ТС 007/2011 сертифицируют. Для обуви, включённой в исключения, применяется отдельная проверка.
 
 ## [Детская обувь](https://redico.ru/produkciya/kids/detskaya-obuv/)
 
@@ -172,15 +188,15 @@
 
 ## [Документы, стоимость и сроки оформления](https://redico.ru/produkciya/kids/dokumenty-i-ceny/)
 
-
+Детские товары — сертификат, декларация или СГР. Для расчёта нужны возрастная группа, назначение, материалы, артикулы, упаковка и данные об изготовителе.
 
 ## [Электронные игрушки](https://redico.ru/produkciya/kids/elektronnye-igrushki/)
 
-
+Сертификация электронных игрушек. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Электронный конструктор](https://redico.ru/produkciya/kids/elektronnyy-konstruktor/)
 
-
+Сертификация электронных конструкторов. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Детские фломастеры](https://redico.ru/produkciya/kids/flomastery-detskie/)
 
@@ -188,11 +204,11 @@
 
 ## [Игровые наборы](https://redico.ru/produkciya/kids/igrovye-nabory/)
 
-
+Игровые наборы. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним возраст, назначение и конструкцию.
 
 ## [Игрушка для ванной](https://redico.ru/produkciya/kids/igrushka-dlya-vannoy/)
 
-
+Сертификация игрушек для ванной. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Игрушка-каталка](https://redico.ru/produkciya/kids/igrushka-katalka/)
 
@@ -200,7 +216,7 @@
 
 ## [Игрушки для песочницы](https://redico.ru/produkciya/kids/igrushki-dlya-pesochnicy/)
 
-
+Сертификация игрушек для песочницы. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Детские игрушки](https://redico.ru/produkciya/kids/igrushki/)
 
@@ -208,7 +224,7 @@
 
 ## [Интерактивная мягкая игрушка](https://redico.ru/produkciya/kids/interaktivnaya-myagkaya-igrushka/)
 
-
+Сертификация интерактивных мягких игрушек. Как определить форму сертификации, подготовить образцы и пройти испытания. от 189 000 ₽. 30 рабочих дней.
 
 ## [Цветные карандаши](https://redico.ru/produkciya/kids/karandashi-cvetnye/)
 
@@ -216,11 +232,11 @@
 
 ## [«Детские книжки-картонки»](https://redico.ru/produkciya/kids/knizhki-kartonki-detskie/)
 
-
+Декларация на печатные книжки-картонки для детей. Сверяем читательский возраст, тип картона, печать, покрытия и протоколы по ТР ТС 007/2011.
 
 ## [Коляски 3 в 1](https://redico.ru/produkciya/kids/kolyaska-detskaya-tri-v-odnom/)
 
-
+Коляска детская три в одном. Сертификат ТР ТС 007/2011 для детской коляски из области регламента. Данные изготовителя, образцы, испытания, цена и сроки.
 
 ## [Прогулочные коляски](https://redico.ru/produkciya/kids/kolyaska-progulochnaya/)
 
@@ -232,7 +248,7 @@
 
 ## [«Колыбель детская»](https://redico.ru/produkciya/kids/kolybel-detskaya/)
 
-
+Сертификация детских колыбелей. Как оформить подтверждение соответствия, какие образцы, способы испытаний, цена и сроки. 185 000 ₽.
 
 ## [Комбинезон для новорождённых](https://redico.ru/produkciya/kids/kombinezon-dlya-novorozhdennyh/)
 
@@ -240,7 +256,7 @@
 
 ## [«Печатные детские комиксы книжного формата»](https://redico.ru/produkciya/kids/komiksy-pechatnye-detskie/)
 
-
+Декларация на детские и подростковые комиксы книжного формата. Проверка читательского адреса, текста на иллюстрациях, печати и доказательств.
 
 ## [Постельное бельё в детскую кроватку](https://redico.ru/produkciya/kids/komplekt-postelnogo-belya-v-detskuyu-krovatku/)
 
@@ -248,7 +264,7 @@
 
 ## [Конструкторы детские](https://redico.ru/produkciya/kids/konstruktory-detskie/)
 
-
+Сертификация детских конструкторов. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [О продукции](https://redico.ru/produkciya/kids/konstruktory-i-nastolnye-igry/)
 
@@ -260,7 +276,7 @@
 
 ## [Кроссовки](https://redico.ru/produkciya/kids/krossovki-detskie/)
 
-
+Сертификат на повседневные детские кроссовки по ТР ТС 007/2011. Что указать по размерному ряду, материалам и маркировке для испытаний.
 
 ## [Приставные кроватки](https://redico.ru/produkciya/kids/krovatka-detskaya-pristavnaya/)
 
@@ -268,11 +284,11 @@
 
 ## [«Кроватка детская с маятником»](https://redico.ru/produkciya/kids/krovatka-detskaya-s-mayatnikom/)
 
-
+Сертификация детских кроваток с маятником. Как оформить подтверждение соответствия, какие образцы, способы испытаний, цена и сроки. 185 000 ₽.
 
 ## [«Кухня детская игровая»](https://redico.ru/produkciya/kids/kuhnya-detskaya-igrovaya/)
 
-
+Сертификация детских игровых кухонь. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Кукла интерактивная](https://redico.ru/produkciya/kids/kukla-interaktivnaya/)
 
@@ -288,7 +304,7 @@
 
 ## [Кукольный домик с мебелью](https://redico.ru/produkciya/kids/kukolnyy-domik-s-mebelyu/)
 
-
+Сертификация кукольных домиков с мебелью. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Силиконовые ложки](https://redico.ru/produkciya/kids/lozhka-detskaya-silikonovaya/)
 
@@ -296,7 +312,7 @@
 
 ## [«Магазин игровой детский»](https://redico.ru/produkciya/kids/magazin-igrovoy-detskiy/)
 
-
+Сертификация детских игровых магазинов. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Магнитный конструктор](https://redico.ru/produkciya/kids/magnitnyy-konstruktor/)
 
@@ -308,7 +324,7 @@
 
 ## [Машинки и треки](https://redico.ru/produkciya/kids/mashinki-i-treki/)
 
-
+Машинки и треки. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним возраст, назначение и конструкцию.
 
 ## [Металлический конструктор](https://redico.ru/produkciya/kids/metallicheskiy-konstruktor/)
 
@@ -320,11 +336,11 @@
 
 ## [Мягконабивные игрушки](https://redico.ru/produkciya/kids/myagkonabivnye-igrushki/)
 
-
+Сертификация мягконабивных игрушек. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Документы на набор детской посуды](https://redico.ru/produkciya/kids/nabor-detskoy-posudy/)
 
-
+Набор детской посуды: для детей до 3 лет — СГР и декларация. Для старшей группы по перечню — сертификат. Этап СГР — 66 500 ₽ без НДС.
 
 ## [«Набор для рисования детский»](https://redico.ru/produkciya/kids/nabor-dlya-risovaniya-detskiy/)
 
@@ -332,15 +348,15 @@
 
 ## [Игрушечная посуда](https://redico.ru/produkciya/kids/nabor-igrushechnoy-posudy/)
 
-
+Сертификация наборов игрушечной посуды. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Игрушки для купания](https://redico.ru/produkciya/kids/nabor-igrushek-dlya-kupaniya/)
 
-
+Сертификация наборов игрушек для купания. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Детские куклы и наборы](https://redico.ru/produkciya/kids/nabor-kukol/)
 
-
+Набор кукол: сертификат ТР ТС 008/2011. Срок — 30 рабочих дней, стоимость от 189 000 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Настольные игры](https://redico.ru/produkciya/kids/nastolnye-igry/)
 
@@ -348,7 +364,7 @@
 
 ## [Носочки для новорождённых](https://redico.ru/produkciya/kids/nosochki-dlya-novorozhdennyh/)
 
-
+Носочки для новорождённых. Для самых маленьких размеров покажите шов у пальцев и состав пряжи резинки.
 
 ## [Одежда для новорождённых](https://redico.ru/produkciya/kids/odezhda-dlya-novorozhdennyh/)
 
@@ -356,15 +372,15 @@
 
 ## [Отказное письмо на детские товары](https://redico.ru/produkciya/kids/otkaznoe-pismo/)
 
-
+Отказное письмо для детских товаров — когда применимо. Для расчёта нужны возрастная группа, назначение, материалы, артикулы, упаковка и данные об изготовителе.
 
 ## [Парта школьная](https://redico.ru/produkciya/kids/parta-shkolnaya/)
 
-
+Сертификация школьных парт. Как оформить подтверждение соответствия, какие образцы, способы испытаний, цена и сроки. 185 000 ₽.
 
 ## [Пазлы детские](https://redico.ru/produkciya/kids/pazly-detskie/)
 
-
+Сертификация детских пазлов. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
 ## [Пелёнки и распашонки](https://redico.ru/produkciya/kids/pelenki-i-raspashonki/)
 
@@ -372,7 +388,7 @@
 
 ## [Пинетки](https://redico.ru/produkciya/kids/pinetki-detskie/)
 
-
+Пинетки детские. Снимите пинетку снизу и в профиль. Уточните, есть ли самостоятельная подошва и как она соединена с верхом, чтобы отличить обувь от вязаных носочков.
 
 ## [Пластиковые игрушки](https://redico.ru/produkciya/kids/plastikovye-igrushki/)
 
@@ -380,24 +396,8 @@
 
 ## [Подгузники для новорождённых](https://redico.ru/produkciya/kids/podguzniki-dlya-novorozhdennyh/)
 
-
+Подгузники для новорождённых. СГР и последующая декларация по ТР ТС 007/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [Подгузники и детская гигиена](https://redico.ru/produkciya/kids/podguzniki-i-detskaya-gigiena/)
-
-
-
-## [Многоразовые подгузники](https://redico.ru/produkciya/kids/podguzniki-mnogorazovye/)
-
-
-
-## [Подгузники-трусики](https://redico.ru/produkciya/kids/podguzniki-trusiki/)
-
-
-
-## [Погремушки](https://redico.ru/produkciya/kids/pogremushki/)
-
-
-
-## [Поильники](https://redico.ru/produkciya/kids/poilnik-detskiy/)
 
 

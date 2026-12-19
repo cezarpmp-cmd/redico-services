@@ -4,7 +4,7 @@
 
 ## [Каталог раздела](https://redico.ru/enciklopediya-sertifikacii-produkcii/)
 
-
+Практические разборы сертификации продукции. Как выбрать документ, найти применимый техрегламент, подготовить образцы к испытаниям и проверить запись в реестре.
 
 ## [Документы на эротическую косметику, феромоны и интимные ароматы](https://redico.ru/enciklopediya-sertifikacii-produkcii/18-plus-eroticheskaya-kosmetika-i-feromony/)
 

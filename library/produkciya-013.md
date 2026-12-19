@@ -2,6 +2,26 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Средства индивидуальной защиты](https://redico.ru/produkciya/light/sredstva-individualnoy-zaschity/)
+
+
+
+## [«Текстиль для гостиниц и HoReCa»](https://redico.ru/produkciya/light/tekstil-dlya-gostinic-i-horeca/)
+
+
+
+## [Трикотаж и футболки](https://redico.ru/produkciya/light/trikotazh-i-futbolki/)
+
+Укажите состав полотна и характер контакта с кожей. Разделите модели для взрослых и детей, отметьте принты и декоративные вставки.
+
+## [Трикотажные джемперы](https://redico.ru/produkciya/light/trikotazhnye-dzhempery/)
+
+
+
+## [Туфли лодочки](https://redico.ru/produkciya/light/tufli-lodochki/)
+
+Туфли лодочки. Покажите вырез лодочки и внутренний край канта. Уточните, из чего сделаны детали у пальцев и пятки, если подкладка комбинированная.
+
 ## [Туристическая одежда, костюмы и текстиль](https://redico.ru/produkciya/light/turisticheskaya-odezhda-kostyumy-i-tekstil/)
 
 
@@ -28,11 +48,11 @@
 
 ## [Аппарат УЗИ ветеринарный](https://redico.ru/produkciya/med/apparat-uzi-veterinarnyy/)
 
-
+Аппарат УЗИ ветеринарный: декларация ТР ТС 004/2011, 020/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Автоклав медицинский](https://redico.ru/produkciya/med/avtoklav-medicinskiy/)
 
-
+Регистрация медицинского автоклава: назначение и загрузки, камера, программы и ПО, контроль процесса, вода, принадлежности и доказательства для конкретной модели.
 
 ## [Бандаж на плечевой сустав](https://redico.ru/produkciya/med/bandazh-na-plechevoy-sustav/)
 
@@ -48,7 +68,7 @@
 
 ## [Глюкометр](https://redico.ru/produkciya/med/glyukometr/)
 
-
+Глюкометр: регистрационное удостоверение Росздравнадзора (ИВД). Срок — от 6 месяцев, стоимость от 2 772 000 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Лабораторные центрифуги](https://redico.ru/produkciya/med/laboratornye-centrifugi/)
 
@@ -63,6 +83,10 @@
 
 
 ## [Отказное письмо на медицинские изделия](https://redico.ru/produkciya/med/otkaznoe-pismo/)
+
+
+
+## [Пробирка вакуумная с разделительным гелем](https://redico.ru/produkciya/med/probirka-vakuumnaya-s-razdelitelnym-gelem/)
 
 
 
@@ -88,7 +112,7 @@
 
 ## [СГР Роспотребнадзора на медицинские изделия](https://redico.ru/produkciya/med/sgr-rospotrebnadzora/)
 
-
+Санитарные материалы для заявки для изделий медицинского назначения. Для расчёта нужны назначение изготовителя, принцип действия, состав изделия, расходные материалы и маркировка.
 
 ## [О продукции](https://redico.ru/produkciya/med/shirma-medicinskaya/)
 
@@ -116,11 +140,11 @@
 
 ## [GSM-репитер](https://redico.ru/produkciya/notif/gsm-repiter/)
 
-
+карточка радиоустройства и проверяемых требований.
 
 ## [О продукции](https://redico.ru/produkciya/notif/indukcionnaya-plita/)
 
-
+Индукционная плита. Сертификат ЕАЭС на бытовой прибор и проверка условий ввоза ВЧУ. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [Криптомаршрутизатор](https://redico.ru/produkciya/notif/kriptomarshrutizator/)
 
@@ -161,6 +185,10 @@
 ## [Сертификат ССС на радиооборудование](https://redico.ru/produkciya/notif/sertifikat-sss/)
 
 
+
+## [Шлюз LoRaWAN](https://redico.ru/produkciya/notif/shlyuz-lorawan/)
+
+карточка оборудования связи и применимости документов.
 
 ## [О продукции](https://redico.ru/produkciya/notif/sistema-hraneniya-dannyh/)
 
@@ -256,17 +284,17 @@
 
 ## [Бумажный стакан для холодных напитков](https://redico.ru/produkciya/pack/bumazhnyy-stakan-dlya-holodnyh-napitkov/)
 
-
+Бумажный стакан для холодных напитков: схемы 3д и 6д для серии, 4д для партии. Какие сведения нужны для оценки пищевой упаковки.
 
 ## [Четырёхклапанный гофрокороб](https://redico.ru/produkciya/pack/chetyrehklapannyy-gofrokorob/)
 
-
+Как оформляют декларацию на четырёхклапанный гофрокороб. Образцы, сжатие собранного ящика, проверка клапанов и бокового шва.
 
 ## [Декларация ТР ТС 005/2011](https://redico.ru/produkciya/pack/deklaraciya-tr-ts-005-2011/)
 
 
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/pack/dokumenty-i-ceny/)
+## [19 500 ₽](https://redico.ru/produkciya/pack/dokumenty-i-ceny/)
 
 
 
@@ -284,7 +312,7 @@
 
 ## [Дой-паки](https://redico.ru/produkciya/pack/doy-paki/)
 
-
+Какая декларация нужна на дой-пак. Как выбрать схему, подготовить образцы и проверить швы, контактный слой и конструкцию пакета. Цена и срок.
 
 ## [Дозатор-помпа для косметики](https://redico.ru/produkciya/pack/dozator-pompa-dlya-kosmeticheskoy-produkcii/)
 
@@ -304,7 +332,7 @@
 
 ## [Флекситанки для наливных грузов](https://redico.ru/produkciya/pack/fleksitanki/)
 
-
+Как идентифицировать пищевой или технический флекситанк. Схемы декларирования, материалы вкладыша, клапан, образцы и требования к перевозке.
 
 ## [Фольгированные крышки для йогурта](https://redico.ru/produkciya/pack/folgirovannye-kryshki-dlya-yogurta/)
 
@@ -360,7 +388,7 @@
 
 ## [Конверт с пузырьковой плёнкой](https://redico.ru/produkciya/pack/konvert-s-vozdushno-puzyrkovoy-plenkoy/)
 
-
+Как проверяют конверт с воздушно-пузырьковой плёнкой. Прочность швов, закрытие клапана и защита вложения при доставке.
 
 ## [Коробка для бургеров](https://redico.ru/produkciya/pack/korobka-dlya-burgerov/)
 
@@ -371,33 +399,5 @@
 
 
 ## [Коробка для суши](https://redico.ru/produkciya/pack/korobka-dlya-sushi/)
-
-
-
-## [Коробка для тортов](https://redico.ru/produkciya/pack/korobka-dlya-tortov/)
-
-
-
-## [Крафтовый дой-пак](https://redico.ru/produkciya/pack/kraftovyy-doy-pak/)
-
-
-
-## [Крышка для бумажного стакана](https://redico.ru/produkciya/pack/kryshka-dlya-bumazhnogo-stakana/)
-
-
-
-## [Крышка для ПЭТ-бутылки](https://redico.ru/produkciya/pack/kryshka-dlya-pet-butylki/)
-
-
-
-## [Крышка для пластикового стакана](https://redico.ru/produkciya/pack/kryshka-dlya-plastikovogo-stakana/)
-
-
-
-## [Крышка с контролем первого вскрытия](https://redico.ru/produkciya/pack/kryshka-s-kontrolem-pervogo-vskrytiya/)
-
-
-
-## [Крышка твист-офф](https://redico.ru/produkciya/pack/kryshka-tvist-off/)
 
 

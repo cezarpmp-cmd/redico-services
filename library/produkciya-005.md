@@ -24,7 +24,7 @@
 
 ## [Морозильник малогабаритный](https://redico.ru/produkciya/elec/morozilnik-malogabaritnyy/)
 
-
+Морозильник малогабаритный: сертификат ТР ТС 004/2011, 020/2011 + декларация ТР ЕАЭС 037/2016. Срок — 30 рабочих дней, стоимость от 201 600 ₽.
 
 ## [Морозильник вертикальный](https://redico.ru/produkciya/elec/morozilnik-vertikalnyy/)
 
@@ -60,11 +60,11 @@
 
 ## [Мультиварка индукционная](https://redico.ru/produkciya/elec/multivarka-indukcionnaya/)
 
-
+Мультиварка индукционная. Сертификат и декларация. Для расчёта укажите рабочие режимы, параметры нагрева и заявленные характеристики корпуса и крышки.
 
 ## [Мультиварка с функцией жарки](https://redico.ru/produkciya/elec/multivarka-s-funkciey-zharki/)
 
-
+Сертификат на бытовую мультиварку с функцией жарки. Для расчёта укажите мощность, параметры режима жарки, конструкцию чаши и комплектацию.
 
 ## [Мультиварка-скороварка](https://redico.ru/produkciya/elec/multivarka-skorovarka/)
 
@@ -72,7 +72,7 @@
 
 ## [Набор для стрижки волос](https://redico.ru/produkciya/elec/nabor-dlya-strizhki-volos/)
 
-
+Набор для стрижки волос. Сертификат и декларация. Для расчёта укажите модель, тип питания, съёмный адаптер, функции и набор насадок.
 
 ## [Наклонная кухонная вытяжка](https://redico.ru/produkciya/elec/naklonnaya-kuhonnaya-vytyazhka/)
 
@@ -88,7 +88,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/elec/nastolnye-lampy/)
 
-
+Настольные лампы. Сертификат и декларация по применимым регламентам ЕАЭС. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [Наушники](https://redico.ru/produkciya/elec/naushniki/)
 
@@ -96,7 +96,7 @@
 
 ## [НКУ, электрощиты и шкафы управления](https://redico.ru/produkciya/elec/nku-i-shkafy-upravleniya/)
 
-
+Проверьте, какие требования к сертификации распространяются на НКУ, шкафы управления, ВРУ и электрощиты. Как проверить область ТР ТС 004/2011 и 020/2011 по схеме, назначению и исполнению.
 
 ## [О продукции](https://redico.ru/produkciya/elec/noutbuki/)
 
@@ -108,7 +108,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/elec/obogrevateli/)
 
-
+Сертификат на обогреватель. Сертификат на электрические конвекторы, масляные радиаторы, инфракрасные приборы и тепловентиляторы.
 
 ## [Очиститель воздуха с HEPA-фильтром](https://redico.ru/produkciya/elec/ochistitel-vozduha-s-hepa-filtrom/)
 
@@ -144,7 +144,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/elec/parovarka/)
 
-
+Пароварка. Сертификат и декларация. Для расчёта укажите бытовое или профессиональное назначение, мощность, рабочие насадки и материалы пищевого контакта.
 
 ## [Паровой пылесос](https://redico.ru/produkciya/elec/parovoy-pylesos/)
 
@@ -164,7 +164,7 @@
 
 ## [Питчер для молока](https://redico.ru/produkciya/elec/pitcher-dlya-moloka/)
 
-
+Питчер для молока: требования по материалу и назначению, ПП РФ № 2425, испытания, образцы и расчёт оформления в REDICO.
 
 ## [Планетарный миксер](https://redico.ru/produkciya/elec/planetarnyy-mikser/)
 
@@ -176,7 +176,7 @@
 
 ## [Плинтусный конвектор](https://redico.ru/produkciya/elec/plintusnyy-konvektor/)
 
-
+Плинтусный конвектор: сертификат ТР ТС 004/2011, 020/2011 + декларация ТР ЕАЭС 037/2016. Срок — 30 рабочих дней, стоимость от 201 600 ₽.
 
 ## [Плита электрическая индукционная](https://redico.ru/produkciya/elec/plita-elektricheskaya-indukcionnaya/)
 
@@ -192,11 +192,11 @@
 
 ## [Плита электрическая стеклокерамическая](https://redico.ru/produkciya/elec/plita-elektricheskaya-steklokeramicheskaya/)
 
-
+Сертификация стеклокерамической плиты по ТР ТС 004/2011 и 020/2011. Нагрев, прочность поверхности и индикаторы. Материалы для заявки, лабораторные испытания, образцы и цена.
 
 ## [Плойка для волос](https://redico.ru/produkciya/elec/ployka-dlya-volos/)
 
-
+Сертификация плойки для волос. Испытания нагревателя, зажима, термозащиты и шнура, требования, распространяющиеся на сетевые модели и образцы.
 
 ## [Погружной термостат су-вид](https://redico.ru/produkciya/elec/pogruzhnoy-termostat-su-vid/)
 
@@ -204,7 +204,7 @@
 
 ## [«Портативный монитор»](https://redico.ru/produkciya/elec/portativnyy-monitor/)
 
-
+Сертификат на портативный монитор. USB-питание, подставка, видеовходы и испытания. Сертификат ТР ТС 020/2011 от 67 400 ₽. Оформление — 30 рабочих дней.
 
 ## [Посудомоечная машина компактная](https://redico.ru/produkciya/elec/posudomoechnaya-mashina-kompaktnaya/)
 
@@ -212,7 +212,7 @@
 
 ## [Посудомоечная машина отдельностоящая](https://redico.ru/produkciya/elec/posudomoechnaya-mashina-otdelnostoyaschaya/)
 
-
+Посудомоечная машина отдельностоящая. Сертификат и декларация. Для расчёта укажите назначение, способ подключения, загрузку и рабочие режимы.
 
 ## [Посудомоечная машина с сушкой](https://redico.ru/produkciya/elec/posudomoechnaya-mashina-s-sushkoy/)
 
@@ -248,7 +248,7 @@
 
 ## [Робот-пылесос](https://redico.ru/produkciya/elec/robot-pylesos/)
 
-
+Программа испытаний робота-пылесоса. Батарея, зарядная база, щётки и средства навигации. Совместный сертификат от 75 000 ₽. Срок сертификата — 30 рабочих дней.
 
 ## [Роутер Wi-Fi 6](https://redico.ru/produkciya/elec/router-wi-fi-6/)
 
@@ -256,7 +256,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/elec/routery-i-setevoe-oborudovanie/)
 
-
+Проверка требований для проводных и беспроводных роутеров. Для оценки укажите модель и питание, для ввоза — радиочастоты и функции шифрования.
 
 ## [Розетка с таймером](https://redico.ru/produkciya/elec/rozetka-s-taymerom/)
 
@@ -292,7 +292,7 @@
 
 ## [Сетевая машинка для стрижки волос](https://redico.ru/produkciya/elec/setevaya-mashinka-dlya-strizhki-volos/)
 
-
+Сетевая машинка для стрижки волос. Сертификат и декларация. Для расчёта укажите модель, тип питания, съёмный адаптер, функции и набор насадок.
 
 ## [О продукции](https://redico.ru/produkciya/elec/setevye-filtry/)
 
@@ -332,7 +332,7 @@
 
 ## [Сплит-система](https://redico.ru/produkciya/elec/split-sistema/)
 
-
+Сплит-система: сертификат ТР ТС 004/2011, 020/2011 + декларация ТР ЕАЭС 037/2016. Срок — 30 рабочих дней, стоимость от 201 600 ₽.
 
 ## [О продукции](https://redico.ru/produkciya/elec/sredstva-svyazi-sss/)
 

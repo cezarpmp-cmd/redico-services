@@ -2,7 +2,11 @@ name: REDICO public knowledge library
 on:
   push:
     branches: [main]
-    paths: ['scripts/library_sync.py', '.github/workflows/library.yml']
+    paths:
+      - scripts/library_sync.py
+      - scripts/library_sources.py
+      - tests/test_library_sync.py
+      - .github/workflows/library.yml
   schedule:
     - cron: '35 2 * * *'
   workflow_dispatch:
@@ -12,13 +16,13 @@ concurrency: redico-public-sync
 jobs:
   library:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 22
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: python3 scripts/library_sync.py
       - run: python3 -m unittest discover -s tests
+      - run: python3 scripts/library_sync.py
       - name: Save public index
         run: |
           git add library data/library.json data/library-stats.json

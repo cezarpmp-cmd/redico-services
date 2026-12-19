@@ -1,93 +1,458 @@
-"""Index the public REDICO editorial feed and public resource links."""
-import re, json, time, html
-from urllib.request import build_opener,Request
-from urllib.parse import urljoin,urlsplit,unquote
+"""Build the public REDICO library from published pages and website snapshots."""
+
+import argparse
 from collections import Counter
+from datetime import datetime, timedelta, timezone
+from hashlib import sha256
+import html
 from html.parser import HTMLParser
-from sync_redico import HOME,SafeRedirect,UA,allowed,fetch
-from render import ROOT,dump,read
-feed=HOME+'llms-full.txt'
-groups={'enciklopediya-sertifikacii-produkcii':'Энциклопедия','produkciya':'Каталог продукции','blog':'Блог','tests':'Испытания','guides':'Инструкции и услуги','resources':'Сервисы и справочники','forms':'Бланки и образцы','regions':'Регионы','training':'Обучение','regulations':'Технические регламенты'}
+import json
+import re
+from urllib.parse import unquote, urlsplit
+
+from library_sources import PublicSite, Unavailable, public_url
+from render import ROOT, dump, read
+from sync_redico import HOME
+
+FEED = HOME + "llms-full.txt"
+SUPPLEMENTAL_FEEDS = (HOME + "llms-services.txt", HOME + "llms-products.txt")
+REPOSITORY = "https://github.com/cezarpmp-cmd/redico-services/blob/main/"
+DEFAULT_PAGE_LIMIT = 180
+MAX_SUMMARY_LENGTH = 650
+SUMMARY_FIELDS = ("summary", "summary_source_url", "summary_source_kind", "summary_observed_on")
+MSK = timezone(timedelta(hours=3))
+GROUPS = {
+    "enciklopediya-sertifikacii-produkcii": "Энциклопедия",
+    "produkciya": "Каталог продукции",
+    "blog": "Блог",
+    "tests": "Испытания",
+    "guides": "Инструкции и услуги",
+    "resources": "Сервисы и справочники",
+    "forms": "Бланки и образцы",
+    "regions": "Регионы",
+    "training": "Обучение",
+    "regulations": "Технические регламенты",
+}
+LISTING_PATHS = (
+    "", "blog/", "uslugi/", "produkciya/", "enciklopediya-sertifikacii-produkcii/",
+    "dokumenty/", "obuchenie/", "tr-ts/", "perechni-tr-ts/",
+)
+MARKDOWN_ENTRY = re.compile(r"^\s*(?:[-*+]\s+)?\[([^\]]+)\]\(([^) \t]+)\)\s*(.*)$")
+BARE_LINK = re.compile(r"https?://(?:www\.)?redico\.ru/[^\s<>\])]+", re.I)
+CONTACT_OR_ID = re.compile(
+    r"@|https?://|\+7[ (]|\b\d{10,}\b|(?:паспортные данные|ИНН|СНИЛС)\b", re.I
+)
+BOILERPLATE = re.compile(
+    r"уточните, (?:нуж(?:ен|на|но) ли|требуется ли).{0,90}какие требования действуют"
+    r"|^(?:архив канала redico|редакция redico|получить расч[её]т|оставьте заявку)\b"
+    r"|^(?:описание (?:отсутствует|не указано)|страница временно недоступна)\b",
+    re.I,
+)
+SENTENCE_END = re.compile(r"""[.!?](?:[»”"])?(?=\s+[А-ЯЁA-Z«“]|\Z)""")
+
+
 def group(path):
-    first=path.strip('/').split('/')[0]
-    if first in groups:return first
-    for pattern,key in [('ispytan','tests'),('blank|obrazc|obrazec|zayavk','forms'),('obuchen|kurs|vebinar','training'),('tehnicheskie-reglament|tr-ts-|tr-eaes-','regulations'),('region|goroda|sertifikaciya-v-','regions'),('proverka|reestr|tnved|okpd|kalkulyator|perechni','resources')]:
-        if re.search(pattern,path):return key
-    return 'guides'
-def clean(t):
-    t=html.unescape(re.sub('<[^>]*>',' ',t))
-    t=' '.join(t.split()).strip(' -*#:—•')
-    if re.search(r'@|https?://|\+7[ (]|\b\d{10,}\b|(?:паспортные данные|ИНН|СНИЛС)\b',t,re.I):return ''
-    return re.sub(r'[\[\]<>*|`\\]','',t)
-def add(rows,url,title,desc='',kind=None):
-    url=urljoin(HOME,url)
-    u=urlsplit(url)
-    if not allowed(url) or u.query or u.fragment or u.netloc!='redico.ru':return
-    path=unquote(u.path)
-    if not re.fullmatch(r'/[\w/.-]+',path) or '..' in path or re.search(r'wp-|login|private|admin|author/|/page/|/tag/|/feed/|/documents/|/reestr[^/]*/.+|/tnved/.+|/okpd[^/]*/.+|/sgr/\d|/user/|/account/',path,re.I):return
-    title=clean(title)
-    if not 4<=len(title)<=240:return
-    rows.setdefault(url,dict(title=title,url=url,summary=clean(desc)[:650],section=kind or group(path)))
-def extract(raw):
-    rows={}
+    first = path.strip("/").split("/")[0]
+    if first in GROUPS:
+        return first
+    if first == "tr-ts":
+        return "regulations"
+    if first == "geografiya-raboty":
+        return "regions"
+    for pattern, key in (
+        ("ispytan", "tests"), ("blank|obrazc|obrazec|zayavk", "forms"),
+        ("obuchen|kurs|vebinar", "training"),
+        ("tehnicheskie-reglament|tr-ts-|tr-eaes-", "regulations"),
+        ("region|goroda|sertifikaciya-v-", "regions"),
+        ("proverka|reestr|tnved|okpd|kalkulyator|perechni", "resources"),
+    ):
+        if re.search(pattern, path):
+            return key
+    return "guides"
+
+
+def clean(text):
+    """Keep the text filter used by the product and directory scripts."""
+    text = html.unescape(re.sub(r"<[^>]*>", " ", text))
+    text = " ".join(text.split()).strip(" -*#:—•")
+    if CONTACT_OR_ID.search(text):
+        return ""
+    return re.sub(r"[\[\]<>*|\x60\\]", "", text)
+
+
+def checked_summary(value, title):
+    if not isinstance(value, str):
+        return ""
+    # A Markdown link can cite an act without making its URL part of the excerpt.
+    value = re.sub(r"\[([^\]\n]+)\]\(https?://[^)\s]+\)", r"\1", value, flags=re.I)
+    value = html.unescape(value)
+    value = re.sub(r"</?[A-Za-z][A-Za-z0-9]*(?:\s+[^<>]*)?\s*/?>", " ", value)
+    value = " ".join(value.split()).strip(" -*#:—•")
+    if CONTACT_OR_ID.search(value) or BOILERPLATE.search(value):
+        return ""
+    if value.endswith(("…", "...")):
+        value = re.sub(r"(?:…|\.{3})$", "", value).rstrip()
+        boundary = max((match.end() for match in SENTENCE_END.finditer(value)), default=0)
+        value = value[:boundary].strip()
+    if len(value) > MAX_SUMMARY_LENGTH:
+        boundary = max(
+            (m.end() for m in SENTENCE_END.finditer(value) if m.end() <= MAX_SUMMARY_LENGTH),
+            default=0,
+        )
+        value = value[:boundary].strip()
+    if len(value) < 25 or len(re.findall(r"[^\W\d_]{2,}", value)) < 4:
+        return ""
+    if re.sub(r"\W+", "", value.casefold()) == re.sub(r"\W+", "", title.casefold()):
+        return ""
+    return value
+
+
+def add(rows, url, title, *, base=HOME, section=None, document=False):
+    key = public_url(url, base, document=document)
+    if key is None:
+        return None
+    title = clean(title)
+    if not 4 <= len(title) <= 240:
+        return None
+    if key not in rows:
+        rows[key] = {
+            "title": title, "url": key, "summary": "",
+            "section": section or group(unquote(urlsplit(key).path)),
+        }
+    return rows[key]
+
+
+def fill(row, description, source_kind, source_url):
+    if row is None or row["summary"]:
+        return False
+    summary = checked_summary(description, row["title"])
+    if not summary:
+        return False
+    row.update(summary=summary, summary_source_url=source_url, summary_source_kind=source_kind)
+    return True
+
+
+def extract(raw, source=FEED):
+    rows = {}
     for line in raw.splitlines():
-        m=re.search(r'\[([^\]]+)\]\((https://redico\.ru/[^) ]*)\)(.*)',line)
-        if m:add(rows,m[2],m[1],m[3]);continue
-        m=re.search(r'(https://redico\.ru/[\w./%-]+)',line)
-        if m:add(rows,m[1],line[:m.start()] or line[m.end():])
+        link = MARKDOWN_ENTRY.match(line)
+        if link:
+            title, url, description = link.groups()
+            row = add(rows, url, title)
+            fill(row, description, "public_feed", source)
+            continue
+        link = BARE_LINK.search(line)
+        if link:
+            title = line[:link.start()].strip() or line[link.end():]
+            add(rows, link[0], title)
     return rows
+
+
 class Links(HTMLParser):
-    def __init__(self):super().__init__();self.links=[];self.href=None
-    def handle_starttag(self,t,a):
-        if t=='a':self.href=dict(a).get('href');self.txt=[]
-    def handle_data(self,d):
-        if self.href:self.txt.append(d)
-    def handle_endtag(self,t):
-        if t=='a' and self.href:self.links.append((self.href,' '.join(self.txt)));self.href=None
+    """Read visible anchor labels for discovery and the topic directory."""
+
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.href = None
+        self.txt = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.href = dict(attrs).get("href")
+            self.txt = []
+
+    def handle_data(self, data):
+        if self.href:
+            self.txt.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.href:
+            self.links.append((self.href, " ".join(self.txt)))
+            self.href = None
+
+
+def original_rows(records):
+    rows = {}
+    for item in records:
+        document = item["section"] == "forms" and "/wp-content/uploads/" in item["url"]
+        row = add(rows, item["url"], item["title"], section=item["section"], document=document)
+        if row is None:
+            if item["summary"].strip():
+                raise ValueError(f"Previously annotated URL is outside the public index: {item['url']}")
+            continue
+        if not row["summary"] and item["summary"].strip():
+            for field in SUMMARY_FIELDS:
+                if field in item:
+                    row[field] = item[field]
+        for field in ("published_on", "official_source_urls"):
+            if item.get(field):
+                row[field] = item[field]
+    return rows
+
+
+def restore_previous(rows, previous):
+    carried = 0
+    for url, old in previous.items():
+        if url not in rows:
+            rows[url] = old.copy()
+            carried += 1
+            continue
+        row = rows[url]
+        fresh_feed = row.get("summary_source_kind") == "public_feed"
+        shortened = row["summary"] != old["summary"] and old["summary"].startswith(row["summary"])
+        if old["summary"] and (not fresh_feed or shortened):
+            for field in SUMMARY_FIELDS:
+                if field in old:
+                    row[field] = old[field]
+                else:
+                    row.pop(field, None)
+        row["section"] = old["section"]
+        for field in ("published_on", "official_source_urls"):
+            if old.get(field):
+                row.setdefault(field, old[field])
+    return carried
+
+
+def fill_from_page(row, page):
+    if row["section"] == "blog":
+        published_on = page.published_on(row["url"])
+        if published_on:
+            row.setdefault("published_on", published_on)
+        if page.official_source_urls:
+            row.setdefault("official_source_urls", list(page.official_source_urls))
+    if row["url"].startswith(HOME + "blog/material/"):
+        # Adjacent complete paragraphs retain the scope and conditions of published news.
+        parts = []
+        for paragraph in page.leads[:3]:
+            excerpt = checked_summary(paragraph, row["title"])
+            if not excerpt or paragraph.rstrip().endswith(("…", "...")):
+                break
+            if len(paragraph) > MAX_SUMMARY_LENGTH or len(" ".join([*parts, excerpt])) > MAX_SUMMARY_LENGTH:
+                break
+            parts.append(excerpt)
+        if parts and fill(row, " ".join(parts), "page_excerpt", row["url"]):
+            return True
+    candidates = list(page.candidates(row["url"]))
+    # Use complete metadata or prose before considering a clipped description.
+    candidates.sort(key=lambda candidate: isinstance(candidate[1], str) and candidate[1].rstrip().endswith(("…", "...")))
+    for source_kind, description in candidates:
+        if fill(row, description, source_kind, row["url"]):
+            return True
+    return False
+
+
+def add_listing(rows, url, page, body):
+    path = urlsplit(url).path
+    title = next(iter(page.headings), page.document_title)
+    row = add(rows, url, title, section="forms" if path == "/dokumenty/" else None)
+    if row is not None:
+        fill_from_page(row, page)
+
+    anchors = Links()
+    anchors.feed(body)
+    anchors.close()
+    for href, title in anchors.links:
+        if path == "/dokumenty/":
+            item = add(rows, href, title[:150], base=url, section="forms", document=True)
+            fill(item, "Публичный шаблон со страницы REDICO «Бланки и образцы».", "public_forms", url)
+        key = public_url(href, url)
+        if key is None or href.startswith("#") or key == url:
+            continue
+        target_path = urlsplit(key).path
+        in_catalog = path.startswith("/produkciya/") and target_path.startswith("/produkciya/")
+        if (in_catalog and len(title) < 190) or (target_path.startswith(path) and len(title) < 160):
+            add(rows, key, title)
+
+
+def priority(row, service_urls):
+    section, url = row["section"], row["url"]
+    if (
+        url in service_urls or url.startswith((HOME + "uslugi/", HOME + "tr-ts/"))
+        or section in {"blog", "regulations", "tests"}
+    ):
+        return 0
+    if section == "produkciya":
+        return 1
+    return 2
+
+
+def build_library(raw, services, hubs, product_pages, previous_records, load_page, page_limit, day, *, supplemental=()):
+    rows = extract(raw)
+    if len(rows) < 100:
+        raise ValueError("Unexpected public feed format")
+    previous = original_rows(previous_records)
+    outcomes = Counter()
+    service_urls = {public_url(item["service_url"]) for item in services}
+    service_urls.discard(None)
+    for service in services:
+        add(rows, service["service_url"], service["name"])
+    for hub in hubs:
+        add(rows, hub["url"], hub["name"])
+
+    listing_urls = dict.fromkeys([HOME + path for path in LISTING_PATHS] + [public_url(hub["url"]) for hub in hubs])
+    checked = set()
+    paused = False
+    for url in listing_urls:
+        if url is None:
+            continue
+        try:
+            page, body = load_page(url)
+        except Unavailable as error:
+            outcomes["listing_" + error.reason] += 1
+            if error.stop:
+                paused = True
+                break
+            continue
+        checked.add(url)
+        outcomes["listing_ok"] += 1
+        add_listing(rows, url, page, body)
+
+    # Missing discoveries can reflect a blocked or removed source. Keep the last published records.
+    discovered = len(rows)
+    carried = restore_previous(rows, previous)
+    for source, text in supplemental:
+        for url, item in extract(text, source).items():
+            if url not in rows:
+                rows[url] = item
+            else:
+                fill(rows[url], item["summary"], "public_feed", source)
+    retained_summaries = {url for url, row in rows.items() if row["summary"]}
+    previous_summaries = {url for url, row in previous.items() if row["summary"]}
+    if len(rows) < 0.9 * len(previous_records) or not previous_summaries <= retained_summaries:
+        raise ValueError("Index lost published records or annotations")
+
+    # Product snapshots are produced with URL, canonical and noindex checks in scripts/enrich.py.
+    for url, snapshot in product_pages.items():
+        row = rows.get(public_url(url))
+        if row and row["section"] == "produkciya":
+            if fill(row, snapshot["summary"], "product_snapshot", row["url"]) and snapshot.get("observed_on"):
+                row["summary_observed_on"] = snapshot["observed_on"]
+
+    def order(row):
+        # Rotating order within each priority gives retriable gaps a chance without a separate queue.
+        return priority(row, service_urls), sha256(f"{day} {row['url']}".encode()).digest()
+
+    queue = sorted(
+        (row for url, row in rows.items() if not row["summary"] and url not in checked
+         and public_url(url) == url),
+        key=order,
+    )
+    if not paused:
+        for row in queue[:page_limit]:
+            try:
+                page, _ = load_page(row["url"])
+            except Unavailable as error:
+                outcomes[error.reason] += 1
+                if error.stop:
+                    break
+                continue
+            if fill_from_page(row, page):
+                outcomes["filled_from_page"] += 1
+            else:
+                outcomes["no_usable_description"] += 1
+
+    # This reviewed repository text is a fallback for service/hub pages without a usable description.
+    for item in services:
+        if item.get("source_status") == "page_retrieved":
+            fill(rows.get(public_url(item["service_url"])), item["description"], "reviewed_services",
+                 REPOSITORY + "data/services.json")
+    for item in hubs:
+        if item.get("source_status") == "page_retrieved":
+            fill(rows.get(public_url(item["url"])), item["summary"], "reviewed_hubs",
+                 REPOSITORY + "data/hubs.json")
+
+    diagnostics = {"discovered": discovered, "carried_forward": carried, "pending_before_page_lookup": len(queue)}
+    diagnostics.update(outcomes)
+    return sorted(rows.values(), key=lambda row: (row["section"], row["url"])), diagnostics
+
+
+def coverage(total, annotated):
+    return {
+        "total": total, "summaries": annotated, "missing_summaries": total - annotated,
+        "coverage_percent": round(100 * annotated / total, 2) if total else 0,
+    }
+
+
+def statistics(records):
+    sections = Counter(row["section"] for row in records)
+    summaries = Counter(row["section"] for row in records if row["summary"].strip())
+    sources = Counter(row.get("summary_source_kind", "previous") for row in records if row["summary"].strip())
+    return {
+        **coverage(len(records), sum(summaries.values())),
+        "sections": dict(sections),
+        "summary_coverage_by_section": {
+            key: coverage(count, summaries[key]) for key, count in sections.items()
+        },
+        "summary_sources": dict(sorted(sources.items())),
+        "source": FEED,
+    }
+
+
+def write_library(records, stats):
+    folder = ROOT / "library"
+    folder.mkdir(exist_ok=True)
+    index = [
+        "# Библиотека REDICO", "",
+        f"В каталоге {len(records)} уникальных ссылок. Аннотации отражают материалы REDICO на дату их публикации "
+        "или получения. Источник каждой новой аннотации указан в JSON. "
+        "Для проверки действующих требований используйте [официальные источники](../normative/README.md).",
+        "", "[Услуги](../README.md) · [Хабы](../hubs/README.md) · [JSON](../data/library.json)", "",
+    ]
+    for key, label in GROUPS.items():
+        subset = [row for row in records if row["section"] == key]
+        if subset:
+            index.append(f"- [{label}]({key}.md) — {len(subset)}")
+        links = ["# " + label, "", "[К оглавлению](README.md)", ""]
+        for start in range(0, len(subset), 100):
+            batch = subset[start:start + 100]
+            name = f"{key}-{start // 100 + 1:03}.md"
+            links.append(f"- [{start + 1}–{start + len(batch)} · {batch[0]['title'][:65]}]({name})")
+            parts = ["# " + label, f"\n[Все разделы](README.md) · [Список страниц]({key}.md)\n"]
+            for row in batch:
+                parts.extend([f"## [{row['title']}]({row['url']})", "", html.escape(row["summary"], quote=False), ""])
+            (folder / name).write_text("\n".join(parts), encoding="utf-8")
+        (folder / (key + ".md")).write_text("\n".join(links) + "\n", encoding="utf-8")
+        for old in folder.glob(key + "-[0-9][0-9][0-9].md"):
+            if int(old.stem.split("-")[-1]) > (len(subset) + 99) // 100:
+                old.unlink()
+    (folder / "README.md").write_text("\n".join(index) + "\n", encoding="utf-8")
+    dump("library", records)
+    dump("library-stats", stats)
+
+
+def optional(name, default):
+    return read(name) if (ROOT / "data" / (name + ".json")).exists() else default
+
+
 def main():
-    with build_opener(SafeRedirect()).open(Request(feed,headers={'User-Agent':UA,'Accept-Encoding':'identity'}),timeout=45) as r:
-        raw=r.read(16000001).decode('utf-8-sig')
-        if len(raw.encode())>16000000 or '<html' in raw[:500].lower():raise ValueError('unexpected feed')
-    rows=extract(raw)
-    print('Feed size',len(raw),'entries',len(rows),'first headings', [clean(l)[:90] for l in raw.splitlines() if l.startswith('#')][:6])
-    if len(rows)<100:raise ValueError('Unexpected public feed format')
-    for s in read('services'):add(rows,s['service_url'],s['name'],s['description'])
-    for h in read('hubs'):add(rows,h['url'],h['name'],h['summary'])
-    paths=['','blog/','produkciya/','enciklopediya-sertifikacii-produkcii/','dokumenty/','obuchenie/','tr-ts/','perechni-tr-ts/']
-    paths.extend(urlsplit(h['url']).path.lstrip('/') for h in read('hubs'))
-    for path in dict.fromkeys(paths):
-        time.sleep(2)
-        p=Links()
-        page=fetch(HOME+path)
-        p.feed(page)
-        for url,t in p.links:
-            absolute=urljoin(HOME+path,url)
-            u=urlsplit(absolute)
-            if path=='dokumenty/' and u.path.startswith('/wp-content/uploads/') and re.fullmatch(r'/[a-zA-Z0-9_./%-]+',u.path) and u.path.lower().endswith(('.doc','.docx','.xlsx','.pdf','.xls')) and allowed(absolute) and u.netloc=='redico.ru' and not u.query and not u.fragment and '..' not in unquote(u.path) and clean(t):
-                rows[absolute]=dict(title=clean(t)[:150],url=absolute,summary='Публичный шаблон со страницы redico.ru/dokumenty/',section='forms')
-            if path.startswith('produkciya/') and u.path.startswith('/produkciya/') and len(t)<190:
-                add(rows,absolute,t)
-            if url.startswith(('/',HOME)) and len(t)<160 and (not path or urlsplit(url).path.startswith('/'+path)):
-                add(rows,url,t)
-    folder=ROOT/'library';folder.mkdir(exist_ok=True)
-    records=sorted(rows.values(),key=lambda x:(x['section'],x['url']))
-    if (ROOT/'data/library.json').exists() and len(records)<.9*len(read('library')):raise ValueError('Index shrank by over 10%')
-    counts=Counter(x['section'] for x in records)
-    index=['# Библиотека REDICO','',f'В каталоге {len(records)} уникальных ссылок. Аннотации из [публичного индекса REDICO]({feed}) отражают содержание сайта на момент выгрузки. Уточняйте актуальность требований по [официальным источникам](../normative/README.md).','','[Услуги](../README.md) · [Хабы](../hubs/README.md) · [JSON](../data/library.json)','']
-    for k,n in groups.items():
-        subset=[x for x in records if x['section']==k]
-        if subset:index.append(f'- [{n}]({k}.md) — {len(subset)}')
-        links=['# '+n,'','[К оглавлению](README.md)','']
-        for j in range(0,len(subset),100):
-            batch=subset[j:j+100];name=f'{k}-{j//100+1:03}.md'
-            links.append(f'- [{j+1}–{j+len(batch)} · {batch[0]["title"][:65]}]({name})')
-            parts=['# '+n,f'\n[Все разделы](README.md) · [Список страниц]({k}.md)\n']
-            for x in batch:parts.extend([f'## [{x["title"]}]({x["url"]})','',x['summary'],''])
-            (folder/name).write_text('\n'.join(parts))
-        (folder/(k+'.md')).write_text('\n'.join(links)+'\n')
-        for old in folder.glob(k+'-[0-9][0-9][0-9].md'):
-            if int(old.stem.split('-')[-1])>(len(subset)+99)//100:old.unlink()
-    (folder/'README.md').write_text('\n'.join(index)+'\n')
-    dump('library',records);stats=dict(total=len(records),summaries=sum(bool(x['summary']) for x in records),sections=dict(counts),source=feed)
-    dump('library-stats',stats);print(stats)
-if __name__=='__main__':main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--dry-run", action="store_true", help="collect and report without writing the library")
+    parser.add_argument("--page-limit", type=int, default=DEFAULT_PAGE_LIMIT, help="maximum extra page lookups")
+    args = parser.parse_args()
+    if args.page_limit < 0:
+        parser.error("--page-limit must be at least zero")
+
+    site = PublicSite()
+    raw = site.feed(FEED)
+    supplemental = []
+    for source in SUPPLEMENTAL_FEEDS:
+        try:
+            supplemental.append((source, site.feed(source)))
+        except Unavailable as error:
+            print(f"Supplemental feed unavailable: {source} ({error.reason})")
+            if error.stop:
+                break
+    previous = optional("library", [])
+    records, diagnostics = build_library(
+        raw, read("services"), read("hubs"), optional("product-pages", {}),
+        previous, site.page, args.page_limit, datetime.now(MSK).date(), supplemental=supplemental,
+    )
+    stats = statistics(records)
+    if not args.dry_run:
+        write_library(records, stats)
+    print(json.dumps({"before": statistics(previous), "after": stats, "run": diagnostics}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

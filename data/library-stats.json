@@ -1,16 +1,82 @@
 {
-  "total": 7582,
-  "summaries": 6029,
+  "total": 7590,
+  "summaries": 6490,
+  "missing_summaries": 1100,
+  "coverage_percent": 85.51,
   "sections": {
     "blog": 13,
     "enciklopediya-sertifikacii-produkcii": 5986,
     "forms": 9,
-    "guides": 59,
-    "produkciya": 1498,
+    "guides": 60,
+    "produkciya": 1505,
     "regions": 1,
     "resources": 10,
     "tests": 5,
     "training": 1
+  },
+  "summary_coverage_by_section": {
+    "blog": {
+      "total": 13,
+      "summaries": 13,
+      "missing_summaries": 0,
+      "coverage_percent": 100.0
+    },
+    "enciklopediya-sertifikacii-produkcii": {
+      "total": 5986,
+      "summaries": 5916,
+      "missing_summaries": 70,
+      "coverage_percent": 98.83
+    },
+    "forms": {
+      "total": 9,
+      "summaries": 9,
+      "missing_summaries": 0,
+      "coverage_percent": 100.0
+    },
+    "guides": {
+      "total": 60,
+      "summaries": 45,
+      "missing_summaries": 15,
+      "coverage_percent": 75.0
+    },
+    "produkciya": {
+      "total": 1505,
+      "summaries": 496,
+      "missing_summaries": 1009,
+      "coverage_percent": 32.96
+    },
+    "regions": {
+      "total": 1,
+      "summaries": 0,
+      "missing_summaries": 1,
+      "coverage_percent": 0.0
+    },
+    "resources": {
+      "total": 10,
+      "summaries": 5,
+      "missing_summaries": 5,
+      "coverage_percent": 50.0
+    },
+    "tests": {
+      "total": 5,
+      "summaries": 5,
+      "missing_summaries": 0,
+      "coverage_percent": 100.0
+    },
+    "training": {
+      "total": 1,
+      "summaries": 1,
+      "missing_summaries": 0,
+      "coverage_percent": 100.0
+    }
+  },
+  "summary_sources": {
+    "page_excerpt": 14,
+    "page_metadata": 156,
+    "page_schema": 19,
+    "previous": 3326,
+    "product_snapshot": 265,
+    "public_feed": 2710
   },
   "source": "https://redico.ru/llms-full.txt"
 }

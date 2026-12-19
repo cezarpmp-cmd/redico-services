@@ -2,6 +2,34 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Коробка для тортов](https://redico.ru/produkciya/pack/korobka-dlya-tortov/)
+
+Декларация на коробку для торта. Как проверяют основание, подложку, ручки, крышку и устойчивость при переноске. ТР ТС 005/2011. Смета и срок по программе испытаний.
+
+## [Крафтовый дой-пак](https://redico.ru/produkciya/pack/kraftovyy-doy-pak/)
+
+
+
+## [Крышка для бумажного стакана](https://redico.ru/produkciya/pack/kryshka-dlya-bumazhnogo-stakana/)
+
+
+
+## [Крышка для ПЭТ-бутылки](https://redico.ru/produkciya/pack/kryshka-dlya-pet-butylki/)
+
+
+
+## [Крышка для пластикового стакана](https://redico.ru/produkciya/pack/kryshka-dlya-plastikovogo-stakana/)
+
+
+
+## [Крышка с контролем первого вскрытия](https://redico.ru/produkciya/pack/kryshka-s-kontrolem-pervogo-vskrytiya/)
+
+
+
+## [Крышка твист-офф](https://redico.ru/produkciya/pack/kryshka-tvist-off/)
+
+
+
 ## [Крышки и укупорочные средства](https://redico.ru/produkciya/pack/kryshki-i-ukuporka/)
 
 
@@ -28,7 +56,7 @@
 
 ## [Лоток для яиц](https://redico.ru/produkciya/pack/lotok-dlya-yaic/)
 
-
+Декларация на яичные лотки. Как проверяют ячейки, штабель, крышку, картон или пластик и отбирают образцы. ТР ТС 005/2011. Смета и срок по программе испытаний.
 
 ## [Мешок для сахара](https://redico.ru/produkciya/pack/meshok-dlya-sahara/)
 
@@ -44,11 +72,11 @@
 
 ## [Металлическая крышка](https://redico.ru/produkciya/pack/metallicheskaya-kryshka/)
 
-
+Как оформить требования, распространяющиеся на металлическую крышку. Винтовая, закаточная и легковскрываемая укупорка, проверка посадки, покрытия и герметичности.
 
 ## [Металлическое ведро](https://redico.ru/produkciya/pack/metallicheskoe-vedro/)
 
-
+Как оформить декларацию на металлическое ведро для фасовки. Какие материалы для заявки описывают крышку и покрытие, как проверяют швы и ручку.
 
 ## [Металлизированный дой-пак](https://redico.ru/produkciya/pack/metallizirovannyy-doy-pak/)
 
@@ -136,7 +164,7 @@
 
 ## [Пластиковая бочка](https://redico.ru/produkciya/pack/plastikovaya-bochka/)
 
-
+Как оформить декларацию на пластиковую бочку для обычной продукции. Разбираем комплектацию, проверку герметичности и устойчивость к нагрузке.
 
 ## [Декларация на пластиковый контейнер для салатов](https://redico.ru/produkciya/pack/plastikovyy-konteyner-dlya-salatov/)
 
@@ -156,7 +184,7 @@
 
 ## [Полипропиленовый стакан](https://redico.ru/produkciya/pack/plastikovyy-stakan-iz-polipropilena/)
 
-
+Пластиковый стакан из полипропилена: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Полиэтиленовая плёнка в рукаве](https://redico.ru/produkciya/pack/polietilenovaya-plenka-rukav/)
 
@@ -196,7 +224,7 @@
 
 ## [Рулон для вакуумной упаковки](https://redico.ru/produkciya/pack/rulon-dlya-vakuumnoy-upakovki/)
 
-
+Рулон для вакуумной упаковки: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Самосборный гофрокороб](https://redico.ru/produkciya/pack/samosbornyy-gofrokorob/)
 
@@ -220,7 +248,7 @@
 
 ## [Стеклянная банка для консервирования](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-konservirovaniya/)
 
-
+Как подтверждают соответствие банок для консервирования. Какие образцы нужны и как проверяют тепловой удар и герметичность крышки.
 
 ## [Стеклянная банка для мёда](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-meda/)
 
@@ -240,7 +268,7 @@
 
 ## [Стеклянная банка твист-офф](https://redico.ru/produkciya/pack/steklyannaya-banka-tvist-off/)
 
-
+Декларация на банки твист-офф. Какие чертежи и крышки передать, как проверяют посадку, герметичность и термостойкость банки.
 
 ## [Стеклянная банка](https://redico.ru/produkciya/pack/steklyannaya-banka/)
 
@@ -256,7 +284,7 @@
 
 ## [Стеклянная бутылка для растительного масла](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-rastitelnogo-masla/)
 
-
+Какие материалы для заявки и образцы нужны для декларации на бутылки для растительного масла. Как проверяют дозатор, закрытие и пищевой контакт.
 
 ## [Стеклянная бутылка для вина](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-vina/)
 
@@ -308,7 +336,7 @@
 
 ## [Туба для косметики](https://redico.ru/produkciya/pack/tuba-dlya-kosmeticheskoy-produkcii/)
 
-
+Как испытать тубу для крема или геля. Проверяем корпус, донный шов после фасовки, крышку и подачу массы через штатный дозирующий узел.
 
 ## [Упаковка Bag-in-Box](https://redico.ru/produkciya/pack/upakovka-bag-in-box/)
 
@@ -344,7 +372,7 @@
 
 ## [Защитный уголок для упаковки](https://redico.ru/produkciya/pack/zaschitnyy-ugolok-dlya-upakovki/)
 
-
+Защитный уголок для упаковки: отказное письмо. Срок — 1–2 рабочих дня, стоимость от 5 600 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Жестяная банка для консервов](https://redico.ru/produkciya/pack/zhestyanaya-banka-dlya-konservov/)
 
@@ -360,7 +388,7 @@
 
 ## [Жестяная банка](https://redico.ru/produkciya/pack/zhestyanaya-banka/)
 
-
+Как декларируют жестяные банки для пищевой и обычной непищевой продукции. Классификация по назначению, контроль корпуса, шва и крышки.
 
 ## [Государственная регистрация](https://redico.ru/produkciya/sgr/)
 
@@ -371,33 +399,5 @@
 
 
 ## [Декларация ТР ЕАЭС 044/2017 на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/deklaraciya-tr-eaes-044-2017/)
-
-
-
-## [Документы и цены по категориям](https://redico.ru/produkciya/sgr/dokumenty-i-ceny/)
-
-
-
-## [Крем с АНА-кислотами](https://redico.ru/produkciya/sgr/krem-s-ana-kislotami/)
-
-
-
-## [СГР Роспотребнадзора на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/sgr-rospotrebnadzora/)
-
-
-
-## [СГР ТР ЕАЭС 044/2017 на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/sgr-tr-eaes-044-2017/)
-
-
-
-## [СГР ТР ТС 009/2011 на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/sgr-tr-ts-009-2011/)
-
-
-
-## [СГР ТР ТС 021/2011 на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/sgr-tr-ts-021-2011/)
-
-
-
-## [Витамин D3](https://redico.ru/produkciya/sgr/vitamin-d3/)
 
 
