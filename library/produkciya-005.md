@@ -2,402 +2,402 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
-## [«Модуль SFP»](https://redico.ru/produkciya/elec/modul-sfp/)
+## [Масло и сыворотка для волос](https://redico.ru/produkciya/cosm/maslo-i-syvorotka-dlya-volos/)
 
+Масло и сыворотка для волос. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Масло после депиляции](https://redico.ru/produkciya/cosm/maslo-posle-depilyacii/)
 
-## [«Монитор для работы с графикой»](https://redico.ru/produkciya/elec/monitor-dlya-raboty-s-grafikoy/)
+Масло после депиляции. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Масляные духи](https://redico.ru/produkciya/cosm/maslyanye-duhi/)
 
+Масляные духи. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [«Монитор с USB-C»](https://redico.ru/produkciya/elec/monitor-s-usb-c/)
+## [Антицеллюлитное массажное масло](https://redico.ru/produkciya/cosm/massazhnoe-maslo-anticellyulitnoe/)
 
+Декларация для антицеллюлитного массажного масла. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
+## [Массажные масла](https://redico.ru/produkciya/cosm/massazhnye-masla/)
 
-## [О продукции](https://redico.ru/produkciya/elec/monitory/)
+Массажное масло. ТР ТС 009/2011 применяют при косметическом назначении. Для проверки укажите назначение масла, состав и характеристики применения на коже.
 
+## [Массажные свечи для тела](https://redico.ru/produkciya/cosm/massazhnye-svechi-dlya-tela/)
 
+На массажную свечу с косметическим составом для нанесения на тело для взрослых оформляют декларацию по ТР ТС 009/2011.
 
-## [Мороженица](https://redico.ru/produkciya/elec/morozhenica/)
+## [Массажный крем](https://redico.ru/produkciya/cosm/massazhnyy-krem/)
 
+Массажный крем. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Матовая помада](https://redico.ru/produkciya/cosm/matovaya-pomada/)
 
-## [Морозильник малогабаритный](https://redico.ru/produkciya/elec/morozilnik-malogabaritnyy/)
+Декларация для матовой помады. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
-Морозильник малогабаритный: сертификат ТР ТС 004/2011, 020/2011 + декларация ТР ЕАЭС 037/2016. Срок — 30 рабочих дней, стоимость от 201 600 ₽.
+## [Матовый топ для ногтей](https://redico.ru/produkciya/cosm/matovyy-top-dlya-nogtey/)
 
-## [Морозильник вертикальный](https://redico.ru/produkciya/elec/morozilnik-vertikalnyy/)
+Декларация для матового топа для ногтей. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
+## [Матовый воск для укладки волос](https://redico.ru/produkciya/cosm/matovyy-vosk-dlya-ukladki-volos/)
 
+Декларация для матового воска для укладки волос. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
-## [Морозильник встраиваемый](https://redico.ru/produkciya/elec/morozilnik-vstraivaemyy/)
+## [Мелки для волос](https://redico.ru/produkciya/cosm/melki-dlya-volos/)
 
 
 
-## [Морозильный ларь](https://redico.ru/produkciya/elec/morozilnyy-lar/)
+## [Детская мицеллярная вода](https://redico.ru/produkciya/cosm/micellyarnaya-voda-detskaya/)
 
+СГР на детскую мицеллярную воду по ТР ТС 009/2011. Возраст, зона нанесения, смываемая и несмываемая формы, упаковка и лабораторные испытания.
 
+## [Мицеллярная вода для чувствительной кожи](https://redico.ru/produkciya/cosm/micellyarnaya-voda-dlya-chuvstvitelnoy-kozhi/)
 
-## [Мойка воздуха](https://redico.ru/produkciya/elec/moyka-vozduha/)
+Мицеллярная вода для чувствительной кожи. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Мицеллярная вода для снятия макияжа с глаз](https://redico.ru/produkciya/cosm/micellyarnaya-voda-dlya-snyatiya-makiyazha-s-glaz/)
 
+Мицеллярная вода для снятия макияжа с глаз. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Моющий пылесос](https://redico.ru/produkciya/elec/moyuschiy-pylesos/)
+## [Мицеллярная вода для сухой кожи](https://redico.ru/produkciya/cosm/micellyarnaya-voda-dlya-suhoy-kozhi/)
 
+Мицеллярная вода для сухой кожи. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Мицеллярная вода для жирной кожи](https://redico.ru/produkciya/cosm/micellyarnaya-voda-dlya-zhirnoy-kozhi/)
 
-## [Мульти-сплит-система](https://redico.ru/produkciya/elec/multi-split-sistema/)
+Мицеллярная вода для жирной кожи. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Двухфазная мицеллярная вода](https://redico.ru/produkciya/cosm/micellyarnaya-voda-dvuhfaznaya/)
 
+Мицеллярная вода двухфазная. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Мультиметр](https://redico.ru/produkciya/elec/multimetr/)
+## [Мицеллярная вода и средства для снятия макияжа](https://redico.ru/produkciya/cosm/micellyarnaya-voda-i-sredstva-dlya-snyatiya-makiyazha/)
 
+Косметическое средство для очищения или снятия макияжа декларируют по ТР ТС 009/2011 при выпуске как обычной взрослой косметики.
 
+## [Мицеллярная вода с термальной водой](https://redico.ru/produkciya/cosm/micellyarnaya-voda-s-termalnoy-vodoy/)
 
-## [Мультипекарь](https://redico.ru/produkciya/elec/multipekar/)
+Мицеллярная вода с термальной водой. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Мицеллярная вода](https://redico.ru/produkciya/cosm/micellyarnaya-voda/)
 
+Декларация на мицеллярную воду по ТР ТС 009/2011. Тариф 18 000 ₽, ориентир 10 рабочих дней. Материалы для заявки, образцы и испытания.
 
-## [Мультиварка индукционная](https://redico.ru/produkciya/elec/multivarka-indukcionnaya/)
+## [Мист для тела](https://redico.ru/produkciya/cosm/mist-dlya-tela/)
 
-Мультиварка индукционная. Сертификат и декларация. Для расчёта укажите рабочие режимы, параметры нагрева и заявленные характеристики корпуса и крышки.
+Декларация на мист для тела по ТР ТС 009/2011. Как отличить косметический спрей от аромата для дома, какие образцы и испытания нужны.
 
-## [Мультиварка с функцией жарки](https://redico.ru/produkciya/elec/multivarka-s-funkciey-zharki/)
+## [Детское молочко](https://redico.ru/produkciya/cosm/molochko-detskoe/)
 
-Сертификат на бытовую мультиварку с функцией жарки. Для расчёта укажите мощность, параметры режима жарки, конструкцию чаши и комплектацию.
+Молочко детское. СГР по ТР ТС 009/2011 для детской косметики. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Мультиварка-скороварка](https://redico.ru/produkciya/elec/multivarka-skorovarka/)
+## [Молочко для тела](https://redico.ru/produkciya/cosm/molochko-dlya-tela/)
 
+Декларация на молочко для тела по ТР ТС 009/2011. Испытания эмульсии, pH, состав, фасовка и маркировка. Тариф 18 000 ₽, ориентир 10 рабочих дней.
 
+## [Молочко для умывания](https://redico.ru/produkciya/cosm/molochko-dlya-umyvaniya/)
 
-## [Набор для стрижки волос](https://redico.ru/produkciya/elec/nabor-dlya-strizhki-volos/)
+Декларация для молочка для умывания. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
-Набор для стрижки волос. Сертификат и декларация. Для расчёта укажите модель, тип питания, съёмный адаптер, функции и набор насадок.
+## [Молочко для ванны](https://redico.ru/produkciya/cosm/molochko-dlya-vanny/)
 
-## [Наклонная кухонная вытяжка](https://redico.ru/produkciya/elec/naklonnaya-kuhonnaya-vytyazhka/)
+Декларация для молочка для ванны. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
+## [Молочко для загара](https://redico.ru/produkciya/cosm/molochko-dlya-zagara/)
 
+Материалы для заявки для молочка для загара. Состав заявки, образцы и испытания по ТР ТС 009/2011. После проверки состава и назначения.
 
-## [Накопительный водонагреватель](https://redico.ru/produkciya/elec/nakopitelnyy-vodonagrevatel/)
+## [Детское солнцезащитное молочко](https://redico.ru/produkciya/cosm/molochko-solncezaschitnoe-detskoe/)
 
+Молочко солнцезащитное детское. СГР по ТР ТС 009/2011 для детской косметики. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Солнцезащитное молочко SPF 30](https://redico.ru/produkciya/cosm/molochko-solncezaschitnoe-spf-30/)
 
-## [Напольный отпариватель для одежды](https://redico.ru/produkciya/elec/napolnyy-otparivatel-dlya-odezhdy/)
+Молочко солнцезащитное SPF 30. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Моющие масла для душа](https://redico.ru/produkciya/cosm/moyushchie-masla-dlya-dusha/)
 
+На моющее масло для душа для взрослых оформляют декларацию по ТР ТС 009/2011.
 
-## [О продукции](https://redico.ru/produkciya/elec/nastolnye-lampy/)
+## [Мусс для укладки волос](https://redico.ru/produkciya/cosm/muss-dlya-ukladki-volos/)
 
-Настольные лампы. Сертификат и декларация по применимым регламентам ЕАЭС. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
+Декларация для мусса для укладки волос. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
-## [Наушники](https://redico.ru/produkciya/elec/naushniki/)
+## [Мужская косметика](https://redico.ru/produkciya/cosm/muzhskaya-kosmetika/)
 
+Мужская косметика. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним назначение, рецептуру и маркировку.
 
+## [Мужской гель для душа](https://redico.ru/produkciya/cosm/muzhskoy-gel-dlya-dusha/)
 
-## [НКУ, электрощиты и шкафы управления](https://redico.ru/produkciya/elec/nku-i-shkafy-upravleniya/)
+Мужской гель для душа. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-Проверьте, какие требования к сертификации распространяются на НКУ, шкафы управления, ВРУ и электрощиты. Как проверить область ТР ТС 004/2011 и 020/2011 по схеме, назначению и исполнению.
+## [Мужской косметический набор](https://redico.ru/produkciya/cosm/muzhskoy-kosmeticheskiy-nabor/)
 
-## [О продукции](https://redico.ru/produkciya/elec/noutbuki/)
+Мужской косметический набор. Декларация или СГР по ТР ТС 009/2011 для отдельных средств набора. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Мужской крем для рук](https://redico.ru/produkciya/cosm/muzhskoy-krem-dlya-ruk/)
 
+Мужской крем для рук. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Ножевая кофемолка](https://redico.ru/produkciya/elec/nozhevaya-kofemolka/)
+## [Антибактериальное мыло](https://redico.ru/produkciya/cosm/mylo-antibakterialnoe/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/elec/obogrevateli/)
+## [Мыло без щёлочи](https://redico.ru/produkciya/cosm/mylo-bez-schelochi/)
 
-Сертификат на обогреватель. Сертификат на электрические конвекторы, масляные радиаторы, инфракрасные приборы и тепловентиляторы.
+Мыло без щёлочи. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Очиститель воздуха с HEPA-фильтром](https://redico.ru/produkciya/elec/ochistitel-vozduha-s-hepa-filtrom/)
+## [Мыло для детей](https://redico.ru/produkciya/cosm/mylo-detskoe/)
 
+Мыло детское. СГР по ТР ТС 009/2011 для детской косметики. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Мыло для бровей](https://redico.ru/produkciya/cosm/mylo-dlya-brovey/)
 
-## [Однополюсный автомат](https://redico.ru/produkciya/elec/odnopolyusnyy-avtomaticheskiy-vyklyuchatel/)
+Декларация на мыло для фиксации бровей по ТР ТС 009/2011. Проверка оттенков, состава, маркировки и комплектов со щёточкой. Стоимость и сроки.
 
+## [Мыло и гели для душа](https://redico.ru/produkciya/cosm/mylo-i-geli-dlya-dusha/)
 
+Декларация на туалетное мыло и гели для душа для взрослых по ТР ТС 009/2011. Что указать по рецептуре, назначению и маркировке.
 
-## [Оконный кондиционер](https://redico.ru/produkciya/elec/okonnyy-kondicioner/)
+## [Сиропное мыло](https://redico.ru/produkciya/cosm/mylo-siropnoe/)
 
+Мыло сиропное. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Туалетное мыло](https://redico.ru/produkciya/cosm/mylo-tualetnoe/)
 
-## [«Онлайн-касса»](https://redico.ru/produkciya/elec/onlayn-kassa/)
+Декларация на туалетное мыло для взрослых по ТР ТС 009/2011. Какие составы, этикетки и образцы нужны для испытаний и оформления.
 
+## [Жидкое мыло](https://redico.ru/produkciya/cosm/mylo-zhidkoe/)
 
+Мыло жидкое. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Островная кухонная вытяжка](https://redico.ru/produkciya/elec/ostrovnaya-kuhonnaya-vytyazhka/)
+## [Набор антицеллюлитных средств](https://redico.ru/produkciya/cosm/nabor-anticellyulitnyh-sredstv/)
 
+Набор антицеллюлитных средств. Декларация или СГР по ТР ТС 009/2011 для отдельных средств набора. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Набор для депиляции](https://redico.ru/produkciya/cosm/nabor-dlya-depilyacii/)
 
-## [Осушитель воздуха](https://redico.ru/produkciya/elec/osushitel-vozduha/)
+Косметическое средство для депиляции проходит госрегистрацию. В наборе отдельно проверяют назначение остальных компонентов. Для выбора процедуры и расчёта проверим характеристики продукции и маркировку.
 
+## [Набор для пилинга](https://redico.ru/produkciya/cosm/nabor-dlya-pilinga/)
 
+Уточните СГР на набор для пилинга. Для проверки подготовьте состав комплекта, назначение каждого средства и сведения о механизме отшелушивания.
 
-## [Осушители воздуха](https://redico.ru/produkciya/elec/osushiteli-vozduha/)
+## [Набор для салонных процедур](https://redico.ru/produkciya/cosm/nabor-dlya-salonnyh-procedur/)
 
+Проверьте, какие требования к сертификации распространяются на набор для салонных процедур. Как разделить декларацию ТР ТС 009/2011 и СГР, если в комплекте есть химический пилинг.
 
+## [Набор для ухода за ресницами и бровями](https://redico.ru/produkciya/cosm/nabor-dlya-uhoda-za-resnicami-i-brovyami/)
 
-## [Отказное письмо на электронику](https://redico.ru/produkciya/elec/otkaznoe-pismo/)
 
 
+## [Набор для загара в солярии](https://redico.ru/produkciya/cosm/nabor-dlya-zagara-v-solyarii/)
 
-## [О продукции](https://redico.ru/produkciya/elec/parovarka/)
+Для проверки материалов для заявки на набор для загара в солярии укажите состав комплекта. Действие и маркировку оценивают по каждому средству.
 
-Пароварка. Сертификат и декларация. Для расчёта укажите бытовое или профессиональное назначение, мощность, рабочие насадки и материалы пищевого контакта.
+## [Натуральное мыло](https://redico.ru/produkciya/cosm/naturalnoe-mylo/)
 
-## [Паровой пылесос](https://redico.ru/produkciya/elec/parovoy-pylesos/)
+Декларация на натуральное туалетное мыло для взрослых. Рецептура, этикетка, образцы и испытания по ТР ТС 009/2011.
 
+## [Несмываемый бальзам для волос](https://redico.ru/produkciya/cosm/nesmyvaemyy-balzam-dlya-volos/)
 
+Несмываемый бальзам для волос. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Паровой утюг](https://redico.ru/produkciya/elec/parovoy-utyug/)
+## [Ночная маска для лица](https://redico.ru/produkciya/cosm/nochnaya-maska-dlya-lica/)
 
+Декларация для ночной маски для лица. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
+## [Ночная маска для волос](https://redico.ru/produkciya/cosm/nochnaya-maska-dlya-volos/)
 
-## [Паровой увлажнитель воздуха](https://redico.ru/produkciya/elec/parovoy-uvlazhnitel-vozduha/)
+Декларация для ночной маски для волос. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
+## [Ночной крем для лица](https://redico.ru/produkciya/cosm/nochnoy-krem-dlya-lica/)
 
+Декларация на ночной крем для лица по ТР ТС 009/2011. Проверка несмываемой эмульсии, состава и специальных назначений, испытания, образцы.
 
-## [Пиццамейкер](https://redico.ru/produkciya/elec/piccameyker/)
+## [Носочки для педикюра](https://redico.ru/produkciya/cosm/nosochki-dlya-pedikyura/)
 
+Проверьте, нужен ли СГР на носочки для педикюра. Для выбора материалов для заявки укажите состав пропитки и заявленный способ отшелушивания.
 
+## [Объёмная тушь для ресниц](https://redico.ru/produkciya/cosm/obemnaya-tush-dlya-resnic/)
 
-## [Питчер для молока](https://redico.ru/produkciya/elec/pitcher-dlya-moloka/)
+Объёмная тушь для ресниц. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-Питчер для молока: требования по материалу и назначению, ПП РФ № 2425, испытания, образцы и расчёт оформления в REDICO.
+## [Обезжириватель для ногтей](https://redico.ru/produkciya/cosm/obezzhirivatel-dlya-nogtey/)
 
-## [Планетарный миксер](https://redico.ru/produkciya/elec/planetarnyy-mikser/)
 
 
+## [Очищающая маска для лица](https://redico.ru/produkciya/cosm/ochischayuschaya-maska-dlya-lica/)
 
-## [О продукции](https://redico.ru/produkciya/elec/planshety/)
+Декларация для очищающей маски для лица. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
+## [Очищающий гель для чувствительной кожи](https://redico.ru/produkciya/cosm/ochischayuschiy-gel-dlya-chuvstvitelnoy-kozhi/)
 
+Декларация для очищающего геля для чувствительной кожи. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
-## [Плинтусный конвектор](https://redico.ru/produkciya/elec/plintusnyy-konvektor/)
+## [Одеколон](https://redico.ru/produkciya/cosm/odekolon/)
 
-Плинтусный конвектор: сертификат ТР ТС 004/2011, 020/2011 + декларация ТР ЕАЭС 037/2016. Срок — 30 рабочих дней, стоимость от 201 600 ₽.
+Одеколон. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Плита электрическая индукционная](https://redico.ru/produkciya/elec/plita-elektricheskaya-indukcionnaya/)
+## [Охлаждающий антицеллюлитный гель](https://redico.ru/produkciya/cosm/ohlazhdayuschiy-anticellyulitnyy-gel/)
 
+Декларация для охлаждающего антицеллюлитного геля. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
+## [Охлаждающий крем для ног](https://redico.ru/produkciya/cosm/ohlazhdayuschiy-krem-dlya-nog/)
 
-## [Плита электрическая настольная](https://redico.ru/produkciya/elec/plita-elektricheskaya-nastolnaya/)
+Декларация для охлаждающего крема для ног. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
+## [Охлаждающий лосьон после загара](https://redico.ru/produkciya/cosm/ohlazhdayuschiy-loson-posle-zagara/)
 
+Декларация на охлаждающий лосьон после загара по ТР ТС 009/2011. Отличия от SPF, проверка водной основы, заявленных свойств, образцы и этикетка.
 
-## [Плита электрическая с духовым шкафом](https://redico.ru/produkciya/elec/plita-elektricheskaya-s-duhovym-shkafom/)
+## [Антибактериальный ополаскиватель для полости рта](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-antibakterialnyy/)
 
 
 
-## [Плита электрическая стеклокерамическая](https://redico.ru/produkciya/elec/plita-elektricheskaya-steklokeramicheskaya/)
+## [Ополаскиватель для полости рта без спирта](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-bez-spirta/)
 
-Сертификация стеклокерамической плиты по ТР ТС 004/2011 и 020/2011. Нагрев, прочность поверхности и индикаторы. Материалы для заявки, лабораторные испытания, образцы и цена.
+Ополаскиватель для полости рта без спирта. Запросите у поставщика сведения о растворителях в ароматизаторе и экстрактах. Сопоставьте их с надписью «без спирта» на флаконе.
 
-## [Плойка для волос](https://redico.ru/produkciya/elec/ployka-dlya-volos/)
+## [Детский ополаскиватель для полости рта](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-detskiy/)
 
-Сертификация плойки для волос. Испытания нагревателя, зажима, термозащиты и шнура, требования, распространяющиеся на сетевые модели и образцы.
+Ополаскиватель для полости рта детский. СГР по ТР ТС 009/2011 для детской косметики. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Погружной термостат су-вид](https://redico.ru/produkciya/elec/pogruzhnoy-termostat-su-vid/)
+## [Ополаскиватель для дёсен](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-dlya-desen/)
 
 
 
-## [«Портативный монитор»](https://redico.ru/produkciya/elec/portativnyy-monitor/)
+## [Концентрированный ополаскиватель для полости рта](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-koncentrirovannyy/)
 
-Сертификат на портативный монитор. USB-питание, подставка, видеовходы и испытания. Сертификат ТР ТС 020/2011 от 67 400 ₽. Оформление — 30 рабочих дней.
 
-## [Посудомоечная машина компактная](https://redico.ru/produkciya/elec/posudomoechnaya-mashina-kompaktnaya/)
 
+## [Освежающий ополаскиватель для полости рта](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-osvezhayuschiy/)
 
+Освежающий ополаскиватель для полости рта. Что проверить для декларации по ТР ТС 009/2011. Состав, маркировка, подготовка образцов и расчёт стоимости.
 
-## [Посудомоечная машина отдельностоящая](https://redico.ru/produkciya/elec/posudomoechnaya-mashina-otdelnostoyaschaya/)
+## [Отбеливающий ополаскиватель для полости рта](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-otbelivayuschiy/)
 
-Посудомоечная машина отдельностоящая. Сертификат и декларация. Для расчёта укажите назначение, способ подключения, загрузку и рабочие режимы.
 
-## [Посудомоечная машина с сушкой](https://redico.ru/produkciya/elec/posudomoechnaya-mashina-s-sushkoy/)
 
+## [Ополаскиватель для полости рта с фтором](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-s-ftorom/)
 
+Проверьте, какие требования к сертификации распространяются на ополаскиватель для рта с фтором. Для выбора процедуры укажите форму выпуска, массовую долю фторидов и маркировку.
 
-## [Посудомоечная машина встраиваемая](https://redico.ru/produkciya/elec/posudomoechnaya-mashina-vstraivaemaya/)
+## [Ополаскиватель для полости рта](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta/)
 
+Ополаскиватель для полости рта. Покажите, как на флаконе устроен контроль первого вскрытия. Уточните, используют ли жидкость сразу или предварительно разбавляют.
 
+## [Осветлитель для волос](https://redico.ru/produkciya/cosm/osvetlitel-dlya-volos/)
 
-## [Потолочный светильник](https://redico.ru/produkciya/elec/potolochnyy-svetilnik/)
+СГР на осветлитель для волос по ТР ТС 009/2011. Комплект порошка и окислителя, составы и инструкции, лабораторные испытания и образцы.
 
+## [О продукции](https://redico.ru/produkciya/cosm/otbelivateli-i-pyatnovyvoditeli/)
 
 
-## [Повербанки](https://redico.ru/produkciya/elec/poverbanki/)
 
+## [Средство для отбеливания зубов](https://redico.ru/produkciya/cosm/otbelivayuschee-sredstvo-dlya-zubov/)
 
+Отбеливающее средство для зубов. СГР или декларация ТР ТС 009/2011 по составу средства. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Проточный водонагреватель](https://redico.ru/produkciya/elec/protochnyy-vodonagrevatel/)
+## [Отказное письмо на косметику и парфюмерию](https://redico.ru/produkciya/cosm/otkaznoe-pismo/)
 
 
 
-## [Пылесос с мешком для сбора пыли](https://redico.ru/produkciya/elec/pylesos-s-meshkom-dlya-sbora-pyli/)
+## [Оттеночная краска для волос](https://redico.ru/produkciya/cosm/ottenochnaya-kraska-dlya-volos/)
 
 
 
-## [резервные аккумуляторы сигнализации](https://redico.ru/produkciya/elec/rezervnyy-akkumulyator-dlya-ohrannoy-signalizacii/)
+## [Оттеночный шампунь](https://redico.ru/produkciya/cosm/ottenochnyy-shampun/)
 
 
 
-## [Рисоварка](https://redico.ru/produkciya/elec/risovarka/)
+## [Палетка теней для век](https://redico.ru/produkciya/cosm/paletka-teney-dlya-vek/)
 
+Палетка теней для век. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Парфюм для волос](https://redico.ru/produkciya/cosm/parfyum-dlya-volos/)
 
-## [Робот-пылесос](https://redico.ru/produkciya/elec/robot-pylesos/)
+Декларация на парфюм и дымку для волос по ТР ТС 009/2011. Как оформить линейку ароматов, какие формулы и образцы нужны. Стоимость и сроки.
 
-Программа испытаний робота-пылесоса. Батарея, зарядная база, щётки и средства навигации. Совместный сертификат от 75 000 ₽. Срок сертификата — 30 рабочих дней.
+## [Парфюмерия и косметика](https://redico.ru/produkciya/cosm/parfyumeriya-i-kosmetika/)
 
-## [Роутер Wi-Fi 6](https://redico.ru/produkciya/elec/router-wi-fi-6/)
 
 
+## [Виды парфюмерной продукции](https://redico.ru/produkciya/cosm/parfyumeriya-karty/)
 
-## [О продукции](https://redico.ru/produkciya/elec/routery-i-setevoe-oborudovanie/)
+Парфюмерию для нанесения на тело декларируют по ТР ТС 009/2011 при выпуске как обычной взрослой косметики.
 
-Проверка требований для проводных и беспроводных роутеров. Для оценки укажите модель и питание, для ввоза — радиочастоты и функции шифрования.
+## [Парфюмерия Ароматы и разные объёмы](https://redico.ru/produkciya/cosm/parfyumeriya/)
 
-## [Розетка с таймером](https://redico.ru/produkciya/elec/rozetka-s-taymerom/)
 
 
+## [Парфюмерная вода](https://redico.ru/produkciya/cosm/parfyumernaya-voda/)
 
-## [Розетки, вилки и удлинители](https://redico.ru/produkciya/elec/rozetki-i-vyklyuchateli/)
 
 
+## [Пробники парфюмерии](https://redico.ru/produkciya/cosm/parfyumernye-probniki/)
 
-## [Ручной отпариватель](https://redico.ru/produkciya/elec/ruchnoy-otparivatel/)
+Декларация для парфюмерных пробников. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
+## [Парфюмерный набор](https://redico.ru/produkciya/cosm/parfyumernyy-nabor/)
 
+Парфюмерный набор. Перечислите объём и содержание каждого флакона в коробке, включая миниатюры. Проверьте, совпадают ли названия на внешней упаковке и отдельных флаконах.
 
-## [Ручной пылесос](https://redico.ru/produkciya/elec/ruchnoy-pylesos/)
+## [Парфюмированный крем для ног](https://redico.ru/produkciya/cosm/parfyumirovannyy-krem-dlya-nog/)
 
+Декларация для парфюмированного крема для ног. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
+## [Парфюмированный крем для рук](https://redico.ru/produkciya/cosm/parfyumirovannyy-krem-dlya-ruk/)
 
-## [О продукции](https://redico.ru/produkciya/elec/schetchiki-banknot/)
+Парфюмированный крем для рук. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Парфюмированный спрей для тела](https://redico.ru/produkciya/cosm/parfyumirovannyy-sprey-dlya-tela/)
 
+Парфюмированный спрей для тела. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Счётчики и электроизмерительные приборы](https://redico.ru/produkciya/elec/schetchiki-elektroenergii/)
+## [Паста для шугаринга](https://redico.ru/produkciya/cosm/pasta-dlya-shugaringa/)
 
+Паста для шугаринга. СГР ТР ТС 009/2011 для косметических средств для депиляции. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Паста для укладки волос](https://redico.ru/produkciya/cosm/pasta-dlya-ukladki-volos/)
 
-## [Сертификат ТР ТС 004/2011 и 020/2011 на электронику](https://redico.ru/produkciya/elec/sertifikat-tr-ts-004-2011-020-2011/)
+Паста для укладки волос. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Патчи для глаз](https://redico.ru/produkciya/cosm/patchi-dlya-glaz/)
 
+Патчи для области вокруг глаз. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним назначение, рецептуру и маркировку.
 
-## [Серверное и сетевое оборудование](https://redico.ru/produkciya/elec/servernoe-i-setevoe-oborudovanie/)
+## [Патчи для лица](https://redico.ru/produkciya/cosm/patchi-dlya-lica/)
 
+Патчи для лица. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Пена для бритья](https://redico.ru/produkciya/cosm/pena-dlya-britya/)
 
-## [Сетевая машинка для стрижки волос](https://redico.ru/produkciya/elec/setevaya-mashinka-dlya-strizhki-volos/)
+Декларация для пены для бритья. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
-Сетевая машинка для стрижки волос. Сертификат и декларация. Для расчёта укажите модель, тип питания, съёмный адаптер, функции и набор насадок.
+## [Пена для ванны](https://redico.ru/produkciya/cosm/pena-dlya-vanny/)
 
-## [О продукции](https://redico.ru/produkciya/elec/setevye-filtry/)
+Декларация на пену для ванны по ТР ТС 009/2011. Тариф 18 000 ₽, ориентир 10 рабочих дней. Отличия пены для взрослых, детей и наборов.
 
+## [Пенка для чистки зубов](https://redico.ru/produkciya/cosm/penka-dlya-chistki-zubov/)
 
+Пенка для чистки зубов. Укажите, применяют ли пенку со щёткой или распределяют во рту без чистки. Сверьте дозу на одно нажатие и указания по удалению остатков.
 
-## [Шуруповёрт](https://redico.ru/produkciya/elec/shurupoverty/)
+## [Пенка для купания детей](https://redico.ru/produkciya/cosm/penka-dlya-kupaniya-detey/)
 
+Пенка для купания детей. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Детская пенка для купания](https://redico.ru/produkciya/cosm/penka-dlya-kupaniya-detskaya/)
 
-## [Силовой удлинитель](https://redico.ru/produkciya/elec/silovoy-udlinitel/)
+Пенка для купания детская. СГР по ТР ТС 009/2011 для детской косметики. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Пенка для рук](https://redico.ru/produkciya/cosm/penka-dlya-ruk/)
 
+Декларация для пенки для рук. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
-## [Силовой кабель](https://redico.ru/produkciya/elec/silovye-kabeli/)
+## [Пенка для умывания](https://redico.ru/produkciya/cosm/penka-dlya-umyvaniya/)
 
+Декларация для пенки для умывания. Состав заявки, образцы и испытания по ТР ТС 009/2011. 18 000 ₽.
 
+## [Гель для душа с нейтральным pH](https://redico.ru/produkciya/cosm/ph-neytralnyy-gel-dlya-dusha/)
 
-## [Системы накопления энергии](https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/)
-
-Приложите схему шкафа и ведомость модулей. Укажите, какие батареи, инверторы и источники питания поставляются отдельно.
-
-## [Смарт-часы](https://redico.ru/produkciya/elec/smart-chasy/)
-
-
-
-## [Смартфон с NFC](https://redico.ru/produkciya/elec/smartfon-s-nfc/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/elec/smartfony/)
-
-
-
-## [Соединительный провод ПВС](https://redico.ru/produkciya/elec/soedinitelnyy-provod-pvs/)
-
-
-
-## [Сплит-система](https://redico.ru/produkciya/elec/split-sistema/)
-
-Сплит-система: сертификат ТР ТС 004/2011, 020/2011 + декларация ТР ЕАЭС 037/2016. Срок — 30 рабочих дней, стоимость от 201 600 ₽.
-
-## [О продукции](https://redico.ru/produkciya/elec/sredstva-svyazi-sss/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/elec/ssd-nakopitel/)
-
-
-
-## [Стационарные аккумуляторные батареи](https://redico.ru/produkciya/elec/stacionarnye-akkumulyatornye-batarei/)
-
-
-
-## [Стайлер для волос](https://redico.ru/produkciya/elec/stayler-dlya-volos/)
-
-
-
-## [Стиральная машина фронтальной загрузки](https://redico.ru/produkciya/elec/stiralnaya-mashina-frontalnoy-zagruzki/)
-
-
-
-## [Стиральная машина-полуавтомат](https://redico.ru/produkciya/elec/stiralnaya-mashina-poluavtomat/)
-
-
-
-## [Стиральная машина с сушкой](https://redico.ru/produkciya/elec/stiralnaya-mashina-s-sushkoy/)
-
-
-
-## [Стиральная машина вертикальной загрузки](https://redico.ru/produkciya/elec/stiralnaya-mashina-vertikalnoy-zagruzki/)
-
-
-
-## [Стиральная машина встраиваемая](https://redico.ru/produkciya/elec/stiralnaya-mashina-vstraivaemaya/)
-
-
-
-## [Стиральные машины](https://redico.ru/produkciya/elec/stiralnye-mashiny-karty/)
-
-
-
-## [Стоечный ИБП](https://redico.ru/produkciya/elec/stoechnyy-ibp/)
-
-
-
-## [Сертификация студийного освещения](https://redico.ru/produkciya/elec/studiynoe-osveschenie/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/elec/sushilka-dlya-ovoschey-i-fruktov/)
-
-
-
-## [Сушильные машины](https://redico.ru/produkciya/elec/sushilnye-mashiny/)
-
-
-
-## [Светотехника и источники света](https://redico.ru/produkciya/elec/svetilniki-i-led-lampy/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/elec/svetodiodnye-lenty/)
-
-
-
-## [Техника для дома](https://redico.ru/produkciya/elec/tehnika-dlya-doma/)
-
-
+pH-нейтральный гель для душа. Декларация по ТР ТС 009/2011. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.

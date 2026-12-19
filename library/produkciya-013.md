@@ -2,402 +2,402 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
-## [Средства индивидуальной защиты](https://redico.ru/produkciya/light/sredstva-individualnoy-zaschity/)
+## [Декларация ГОСТ Р (ПП РФ 2425) на продукцию из перечней ПП РФ № 2425](https://redico.ru/produkciya/gostr/deklaraciya-gost-r-pp-rf-2425/)
 
+Декларация ГОСТ Р на продукцию из перечня ПП РФ № 2425 по ПП РФ № 2425. Для расчёта нужны название изделия, паспорт, изготовитель, назначение и известные коды ТН ВЭД или ОКПД2.
 
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/gostr/dokumenty-i-ceny/)
 
-## [«Текстиль для гостиниц и HoReCa»](https://redico.ru/produkciya/light/tekstil-dlya-gostinic-i-horeca/)
+ГОСТ Р по ПП РФ № 2425 — материалы для заявки для продукции. Для расчёта нужны название изделия, паспорт, изготовитель, назначение и известные коды ТН ВЭД или ОКПД2.
 
+## [Литиевые батарейки](https://redico.ru/produkciya/gostr/element-pitaniya-litievyy/)
 
+Элемент питания литиевый: декларация ГОСТ Р (ПП РФ 2425). Срок — После согласования программы испытаний, стоимость от 23 900 ₽.
 
-## [Трикотаж и футболки](https://redico.ru/produkciya/light/trikotazh-i-futbolki/)
+## [Френч-пресс](https://redico.ru/produkciya/gostr/french-press/)
 
-Укажите состав полотна и характер контакта с кожей. Разделите модели для взрослых и детей, отметьте принты и декоративные вставки.
 
-## [Трикотажные джемперы](https://redico.ru/produkciya/light/trikotazhnye-dzhempery/)
 
+## [Посуда из нержавеющей стали](https://redico.ru/produkciya/gostr/kastryulya-iz-nerzhaveyuschey-stali/)
 
+Кастрюля из нержавеющей стали: декларация ГОСТ Р (ПП РФ 2425). Срок — 10 рабочих дней, стоимость 24 500 ₽. Состав заявки и расчёт по описанию товара.
 
-## [Туфли лодочки](https://redico.ru/produkciya/light/tufli-lodochki/)
+## [Комплектная трансформаторная подстанция](https://redico.ru/produkciya/gostr/komplektnaya-transformatornaya-podstanciya/)
 
-Туфли лодочки. Покажите вырез лодочки и внутренний край канта. Уточните, из чего сделаны детали у пальцев и пятки, если подкладка комбинированная.
 
-## [Туристическая одежда, костюмы и текстиль](https://redico.ru/produkciya/light/turisticheskaya-odezhda-kostyumy-i-tekstil/)
 
+## [Комплектное распределительное устройство](https://redico.ru/produkciya/gostr/komplektnye-raspredelitelnye-ustroystva-kru/)
 
 
-## [Сертификация валенок](https://redico.ru/produkciya/light/valenki/)
 
+## [Контейнер пищевой пластиковый](https://redico.ru/produkciya/gostr/konteyner-pischevoy-plastikovyy/)
 
+Контейнер пищевой пластиковый: требования по материалу и назначению, ПП РФ № 2425, испытания, образцы и расчёт оформления в REDICO.
 
-## [«Вечерние и свадебные платья»](https://redico.ru/produkciya/light/vechernie-i-svadebnye-platya/)
+## [Нефтепродукты, топливо и сырьё](https://redico.ru/produkciya/gostr/nefteprodukty-toplivo-i-syre/)
 
+Для нефтепродукта, растворителя или альтернативного топлива обязательную форму определяют по конечному назначению и точной позиции.
 
+## [Отказное письмо на продукцию из перечней ПП РФ № 2425](https://redico.ru/produkciya/gostr/otkaznoe-pismo/)
 
-## [Верхняя одежда](https://redico.ru/produkciya/light/verhnyaya-odezhda/)
+Отказное письмо для продукции из перечней ПП РФ № 2425 — когда применимо. Какие сведения нужны по модели и партии. Проверка требований и расчёт оформления.
 
-Опишите верх, подкладку и утеплитель каждой модели. Укажите сезон, возраст и наличие заявленных защитных свойств.
+## [Полиэтиленовый отвод](https://redico.ru/produkciya/gostr/polietilenovyy-otvod/)
 
-## [Медицинские изделия](https://redico.ru/produkciya/med/)
 
-Сопоставьте назначение в инструкции с описанием на упаковке. Отметьте принадлежности с собственными функциями.
 
-## [Аппарат магнитотерапии](https://redico.ru/produkciya/med/apparat-magnitoterapii/)
+## [никель-кадмиевых батарей](https://redico.ru/produkciya/gostr/schelochnoy-nikel-kadmievyy-akkumulyator/)
 
 
 
-## [Аппарат УЗИ ветеринарный](https://redico.ru/produkciya/med/apparat-uzi-veterinarnyy/)
+## [Сертификат ГОСТ Р (ПП РФ 2425) на продукцию из перечней ПП РФ № 2425](https://redico.ru/produkciya/gostr/sertifikat-gost-r-pp-rf-2425/)
 
-Аппарат УЗИ ветеринарный: декларация ТР ТС 004/2011, 020/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
+Сертификат ГОСТ Р на товары из перечня ПП РФ № 2425. Для расчёта нужны название изделия, паспорт, изготовитель, назначение и известные коды ТН ВЭД или ОКПД2.
 
-## [Автоклав медицинский](https://redico.ru/produkciya/med/avtoklav-medicinskiy/)
+## [Масляный трансформатор](https://redico.ru/produkciya/gostr/transformator-silovoy-maslyanyy/)
 
-Регистрация медицинского автоклава: назначение и загрузки, камера, программы и ПО, контроль процесса, вода, принадлежности и доказательства для конкретной модели.
 
-## [Бандаж на плечевой сустав](https://redico.ru/produkciya/med/bandazh-na-plechevoy-sustav/)
 
+## [Сухой силовой трансформатор](https://redico.ru/produkciya/gostr/transformator-silovoy-suhoy/)
 
 
-## [Декларация ТР ТС 004/2011 и 020/2011 на медицинские изделия](https://redico.ru/produkciya/med/deklaraciya-tr-ts-004-2011-020-2011/)
 
+## [О продукции](https://redico.ru/produkciya/gostr/transformator-toka/)
 
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/med/dokumenty-i-ceny/)
 
+## [Товары для дома](https://redico.ru/produkciya/home/)
 
+Для посуды укажите возраст и условия контакта с пищей. Для мебели уточните назначение помещения и пользователя.
 
-## [Глюкометр](https://redico.ru/produkciya/med/glyukometr/)
+## [Сертификация аквариумов и комплектов с оборудованием](https://redico.ru/produkciya/home/akvariumy/)
 
-Глюкометр: регистрационное удостоверение Росздравнадзора (ИВД). Срок — от 6 месяцев, стоимость от 2 772 000 ₽. Состав заявки и расчёт по описанию товара.
 
-## [Лабораторные центрифуги](https://redico.ru/produkciya/med/laboratornye-centrifugi/)
 
+## [Антибактериальные средства для мытья посуды](https://redico.ru/produkciya/home/antibakterialnye-sredstva-dlya-mytya-posudy/)
 
+Антибактериальные средства для мытья посуды. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
 
-## [О продукции](https://redico.ru/produkciya/med/medicinskaya-mebel/)
+## [Бальзамы для мытья посуды](https://redico.ru/produkciya/home/balzamy-dlya-mytya-posudy/)
 
+Бальзамы для мытья посуды. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
 
+## [Банки для хранения керамические](https://redico.ru/produkciya/home/banki-dlya-hraneniya-keramicheskie/)
 
-## [О продукции](https://redico.ru/produkciya/med/medicinskie-krovati/)
+Как проходит сертификация керамических банок для хранения. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Банки для хранения пластиковые](https://redico.ru/produkciya/home/banki-dlya-hraneniya-plastikovye/)
 
+Как проходит сертификация пластиковых банок для хранения. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Отказное письмо на медицинские изделия](https://redico.ru/produkciya/med/otkaznoe-pismo/)
+## [Банки для хранения стеклянные с крышкой](https://redico.ru/produkciya/home/banki-dlya-hraneniya-steklyannye-s-kryshkoy/)
 
+Как проходит сертификация стеклянных банок для хранения с крышкой. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Банки для хранения вакуумные](https://redico.ru/produkciya/home/banki-dlya-hraneniya-vakuumnye/)
 
-## [Пробирка вакуумная с разделительным гелем](https://redico.ru/produkciya/med/probirka-vakuumnaya-s-razdelitelnym-gelem/)
+Как проходит сертификация вакуумных банок для хранения. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Банки для сыпучих продуктов](https://redico.ru/produkciya/home/banki-dlya-sypuchih-produktov/)
 
+Как проходит сертификация банок для сыпучих продуктов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Регистрационное удостоверение Росздравнадзора (ИВД) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-ivd/)
+## [Банки герметичные](https://redico.ru/produkciya/home/banki-germetichnye/)
 
+Герметичные банки. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
 
+## [Банки с дозатором](https://redico.ru/produkciya/home/banki-s-dozatorom/)
 
-## [Регистрационное удостоверение Росздравнадзора (класс 1) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-1/)
+Банки с дозатором. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
 
+## [Декларация соответствия на барные стулья](https://redico.ru/produkciya/home/barnye-stulya/)
 
 
-## [Регистрационное удостоверение Росздравнадзора (класс 2а) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-2a/)
 
+## [О продукции](https://redico.ru/produkciya/home/bespruzhinnye-matrasy/)
 
 
-## [Регистрационное удостоверение Росздравнадзора (класс 2б) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-2b/)
 
+## [Блинные сковороды](https://redico.ru/produkciya/home/blinnye-skovorody/)
 
+Как проходит сертификация блинных сковород. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Ролик массажный](https://redico.ru/produkciya/med/rolik-massazhnyy/)
+## [Бокалы для коктейлей](https://redico.ru/produkciya/home/bokaly-dlya-kokteyley/)
 
+Как проходит сертификация бокалов для коктейлей. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Бокалы для пива](https://redico.ru/produkciya/home/bokaly-dlya-piva/)
 
-## [СГР Роспотребнадзора на медицинские изделия](https://redico.ru/produkciya/med/sgr-rospotrebnadzora/)
+Как проходит сертификация бокалов для пива. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-Санитарные материалы для заявки для изделий медицинского назначения. Для расчёта нужны назначение изготовителя, принцип действия, состав изделия, расходные материалы и маркировка.
+## [О продукции](https://redico.ru/produkciya/home/bokaly-dlya-shampanskogo/)
 
-## [О продукции](https://redico.ru/produkciya/med/shirma-medicinskaya/)
 
 
+## [Бокалы для вина](https://redico.ru/produkciya/home/bokaly-dlya-vina/)
 
-## [О продукции](https://redico.ru/produkciya/med/shtativ-dlya-infuziy/)
+Как проходит сертификация бокалов для вина. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Чайные сервизы детские](https://redico.ru/produkciya/home/chaynye-servizy-detskie/)
 
+Как проходит сертификация детских чайных сервизов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Автоматический тонометр](https://redico.ru/produkciya/med/tonometr-avtomaticheskiy/)
+## [Чайные сервизы фарфоровые](https://redico.ru/produkciya/home/chaynye-servizy-farforovye/)
 
+Как проходит сертификация фарфоровых чайных сервизов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Чайные сервизы из костяного фарфора](https://redico.ru/produkciya/home/chaynye-servizy-iz-kostyanogo-farfora/)
 
-## [Радиооборудование и шифрование](https://redico.ru/produkciya/notif/)
+Как проходит сертификация чайных сервизов из костяного фарфора. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-Подготовьте сведения о радиомодулях и функциях шифрования по каждой версии. Проверьте охват имеющихся записей.
+## [Чайные сервизы керамические](https://redico.ru/produkciya/home/chaynye-servizy-keramicheskie/)
 
-## [Декларация ССС на радиооборудование](https://redico.ru/produkciya/notif/deklaraciya-sss/)
+Как проходит сертификация керамических чайных сервизов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Чайные сервизы на 6 персон](https://redico.ru/produkciya/home/chaynye-servizy-na-6-person/)
 
+Как проходит сертификация чайных сервизов на шесть персон. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/notif/dokumenty-i-ceny/)
+## [Чайные сервизы подарочные](https://redico.ru/produkciya/home/chaynye-servizy-podarochnye/)
 
+Как проходит сертификация подарочных чайных сервизов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Чайные сервизы стеклянные](https://redico.ru/produkciya/home/chaynye-servizy-steklyannye/)
 
-## [GSM-репитер](https://redico.ru/produkciya/notif/gsm-repiter/)
+Как проходит сертификация стеклянных чайных сервизов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-карточка радиоустройства и проверяемых требований.
+## [Чайные сервизы](https://redico.ru/produkciya/home/chaynye-servizy/)
 
-## [О продукции](https://redico.ru/produkciya/notif/indukcionnaya-plita/)
 
-Индукционная плита. Сертификат ЕАЭС на бытовой прибор и проверка условий ввоза ВЧУ. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Криптомаршрутизатор](https://redico.ru/produkciya/notif/kriptomarshrutizator/)
+## [Чистящие средства](https://redico.ru/produkciya/home/chistyaschie-sredstva/)
 
 
 
-## [Криптошлюз](https://redico.ru/produkciya/notif/kriptoshlyuz/)
+## [Чугунные сковороды](https://redico.ru/produkciya/home/chugunnye-skovorody/)
 
+Как проходит сертификация чугунных сковород. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Декантеры](https://redico.ru/produkciya/home/dekantery/)
 
-## [Лицензия ФСБ на радиооборудование](https://redico.ru/produkciya/notif/licenziya-fsb/)
+Как проходит сертификация декантеров. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Декларация ГОСТ Р (ПП РФ 2425) на товары для дома](https://redico.ru/produkciya/home/deklaraciya-gost-r-pp-rf-2425/)
 
 
-## [О продукции](https://redico.ru/produkciya/notif/mediakonverter/)
 
+## [Декларация ТР ТС 017/2011 на товары для дома](https://redico.ru/produkciya/home/deklaraciya-tr-ts-017-2011/)
 
 
-## [Оптические и тепловизионные приборы](https://redico.ru/produkciya/notif/opticheskie-i-teplovizionnye-pribory/)
 
+## [Декларация ТР ТС 025/2012 на товары для дома](https://redico.ru/produkciya/home/deklaraciya-tr-ts-025-2012/)
 
 
-## [Отказное письмо на радиооборудование](https://redico.ru/produkciya/notif/otkaznoe-pismo/)
 
+## [Десертные столовые приборы](https://redico.ru/produkciya/home/desertnye-stolovye-pribory/)
 
+Десертные столовые приборы. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Промышленный маршрутизатор](https://redico.ru/produkciya/notif/promyshlennyy-marshrutizator/)
+## [Детские столовые приборы](https://redico.ru/produkciya/home/detskie-stolovye-pribory/)
 
+Детские столовые приборы. СГР с декларацией либо сертификат по возрасту, назначению и перечню ТР ТС 007/2011. Данные изготовителя, образцы, испытания, цена и сроки.
 
+## [Диваны](https://redico.ru/produkciya/home/divany/)
 
-## [Радиочастотный чип для маркировки животных](https://redico.ru/produkciya/notif/radiochastotnyy-chip-dlya-markirovki-zhivotnyh/)
 
 
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/home/dokumenty-i-ceny/)
 
-## [Разрешение на ввоз РЭС и ВЧУ на радиооборудование](https://redico.ru/produkciya/notif/razreshenie-na-vvoz-res-i-vchu/)
 
 
+## [«Дозаторы для мыла»](https://redico.ru/produkciya/home/dozatory-dlya-myla/)
 
-## [Сертификат ССС на радиооборудование](https://redico.ru/produkciya/notif/sertifikat-sss/)
+Дозаторы для мыла. Подтверждение соответствия по функции, материалу и конкретной позиции обязательных требований. Данные изготовителя, образцы, испытания, цена и сроки.
 
+## [Двуспальные кровати](https://redico.ru/produkciya/home/dvuspalnye-krovati/)
 
 
-## [Шлюз LoRaWAN](https://redico.ru/produkciya/notif/shlyuz-lorawan/)
 
-карточка оборудования связи и применимости документов.
+## [Электрокамины](https://redico.ru/produkciya/home/elektrokaminy/)
 
-## [О продукции](https://redico.ru/produkciya/notif/sistema-hraneniya-dannyh/)
 
 
+## [О продукции](https://redico.ru/produkciya/home/etazherki/)
 
-## [Система подавления сигналов дронов](https://redico.ru/produkciya/notif/sistema-podavleniya-signalov-dronov/)
 
 
+## [Фарфоровые бульонницы](https://redico.ru/produkciya/home/farforovye-bulonnicy/)
 
-## [Документы на умную розетку с Wi‑Fi](https://redico.ru/produkciya/notif/umnaya-rozetka-wi-fi/)
+Декларация на фарфоровые бульонницы по п. 48.1 ПП № 2425. Код из 6911, ГОСТ 28390-89, модели с ручками, блюдцем и крышкой.
 
+## [Фарфоровые подставки для яиц](https://redico.ru/produkciya/home/farforovye-podstavki-dlya-yaic/)
 
+Декларация на фарфоровые подставки для варёных яиц по п. 48.1 ПП № 2425. Глазурь, декор, блюдца, наборы и испытания.
 
-## [Заключение ФСТЭК на радиооборудование](https://redico.ru/produkciya/notif/zaklyuchenie-fstek/)
+## [Фильтры для воды](https://redico.ru/produkciya/home/filtry-dlya-vody/)
 
 
 
-## [Заключение ФСВТС на радиооборудование](https://redico.ru/produkciya/notif/zaklyuchenie-fsvts/)
+## [Формы для хлеба](https://redico.ru/produkciya/home/formy-dlya-hleba/)
 
+Как проходит сертификация форм для хлеба. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Формы для кексов](https://redico.ru/produkciya/home/formy-dlya-keksov/)
 
-## [Декларирование упаковки и укупорочных средств](https://redico.ru/produkciya/pack/)
+Как проходит сертификация форм для кексов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-Декларирование упаковки и укупорочных средств. Помогаем определить объём работ по конкретным моделям и условиям поставки.
+## [Формы для выпечки разъёмные](https://redico.ru/produkciya/home/formy-dlya-vypechki-razemnye/)
 
-## [Airless-флакон для косметики](https://redico.ru/produkciya/pack/airless-flakon-dlya-kosmeticheskoy-produkcii/)
+Как проходит сертификация разъёмных форм для выпечки. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [О продукции](https://redico.ru/produkciya/home/french-pressy-i-zavarniki/)
 
 
-## [Алюминиевая фольга для гриля](https://redico.ru/produkciya/pack/alyuminievaya-folga-dlya-grilya/)
 
+## [Гели для мытья посуды](https://redico.ru/produkciya/home/geli-dlya-mytya-posudy/)
 
+Гели для мытья посуды. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
 
-## [Алюминиевая фольга на бумажной основе](https://redico.ru/produkciya/pack/alyuminievaya-folga-na-bumazhnoy-osnove/)
+## [Гели для стирки чёрных тканей](https://redico.ru/produkciya/home/geli-dlya-stirki-chernyh-tkaney/)
 
+Гель для стирки чёрных тканей. Как определить форму сертификации, какие сведения и образцы передать, от чего зависят испытания и стоимость. Санитарные требования к бытовой химии.
 
+## [Гели для стирки](https://redico.ru/produkciya/home/geli-dlya-stirki/)
 
-## [Алюминиевая пищевая фольга](https://redico.ru/produkciya/pack/alyuminievaya-pischevaya-folga/)
 
 
+## [Геймерские кресла](https://redico.ru/produkciya/home/geymerskie-kresla/)
 
-## [Алюминиевая туба](https://redico.ru/produkciya/pack/alyuminievaya-tuba/)
 
 
+## [Сертификация гладильных досок](https://redico.ru/produkciya/home/gladilnye-doski/)
 
-## [Алюминиевая банка](https://redico.ru/produkciya/pack/alyuminievye-banki/)
 
 
+## [Графины](https://redico.ru/produkciya/home/grafiny/)
 
-## [Армированная клейкая лента](https://redico.ru/produkciya/pack/armirovannaya-kleykaya-lenta/)
+Как проходит сертификация графинов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Сертификация интерьерного текстиля](https://redico.ru/produkciya/home/interernyy-tekstil/)
 
+Как определить требования к готовым шторам, декоративным чехлам и тканям в рулонах. Что указать по составу и назначению коллекции.
 
-## [Армированный скотч](https://redico.ru/produkciya/pack/armirovannyy-skotch/)
+## [Измельчители пищевых отходов](https://redico.ru/produkciya/home/izmelchiteli-othodov/)
 
+Измельчители пищевых отходов. Сертификат или декларация ЕАЭС по назначению, питанию и перечню продукции. Данные изготовителя, образцы, испытания, цена и сроки.
 
+## [О продукции](https://redico.ru/produkciya/home/kapsuly-dlya-stirki/)
 
-## [Асептические мешки для бочек](https://redico.ru/produkciya/pack/asepticheskie-meshki-dlya-bochek/)
+Капсулы для стирки. Как определить форму сертификации, какие сведения и образцы передать, от чего зависят испытания и стоимость. Санитарные требования к бытовой химии.
 
+## [Картофелемялки](https://redico.ru/produkciya/home/kartofelemyalki/)
 
+Картофелемялки. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Баночка для косметики](https://redico.ru/produkciya/pack/banochka-dlya-kosmeticheskoy-produkcii/)
+## [Кастрюли алюминиевые](https://redico.ru/produkciya/home/kastryuli-alyuminievye/)
 
+Как проходит сертификация алюминиевых кастрюль. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Кастрюли чугунные](https://redico.ru/produkciya/home/kastryuli-chugunnye/)
 
-## [Барьерная пищевая плёнка](https://redico.ru/produkciya/pack/barernaya-pischevaya-plenka/)
+Как проходит сертификация чугунных кастрюль. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Эмалированные кастрюли Материал основы, эмаль и контакт с пищей.](https://redico.ru/produkciya/home/kastryuli-emalirovannye/)
 
+Как проходит сертификация эмалированных кастрюль. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Биг-бэги](https://redico.ru/produkciya/pack/big-begi/)
+## [Кастрюли из нержавеющей стали](https://redico.ru/produkciya/home/kastryuli-iz-nerzhaveyuschey-stali/)
 
+Как проходит сертификация кастрюль из нержавеющей стали. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Кастрюли с антипригарным покрытием](https://redico.ru/produkciya/home/kastryuli-s-antiprigarnym-pokrytiem/)
 
-## [Бумажные стаканы](https://redico.ru/produkciya/pack/bumazhnye-stakany/)
+Как проходит сертификация кастрюль с антипригарным покрытием. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Кастрюли-скороварки](https://redico.ru/produkciya/home/kastryuli-skorovarki/)
 
+Как проходит сертификация кастрюль-скороварок. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Бумажный крафт-пакет](https://redico.ru/produkciya/pack/bumazhnyy-kraft-paket/)
+## [Кастрюли](https://redico.ru/produkciya/home/kastryuli/)
 
 
 
-## [Бумажный мешок](https://redico.ru/produkciya/pack/bumazhnyy-meshok/)
+## [Казаны](https://redico.ru/produkciya/home/kazany/)
 
+Как проходит сертификация казанов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Как проверить клетки и лежанки для животных](https://redico.ru/produkciya/home/kletki-i-lezhanki-dlya-zhivotnyh/)
 
-## [Бумажный пакет для выпечки](https://redico.ru/produkciya/pack/bumazhnyy-paket-dlya-vypechki/)
 
 
+## [Кофейные сервизы](https://redico.ru/produkciya/home/kofeynye-servizy/)
 
-## [Бумажный стакан для горячих напитков](https://redico.ru/produkciya/pack/bumazhnyy-stakan-dlya-goryachih-napitkov/)
+Как проходит сертификация кофейных сервизов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Комоды пеленальные](https://redico.ru/produkciya/home/komody-pelenalnye/)
 
 
-## [Бумажный стакан для холодных напитков](https://redico.ru/produkciya/pack/bumazhnyy-stakan-dlya-holodnyh-napitkov/)
 
-Бумажный стакан для холодных напитков: схемы 3д и 6д для серии, 4д для партии. Какие сведения нужны для оценки пищевой упаковки.
+## [Комоды](https://redico.ru/produkciya/home/komody/)
 
-## [Четырёхклапанный гофрокороб](https://redico.ru/produkciya/pack/chetyrehklapannyy-gofrokorob/)
 
-Как оформляют декларацию на четырёхклапанный гофрокороб. Образцы, сжатие собранного ящика, проверка клапанов и бокового шва.
 
-## [Декларация ТР ТС 005/2011](https://redico.ru/produkciya/pack/deklaraciya-tr-ts-005-2011/)
+## [Комплекты плетёной мебели](https://redico.ru/produkciya/home/komplekty-pletenoy-mebeli/)
 
 
 
-## [19 500 ₽](https://redico.ru/produkciya/pack/dokumenty-i-ceny/)
+## [Концентраты для мытья посуды](https://redico.ru/produkciya/home/koncentraty-dlya-mytya-posudy/)
 
+Концентраты для мытья посуды. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
 
+## [О продукции](https://redico.ru/produkciya/home/kondicionery-dlya-belya/)
 
-## [Дой-пак под запайку](https://redico.ru/produkciya/pack/doy-pak-pod-zapayku/)
+Кондиционеры для белья. СГР для бытовой химии из перечня № 299 и проверка декларации РФ. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Сертификация контейнеров для еды](https://redico.ru/produkciya/home/konteynery-dlya-edy/)
 
+Как отличить упаковку от бытового контейнера для еды. Что проверить у пластикового корпуса, стеклянной чаши, крышки и уплотнителя.
 
-## [Дой-пак с зип-локом](https://redico.ru/produkciya/pack/doy-pak-s-zip-lokom/)
+## [Контейнеры для хранения продуктов](https://redico.ru/produkciya/home/konteynery-dlya-hraneniya-produktov/)
 
 
 
-## [Дой-пак со штуцером](https://redico.ru/produkciya/pack/doy-pak-so-shtucerom/)
+## [Контейнеры пищевые для заморозки](https://redico.ru/produkciya/home/konteynery-pischevye-dlya-zamorozki/)
 
+Как проходит сертификация контейнеров для заморозки продуктов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Контейнеры пищевые пластиковые](https://redico.ru/produkciya/home/konteynery-pischevye-plastikovye/)
 
-## [Дой-паки](https://redico.ru/produkciya/pack/doy-paki/)
+Как проходит сертификация пластиковых пищевых контейнеров. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-Какая декларация нужна на дой-пак. Как выбрать схему, подготовить образцы и проверить швы, контактный слой и конструкцию пакета. Цена и срок.
+## [Контейнеры пищевые с делениями](https://redico.ru/produkciya/home/konteynery-pischevye-s-deleniyami/)
 
-## [Дозатор-помпа для косметики](https://redico.ru/produkciya/pack/dozator-pompa-dlya-kosmeticheskoy-produkcii/)
+Как проходит сертификация пищевых контейнеров с делениями. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Контейнеры пищевые стеклянные](https://redico.ru/produkciya/home/konteynery-pischevye-steklyannye/)
 
 
-## [Еврокуб для химической продукции](https://redico.ru/produkciya/pack/evrokub-dlya-himicheskoy-produkcii/)
 
+## [Контейнеры пищевые вакуумные](https://redico.ru/produkciya/home/konteynery-pischevye-vakuumnye/)
 
+Как проходит сертификация вакуумных пищевых контейнеров. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Фасовочный пакет](https://redico.ru/produkciya/pack/fasovochnyy-paket/)
+## [Сертификация ковриков для ванной](https://redico.ru/produkciya/home/kovriki-dlya-vannoy/)
 
 
 
-## [Флакон с триггером для химической продукции](https://redico.ru/produkciya/pack/flakon-s-triggernym-raspylitelem-dlya-himicheskoy-produkcii/)
+## [Кресла офисные](https://redico.ru/produkciya/home/kresla-ofisnye/)
 
+Декларация для офисных кресел. Как оформить декларацию, какие образцы, способы испытаний, цена и сроки. от 17 100 ₽.
 
+## [Кровати с подъёмным механизмом](https://redico.ru/produkciya/home/krovati-s-podemnym-mehanizmom/)
 
-## [Флекситанки для наливных грузов](https://redico.ru/produkciya/pack/fleksitanki/)
 
-Как идентифицировать пищевой или технический флекситанк. Схемы декларирования, материалы вкладыша, клапан, образцы и требования к перевозке.
 
-## [Фольгированные крышки для йогурта](https://redico.ru/produkciya/pack/folgirovannye-kryshki-dlya-yogurta/)
+## [Детская кружка](https://redico.ru/produkciya/home/kruzhki-detskie/)
 
+Как проходит сертификация детских кружек. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Кружки фарфоровые](https://redico.ru/produkciya/home/kruzhki-farforovye/)
 
-## [Транспортный гофрокороб](https://redico.ru/produkciya/pack/gofrokorob-transportnyy/)
-
-
-
-## [Канистра для пищевых продуктов](https://redico.ru/produkciya/pack/kanistra-dlya-pischevyh-produktov/)
-
-
-
-## [Картонная коробка](https://redico.ru/produkciya/pack/kartonnaya-korobka/)
-
-
-
-## [Картонные подложки для тортов](https://redico.ru/produkciya/pack/kartonnye-podlozhki-dlya-tortov/)
-
-
-
-## [Картонный контейнер для доставки еды](https://redico.ru/produkciya/pack/kartonnyy-konteyner-dlya-dostavki-edy/)
-
-
-
-## [Картонный ланч-бокс](https://redico.ru/produkciya/pack/kartonnyy-lanch-boks-dlya-edy/)
-
-
-
-## [Картонный лоток для пищевых продуктов](https://redico.ru/produkciya/pack/kartonnyy-lotok-dlya-pischevyh-produktov/)
-
-
-
-## [Картонный тубус](https://redico.ru/produkciya/pack/kartonnyy-tubus/)
-
-
-
-## [Колпачок для косметической тары](https://redico.ru/produkciya/pack/kolpachok-dlya-kosmeticheskoy-tary/)
-
-
-
-## [Контейнер для доставки еды с крышкой](https://redico.ru/produkciya/pack/konteyner-dlya-dostavki-edy-s-kryshkoy/)
-
-
-
-## [Контейнер из алюминиевой фольги](https://redico.ru/produkciya/pack/konteyner-iz-alyuminievoy-folgi/)
-
-
-
-## [Контейнерные лайнеры для сыпучих грузов](https://redico.ru/produkciya/pack/konteynernye-laynery/)
-
-
-
-## [Конверт с пузырьковой плёнкой](https://redico.ru/produkciya/pack/konvert-s-vozdushno-puzyrkovoy-plenkoy/)
-
-Как проверяют конверт с воздушно-пузырьковой плёнкой. Прочность швов, закрытие клапана и защита вложения при доставке.
-
-## [Коробка для бургеров](https://redico.ru/produkciya/pack/korobka-dlya-burgerov/)
-
-
-
-## [Подробнее об испытаниях](https://redico.ru/produkciya/pack/korobka-dlya-piccy/)
-
-
-
-## [Коробка для суши](https://redico.ru/produkciya/pack/korobka-dlya-sushi/)
-
-
+Как проходит сертификация фарфоровых кружек. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.

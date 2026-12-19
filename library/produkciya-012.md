@@ -2,402 +2,402 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
-## [Многоразовые подгузники](https://redico.ru/produkciya/kids/podguzniki-mnogorazovye/)
+## [Декларирование пищевой продукции](https://redico.ru/produkciya/food/)
 
+Декларирование пищевой продукции. Помогаем определить объём работ по конкретным моделям и условиям поставки.
 
+## [О продукции](https://redico.ru/produkciya/food/alkogolnaya-produkciya/)
 
-## [Подгузники-трусики](https://redico.ru/produkciya/kids/podguzniki-trusiki/)
 
 
+## [О продукции](https://redico.ru/produkciya/food/arahis-zharenyy/)
 
-## [Погремушки](https://redico.ru/produkciya/kids/pogremushki/)
 
 
+## [Декларирование азиатских продуктов при импорте](https://redico.ru/produkciya/food/aziatskie-produkty/)
 
-## [Поильники](https://redico.ru/produkciya/kids/poilnik-detskiy/)
+Как разделить лапшу, соусы, закуски и рыбные продукты перед импортом. Перевод состава, выбор регламентов и проверка этикеток для ЕАЭС.
 
-Поильник детский. Для изделий, идентифицированных как детская посуда по ТР ТС 007/2011, подтверждение соответствия зависит от возрастной маркировки.
+## [СГР на БАД и специализированное спортивное питание](https://redico.ru/produkciya/food/bady-i-sportivnoe-pitanie/)
 
-## [«Ученические портфели»](https://redico.ru/produkciya/kids/portfeli-uchenicheskie/)
+Проверка назначения и состава пищевой продукции для определения применимости госрегистрации.
 
+## [О продукции](https://redico.ru/produkciya/food/brendi/)
 
+Винный дистиллят и выдержка. Декларация на бренди по ТР ЕАЭС 047/2018 с 1 июля 2027 года. Схемы и образцы.
 
-## [Силиконовые прорезыватели](https://redico.ru/produkciya/kids/prorezyvatel-silikonovyy/)
+## [Байховый чай Листовой байховый чай двух типов](https://redico.ru/produkciya/food/chay-chernyy-i-zelenyy-bayhovyy/)
 
-Прорезыватель силиконовый. Массажёры дёсен и аналогичные изделия в области ТР ТС 007/2011 проходят госрегистрацию с последующим декларированием.
+Декларация на чёрный и зелёный байховый чай. Проверим состав, наличие ароматизаторов и маркировку по конкретному ассортименту.
 
-## [Радиоуправляемые игрушки](https://redico.ru/produkciya/kids/radioupravlyaemye-igrushki/)
+## [Декларирование цикория и напитков на его основе](https://redico.ru/produkciya/food/cikoriy/)
 
 
 
-## [Школьные ранцы и рюкзаки](https://redico.ru/produkciya/kids/rancy-i-ryukzaki-shkolnye/)
+## [ТР ЕАЭС 047/2018 на алкогольную продукцию: что оформлять до 2027 года](https://redico.ru/produkciya/food/deklaraciya-tr-eaes-047-2018/)
 
 
 
-## [Школьные ранцы](https://redico.ru/produkciya/kids/ranec-shkolnyy/)
+## [Декларация ТР ТС 021/2011, 022/2011 и 015/2011 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-015-2011/)
 
 
 
-## [Развивающие коврики](https://redico.ru/produkciya/kids/razvivayuschie-kovriki/)
+## [Декларация ТР ТС 021/2011, 022/2011 и 023/2011 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-023-2011/)
 
+Соковая продукция из фруктов и овощей — ТР ТС 023/2011. Для расчёта нужны рецептура, технология, способ обработки, вид упаковки, срок годности и маркировка.
 
+## [Декларация ТР ТС 021/2011, 022/2011 и 024/2011 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-024-2011/)
 
-## [Резиновая обувь детская](https://redico.ru/produkciya/kids/rezinovaya-obuv-detskaya/)
 
 
+## [Декларация ТР ТС 021/2011, 022/2011 и 029/2012 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-029-2012/)
 
-## [Роботы-игрушки](https://redico.ru/produkciya/kids/roboty-igrushki/)
 
 
+## [Декларация ТР ТС 021/2011, 022/2011 и 033/2013 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-033-2013/)
 
-## [Детские самокаты](https://redico.ru/produkciya/kids/samokat-detskiy/)
 
 
+## [Декларация ТР ТС 021/2011, 022/2011 и 034/2013 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-034-2013/)
 
-## [Сандалии](https://redico.ru/produkciya/kids/sandalii-detskie/)
 
 
+## [Декларация по ТР ТС 021/2011 и 022/2011](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011/)
 
-## [Резиновые сапоги](https://redico.ru/produkciya/kids/sapogi-rezinovye-detskie/)
 
 
+## [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 040/2016 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-040-2016/)
 
-## [Сертификат ТР ЕАЭС 042/2017 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-eaes-042-2017/)
 
 
+## [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 044/2017 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-044-2017/)
 
-## [Сертификат ТР ТС 007/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-007-2011/)
 
 
+## [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 051/2021 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-051-2021/)
 
-## [Сертификат ТР ТС 008/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-008-2011/)
+Мясо птицы и продукты переработки — ТР ЕАЭС 051/2021. Для расчёта нужны рецептура, технология, способ обработки, вид упаковки, срок годности и маркировка.
 
+## [Декларация ТР ТС 035/2014 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-035-2014/)
 
 
-## [Сертификат ТР ТС 018/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-018-2011/)
 
-Детские удерживающие устройства — ТР ТС 018/2011. Для расчёта нужны возрастная группа, назначение, материалы, артикулы, упаковка и данные об изготовителе.
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/food/dokumenty-i-ceny/)
 
-## [Сертификат ТР ТС 025/2012 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-025-2012/)
 
 
+## [О продукции](https://redico.ru/produkciya/food/dzhin/)
 
-## [СГР и последующая декларация](https://redico.ru/produkciya/kids/sgr-tr-ts-007-2011/)
 
-Сверьте данные изготовителя и наименование изделия в СГР, протоколах и макете декларации. Укажите нижнюю границу возраста.
 
-## [Школьная форма](https://redico.ru/produkciya/kids/shkolnaya-forma/)
+## [О продукции](https://redico.ru/produkciya/food/hleb-chiabatta/)
 
-Уточните, нужен ли сертификат на школьную форму. Для оценки по ТР ТС 007/2011 учитывают возраст, слой изделия, материал верха и подкладку.
 
-## [Школьная мебель](https://redico.ru/produkciya/kids/shkolnaya-mebel/)
 
+## [Хлеб и выпечка](https://redico.ru/produkciya/food/hleb-i-vypechka/)
 
+Перечислите ингредиенты, начинки и аллергены. Сравните сроки годности изделий без упаковки и в упаковке, укажите условия хранения.
 
-## [Слайм](https://redico.ru/produkciya/kids/slaym/)
+## [Хлеб пшеничный](https://redico.ru/produkciya/food/hleb-pshenichnyy/)
 
 
 
-## [Слаймы и кинетический песок](https://redico.ru/produkciya/kids/slaymy-i-kineticheskiy-pesok/)
+## [Хлеб ржаной и ржано-пшеничный Соотношение сырья и варианты смешанного помола](https://redico.ru/produkciya/food/hleb-rzhanoy-i-rzhano-pshenichnyy/)
 
+Хлеб ржаной и ржано-пшеничный. Соотношение сырья и варианты смешанного помола. Что подать для оформления, какие испытания проводят и как проверить материалы для заявки.
 
+## [О продукции](https://redico.ru/produkciya/food/hlebobulochnye-izdeliya-s-nachinkami/)
 
-## [Молочная соска](https://redico.ru/produkciya/kids/soska-molochnaya/)
+Декларация на хлебобулочные изделия с начинкой. Подберём испытания по рецептуре готового изделия, технологии и условиям хранения.
 
+## [Хлопья овсяные](https://redico.ru/produkciya/food/hlopya-ovsyanye/)
 
+Декларация на овсяные хлопья по ТР ТС 021/2011. Проверим образцы и маркировку с учётом обработки, состава и фасовки.
 
-## [Соска-пустышка](https://redico.ru/produkciya/kids/soska-pustyshka/)
+## [Декларация на хумус и растительные закуски](https://redico.ru/produkciya/food/humus-i-zakuski/)
 
+Что подготовить для заявки на хумус для розницы. Как проверить состав тахини, условия хранения, упаковку и маркировку разных вкусов.
 
+## [Оценка соответствия икры и рыбных деликатесов](https://redico.ru/produkciya/food/ikra-i-rybnye-delikatesy/)
 
-## [Соски и пустышки](https://redico.ru/produkciya/kids/soski-i-pustyshki/)
+Проверка материалов для заявки на солёную икру, пресервы и рыбные деликатесы по ТР ЕАЭС 040/2016. Вид рыбы, состав, обработка и температура хранения.
 
+## [«Изотонические напитки»](https://redico.ru/produkciya/food/izotoniki/)
 
+Изотонические напитки. Сгр или декларация и материалы для расчёта. Разбираем обычный изотоник и спортивное питание, требования к образцам и порядок проверки.
 
-## [Стульчики для кормления](https://redico.ru/produkciya/kids/stulchiki-dlya-kormleniya/)
+## [О продукции](https://redico.ru/produkciya/food/kakao-maslo/)
 
 
 
-## [Тапочки детские](https://redico.ru/produkciya/kids/tapochki-detskie/)
+## [Кофе и чай](https://redico.ru/produkciya/food/kofe-i-chay/)
 
+Разделите чай, кофе и смеси с добавками. Укажите состав, степень обработки, форму выпуска и способ заваривания.
 
+## [Растворимый кофе Растворимый кофе и смеси с добавками](https://redico.ru/produkciya/food/kofe-rastvorimyy/)
 
-## [Тарелки на присоске](https://redico.ru/produkciya/kids/tarelka-detskaya-na-prisoske/)
+Декларация на растворимый кофе по ТР ТС 021/2011. Проверим состав экстракта или кофейной смеси, подберём испытания и сверим маркировку.
 
+## [Кофе в капсулах и дрип-пакетах Капсула, дрип-пакет и контактные слои](https://redico.ru/produkciya/food/kofe-v-kapsulah-i-drip-paketah/)
 
+Декларация на кофе в капсулах и дрип-пакетах. Для проверки укажите состав кофе, материал упаковки и условия контакта с горячей водой.
 
-## [Туфли школьные](https://redico.ru/produkciya/kids/tufli-shkolnye/)
+## [Кофе жареный в зёрнах и молотый Обжарка и форма жареного кофе](https://redico.ru/produkciya/food/kofe-zharenyy-v-zernah-i-molotyy/)
 
+Кофе жареный в зёрнах и молотый. Декларация и материалы для расчёта. Разбираем обжарка и форма жареного кофе, требования к образцам и порядок проверки.
 
+## [О продукции](https://redico.ru/produkciya/food/kolbasy-syrokopchenye/)
 
-## [Валенки и сапоги](https://redico.ru/produkciya/kids/valenki-i-sapogi-detskie/)
 
 
+## [О продукции](https://redico.ru/produkciya/food/konditerskie-izdeliya-muchnye/)
 
-## [О продукции](https://redico.ru/produkciya/kids/velosiped-detskiy-dvuhkolesnyy/)
+Декларация на печенье, вафли и другие мучные кондитерские изделия. Подберём испытания по рецептурам, ассортименту и условиям хранения.
 
+## [О продукции](https://redico.ru/produkciya/food/konditerskie-izdeliya/)
 
+Декларация на мучные и сахаристые кондитерские изделия. Определим, какие позиции можно включить в одну декларацию и какие образцы подготовить.
 
-## [Трёхколёсные велосипеды](https://redico.ru/produkciya/kids/velosiped-detskiy-trehkolesnyy/)
+## [Конфеты драже Сердцевина и нанесённые слои](https://redico.ru/produkciya/food/konfety-drazhe/)
 
+Конфеты драже. Сердцевина и нанесённые слои. Что подать для оформления, какие испытания проводят и как проверить материалы для заявки.
 
+## [Конфеты и драже](https://redico.ru/produkciya/food/konfety-i-drazhe/)
 
-## [Верхняя одежда](https://redico.ru/produkciya/kids/verhnyaya-detskaya-odezhda/)
+Опишите начинку, глазурь и корпус конфеты по отдельности. Отметьте орехи, молочные ингредиенты и другие аллергены.
 
+## [Конфеты карамельные Карамельный корпус и риски разных начинок](https://redico.ru/produkciya/food/konfety-karamelnye/)
 
+Конфеты карамельные. Карамельный корпус и риски разных начинок. Что подать для оформления, какие испытания проводят и как проверить материалы для заявки.
 
-## [Вязаные игрушки ручной работы](https://redico.ru/produkciya/kids/vyazanye-igrushki/)
+## [Конфеты шоколадные](https://redico.ru/produkciya/food/konfety-shokoladnye/)
 
+Декларация на шоколадные конфеты, в том числе с начинкой и в наборах. Подберём испытания по составу, ассортименту и маркировке.
 
+## [«Консервы для детского питания»](https://redico.ru/produkciya/food/konservy-dlya-detskogo-pitaniya/)
 
-## [«Жилет светоотражающий детский»](https://redico.ru/produkciya/kids/zhilet-svetootrazhayuschiy-detskiy/)
+Консервы для детского питания. Государственная регистрация (СГР). Материалы для заявки и образцы. Учитываем сырьё, возраст, структуру, герметизацию и режим стерилизации.
 
+## [«Крафтовые лимонады»](https://redico.ru/produkciya/food/kraftovye-limonady/)
 
+Крафтовые лимонады. Декларация и материалы для расчёта. Разбираем крафтовая рецептура и срок годности, требования к образцам и порядок проверки.
 
-## [Подъёмное оборудование](https://redico.ru/produkciya/lift/)
+## [Оценка соответствия крем-мёда с добавками и без них](https://redico.ru/produkciya/food/krem-med/)
 
-Уточните, что перемещает установка, как она закреплена и в каком составе поставляется. Отдельно опишите запасные части.
 
-## [Аквапарк — комплекс водных аттракционов](https://redico.ru/produkciya/lift/akvapark-kompleks-vodnyh-attrakcionov/)
 
+## [«Крупа гречневая»](https://redico.ru/produkciya/food/krupa-grechnevaya/)
 
+Рассчитаем декларацию на гречневую крупу. Для проверки испытаний ядрицы или продела укажите происхождение, упаковку и сведения для этикетки.
 
-## [Аттракцион «Мельница»](https://redico.ru/produkciya/lift/attrakcion-melnica/)
+## [О продукции](https://redico.ru/produkciya/food/krupa-risovaya/)
 
 
 
-## [Блок аварийного питания лифта](https://redico.ru/produkciya/lift/blok-avariynogo-pitaniya-lifta/)
+## [Декларация на крупы быстрого приготовления](https://redico.ru/produkciya/food/krupy-bystrogo-prigotovleniya/)
 
 
 
-## [Декларация ТР ЕАЭС 038/2016 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-eaes-038-2016/)
+## [Декларирование кваса и ферментированных напитков](https://redico.ru/produkciya/food/kvas-i-fermentirovannye-napitki/)
 
 
 
-## [Декларация ТР ТС 004/2011 и 020/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-ts-004-2011-020-2011/)
+## [О продукции](https://redico.ru/produkciya/food/maslo-olivkovoe/)
 
 
 
-## [Декларация ТР ТС 010/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-ts-010-2011/)
+## [О продукции](https://redico.ru/produkciya/food/maslo-slivochnoe/)
 
 
 
-## [Комплектующие лифтов и эскалаторов: какие документы нужны](https://redico.ru/produkciya/lift/deklaraciya-tr-ts-011-2011/)
+## [О продукции](https://redico.ru/produkciya/food/molochnaya-produkciya/)
 
+Подберём требования, распространяющиеся на молоко и молочную продукцию. Для расчёта испытаний и оформления нужны состав, технология производства, маркировка и срок годности.
 
+## [Молоко пастеризованное](https://redico.ru/produkciya/food/moloko-pasterizovannoe/)
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/lift/dokumenty-i-ceny/)
+Декларация на пастеризованное молоко по ТР ТС 033/2013. Подберём испытания по характеристикам продукции, таре и условиям хранения.
 
+## [Мука пшеничная](https://redico.ru/produkciya/food/muka-pshenichnaya/)
 
 
-## [Гидростанция аттракциона](https://redico.ru/produkciya/lift/gidrostanciya-attrakciona/)
 
-Гидростанция аттракциона: декларация ТР ЕАЭС 038/2016. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
+## [О продукции](https://redico.ru/produkciya/food/myasnaya-produkciya/)
 
-## [Документы на карусель](https://redico.ru/produkciya/lift/karusel/)
+Ветсанэкспертиза для непереработанного мяса, декларация для готовой продукции общего назначения. Проверим вид сырья, состав и обработку.
 
+## [О продукции](https://redico.ru/produkciya/food/napitki-bezalkogolnye-gazirovannye/)
 
 
-## [Лебёдка лифтовая](https://redico.ru/produkciya/lift/lebedka-liftovaya/)
 
+## [Отказное письмо на пищевую продукцию](https://redico.ru/produkciya/food/otkaznoe-pismo/)
 
 
-## [Лестничный подъёмник гусеничный](https://redico.ru/produkciya/lift/lestnichnyy-podemnik-gusenichnyy/)
 
+## [О продукции](https://redico.ru/produkciya/food/ovoschi-i-frukty/)
 
 
-## [Пассажирский лифт](https://redico.ru/produkciya/lift/lift-passazhirskiy/)
 
+## [Пищевые добавки и ароматизаторы](https://redico.ru/produkciya/food/pischevye-dobavki-i-aromatizatory/)
 
 
-## [Сертификат ТР ЕАЭС 038/2016 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/sertifikat-tr-eaes-038-2016/)
 
-Сертификация аттракционов по ТР ЕАЭС 038/2016. Как определить применимый регламент и форму оценки. Материалы для заявки и программа испытаний.
+## [Полуфабрикаты хлебобулочные замороженные Стадия готовности и холодовая цепь](https://redico.ru/produkciya/food/polufabrikaty-hlebobulochnye-zamorozhennye/)
 
-## [Сертификат ТР ТС 011/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/sertifikat-tr-ts-011-2011/)
 
 
+## [О продукции](https://redico.ru/produkciya/food/polufabrikaty-i-gotovye-blyuda/)
 
-## [Оценка соответствия одежды и текстиля для взрослых](https://redico.ru/produkciya/light/)
 
-Оценка соответствия одежды и текстиля для взрослых. Помогаем определить объём работ по конкретным моделям и условиям поставки.
 
-## [Бижутерия, заколки и аксессуары](https://redico.ru/produkciya/light/aksessuary-bizhuteriya-zakolki-uhod-za-obuvyu/)
+## [Декларирование попкорна](https://redico.ru/produkciya/food/popkorn/)
 
+Как подготовить требования, распространяющиеся на готовый попкорн и набор для микроволновой печи. Состав покрытия, добавки, выбор образцов и инструкция.
 
+## [О продукции](https://redico.ru/produkciya/food/preservy-rybnye/)
 
-## [Банное полотенце](https://redico.ru/produkciya/light/bannoe-polotence/)
 
 
+## [О продукции](https://redico.ru/produkciya/food/produkty-kislomolochnye/)
 
-## [О продукции](https://redico.ru/produkciya/light/bryuki-dzhoggery/)
 
 
+## [Документы на продукты и напитки](https://redico.ru/produkciya/food/produkty-pitaniya-i-napitki/)
 
-## [О продукции](https://redico.ru/produkciya/light/chulochno-nosochnye-izdeliya/)
+Подготовим расчёт декларации для пищевой продукции общего назначения. По составу и технологии определим регламенты, программу испытаний и состав заявки.
 
+## [Декларация соответствия на пряники](https://redico.ru/produkciya/food/pryaniki/)
 
 
-## [Декларация ТР ТС 007/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-007-2011/)
 
+## [«Ряженка классическая»](https://redico.ru/produkciya/food/ryazhenka-klassicheskaya/)
 
 
-## [Декларация ТР ТС 017/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-017-2011/)
 
+## [«Ряженка обезжиренная»](https://redico.ru/produkciya/food/ryazhenka-obezzhirennaya/)
 
+Ряженка обезжиренная. Декларация, пробы и протокол. Пониженный жир в топлёной основе. От 17 100 ₽.
 
-## [Детский купальный костюм](https://redico.ru/produkciya/light/detskiy-kupalnyy-kostyum/)
+## [«Ряженка термостатная»](https://redico.ru/produkciya/food/ryazhenka-termostatnaya/)
 
-Как оформить требования, распространяющиеся на детский купальный костюм по ТР ТС 007/2011. Возраст, контактные детали, назначение детской модели для купания. Порядок испытаний, образцы, тарифы и сроки.
 
-## [Детский плед](https://redico.ru/produkciya/light/detskiy-pled/)
 
+## [СГР Роспотребнадзора на пищевую продукцию](https://redico.ru/produkciya/food/sgr-rospotrebnadzora/)
 
+СГР для пищевой продукции — когда оформляют. Для расчёта нужны рецептура, технология, способ обработки, вид упаковки, срок годности и маркировка.
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/light/dokumenty-i-ceny/)
+## [Декларирование шоколада и какао-продуктов](https://redico.ru/produkciya/food/shokolad-i-kakao-produkty/)
 
+Как подготовить требования, распространяющиеся на шоколад, какао-порошок и какао-масло. Разбор состава плитки, начинки, требований к испытаниям и этикетке.
 
+## [О продукции](https://redico.ru/produkciya/food/sok-vinogradnyy/)
 
-## [«Джемпер кардиган»](https://redico.ru/produkciya/light/dzhemper-kardigan/)
 
-Джемпер кардиган: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
 
-## [«Джемпер с горлом»](https://redico.ru/produkciya/light/dzhemper-s-gorlom/)
+## [О продукции](https://redico.ru/produkciya/food/soki-i-bezalkogolnye-napitki/)
 
-Джемпер с горлом: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
+Уточним требования к сокам, нектарам, морсам и другим напиткам. По составу и технологии определим, применяется ли ТР ТС 023/2011, и рассчитаем испытания.
 
-## [Джемпер шерстяной](https://redico.ru/produkciya/light/dzhemper-sherstyanoy/)
+## [О продукции](https://redico.ru/produkciya/food/soki-i-nektary-fruktovye/)
 
-Джемпер шерстяной: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
 
-## [«Джемпер жилет вязаный»](https://redico.ru/produkciya/light/dzhemper-zhilet-vyazanyy/)
 
-Джемпер жилет вязаный: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
+## [Декларация соответствия на пищевую соль](https://redico.ru/produkciya/food/sol-pischevaya/)
 
-## [Сертификация флисовой одежды](https://redico.ru/produkciya/light/flisovaya-odezhda/)
 
 
+## [О продукции](https://redico.ru/produkciya/food/sousy-i-ketchupy/)
 
-## [Футболка хлопковая](https://redico.ru/produkciya/light/futbolka-hlopkovaya/)
+Соусы и кетчупы: материалы для заявки, образцы и методики испытаний. Декларация от 17 100 ₽ при одном протоколе, около 10 рабочих дней.
 
-Футболка хлопковая: сертификат или декларация по ТР ТС 017. Основание, материалы для оформления, стоимость и подбор кода ТН ВЭД.
+## [О продукции](https://redico.ru/produkciya/food/specii-i-pischevye-dobavki/)
 
-## [Футболки и лонгсливы](https://redico.ru/produkciya/light/futbolki-i-longslivy/)
 
-Проверим, нужна ли декларация или сертификат на футболки и лонгсливы. Для расчёта укажите назначение, возраст, состав ткани и контакт с кожей.
 
-## [Футболки-поло](https://redico.ru/produkciya/light/futbolki-polo/)
+## [О продукции](https://redico.ru/produkciya/food/syr-gauda/)
 
-Футболки-поло. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
 
-## [Гольфы следки](https://redico.ru/produkciya/light/golfy-sledki/)
 
+## [О продукции](https://redico.ru/produkciya/food/syr-parmezan/)
 
+Декларация на сыр пармезан по ТР ТС 033/2013. Подберём испытания по составу, выдержке и виду фасовки. От 17 100 ₽ при одном протоколе.
 
-## [О продукции](https://redico.ru/produkciya/light/golovnye-ubory-i-aksessuary/)
+## [О продукции](https://redico.ru/produkciya/food/syry-i-molochnye-delikatesy/)
 
 
 
-## [Сертификация горнолыжных костюмов](https://redico.ru/produkciya/light/gornolyzhnye-kostyumy/)
+## [О продукции](https://redico.ru/produkciya/food/syry-plavlenye/)
 
-Как проверить куртки, брюки и комбинезоны для горных лыж и учесть возраст, состав утеплителя и назначение экипировки.
+Декларация на плавленые сыры по ТР ТС 033/2013. Подберём испытания по рецептуре и технологии плавления. От 17 100 ₽ при одном протоколе.
 
-## [Худи и свитшоты](https://redico.ru/produkciya/light/hudi-i-svitshoty/)
+## [О продукции](https://redico.ru/produkciya/food/tvorog-i-tvorozhnye-izdeliya/)
 
-Сравните состав основного полотна, подкладки и манжет. Укажите возраст покупателя и способ ношения изделия относительно других слоёв одежды.
 
-## [Худи и толстовки в каталоге](https://redico.ru/produkciya/light/hudi-i-tolstovki/)
 
-Худи и толстовки. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним слой изделия, возраст и состав материалов.
+## [Творог зернёный](https://redico.ru/produkciya/food/tvorog-zernenyy/)
 
-## [Худи на флисе](https://redico.ru/produkciya/light/hudi-na-flise/)
 
-Худи на флисе: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
 
-## [Кожаные куртки](https://redico.ru/produkciya/light/kozhanye-kurtki/)
+## [Декларация на творожные десерты](https://redico.ru/produkciya/food/tvorozhnye-deserty/)
 
-Декларация на кожаные куртки для взрослых по ТР ТС 017/2011. Что указать по виду кожи, подкладке, назначению и маркировке.
 
-## [Куртки](https://redico.ru/produkciya/light/kurtki/)
 
-Декларация на куртки для взрослых по ТР ТС 017/2011. Для расчёта нужны этикетки, состав верха и подкладки, назначение и перечень моделей.
+## [Декларирование уксуса и пищевых кислот](https://redico.ru/produkciya/food/uksus-i-pischevye-kisloty/)
 
-## [Майки](https://redico.ru/produkciya/light/mayki/)
 
 
+## [О продукции](https://redico.ru/produkciya/food/uksus-yablochnyy/)
 
-## [О продукции](https://redico.ru/produkciya/light/noski/)
+Пищевой яблочный уксус подпадает под исключение из декларирования по статье 23 ТР ТС 021/2011. Сверим состав, назначение и требования к маркировке.
 
+## [О продукции](https://redico.ru/produkciya/food/vino-igristoe/)
 
 
-## [О продукции](https://redico.ru/produkciya/light/obuv-povsednevnaya/)
 
+## [О продукции](https://redico.ru/produkciya/food/viski/)
 
 
-## [Одежда для взрослых](https://redico.ru/produkciya/light/odezhda-dlya-vzroslyh/)
 
-Оформление сертификата или декларации соответствия на одежду для взрослых. Пришлите ассортимент, состав и данные о фабрике для расчёта испытаний.
+## [Йогурт с наполнителем](https://redico.ru/produkciya/food/yogurt-s-napolnitelem/)
 
-## [Условия для повседневной одежды](https://redico.ru/produkciya/light/odezhda-povsednevnaya/)
+Йогурт с наполнителем. Декларация, пробы и протокол. Рецептура фруктового наполнителя. От 17 100 ₽.
 
-Повседневная одежда. Уточните, какие вещи рассчитаны на прямой контакт с телом, а какие надевают поверх белья.
+## [Декларирование замороженной выпечки](https://redico.ru/produkciya/food/zamorozhennaya-vypechka/)
 
-## [Отказное письмо на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/otkaznoe-pismo/)
 
 
+## [Документы на зерно и крупы](https://redico.ru/produkciya/food/zerno-i-krupy/)
 
-## [Пальто кашемировое](https://redico.ru/produkciya/light/palto-kashemirovoe/)
+Уточните, какая декларация нужна на зерно и крупы с учётом их назначения и переработки. Проверьте требования к образцам и перечень испытаний.
 
-Пальто кашемировое: декларирование по ТР ТС 017. Основание, материалы для оформления, стоимость и подбор кода ТН ВЭД.
+## [Продукция по ПП РФ № 2425](https://redico.ru/produkciya/gostr/)
 
-## [Пальто шерстяное](https://redico.ru/produkciya/light/palto-sherstyanoe/)
+Для проверки по российским перечням укажите назначение, материал и код товара, если он известен. Отметьте, какие технические регламенты ЕАЭС уже проверили.
 
-Пальто шерстяное: декларирование по ТР ТС 017. Основание, материалы для оформления, стоимость и подбор кода ТН ВЭД.
+## [Промышленные литиевые АКБ](https://redico.ru/produkciya/gostr/akkumulyator-litiy-ionnyy-promyshlennyy/)
 
-## [«Пиджак двубортный»](https://redico.ru/produkciya/light/pidzhak-dvubortnyy/)
+Аккумулятор литий-ионный промышленный: декларация ГОСТ Р (ПП РФ 2425). Срок — После согласования программы испытаний, стоимость от 23 900 ₽.
 
+## [Анкерный болт](https://redico.ru/produkciya/gostr/ankernyy-bolt/)
 
+Анкерный болт. В исходных материалах указаны разные материалы для заявки. Перечень нужно уточнить для конкретной модели.
 
-## [«Пиджак льняной»](https://redico.ru/produkciya/light/pidzhak-lnyanoy/)
+## [Автотрансформатор силовой](https://redico.ru/produkciya/gostr/avtotransformator-silovoy/)
 
 
 
-## [«Пиджак вельветовый»](https://redico.ru/produkciya/light/pidzhak-velvetovyy/)
+## [Банка для сыпучих продуктов](https://redico.ru/produkciya/gostr/banka-dlya-sypuchih-produktov/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/light/polotenca/)
+## [Щелочные батарейки](https://redico.ru/produkciya/gostr/batareyka-schelochnaya/)
 
+Батарейка щелочная: декларация ГОСТ Р (ПП РФ 2425). Срок — После согласования программы испытаний, стоимость от 23 900 ₽.
 
+## [Батарейка солевая](https://redico.ru/produkciya/gostr/batareyka-solevaya/)
 
-## [О продукции](https://redico.ru/produkciya/light/postelnoe-bele/)
+Батарейка солевая: декларация ГОСТ Р (ПП РФ 2425). Срок — 10 рабочих дней, стоимость от 23 900 ₽. Состав заявки и расчёт по описанию товара.
 
+## [Болт с шестигранной головкой](https://redico.ru/produkciya/gostr/bolt-s-shestigrannoy-golovkoy/)
 
-
-## [Классическая рубашка](https://redico.ru/produkciya/light/rubashka-klassicheskaya/)
-
-
-
-## [Сертификат ТР ТС 017/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/sertifikat-tr-ts-017-2011/)
-
-
-
-## [Сертификат ТР ТС 019/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/sertifikat-tr-ts-019-2011/)
-
-
-
-## [Сертификация швейной фурнитуры](https://redico.ru/produkciya/light/shveynaya-furnitura/)
-
-
-
-## [Скатерть-клеёнка](https://redico.ru/produkciya/light/skatert-kleenka/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/light/specodezhda/)
-
-Как определить форму оценки спецодежды по назначению, защитным свойствам и классу риска. Какие данные нужны для расчёта.
-
-## [Сертификация спортивной обуви](https://redico.ru/produkciya/light/sportivnaya-obuv/)
-
-
+Болт с шестигранной головкой. В исходных материалах указаны разные материалы для заявки. Перечень нужно уточнить для конкретной модели.

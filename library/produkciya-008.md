@@ -2,402 +2,402 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
-## [ТР ЕАЭС 047/2018 на алкогольную продукцию: что оформлять до 2027 года](https://redico.ru/produkciya/food/deklaraciya-tr-eaes-047-2018/)
+## [Блендер вакуумный](https://redico.ru/produkciya/elec/blender-vakuumnyy/)
 
+Блендер вакуумный. Сертификат и декларация. Для расчёта укажите бытовое или профессиональное назначение, мощность, рабочие насадки и материалы пищевого контакта.
 
+## [Блендеры](https://redico.ru/produkciya/elec/blendery/)
 
-## [Декларация ТР ТС 021/2011, 022/2011 и 015/2011 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-015-2011/)
+Сертификат на блендер. Как сверить требования, распространяющиеся на погружные, стационарные и портативные модели по питанию, чашам и насадкам.
 
+## [Блок питания для компьютера](https://redico.ru/produkciya/elec/blok-pitaniya-dlya-kompyutera/)
 
 
-## [Декларация ТР ТС 021/2011, 022/2011 и 023/2011 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-023-2011/)
 
-Соковая продукция из фруктов и овощей — ТР ТС 023/2011. Для расчёта нужны рецептура, технология, способ обработки, вид упаковки, срок годности и маркировка.
+## [Бронированный кабель ВБШв](https://redico.ru/produkciya/elec/bronirovannyy-kabel-vbshv/)
 
-## [Декларация ТР ТС 021/2011, 022/2011 и 024/2011 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-024-2011/)
 
 
+## [Бутербродница](https://redico.ru/produkciya/elec/buterbrodnica/)
 
-## [Декларация ТР ТС 021/2011, 022/2011 и 029/2012 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-029-2012/)
 
 
+## [Бытовая электрическая мясорубка](https://redico.ru/produkciya/elec/bytovaya-elektricheskaya-myasorubka/)
 
-## [Декларация ТР ТС 021/2011, 022/2011 и 033/2013 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-033-2013/)
 
 
+## [Сертификация бытовой техники](https://redico.ru/produkciya/elec/bytovaya-tehnika/)
 
-## [Декларация ТР ТС 021/2011, 022/2011 и 034/2013 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-034-2013/)
+Сертификация бытовой техники. Помогаем определить объём работ по конкретным моделям и условиям поставки.
 
+## [Бытовой оверлок](https://redico.ru/produkciya/elec/bytovoy-overlok/)
 
 
-## [Декларация по ТР ТС 021/2011 и 022/2011](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011/)
 
+## [Бытовой тестомес](https://redico.ru/produkciya/elec/bytovoy-testomes/)
 
+Сертификат на бытовой тестомес. Проверка назначения, модели, питания, чаши и рабочей нагрузки по паспорту и приложению к подтверждению соответствия.
 
-## [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 040/2016 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-040-2016/)
+## [О продукции](https://redico.ru/produkciya/elec/bytovye-elektronnye-vesy/)
 
 
 
-## [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 044/2017 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-044-2017/)
+## [Чайник электрический дорожный](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-dorozhnyy/)
 
 
 
-## [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 051/2021 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-051-2021/)
+## [Чайник электрический металлический](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-metallicheskiy/)
 
 
 
-## [Декларация ТР ТС 035/2014 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-035-2014/)
+## [Чайник электрический пластиковый](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-plastikovyy/)
 
+Чайник электрический пластиковый. Сертификат и декларация. Для расчёта укажите напряжение питания, материалы частей, контактирующих с водой, и комплектацию.
 
+## [Чайник электрический с терморегулятором](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-s-termoregulyatorom/)
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/food/dokumenty-i-ceny/)
+Чайник электрический с терморегулятором. Сертификат и декларация. Для расчёта укажите напряжение питания, материалы частей, контактирующих с водой, и комплектацию.
 
+## [Чайник электрический стеклянный](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-steklyannyy/)
 
 
-## [О продукции](https://redico.ru/produkciya/food/dzhin/)
 
+## [Чайник электрический заварочный](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-zavarochnyy/)
 
+Чайник электрический заварочный. Сертификат и декларация. Для расчёта укажите напряжение питания, материалы частей, контактирующих с водой, и комплектацию.
 
-## [О продукции](https://redico.ru/produkciya/food/hleb-chiabatta/)
+## [Циклонный пылесос](https://redico.ru/produkciya/elec/ciklonnyy-pylesos/)
 
 
 
-## [Хлеб и выпечка](https://redico.ru/produkciya/food/hleb-i-vypechka/)
+## [Декларация ТР ТС 004/2011 и 020/2011 на электронику](https://redico.ru/produkciya/elec/deklaraciya-tr-ts-004-2011-020-2011/)
 
-Перечислите ингредиенты, начинки и аллергены. Сравните сроки годности изделий без упаковки и в упаковке, укажите условия хранения.
 
-## [Хлеб пшеничный](https://redico.ru/produkciya/food/hleb-pshenichnyy/)
 
+## [Дифавтомат](https://redico.ru/produkciya/elec/differencialnyy-avtomaticheskiy-vyklyuchatel/)
 
 
-## [Хлеб ржаной и ржано-пшеничный Соотношение сырья и варианты смешанного помола](https://redico.ru/produkciya/food/hleb-rzhanoy-i-rzhano-pshenichnyy/)
 
-Хлеб ржаной и ржано-пшеничный. Соотношение сырья и варианты смешанного помола. Что подать для оформления, какие испытания проводят и как проверить материалы для заявки.
+## [Документы, сроки и стоимость](https://redico.ru/produkciya/elec/dokumenty-i-ceny/)
 
-## [О продукции](https://redico.ru/produkciya/food/hlebobulochnye-izdeliya-s-nachinkami/)
 
-Декларация на хлебобулочные изделия с начинкой. Подберём испытания по рецептуре готового изделия, технологии и условиям хранения.
 
-## [Хлопья овсяные](https://redico.ru/produkciya/food/hlopya-ovsyanye/)
+## [Дорожный фен для волос](https://redico.ru/produkciya/elec/dorozhnyy-fen-dlya-volos/)
 
-Декларация на овсяные хлопья по ТР ТС 021/2011. Проверим образцы и маркировку с учётом обработки, состава и фасовки.
 
-## [Декларация на хумус и растительные закуски](https://redico.ru/produkciya/food/humus-i-zakuski/)
 
+## [Дорожный утюг](https://redico.ru/produkciya/elec/dorozhnyy-utyug/)
 
+Дорожный утюг. Сертификат и декларация. Для расчёта укажите режимы пара, питание, комплектацию и наличие отдельного парогенератора.
 
-## [Оценка соответствия икры и рыбных деликатесов](https://redico.ru/produkciya/food/ikra-i-rybnye-delikatesy/)
+## [Дрель](https://redico.ru/produkciya/elec/dreli/)
 
-Проверка материалов для заявки на солёную икру, пресервы и рыбные деликатесы по ТР ЕАЭС 040/2016. Вид рыбы, состав, обработка и температура хранения.
 
-## [«Изотонические напитки»](https://redico.ru/produkciya/food/izotoniki/)
 
-Изотонические напитки. Сгр или декларация и материалы для расчёта. Разбираем обычный изотоник и спортивное питание, требования к образцам и порядок проверки.
+## [Духовой шкаф электрический](https://redico.ru/produkciya/elec/duhovoy-shkaf-elektricheskiy/)
 
-## [О продукции](https://redico.ru/produkciya/food/kakao-maslo/)
 
 
+## [Духовой шкаф компактный](https://redico.ru/produkciya/elec/duhovoy-shkaf-kompaktnyy/)
 
-## [Кофе и чай](https://redico.ru/produkciya/food/kofe-i-chay/)
+Духовой шкаф компактный. Сертификат и декларация. Для расчёта укажите вид нагрева, состав устройства, подключение и монтаж.
 
-Разделите чай, кофе и смеси с добавками. Укажите состав, степень обработки, форму выпуска и способ заваривания.
+## [Духовой шкаф с микроволнами](https://redico.ru/produkciya/elec/duhovoy-shkaf-s-mikrovolnami/)
 
-## [Растворимый кофе Растворимый кофе и смеси с добавками](https://redico.ru/produkciya/food/kofe-rastvorimyy/)
+Духовой шкаф с микроволнами — сертификация и материалы для заявки. Для подбора материалов для заявки укажите частоту и мощность СВЧ-узла, режимы совмещённого нагрева, питание и защитные блокировки.
 
-Декларация на растворимый кофе по ТР ТС 021/2011. Проверим состав экстракта или кофейной смеси, подберём испытания и сверим маркировку.
+## [Духовой шкаф с паром](https://redico.ru/produkciya/elec/duhovoy-shkaf-s-parom/)
 
-## [Кофе в капсулах и дрип-пакетах Капсула, дрип-пакет и контактные слои](https://redico.ru/produkciya/food/kofe-v-kapsulah-i-drip-paketah/)
 
-Декларация на кофе в капсулах и дрип-пакетах. Для проверки укажите состав кофе, материал упаковки и условия контакта с горячей водой.
 
-## [Кофе жареный в зёрнах и молотый Обжарка и форма жареного кофе](https://redico.ru/produkciya/food/kofe-zharenyy-v-zernah-i-molotyy/)
+## [Духовой шкаф с пиролитической очисткой](https://redico.ru/produkciya/elec/duhovoy-shkaf-s-piroliticheskoy-ochistkoy/)
 
-Кофе жареный в зёрнах и молотый. Декларация и материалы для расчёта. Разбираем обжарка и форма жареного кофе, требования к образцам и порядок проверки.
 
-## [О продукции](https://redico.ru/produkciya/food/kolbasy-syrokopchenye/)
 
+## [Сертификация духовых шкафов и варочных панелей](https://redico.ru/produkciya/elec/duhovye-shkafy-i-paneli/)
 
 
-## [О продукции](https://redico.ru/produkciya/food/konditerskie-izdeliya-muchnye/)
 
-Декларация на печенье, вафли и другие мучные кондитерские изделия. Подберём испытания по рецептурам, ассортименту и условиям хранения.
+## [Духовые шкафы](https://redico.ru/produkciya/elec/duhovye-shkafy/)
 
-## [О продукции](https://redico.ru/produkciya/food/konditerskie-izdeliya/)
+Сертификат на духовой шкаф. Материалы для заявки для электрических, газовых и встраиваемых моделей, шкафов с паром, микроволнами или пиролизом.
 
+## [Электрическая овощерезка](https://redico.ru/produkciya/elec/elektricheskaya-ovoscherezka/)
 
 
-## [Конфеты драже Сердцевина и нанесённые слои](https://redico.ru/produkciya/food/konfety-drazhe/)
 
-Конфеты драже. Сердцевина и нанесённые слои. Что подать для оформления, какие испытания проводят и как проверить материалы для заявки.
+## [Электрическая тёрка](https://redico.ru/produkciya/elec/elektricheskaya-terka/)
 
-## [Конфеты и драже](https://redico.ru/produkciya/food/konfety-i-drazhe/)
 
-Опишите начинку, глазурь и корпус конфеты по отдельности. Отметьте орехи, молочные ингредиенты и другие аллергены.
 
-## [Конфеты карамельные Карамельный корпус и риски разных начинок](https://redico.ru/produkciya/food/konfety-karamelnye/)
+## [Электрические чайники](https://redico.ru/produkciya/elec/elektricheskie-chayniki/)
 
-Конфеты карамельные. Карамельный корпус и риски разных начинок. Что подать для оформления, какие испытания проводят и как проверить материалы для заявки.
 
-## [Конфеты шоколадные](https://redico.ru/produkciya/food/konfety-shokoladnye/)
 
+## [О продукции](https://redico.ru/produkciya/elec/elektricheskie-plity/)
 
+Электрические плиты. Сертификат и декларация. Для расчёта укажите вид нагрева, состав устройства, подключение и монтаж.
 
-## [«Консервы для детского питания»](https://redico.ru/produkciya/food/konservy-dlya-detskogo-pitaniya/)
+## [Электрический измельчитель продуктов](https://redico.ru/produkciya/elec/elektricheskiy-izmelchitel-produktov/)
 
-Консервы для детского питания. Государственная регистрация (СГР). Материалы для заявки и образцы. Учитываем сырьё, возраст, структуру, герметизацию и режим стерилизации.
 
-## [«Крафтовые лимонады»](https://redico.ru/produkciya/food/kraftovye-limonady/)
 
-Крафтовые лимонады. Декларация и материалы для расчёта. Разбираем крафтовая рецептура и срок годности, требования к образцам и порядок проверки.
+## [Электрический конвектор](https://redico.ru/produkciya/elec/elektricheskiy-konvektor/)
 
-## [Оценка соответствия крем-мёда с добавками и без них](https://redico.ru/produkciya/food/krem-med/)
 
 
+## [Электроблинница](https://redico.ru/produkciya/elec/elektroblinnica/)
 
-## [«Крупа гречневая»](https://redico.ru/produkciya/food/krupa-grechnevaya/)
+Сертификат на сетевую электроблинницу. Как оценить нагрев рабочей пластины, кабель, переносную базу и состав образцов для испытаний.
 
-Рассчитаем декларацию на гречневую крупу. Для проверки испытаний ядрицы или продела укажите происхождение, упаковку и сведения для этикетки.
+## [Электробритва](https://redico.ru/produkciya/elec/elektrobritva/)
 
-## [О продукции](https://redico.ru/produkciya/food/krupa-risovaya/)
 
 
+## [Электрочайник для HoReCa](https://redico.ru/produkciya/elec/elektrochaynik-dlya-horeca/)
 
-## [Декларация на крупы быстрого приготовления](https://redico.ru/produkciya/food/krupy-bystrogo-prigotovleniya/)
+Электрочайник для HoReCa. Подтверждение соответствия ЕАЭС по назначению, питанию и виду оборудования. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Электрогриль](https://redico.ru/produkciya/elec/elektrogril/)
 
+Сертификат на бытовой сетевой электрогриль. Что проверяют у открытых и контактных моделей, какие образцы нужны и как рассчитывают испытания.
 
-## [Декларирование кваса и ферментированных напитков](https://redico.ru/produkciya/food/kvas-i-fermentirovannye-napitki/)
+## [Электромеханическая швейная машина](https://redico.ru/produkciya/elec/elektromehanicheskaya-shveynaya-mashina/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/food/maslo-olivkovoe/)
+## [Электронные книги](https://redico.ru/produkciya/elec/elektronnye-knigi/)
 
+Электронные книги: применимость 004, 020 и 037, условия ввоза, комплектность, материалы для заявки и расчёт стоимости в REDICO.
 
+## [О продукции](https://redico.ru/produkciya/elec/elektronnye-komponenty/)
 
-## [О продукции](https://redico.ru/produkciya/food/maslo-slivochnoe/)
+Подбор материалов для заявки на микросхемы, платы, разъёмы и модули. Проверка ТР ТС 004/2011, 020/2011 и ТР ЕАЭС 037/2016 по характеристикам конкретной поставки. REDICO.
 
+## [Электрошашлычница](https://redico.ru/produkciya/elec/elektroshashlychnica/)
 
 
-## [О продукции](https://redico.ru/produkciya/food/molochnaya-produkciya/)
 
-Подберём требования, распространяющиеся на молоко и молочную продукцию. Для расчёта испытаний и оформления нужны состав, технология производства, маркировка и срок годности.
+## [Эпилятор](https://redico.ru/produkciya/elec/epilyator/)
 
-## [Молоко пастеризованное](https://redico.ru/produkciya/food/moloko-pasterizovannoe/)
+Сертификат на эпилятор. Как сверить назначение, питание, рабочие головки и зарядный комплект по паспорту.
 
+## [Фен для волос](https://redico.ru/produkciya/elec/fen-dlya-volos/)
 
+Сертификат на фен для волос. Как сверить бытовые, дорожные и профессиональные модели по питанию, нагреву и перечню насадок.
 
-## [Мука пшеничная](https://redico.ru/produkciya/food/muka-pshenichnaya/)
+## [Фен-щётка](https://redico.ru/produkciya/elec/fen-schetka/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/food/myasnaya-produkciya/)
+## [Сертификация фото- и видеотехники](https://redico.ru/produkciya/elec/foto-i-videotehnika/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/food/napitki-bezalkogolnye-gazirovannye/)
+## [Гаджеты и цифровые устройства](https://redico.ru/produkciya/elec/gadzhety-i-cifrovye-ustroystva/)
 
+Проверьте, какие требования к сертификации распространяются на гаджеты и цифровые устройства. Для расчёта нужны паспорт, назначение, питание, радиомодули, артикулы и перечень комплектующих.
 
+## [Гибкий кабель КГ](https://redico.ru/produkciya/elec/gibkiy-kabel-kg/)
 
-## [Отказное письмо на пищевую продукцию](https://redico.ru/produkciya/food/otkaznoe-pismo/)
 
 
+## [Гладильная система с парогенератором](https://redico.ru/produkciya/elec/gladilnaya-sistema-s-parogeneratorom/)
 
-## [О продукции](https://redico.ru/produkciya/food/ovoschi-i-frukty/)
 
 
+## [Хлебопечки](https://redico.ru/produkciya/elec/hlebopechki/)
 
-## [Пищевые добавки и ароматизаторы](https://redico.ru/produkciya/food/pischevye-dobavki-i-aromatizatory/)
+Сертификат на бытовую хлебопечку. Какие сведения о режимах замеса и выпечки, нагревателе и форме нужны для испытаний.
 
+## [Холодильник двухкамерный](https://redico.ru/produkciya/elec/holodilnik-dvuhkamernyy/)
 
 
-## [Полуфабрикаты хлебобулочные замороженные Стадия готовности и холодовая цепь](https://redico.ru/produkciya/food/polufabrikaty-hlebobulochnye-zamorozhennye/)
 
+## [Холодильник мини-бар](https://redico.ru/produkciya/elec/holodilnik-mini-bar/)
 
 
-## [О продукции](https://redico.ru/produkciya/food/polufabrikaty-i-gotovye-blyuda/)
 
+## [Холодильник многодверный](https://redico.ru/produkciya/elec/holodilnik-mnogodvernyy/)
 
+Холодильник многодверный. Сертификат и декларация. Для расчёта укажите назначение, температурные режимы, хладагент и питание.
 
-## [Декларирование попкорна](https://redico.ru/produkciya/food/popkorn/)
+## [Холодильник однокамерный](https://redico.ru/produkciya/elec/holodilnik-odnokamernyy/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/food/preservy-rybnye/)
+## [Холодильник Side-by-Side](https://redico.ru/produkciya/elec/holodilnik-side-by-side/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/food/produkty-kislomolochnye/)
+## [Холодильник встраиваемый](https://redico.ru/produkciya/elec/holodilnik-vstraivaemyy/)
 
 
 
-## [Документы на продукты и напитки](https://redico.ru/produkciya/food/produkty-pitaniya-i-napitki/)
+## [Холодильники](https://redico.ru/produkciya/elec/holodilniki/)
 
-Подготовим расчёт декларации для пищевой продукции общего назначения. По составу и технологии определим регламенты, программу испытаний и состав заявки.
+Сертификат на бытовой холодильник. Как сверить модель и изготовителя по шильдику и приложению, а также проверить декларацию по ТР ЕАЭС 037/2016.
 
-## [Декларация соответствия на пряники](https://redico.ru/produkciya/food/pryaniki/)
+## [ИБП двойного преобразования](https://redico.ru/produkciya/elec/ibp-dvoynogo-preobrazovaniya/)
 
+Сертификат или декларация для ИБП двойного преобразования. Для проверки нужны назначение, электрические параметры и схема байпаса.
 
+## [ИБП с внешними батареями](https://redico.ru/produkciya/elec/ibp-s-vneshnimi-akkumulyatornymi-batareyami/)
 
-## [«Ряженка классическая»](https://redico.ru/produkciya/food/ryazhenka-klassicheskaya/)
+Сертификат или декларация для ИБП с внешними аккумуляторами. Для проверки нужны параметры батарейного входа, совместимые блоки и состав поставки.
 
+## [О продукции](https://redico.ru/produkciya/elec/igrovye-konsoli/)
 
 
-## [«Ряженка обезжиренная»](https://redico.ru/produkciya/food/ryazhenka-obezzhirennaya/)
 
-Ряженка обезжиренная. Декларация, пробы и протокол. Пониженный жир в топлёной основе. От 17 100 ₽.
+## [Сертификация настольных индукционных плиток](https://redico.ru/produkciya/elec/indukcionnye-plitki/)
 
-## [«Ряженка термостатная»](https://redico.ru/produkciya/food/ryazhenka-termostatnaya/)
+Какие сведения собрать для переносной плитки с одной или двумя зонами нагрева и как проверить требования, распространяющиеся на разные мощности.
 
+## [Инфракрасный обогреватель](https://redico.ru/produkciya/elec/infrakrasnyy-obogrevatel/)
 
+Сертификация электрического инфракрасного обогревателя. Корпус, крепление, термозащита, испытания, образцы и стоимость оформления.
 
-## [СГР Роспотребнадзора на пищевую продукцию](https://redico.ru/produkciya/food/sgr-rospotrebnadzora/)
+## [Инверторная микроволновая печь](https://redico.ru/produkciya/elec/invertornaya-mikrovolnovaya-pech/)
 
 
 
-## [Декларирование шоколада и какао-продуктов](https://redico.ru/produkciya/food/shokolad-i-kakao-produkty/)
+## [ИБП и стабилизаторы напряжения](https://redico.ru/produkciya/elec/istochniki-bespereboynogo-pitaniya/)
 
-Как подготовить требования, распространяющиеся на шоколад, какао-порошок и какао-масло. Разбор состава плитки, начинки, требований к испытаниям и этикетке.
 
-## [О продукции](https://redico.ru/produkciya/food/sok-vinogradnyy/)
 
+## [Кабель для погружного и скважинного насоса](https://redico.ru/produkciya/elec/kabel-dlya-pogruzhnogo-nasosa/)
 
+Сертификация кабеля ВПП и сборок для погружных насосов. Номинал, работа в воде, испытания оболочки, соединение и материалы для заявки для поставки.
 
-## [О продукции](https://redico.ru/produkciya/food/soki-i-bezalkogolnye-napitki/)
+## [Кабель для зарядки электромобиля](https://redico.ru/produkciya/elec/kabel-dlya-zaryadki-elektromobilya/)
 
-Уточним требования к сокам, нектарам, морсам и другим напиткам. По составу и технологии определим, применяется ли ТР ТС 023/2011, и рассчитаем испытания.
 
-## [О продукции](https://redico.ru/produkciya/food/soki-i-nektary-fruktovye/)
 
+## [Кабель HDMI](https://redico.ru/produkciya/elec/kabel-hdmi/)
 
+Кабель HDMI. Сертификат ТР ТС 004/2011 для кабеля в области регламента. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Декларация соответствия на пищевую соль](https://redico.ru/produkciya/food/sol-pischevaya/)
+## [Кабель и провод](https://redico.ru/produkciya/elec/kabel-i-provod/)
 
+Подготовьте марки кабеля, сечения жил и рабочее напряжение. Отметьте тип изоляции, условия прокладки и заявленные пожарные характеристики.
 
+## [«Гибкий кабель КГтп»](https://redico.ru/produkciya/elec/kabel-kgtp/)
 
-## [О продукции](https://redico.ru/produkciya/food/sousy-i-ketchupy/)
+Сертификат на гибкий кабель КГтп и КГтп-ХЛ. Номиналы, термоэластопласт, гибкость, маркировка, ТР ТС 004, ТР ЕАЭС 037, цены и сроки.
 
-Соусы и кетчупы: материалы для заявки, образцы и методики испытаний. Декларация от 17 100 ₽ при одном протоколе, около 10 рабочих дней.
+## [«Кабель КВВГ»](https://redico.ru/produkciya/elec/kabel-kvvg/)
 
-## [О продукции](https://redico.ru/produkciya/food/specii-i-pischevye-dobavki/)
+Сертификат на контрольный кабель КВВГ и КВВГЭ. ГОСТ 1508-78, проверка ТР ТС 004, маркировка жил, экран, пожарное исполнение, цены и сроки.
 
+## [«Монтажный кабель МКЭШ»](https://redico.ru/produkciya/elec/kabel-mkesh/)
 
+Сертификация экранированного кабеля МКЭШ. Проверка ТР ТС 004 и ТР ЕАЭС 037, номинала, сечений, экрана, испытаний, цены и сроков.
 
-## [О продукции](https://redico.ru/produkciya/food/syr-gauda/)
+## [Кабель ВВГнг(А)-LS](https://redico.ru/produkciya/elec/kabel-vvgng-a-ls/)
 
+Какие материалы для заявки и образцы нужны для сертификации кабеля ВВГнг(А)-LS. Уточним требования по напряжению, сечениям и исполнениям.
 
+## [Кабели DMX](https://redico.ru/produkciya/elec/kabeli-dmx/)
 
-## [О продукции](https://redico.ru/produkciya/food/syr-parmezan/)
+Кабели DMX. Сертификат ТР ТС 004/2011 для кабеля в области регламента. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Климатический комплекс](https://redico.ru/produkciya/elec/klimaticheskiy-kompleks/)
 
 
-## [О продукции](https://redico.ru/produkciya/food/syry-i-molochnye-delikatesy/)
 
+## [Кофемашина автоматическая](https://redico.ru/produkciya/elec/kofemashina-avtomaticheskaya/)
 
+Сертификация бытовых автоматических кофемашин. Проверка кофемолки, нагрева, парового узла и функций подачи молока по комплектации.
 
-## [О продукции](https://redico.ru/produkciya/food/syry-plavlenye/)
+## [Кофемашина капсульная](https://redico.ru/produkciya/elec/kofemashina-kapsulnaya/)
 
 
 
-## [О продукции](https://redico.ru/produkciya/food/tvorog-i-tvorozhnye-izdeliya/)
+## [Кофемашина рожковая](https://redico.ru/produkciya/elec/kofemashina-rozhkovaya/)
 
 
 
-## [Творог зернёный](https://redico.ru/produkciya/food/tvorog-zernenyy/)
+## [Кофемашина встраиваемая](https://redico.ru/produkciya/elec/kofemashina-vstraivaemaya/)
 
+Оформление сертификата на бытовую встраиваемую кофемашину. Сведения о монтажной нише, подводе воды и вентиляции для расчёта испытаний.
 
+## [Кофеварка капельная](https://redico.ru/produkciya/elec/kofevarka-kapelnaya/)
 
-## [Декларация на творожные десерты](https://redico.ru/produkciya/food/tvorozhnye-deserty/)
 
 
+## [Кофеварки](https://redico.ru/produkciya/elec/kofevarki/)
 
-## [Декларирование уксуса и пищевых кислот](https://redico.ru/produkciya/food/uksus-i-pischevye-kisloty/)
 
 
+## [О продукции](https://redico.ru/produkciya/elec/kommutatory/)
 
-## [О продукции](https://redico.ru/produkciya/food/uksus-yablochnyy/)
+Коммутаторы. Подтверждение соответствия ЕАЭС по назначению, питанию и виду оборудования. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-Пищевой яблочный уксус подпадает под исключение из декларирования по статье 23 ТР ТС 021/2011. Сверим состав, назначение и требования к маркировке.
+## [Компактная микроволновая печь](https://redico.ru/produkciya/elec/kompaktnaya-mikrovolnovaya-pech/)
 
-## [О продукции](https://redico.ru/produkciya/food/vino-igristoe/)
 
 
+## [Компьютеризированная швейная машина](https://redico.ru/produkciya/elec/kompyuterizirovannaya-shveynaya-mashina/)
 
-## [О продукции](https://redico.ru/produkciya/food/viski/)
 
 
+## [Компьютерные комплектующие и модули](https://redico.ru/produkciya/elec/kompyuternye-komplektuyuschie-i-moduli/)
 
-## [Йогурт с наполнителем](https://redico.ru/produkciya/food/yogurt-s-napolnitelem/)
+Проверьте, какие требования к сертификации распространяются на компьютерные комплектующие и модули. Для расчёта нужны паспорт, назначение, питание, радиомодули, артикулы и перечень комплектующих.
 
+## [О продукции](https://redico.ru/produkciya/elec/kompyutery-i-noutbuki/)
 
 
-## [Декларирование замороженной выпечки](https://redico.ru/produkciya/food/zamorozhennaya-vypechka/)
 
+## [Кондиционеры](https://redico.ru/produkciya/elec/kondicionery/)
 
 
-## [Документы на зерно и крупы](https://redico.ru/produkciya/food/zerno-i-krupy/)
 
+## [Кухонная техника для измельчения и приготовления продуктов](https://redico.ru/produkciya/elec/kuhonnaya-tehnika-blendery-tostery-kombayny/)
 
 
-## [Продукция по ПП РФ № 2425](https://redico.ru/produkciya/gostr/)
 
-Для проверки по российским перечням укажите назначение, материал и код товара, если он известен. Отметьте, какие технические регламенты ЕАЭС уже проверили.
+## [Кухонная техника](https://redico.ru/produkciya/elec/kuhonnaya-tehnika/)
 
-## [Промышленные литиевые АКБ](https://redico.ru/produkciya/gostr/akkumulyator-litiy-ionnyy-promyshlennyy/)
 
 
+## [Кухонная вытяжка с рециркуляцией](https://redico.ru/produkciya/elec/kuhonnaya-vytyazhka-s-recirkulyaciey/)
 
-## [Анкерный болт](https://redico.ru/produkciya/gostr/ankernyy-bolt/)
 
-Анкерный болт. В исходных материалах указаны разные материалы для заявки. Перечень нужно уточнить для конкретной модели.
 
-## [Автотрансформатор силовой](https://redico.ru/produkciya/gostr/avtotransformator-silovoy/)
+## [Кухонный комбайн](https://redico.ru/produkciya/elec/kuhonnyy-kombayn/)
 
 
 
-## [Банка для сыпучих продуктов](https://redico.ru/produkciya/gostr/banka-dlya-sypuchih-produktov/)
+## [Купольная кухонная вытяжка](https://redico.ru/produkciya/elec/kupolnaya-kuhonnaya-vytyazhka/)
 
 
 
-## [Щелочные батарейки](https://redico.ru/produkciya/gostr/batareyka-schelochnaya/)
+## [«KVM-переключатель»](https://redico.ru/produkciya/elec/kvm-pereklyuchatel/)
 
-Батарейка щелочная: декларация ГОСТ Р (ПП РФ 2425). Срок — После согласования программы испытаний, стоимость от 23 900 ₽.
 
-## [Батарейка солевая](https://redico.ru/produkciya/gostr/batareyka-solevaya/)
 
+## [Линейный светильник](https://redico.ru/produkciya/elec/lineynyy-svetilnik/)
 
 
-## [Болт с шестигранной головкой](https://redico.ru/produkciya/gostr/bolt-s-shestigrannoy-golovkoy/)
 
-Болт с шестигранной головкой. В исходных материалах указаны разные материалы для заявки. Перечень нужно уточнить для конкретной модели.
+## [Малолитражный водонагреватель](https://redico.ru/produkciya/elec/malolitrazhnyy-vodonagrevatel/)
 
-## [Декларация ГОСТ Р (ПП РФ 2425) на продукцию из перечней ПП РФ № 2425](https://redico.ru/produkciya/gostr/deklaraciya-gost-r-pp-rf-2425/)
 
-Декларация ГОСТ Р на продукцию из перечня ПП РФ № 2425 по ПП РФ № 2425. Для расчёта нужны название изделия, паспорт, изготовитель, назначение и известные коды ТН ВЭД или ОКПД2.
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/gostr/dokumenty-i-ceny/)
+## [Масляный радиатор](https://redico.ru/produkciya/elec/maslyanyy-radiator/)
 
-ГОСТ Р по ПП РФ № 2425 — материалы для заявки для продукции. Для расчёта нужны название изделия, паспорт, изготовитель, назначение и известные коды ТН ВЭД или ОКПД2.
 
-## [Литиевые батарейки](https://redico.ru/produkciya/gostr/element-pitaniya-litievyy/)
 
-Элемент питания литиевый: декларация ГОСТ Р (ПП РФ 2425). Срок — После согласования программы испытаний, стоимость от 23 900 ₽.
+## [О продукции](https://redico.ru/produkciya/elec/mfu/)
 
-## [Френч-пресс](https://redico.ru/produkciya/gostr/french-press/)
 
 
+## [Сертификация микрофонов и аудиотехники](https://redico.ru/produkciya/elec/mikrofony-i-audiotehnika/)
 
-## [Посуда из нержавеющей стали](https://redico.ru/produkciya/gostr/kastryulya-iz-nerzhaveyuschey-stali/)
+Что проверить для проводного микрофона, радиосистемы, усилителя и активной акустики перед поставкой.
 
-Кастрюля из нержавеющей стали: декларация ГОСТ Р (ПП РФ 2425). Срок — 10 рабочих дней, стоимость 24 500 ₽. Состав заявки и расчёт по описанию товара.
+## [Микрофоны](https://redico.ru/produkciya/elec/mikrofony/)
 
-## [Комплектная трансформаторная подстанция](https://redico.ru/produkciya/gostr/komplektnaya-transformatornaya-podstanciya/)
 
-
-
-## [Комплектное распределительное устройство](https://redico.ru/produkciya/gostr/komplektnye-raspredelitelnye-ustroystva-kru/)
-
-
-
-## [Контейнер пищевой пластиковый](https://redico.ru/produkciya/gostr/konteyner-pischevoy-plastikovyy/)
-
-Контейнер пищевой пластиковый: требования по материалу и назначению, ПП РФ № 2425, испытания, образцы и расчёт оформления в REDICO.

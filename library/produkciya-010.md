@@ -2,402 +2,402 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
-## [Кухонные ножи филейные](https://redico.ru/produkciya/home/kuhonnye-nozhi-fileynye/)
+## [Стиральные машины](https://redico.ru/produkciya/elec/stiralnye-mashiny-karty/)
 
-Кухонные ножи филейные. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Кухонные ножи хлебные](https://redico.ru/produkciya/home/kuhonnye-nozhi-hlebnye/)
 
-Как проходит сертификация хлебных кухонных ножей. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+## [Стоечный ИБП](https://redico.ru/produkciya/elec/stoechnyy-ibp/)
 
-## [Кухонные ножи сантоку](https://redico.ru/produkciya/home/kuhonnye-nozhi-santoku/)
 
-Как проходит сертификация кухонных ножей сантоку. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Кухонные ножи шеф](https://redico.ru/produkciya/home/kuhonnye-nozhi-shef/)
+## [Сертификация студийного освещения](https://redico.ru/produkciya/elec/studiynoe-osveschenie/)
 
-Как проходит сертификация поварских ножей шеф. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Кухонные ножи универсальные](https://redico.ru/produkciya/home/kuhonnye-nozhi-universalnye/)
 
-Как проходит сертификация универсальных кухонных ножей. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+## [О продукции](https://redico.ru/produkciya/elec/sushilka-dlya-ovoschey-i-fruktov/)
 
-## [Кухонные щипцы](https://redico.ru/produkciya/home/kuhonnye-schipcy/)
 
-Кухонные щипцы. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Кухонные вытяжки](https://redico.ru/produkciya/home/kuhonnye-vytyazhki/)
+## [Сушильные машины](https://redico.ru/produkciya/elec/sushilnye-mashiny/)
 
+Сушильные машины. Сертификат или декларация ЕАЭС по назначению, питанию и перечню продукции. Данные изготовителя, образцы, испытания, цена и сроки.
 
+## [Светотехника и источники света](https://redico.ru/produkciya/elec/svetilniki-i-led-lampy/)
 
-## [Кулеры для воды](https://redico.ru/produkciya/home/kulery-dlya-vody/)
 
 
+## [О продукции](https://redico.ru/produkciya/elec/svetodiodnye-lenty/)
 
-## [Ланч-боксы](https://redico.ru/produkciya/home/lanch-boksy/)
 
-Как проходит сертификация ланч-боксов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Как проверить садовые лейки и опрыскиватели перед продажей](https://redico.ru/produkciya/home/leyki-i-opryskivateli/)
+## [Техника для дома](https://redico.ru/produkciya/elec/tehnika-dlya-doma/)
 
 
 
-## [Литые алюминиевые жаровни](https://redico.ru/produkciya/home/litye-alyuminievye-zharovni/)
+## [Техника для ванной и постирочной](https://redico.ru/produkciya/elec/tehnika-dlya-vannoy/)
 
-Декларация на литые алюминиевые жаровни по п. 63.1 ПП № 2425. Код 7615 10 100 0, ГОСТ Р 56674-2024, покрытие, крышка и расчёт срока.
 
-## [Мантоварки из нержавеющей стали](https://redico.ru/produkciya/home/mantovarki-iz-nerzhaveyushchey-stali/)
 
-Декларация на наплитные мантоварки по п. 3.1 ПП № 2425. Код 7323 93 000 0, ГОСТ 27002-2020, ярусы, крышки и сведения для расчёта.
+## [Телескопическая кухонная вытяжка](https://redico.ru/produkciya/elec/teleskopicheskaya-kuhonnaya-vytyazhka/)
 
-## [Сертификация и декларирование мебели](https://redico.ru/produkciya/home/mebel/)
 
-Сертификация и декларирование мебели. Помогаем определить объём работ по конкретным моделям и условиям поставки.
 
-## [Мерные кувшины из полипропилена](https://redico.ru/produkciya/home/mernye-kuvshiny-iz-polipropilena/)
+## [Телевизор LED](https://redico.ru/produkciya/elec/televizor-led/)
 
-Декларация на мерные кувшины из полипропилена по п. 11.1 ПП № 2425. Код из 3924, ГОСТ Р 50962-96, шкала, крышка и расчёт.
 
-## [О продукции](https://redico.ru/produkciya/home/meshki-dlya-musora/)
 
+## [О продукции](https://redico.ru/produkciya/elec/teploventilyator/)
 
 
-## [Модульные диваны](https://redico.ru/produkciya/home/modulnye-divany/)
 
+## [Термопот](https://redico.ru/produkciya/elec/termopot/)
 
+Сертификат на термопот. Как сверить модель, режимы поддержания температуры, способ подачи воды и комплектацию по паспорту.
 
-## [Наборы банок для хранения](https://redico.ru/produkciya/home/nabory-banok-dlya-hraneniya/)
+## [О продукции](https://redico.ru/produkciya/elec/tochki-dostupa/)
 
-Наборы банок для хранения. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Наборы детской посуды](https://redico.ru/produkciya/home/nabory-detskoy-posudy/)
 
+## [Торговая электроника и терминалы](https://redico.ru/produkciya/elec/torgovaya-elektronika-i-terminaly/)
 
 
-## [Наборы фарфоровой посуды](https://redico.ru/produkciya/home/nabory-farforovoy-posudy/)
 
-Как проходит сертификация наборов фарфоровой посуды. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+## [Тостеры](https://redico.ru/produkciya/elec/tostery/)
 
-## [Наборы керамической посуды](https://redico.ru/produkciya/home/nabory-keramicheskoy-posudy/)
 
-Как проходит сертификация наборов керамической посуды. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Наборы кружек](https://redico.ru/produkciya/home/nabory-kruzhek/)
+## [Традиционный увлажнитель воздуха](https://redico.ru/produkciya/elec/tradicionnyy-uvlazhnitel-vozduha/)
 
-Как проходит сертификация наборов кружек. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Наборы кухонных ножей с подставкой](https://redico.ru/produkciya/home/nabory-kuhonnyh-nozhey-s-podstavkoy/)
 
-Наборы кухонных ножей с подставкой. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
+## [Трёхполюсный автомат](https://redico.ru/produkciya/elec/trehpolyusnyy-avtomaticheskiy-vyklyuchatel/)
 
-## [Наборы кухонных принадлежностей](https://redico.ru/produkciya/home/nabory-kuhonnyh-prinadlezhnostey/)
 
 
+## [Триммер для стрижки волос и бороды](https://redico.ru/produkciya/elec/trimmer-dlya-strizhki-volos-i-borody/)
 
-## [Наборы пищевых контейнеров](https://redico.ru/produkciya/home/nabory-pischevyh-konteynerov/)
+Сертификат на триммер для бороды и волос. Проверка назначения, питания, ножевых блоков и комплектных насадок.
 
-Как проходит сертификация наборов пищевых контейнеров. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+## [Тяговые аккумуляторы](https://redico.ru/produkciya/elec/tyagovye-akkumulyatory/)
 
-## [Наборы походной посуды](https://redico.ru/produkciya/home/nabory-pohodnoy-posudy/)
 
-Как проходит сертификация наборов походной посуды. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Наборы стеклянной посуды](https://redico.ru/produkciya/home/nabory-steklyannoy-posudy/)
+## [Удлинитель с USB-разъёмами](https://redico.ru/produkciya/elec/udlinitel-s-usb-razemami/)
 
-Как проходит сертификация наборов стеклянной посуды. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+Удлинитель с USB-разъёмами — сертификация и проверка USB-преобразователя. Для подбора материалов для заявки укажите характеристики USB-преобразователя, ток, розетки.
 
-## [Наборы столовой посуды](https://redico.ru/produkciya/home/nabory-stolovoy-posudy/)
+## [О продукции](https://redico.ru/produkciya/elec/udliniteli/)
 
 
 
-## [Наборы столовых приборов из нержавеющей стали](https://redico.ru/produkciya/home/nabory-stolovyh-priborov-iz-nerzhaveyuschey-stali/)
+## [Уличный светильник](https://redico.ru/produkciya/elec/ulichnyy-svetilnik/)
 
-Наборы столовых приборов из нержавеющей стали. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
 
-## [Как проверить требования к наполнителям для кошачьих лотков](https://redico.ru/produkciya/home/napolniteli-dlya-lotkov/)
 
-Как проверить минеральный, древесный и силикагелевый наполнители. Что запросить у поставщика по добавкам, назначению и упаковке.
+## [Ультразвуковой увлажнитель воздуха](https://redico.ru/produkciya/elec/ultrazvukovoy-uvlazhnitel-vozduha/)
 
-## [Сертификация настенных и настольных часов](https://redico.ru/produkciya/home/nastennye-i-nastolnye-chasy/)
+Сертификация ультразвукового увлажнителя. Сетевые и USB-модели, адаптер, испытания водяного тракта, образцы и стоимость оформления.
 
+## [Умная бытовая техника](https://redico.ru/produkciya/elec/umnaya-bytovaya-tehnika/)
 
 
-## [Навесные шкафы](https://redico.ru/produkciya/home/navesnye-shkafy/)
 
+## [Умная розетка](https://redico.ru/produkciya/elec/umnaya-rozetka/)
 
+Умная розетка. Сертификат и декларация по применимым регламентам ЕАЭС. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Декларация на обеденные группы](https://redico.ru/produkciya/home/obedennye-gruppy/)
+## [Умное реле](https://redico.ru/produkciya/elec/umnoe-rele/)
 
 
 
-## [Обеденные столы](https://redico.ru/produkciya/home/obedennye-stoly/)
+## [Умный чайник](https://redico.ru/produkciya/elec/umnyy-chaynik/)
 
 
 
-## [Обогреватели и климатическая техника](https://redico.ru/produkciya/home/obogrevateli-i-klimatika/)
+## [Утверждение типа СИ на электронику](https://redico.ru/produkciya/elec/utverzhdenie-tipa-si/)
 
 
 
-## [Документы на одноразовую посуду](https://redico.ru/produkciya/home/odnorazovaya-posuda/)
+## [Утюг с керамической подошвой](https://redico.ru/produkciya/elec/utyug-s-keramicheskoy-podoshvoy/)
 
+Утюг с керамической подошвой. Сертификат и декларация. Для расчёта укажите режимы пара, питание, комплектацию и наличие отдельного парогенератора.
 
+## [Утюг с парогенератором](https://redico.ru/produkciya/elec/utyug-s-parogeneratorom/)
 
-## [Офисные диваны](https://redico.ru/produkciya/home/ofisnye-divany/)
 
 
+## [О продукции](https://redico.ru/produkciya/elec/uvlazhniteli-vozduha/)
 
-## [Офисные стулья](https://redico.ru/produkciya/home/ofisnye-stulya/)
 
 
+## [Вафельница](https://redico.ru/produkciya/elec/vafelnica/)
 
-## [Ополаскиватели для посудомоечных машин](https://redico.ru/produkciya/home/opolaskivateli-dlya-posudomoechnyh-mashin/)
+Сертификат на бытовую сетевую вафельницу. Проверка нагрева и крепления панелей, перечень образцов и расчёт стоимости испытаний.
 
-Ополаскиватели для посудомоечных машин. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
+## [Варочная панель электрическая](https://redico.ru/produkciya/elec/varochnaya-panel-elektricheskaya/)
 
-## [Освежители воздуха](https://redico.ru/produkciya/home/osvezhiteli-vozduha/)
 
 
+## [Варочные панели](https://redico.ru/produkciya/elec/varochnye-paneli/)
 
-## [Отказное письмо на товары для дома](https://redico.ru/produkciya/home/otkaznoe-pismo/)
+Сертификат на варочную панель. Как проверить требования, распространяющиеся на газовые, электрические, индукционные и комбинированные модели по паспорту и маркировке.
 
+## [Вентиляторы](https://redico.ru/produkciya/elec/ventilyatory/)
 
 
-## [Открывалки](https://redico.ru/produkciya/home/otkryvalki/)
 
-Как проходит сертификация открывалок. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+## [Вертикальный пылесос](https://redico.ru/produkciya/elec/vertikalnyy-pylesos/)
 
-## [О продукции](https://redico.ru/produkciya/home/paroochistiteli/)
 
 
+## [О продукции](https://redico.ru/produkciya/elec/videodomofony/)
 
-## [О продукции](https://redico.ru/produkciya/home/parovaya-shvabra/)
 
 
+## [О продукции](https://redico.ru/produkciya/elec/videokamery/)
 
-## [Подносы и предметы сервировки](https://redico.ru/produkciya/home/podnosy-i-servirovka/)
 
 
+## [О продукции](https://redico.ru/produkciya/elec/videoregistratory-videonablyudeniya/)
 
-## [Полки и вешалки](https://redico.ru/produkciya/home/polki-i-veshalki/)
 
 
+## [Водонагреватель-бойлер из нержавеющей стали](https://redico.ru/produkciya/elec/vodonagrevatel-boyler-iz-nerzhaveyuschey-stali/)
 
-## [Сертификация полотенец и текстиля для ванной](https://redico.ru/produkciya/home/polotenca-i-tekstil-dlya-vannoy/)
 
 
+## [Встраиваемая кухонная вытяжка](https://redico.ru/produkciya/elec/vstraivaemaya-kuhonnaya-vytyazhka/)
 
-## [Половники](https://redico.ru/produkciya/home/polovniki/)
+Встраиваемая кухонная вытяжка. Сертификат и декларация. Для расчёта укажите тип вытяжки, способ монтажа, питание и состав комплекта.
 
+## [Встраиваемая микроволновая печь](https://redico.ru/produkciya/elec/vstraivaemaya-mikrovolnovaya-pech/)
 
 
-## [Посуда и кухонные принадлежности](https://redico.ru/produkciya/home/posuda-i-kuhonnye-prinadlezhnosti/)
 
-Перечислите материалы основы и покрытия. Укажите виды пищи, предельную температуру и допустимость использования в духовке.
+## [Встраиваемый светильник](https://redico.ru/produkciya/elec/vstraivaemyy-svetilnik/)
 
-## [Стеклянная посуда](https://redico.ru/produkciya/home/posuda-iz-stekla/)
 
 
+## [Выпрямитель для волос](https://redico.ru/produkciya/elec/vypryamitel-dlya-volos/)
 
-## [Как проверить соответствие предметов интерьера и декора](https://redico.ru/produkciya/home/predmety-interera-i-dekor/)
 
 
+## [Йогуртница](https://redico.ru/produkciya/elec/yogurtnica/)
 
-## [Противни](https://redico.ru/produkciya/home/protivni/)
 
 
+## [Сертификация йогуртниц и сыроварен](https://redico.ru/produkciya/elec/yogurtnicy-i-syrovarni/)
 
-## [Пружинные матрасы](https://redico.ru/produkciya/home/pruzhinnye-matrasy/)
 
 
+## [Зарядные станции для электротранспорта](https://redico.ru/produkciya/elec/zaryadnye-stancii-dlya-avto/)
 
-## [Прямые диваны](https://redico.ru/produkciya/home/pryamye-divany/)
 
 
+## [О продукции](https://redico.ru/produkciya/elec/zaryadnye-ustroystva-i-akb/)
 
-## [Раскладные столы](https://redico.ru/produkciya/home/raskladnye-stoly/)
 
 
+## [Блоки питания и зарядные устройства](https://redico.ru/produkciya/elec/zaryadnye-ustroystva/)
 
-## [Распашные шкафы](https://redico.ru/produkciya/home/raspashnye-shkafy/)
+Проверьте, какие требования к сертификации распространяются на зарядные устройства. Какие данные о назначении, напряжении и комплектации нужны для расчёта испытаний, стоимости и сроков.
 
+## [Жерновая кофемолка](https://redico.ru/produkciya/elec/zhernovaya-kofemolka/)
 
 
-## [Разделочные доски пластиковые](https://redico.ru/produkciya/home/razdelochnye-doski-plastikovye/)
 
+## [Промышленное оборудование](https://redico.ru/produkciya/equip/)
 
+Начните с границ поставки. Укажите, какие узлы продаются отдельно и какие работают только в составе линии.
 
-## [Роботы-пылесосы с лидаром](https://redico.ru/produkciya/home/roboty-pylesosy-s-lidarom/)
+## [Аппараты плазменной резки](https://redico.ru/produkciya/equip/apparaty-plazmennoy-rezki/)
 
 
 
-## [Роботы-пылесосы с влажной уборкой](https://redico.ru/produkciya/home/roboty-pylesosy-s-vlazhnoy-uborkoy/)
+## [Автосервисное оборудование](https://redico.ru/produkciya/equip/avtoservisnoe-oborudovanie/)
 
 
 
-## [Роботы-пылесосы со станцией самоочистки](https://redico.ru/produkciya/home/roboty-pylesosy-so-stanciey-samoochistki/)
+## [Ввоз б/у оборудования](https://redico.ru/produkciya/equip/b-u-oborudovanie/)
 
+Какие сведения подтверждают прежнюю эксплуатацию оборудования и в каких случаях действует исключение по ТР ТС 010/2011. Проверка требований к ввозу.
 
+## [Бензиновые генераторы](https://redico.ru/produkciya/equip/benzinovye-generatory/)
 
-## [О продукции](https://redico.ru/produkciya/home/rulonnye-shtory-i-zhalyuzi/)
+Бензиновые генераторы: выбор сертификата или декларации по назначению и комплектности. Требования ЕАЭС, материалы для заявки, образцы и расчёт REDICO.
 
+## [Бензиновый генератор ↗ Номинальная мощность, напряжение, число фаз и тип запуска.](https://redico.ru/produkciya/equip/benzinovyy-generator/)
 
+Бензиновый генератор: выбор сертификата или декларации по назначению и комплектности. Требования ЕАЭС, материалы для заявки, образцы и расчёт REDICO.
 
-## [Садовые кресла](https://redico.ru/produkciya/home/sadovye-kresla/)
+## [Сертификация буферных ёмкостей теплонасосных систем](https://redico.ru/produkciya/equip/bufernaya-emkost-teplonasosnoy-sistemy/)
 
+Буферная ёмкость: открытое или закрытое исполнение, теплоноситель, контуры, давление и нагреватель. Проверка применимости ТР ТС 032/2013 и состава материалов для заявки.
 
+## [Буровое оборудование](https://redico.ru/produkciya/equip/burovoe-oborudovanie/)
 
-## [О продукции](https://redico.ru/produkciya/home/sadovye-svetilniki/)
 
 
+## [Центрифуга-декантер](https://redico.ru/produkciya/equip/centrifuga-dekanter/)
 
-## [Сертификация садовых зонтов](https://redico.ru/produkciya/home/sadovye-zonty/)
+Центрифуга-декантер: декларацию по назначению и исполнению. Что нужно для оформления, стоимость с условиями, официальные основания, ТН ВЭД и проверка комплекта в REDICO.
 
+## [Центрифуга промышленная](https://redico.ru/produkciya/equip/centrifuga-promyshlennaya/)
 
+Центрифуга промышленная: декларацию по назначению и исполнению. Что нужно для оформления, стоимость с условиями, официальные основания, ТН ВЭД и проверка комплекта в REDICO.
 
-## [Сертификат ТР ТС 004/2011 и 020/2011 на товары для дома](https://redico.ru/produkciya/home/sertifikat-tr-ts-004-2011-020-2011/)
+## [Центрифуга-сепаратор](https://redico.ru/produkciya/equip/centrifuga-separator/)
 
+Центрифуга-сепаратор: декларацию по назначению и исполнению. Что нужно для оформления, стоимость с условиями, официальные основания, ТН ВЭД и проверка комплекта в REDICO.
 
+## [Центрифуга вакуум-фильтр](https://redico.ru/produkciya/equip/centrifuga-vakuum-filtr/)
 
-## [О продукции](https://redico.ru/produkciya/home/seyfy-i-metallicheskaya-mebel/)
+Центрифуга вакуум-фильтр: декларацию по назначению и исполнению. Что нужно для оформления, стоимость с условиями, официальные основания, ТН ВЭД и проверка комплекта в REDICO.
 
+## [О продукции](https://redico.ru/produkciya/equip/centrobezhnye-nasosy/)
 
 
-## [Сертификация шезлонгов](https://redico.ru/produkciya/home/shezlongi/)
 
+## [Цепной конвейер](https://redico.ru/produkciya/equip/cepnoy-konveyer/)
 
+Декларация на цепной конвейер: груз, тяговая цепь, каретки или скребки, трасса, защита и комплектность. Разграничение готовой машины и отдельных элементов.
 
-## [Шкафы-зеркала](https://redico.ru/produkciya/home/shkafy-zerkala/)
+## [Частотный преобразователь](https://redico.ru/produkciya/equip/chastotnye-preobrazovateli/)
 
+Частотные преобразователи — сертификат, декларация и испытания. Для проверки укажите входное и выходное напряжение, способ монтажа и назначение.
 
+## [Циркуляционные насосы](https://redico.ru/produkciya/equip/cirkulyacionnye-nasosy/)
 
-## [Шкафы](https://redico.ru/produkciya/home/shkafy/)
+Сертификат или декларация на циркуляционный насос. Как сверить контур, теплоноситель, двигатель, управление и комплектацию.
 
+## [Декларация ТР ТС 004/2011 и 020/2011 на оборудование](https://redico.ru/produkciya/equip/deklaraciya-tr-ts-004-2011-020-2011/)
 
 
-## [О продукции](https://redico.ru/produkciya/home/shtorki-dlya-vannoy/)
 
+## [Декларация ТР ТС 010](https://redico.ru/produkciya/equip/deklaraciya-tr-ts-010-2011/)
 
 
-## [Шумовки](https://redico.ru/produkciya/home/shumovki/)
 
+## [Декларация ТР ТС 032/2013 на оборудование](https://redico.ru/produkciya/equip/deklaraciya-tr-ts-032-2013/)
 
 
-## [Скамейки садовые](https://redico.ru/produkciya/home/skameyki-sadovye/)
 
+## [Деревообрабатывающие станки](https://redico.ru/produkciya/equip/derevoobrabatyvayuschie-stanki/)
 
+Проверьте, какие требования к сертификации распространяются на деревообрабатывающий станок. Сверка рейсмусовых, фуговальных и фрезерных исполнений по операции и оснащению.
 
-## [Сковороды-гриль](https://redico.ru/produkciya/home/skovorody-gril/)
+## [Дизель-генератор на шасси](https://redico.ru/produkciya/equip/dizel-generator-na-shassi/)
 
 
 
-## [Сковороды с керамическим покрытием](https://redico.ru/produkciya/home/skovorody-s-keramicheskim-pokrytiem/)
+## [Дизель-генератор открытого исполнения](https://redico.ru/produkciya/equip/dizel-generator-otkrytogo-ispolneniya/)
 
+Дизель-генератор открытого исполнения: декларация ТР ТС 010/2011 + декларация ТР ТС 020/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽.
 
+## [Дизель-генератор с АВР ↗ Схема подключения и комплектация шкафа автоматического ввода резерва.](https://redico.ru/produkciya/equip/dizel-generator-s-avr/)
 
-## [Сковороды с титановым покрытием](https://redico.ru/produkciya/home/skovorody-s-titanovym-pokrytiem/)
 
 
+## [Дизель-генератор в кожухе](https://redico.ru/produkciya/equip/dizel-generator-v-kozhuhe/)
 
-## [Сковороды садж](https://redico.ru/produkciya/home/skovorody-sadzh/)
 
 
+## [О продукции](https://redico.ru/produkciya/equip/dizelnye-generatory/)
 
-## [Сковороды вок](https://redico.ru/produkciya/home/skovorody-vok/)
 
 
+## [О продукции](https://redico.ru/produkciya/equip/dizelnyy-generator/)
 
-## [Сковороды](https://redico.ru/produkciya/home/skovorody/)
 
 
+## [Документы и цены по видам оборудования](https://redico.ru/produkciya/equip/dokumenty-i-ceny/)
 
-## [Соль для посудомоечных машин](https://redico.ru/produkciya/home/sol-dlya-posudomoechnyh-mashin/)
 
 
+## [Дозаторы и фасовка](https://redico.ru/produkciya/equip/dozatory-i-fasovka/)
 
-## [Сотейники](https://redico.ru/produkciya/home/soteyniki/)
 
 
+## [Дозировочные насосы](https://redico.ru/produkciya/equip/dozirovochnye-nasosy/)
 
-## [Средства для мытья посуды](https://redico.ru/produkciya/home/sredstva-dlya-mytya-posudy/)
+Сертификация и декларирование дозировочных насосов. Проверка назначения, среды, материалов, управления и комплектности.
 
-Разделите средства для ручной и машинной мойки. Укажите концентрацию рабочего раствора и способ ополаскивания посуды.
+## [Дренажные насосы](https://redico.ru/produkciya/equip/drenazhnye-nasosy/)
 
-## [Средства для посудомоечных машин](https://redico.ru/produkciya/home/sredstva-dlya-posudomoechnyh-mashin/)
+Декларация для промышленных дренажных насосов. Для проверки нужны характеристики рабочей среды, двигателя, кабеля и поплавкового выключателя.
 
+## [«Электрический штабелёр»](https://redico.ru/produkciya/equip/elektricheskiy-shtabeler/)
 
+Электрический штабелёр. Когда применяют ТР ТС 010/2011, как выбрать форму оценки, что подготовить для испытаний.
 
-## [Средства для сантехники](https://redico.ru/produkciya/home/sredstva-dlya-santehniki/)
+## [О продукции](https://redico.ru/produkciya/equip/elektrodvigateli/)
 
+Электродвигатели — сертификат, декларация и испытания. Для проверки укажите напряжение, мощность, режим работы и назначение электродвигателя.
 
+## [О продукции](https://redico.ru/produkciya/equip/elektroinstrument/)
 
-## [О продукции](https://redico.ru/produkciya/home/sredstva-uhoda-za-obuvyu/)
+Сертификат на дрели, перфораторы, электрические пилы, шлифмашины, рубанки и фрезеры. Что передать для расчёта REDICO.
 
+## [Фрезерные станки](https://redico.ru/produkciya/equip/frezernye-stanki/)
 
+Проверьте, какие требования к сертификации распространяются на фрезерные станки по металлу и дереву. Как назначение, материал и тип управления влияют на форму подтверждения соответствия и испытания.
 
-## [Стаканы для виски](https://redico.ru/produkciya/home/stakany-dlya-viski/)
+## [О продукции](https://redico.ru/produkciya/equip/gazovoe-oborudovanie/)
 
 
 
-## [Стаканы и бокалы](https://redico.ru/produkciya/home/stakany-i-bokaly/)
+## [Газовые генераторы](https://redico.ru/produkciya/equip/gazovye-generatory/)
 
-Уточните состав стекла и место нанесения декора. Укажите, соприкасается ли рисунок с напитком или краем губ при использовании.
+Газовые генераторы: выбор сертификата или декларации по назначению и комплектности. Требования ЕАЭС, материалы для заявки, образцы и расчёт REDICO.
 
-## [Стальные эмалированные миски](https://redico.ru/produkciya/home/stalnye-emalirovannye-miski/)
+## [Генераторы и электростанции](https://redico.ru/produkciya/equip/generatory-i-elektrostancii/)
 
-Декларация на стальные эмалированные миски по п. 2.1 ПП № 2425. Код 7323 94 000 0, ГОСТ 24788-2018, крышки, наборы и данные для расчёта.
+Укажите топливо, номинальную мощность и способ подключения. Приложите схему автоматики и опишите исполнение корпуса или шасси.
 
-## [«Статуэтки»](https://redico.ru/produkciya/home/statuetki/)
+## [Генераторы](https://redico.ru/produkciya/equip/generatory/)
 
 
 
-## [Стеклянные фруктовницы](https://redico.ru/produkciya/home/steklyannye-fruktovnicy/)
+## [Гомогенизаторы](https://redico.ru/produkciya/equip/gomogenizator/)
 
+Промышленный пищевой гомогенизатор: насосный блок, ступени, давление, продуктовый тракт и очистка. Проверка конструкции, документации и состава поставки.
 
+## [Хлебопекарное оборудование](https://redico.ru/produkciya/equip/hlebopekarnoe-oborudovanie/)
 
-## [Стеклянные лимонадницы с краном](https://redico.ru/produkciya/home/steklyannye-limonadnicy-s-kranom/)
 
 
+## [Холодильное оборудование](https://redico.ru/produkciya/equip/holodilnoe-oborudovanie/)
 
-## [Стеллажи деревянные](https://redico.ru/produkciya/home/stellazhi-derevyannye/)
 
 
+## [Компрессорно-конденсаторные агрегаты](https://redico.ru/produkciya/equip/holodilnye-kompressorno-kondensatornye-agregaty/)
 
-## [«Стеллажи для книг»](https://redico.ru/produkciya/home/stellazhi-dlya-knig/)
+Декларация на холодильный компрессорно-конденсаторный агрегат. Как сверить компрессор, хладагент, ресивер и требования ТР ТС 010 и 032.
 
+## [Инверторные генераторы](https://redico.ru/produkciya/equip/invertornye-generatory/)
 
+Инверторные генераторы: выбор сертификата или декларации по назначению и комплектности. Требования ЕАЭС, материалы для заявки, образцы и расчёт REDICO.
 
-## [«Стеллажи угловые»](https://redico.ru/produkciya/home/stellazhi-uglovye/)
+## [Климатическое оборудование](https://redico.ru/produkciya/equip/klimaticheskoe-oborudovanie/)
 
-Декларация для угловых стеллажей. Как оформить декларацию, какие образцы, способы испытаний, цена и сроки. от 17 100 ₽.
 
-## [Стиральные порошки](https://redico.ru/produkciya/home/stiralnye-poroshki/)
 
+## [Компрессор винтовой](https://redico.ru/produkciya/equip/kompressor-vintovoy/)
 
 
-## [Столовые ложки Материал рабочей части и вид покрытия.](https://redico.ru/produkciya/home/stolovye-lozhki/)
 
+## [О продукции](https://redico.ru/produkciya/equip/kompressory-i-nasosy/)
 
 
-## [Столовые ножи](https://redico.ru/produkciya/home/stolovye-nozhi/)
 
+## [Компрессоры и ресиверы ↗ Состав установки, рабочая среда, объём сосуда и допустимое давление.](https://redico.ru/produkciya/equip/kompressory/)
 
 
-## [Столовые приборы для рыбы](https://redico.ru/produkciya/home/stolovye-pribory-dlya-ryby/)
 
-Столовые приборы для рыбы. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
+## [Контейнерный дизель-генератор](https://redico.ru/produkciya/equip/konteynernyy-dizel-generator/)
 
-## [Столовые вилки](https://redico.ru/produkciya/home/stolovye-vilki/)
+Контейнерный дизель-генератор: декларация ТР ТС 010/2011 + декларация ТР ТС 020/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽.
 
+## [Конвейер для бутылок](https://redico.ru/produkciya/equip/konveyer-dlya-butylok/)
 
-
-## [Столы](https://redico.ru/produkciya/home/stoly-karty/)
-
-
-
-## [«Столы»](https://redico.ru/produkciya/home/stoly/)
-
-
-
-## [Стопки](https://redico.ru/produkciya/home/stopki/)
-
-
+Конвейеры для бутылок. Укажите тип транспортировки, производительность, привод и состав системы управления.

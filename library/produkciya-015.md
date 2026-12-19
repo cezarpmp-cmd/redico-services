@@ -2,402 +2,402 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
-## [Документы и цены по категориям](https://redico.ru/produkciya/sgr/dokumenty-i-ceny/)
+## [Стиральные порошки](https://redico.ru/produkciya/home/stiralnye-poroshki/)
 
 
 
-## [Крем с АНА-кислотами](https://redico.ru/produkciya/sgr/krem-s-ana-kislotami/)
+## [Столовые ложки Материал рабочей части и вид покрытия.](https://redico.ru/produkciya/home/stolovye-lozhki/)
 
 
 
-## [СГР Роспотребнадзора на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/sgr-rospotrebnadzora/)
+## [Столовые ножи](https://redico.ru/produkciya/home/stolovye-nozhi/)
 
 
 
-## [СГР ТР ЕАЭС 044/2017 на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/sgr-tr-eaes-044-2017/)
+## [Столовые приборы для рыбы](https://redico.ru/produkciya/home/stolovye-pribory-dlya-ryby/)
 
+Столовые приборы для рыбы. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Столовые вилки](https://redico.ru/produkciya/home/stolovye-vilki/)
 
-## [СГР ТР ТС 009/2011 на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/sgr-tr-ts-009-2011/)
+Столовые вилки. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Столы](https://redico.ru/produkciya/home/stoly-karty/)
 
 
-## [СГР ТР ТС 021/2011 на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/sgr-tr-ts-021-2011/)
 
+## [«Столы»](https://redico.ru/produkciya/home/stoly/)
 
 
-## [Витамин D3](https://redico.ru/produkciya/sgr/vitamin-d3/)
 
-Витамин D3. СГР на готовый БАД по ТР ТС 021/2011 при подтверждённом назначении. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
+## [Стопки](https://redico.ru/produkciya/home/stopki/)
 
-## [Вода артезианская питьевая](https://redico.ru/produkciya/sgr/voda-artezianskaya-pitevaya/)
+Стопки. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Стулья и модели мебели](https://redico.ru/produkciya/home/stulya-karty/)
 
+Мебель для взрослых и мебель для общественных помещений в области ТР ТС 025/2012 декларируют.
 
-## [Вода питьевая для приготовления детского питания](https://redico.ru/produkciya/sgr/voda-pitevaya-dlya-prigotovleniya-detskogo-pitaniya/)
+## [О продукции](https://redico.ru/produkciya/home/stulya/)
 
 
 
-## [Загрузка фильтрующая для воды](https://redico.ru/produkciya/sgr/zagruzka-filtruyuschaya-dlya-vody/)
+## [Сушилки для белья электрические](https://redico.ru/produkciya/home/sushilki-dlya-belya-elektricheskie/)
 
+Сушилки для белья электрические. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
 
+## [Сертификация сушилок для белья](https://redico.ru/produkciya/home/sushilki-dlya-belya/)
 
-## [Транспорт, спецтехника и навесное оборудование](https://redico.ru/produkciya/spec/)
 
-Уточните, что поставляется отдельно от базовой машины. Для навесного оборудования опишите крепление, привод и совместимые модели.
 
-## [Автосцепка железнодорожная](https://redico.ru/produkciya/spec/avtoscepka-zheleznodorozhnaya/)
+## [О продукции](https://redico.ru/produkciya/home/sushilki-dlya-obuvi/)
 
 
 
-## [Судовые](https://redico.ru/produkciya/spec/batareya-akkumulyatornaya-sudovaya/)
+## [Таблетки для посудомоечных машин](https://redico.ru/produkciya/home/tabletki-dlya-posudomoechnyh-mashin/)
 
 
 
-## [Декларация ТР ТС 010/2011 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/deklaraciya-tr-ts-010-2011/)
+## [Сертификация тёрок и кухонных приспособлений](https://redico.ru/produkciya/home/terki-i-kuhonnye-gadzhety/)
 
-Декларация ТР ТС 010/2011 на спецтехнику. Для расчёта нужны модель, назначение, технические параметры, тип машины и связь с базовым агрегатом.
 
-## [Декларация ТР ТС 014/2011 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/deklaraciya-tr-ts-014-2011/)
 
-Декларация на дорожные материалы — ТР ТС 014/2011. Для расчёта нужны модель, назначение, технические параметры, тип машины и связь с базовым агрегатом.
+## [Термоконтейнеры](https://redico.ru/produkciya/home/termokonteynery/)
 
-## [Оборудование маломерных судов: что подлежит сертификации по ТР ТС 026/2012](https://redico.ru/produkciya/spec/deklaraciya-tr-ts-026-2012/)
+Как проходит сертификация термоконтейнеров. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-Сертификация оборудования маломерных судов — ТР ТС 026/2012. Для расчёта нужны модель, назначение, технические параметры, тип машины и связь с базовым агрегатом.
+## [Термокружки](https://redico.ru/produkciya/home/termokruzhki/)
 
-## [Компоненты тракторов: что сертифицируется по ТР ТС 031/2012](https://redico.ru/produkciya/spec/deklaraciya-tr-ts-031-2012/)
 
-Компоненты тракторов — оценка по ТР ТС 031/2012. Для расчёта нужны модель, назначение, технические параметры, тип машины и связь с базовым агрегатом.
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/spec/dokumenty-i-ceny/)
+## [Термосы-чайники](https://redico.ru/produkciya/home/termosy-chayniki/)
 
-Транспорт и спецтехника — нужна ли сертификация. Для расчёта нужны модель, назначение, технические параметры, тип машины и связь с базовым агрегатом.
 
-## [Лента разметочная дорожная](https://redico.ru/produkciya/spec/lenta-razmetochnaya-dorozhnaya/)
 
-Лента разметочная дорожная. Декларация ТР ТС 014/2011 для продукции из декларируемой позиции. Данные изготовителя, образцы, испытания, цена и сроки.
+## [Детский термос](https://redico.ru/produkciya/home/termosy-detskie/)
 
-## [Оценка соответствия судового навигационного огня](https://redico.ru/produkciya/spec/ogon-navigacionnyy-sudovoy/)
 
 
+## [Термосы для еды](https://redico.ru/produkciya/home/termosy-dlya-edy/)
 
-## [Отказное письмо на транспорт и спецтехнику](https://redico.ru/produkciya/spec/otkaznoe-pismo/)
 
-Отказное письмо для транспорта и спецтехники — когда применимо. Для расчёта нужны модель, назначение, технические параметры, тип машины и связь с базовым агрегатом.
 
-## [Отражатель радиолокационный судовой](https://redico.ru/produkciya/spec/otrazhatel-radiolokacionnyy-sudovoy/)
+## [Термосы для напитков](https://redico.ru/produkciya/home/termosy-dlya-napitkov/)
 
-Отражатель радиолокационный судовой: отказное письмо. Срок — 1–2 рабочих дня, стоимость от 5 600 ₽. Состав заявки и расчёт по описанию товара.
+Как проходит сертификация термосов для напитков. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Отвал снегоуборочный навесной для трактора](https://redico.ru/produkciya/spec/otval-snegouborochnyy-navesnoy-dlya-traktora/)
+## [Термосы походные](https://redico.ru/produkciya/home/termosy-pohodnye/)
 
-Отвал снегоуборочный навесной для трактора. Как определить материалы для заявки, подготовить образцы и проверить результаты испытаний. Условия и сроки оформления.
 
-## [Навесной плуг](https://redico.ru/produkciya/spec/plug-navesnoy/)
 
+## [Термосы с помпой](https://redico.ru/produkciya/home/termosy-s-pompoy/)
 
 
-## [Сертификат ТР ТС 001/2011 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/sertifikat-tr-ts-001-2011/)
 
+## [Термосы вакуумные](https://redico.ru/produkciya/home/termosy-vakuumnye/)
 
+Как проходит сертификация вакуумных термосов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Сертификат ТР ТС 003/2011 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/sertifikat-tr-ts-003-2011/)
+## [Угловые диваны](https://redico.ru/produkciya/home/uglovye-divany/)
 
 
 
-## [Сертификат ТР ТС 014/2011 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/sertifikat-tr-ts-014-2011/)
+## [Венчики](https://redico.ru/produkciya/home/venchiki/)
 
-Сертификат на дорожные изделия — ТР ТС 014/2011. Для расчёта нужны модель, назначение, технические параметры, тип машины и связь с базовым агрегатом.
+Венчики. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Сертификат ТР ТС 026/2012 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/sertifikat-tr-ts-026-2012/)
+## [Винные шкафы](https://redico.ru/produkciya/home/vinnye-shkafy/)
 
+Винные шкафы. Сертификат и требования к холодильному прибору. Для расчёта укажите тип охлаждения, объём, питание и назначение модели.
 
+## [Детские товары и игрушки](https://redico.ru/produkciya/kids/)
 
-## [Сертификат ТР ТС 031/2012 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/sertifikat-tr-ts-031-2012/)
+Для игрушек укажите возраст и принцип действия, для посуды и одежды опишите материал и характер контакта.
 
+## [«Автокресло детское каркасное»](https://redico.ru/produkciya/kids/avtokreslo-detskoe-karkasnoe/)
 
 
-## [О продукции](https://redico.ru/produkciya/spec/snegohody-i-vezdehody/)
 
+## [Автокресла с ISOFIX](https://redico.ru/produkciya/kids/avtokreslo-detskoe-s-krepleniem-isofix/)
 
 
-## [Транец лодочный](https://redico.ru/produkciya/spec/tranec-lodochnyy/)
 
+## [Автокресла i-Size](https://redico.ru/produkciya/kids/avtokreslo-detskoe-standarta-i-size/)
 
+Автокресло детское стандарта i-Size: сертификат ТР ТС 018/2011. Срок — 30 рабочих дней, стоимость от 176 400 ₽. Состав заявки и расчёт по описанию товара.
 
-## [Вал отбора мощности трактора](https://redico.ru/produkciya/spec/val-otbora-moschnosti-traktora/)
+## [Бизиборд развивающий](https://redico.ru/produkciya/kids/bizibord-razvivayuschiy/)
 
+Сертификация развивающих бизибордов. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
+## [Блочный конструктор](https://redico.ru/produkciya/kids/blochnyy-konstruktor/)
 
-## [Спортивные товары и инвентарь](https://redico.ru/produkciya/sport/)
+Сертификация блочных конструкторов. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
-Укажите вид спорта, возраст пользователя и допустимую нагрузку. Отдельно отметьте изделия, которые защищают от падения или удара.
+## [Детское боди](https://redico.ru/produkciya/kids/bodi-detskoe/)
 
-## [Альпинистская оттяжка](https://redico.ru/produkciya/sport/alpinistskaya-ottyazhka/)
 
-Альпинистская оттяжка. Средства защиты от падения с высоты, поименованные в сертификационных позициях приложения 4 ТР ТС 019/2011, сертифицируют.
 
-## [О продукции](https://redico.ru/produkciya/sport/binokl/)
+## [Ботинки детские зимние](https://redico.ru/produkciya/kids/botinki-detskie-zimnie/)
 
+Ботинки детские зимние. Сертификат ТР ТС 007/2011 на детскую обувь из применимой группы. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [О продукции](https://redico.ru/produkciya/kids/butylochki-dlya-kormleniya/)
 
-## [Декларация ТР ТС 004/2011 и 020/2011 на спортивные товары](https://redico.ru/produkciya/sport/deklaraciya-tr-ts-004-2011-020-2011/)
+Бутылочки для кормления. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
 
-Электрические спортивные товары — материалы для заявки ТР ТС 004/2011 и 020/2011. Для расчёта нужны вид спорта, назначение, возраст, материалы, рабочие нагрузки и питание при наличии.
+## [Декларация ТР ТС 004/2011 и 020/2011 на детские товары](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-004-2011-020-2011/)
 
-## [Декларация ТР ТС 017/2011 на спортивные товары](https://redico.ru/produkciya/sport/deklaraciya-tr-ts-017-2011/)
 
-Декларация ТР ТС 017/2011 на спортивную одежду и текстиль. Для расчёта нужны вид спорта, назначение, возраст, материалы, рабочие нагрузки и питание при наличии.
 
-## [Декларация ТР ТС 019/2011 на спортивные товары](https://redico.ru/produkciya/sport/deklaraciya-tr-ts-019-2011/)
+## [Декларация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-007-2011/)
 
-Декларация на спортивные средства защиты — ТР ТС 019/2011. Для расчёта нужны вид спорта, назначение, возраст, материалы, рабочие нагрузки и питание при наличии.
+Проверьте возраст в этикетке и вид изделия. Для одежды третьего слоя и обуви из грубой шерсти основания декларирования разные.
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/sport/dokumenty-i-ceny/)
+## [Деревянные игрушки](https://redico.ru/produkciya/kids/derevyannye-igrushki/)
 
-Спортивные товары — декларация, сертификат и сроки. Для расчёта нужны вид спорта, назначение, возраст, материалы, рабочие нагрузки и питание при наличии.
 
-## [Электроника для спорта и туризма](https://redico.ru/produkciya/sport/elektronnye-ustroystva-dlya-sporta-i-turizma/)
 
-Для устройства сверяют параметры питания и функциональную группу по ТР ТС 004/2011, 020/2011 и ТР ЕАЭС 037/2016.
+## [Деревянные пазлы-вкладыши](https://redico.ru/produkciya/kids/derevyannye-pazly-vkladyshi/)
 
-## [EZ-гриф для штанги](https://redico.ru/produkciya/sport/ez-grif-dlya-shtangi/)
+Сертификация деревянных пазлов-вкладышей. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
-EZ-гриф для штанги: отказное письмо. Срок — 1–2 рабочих дня, стоимость от 5 600 ₽. Состав заявки и расчёт по описанию товара.
+## [Детская мебель и предметы для детской комнаты](https://redico.ru/produkciya/kids/detskaya-mebel-i-predmety-detskoy-komnaty/)
 
-## [Ласты детские](https://redico.ru/produkciya/sport/lasty-detskie/)
+Детскую мебель, указанную в области ТР ТС 025/2012, сертифицируют. Для совмещённых моделей проверяют все заявленные функции и конфигурации.
 
-Ласты детские: сертификат ТР ТС 008/2011. Срок — 30 рабочих дней, стоимость от 189 000 ₽. Состав заявки и расчёт по описанию товара.
+## [О продукции](https://redico.ru/produkciya/kids/detskaya-mebel/)
 
-## [Отказное письмо на спортивные товары](https://redico.ru/produkciya/sport/otkaznoe-pismo/)
 
-Отказное письмо для спортивных товаров — когда применимо. Для расчёта нужны вид спорта, назначение, возраст, материалы, рабочие нагрузки и питание при наличии.
 
-## [Профессиональная беговая дорожка](https://redico.ru/produkciya/sport/professionalnaya-begovaya-dorozhka/)
+## [Детская обувь — выбор документа по типу модели](https://redico.ru/produkciya/kids/detskaya-obuv-karty/)
 
+Детскую обувь в области ТР ТС 007/2011 сертифицируют. Для обуви, включённой в исключения, применяется отдельная проверка.
 
+## [Детская обувь](https://redico.ru/produkciya/kids/detskaya-obuv/)
 
-## [Санки-коляска](https://redico.ru/produkciya/sport/sanki-kolyaska/)
+Разделите модели по возрасту ребёнка и сезону. Укажите материалы верха, подкладки, стельки и подошвы для каждого артикула.
 
+## [Документы на детскую одежду](https://redico.ru/produkciya/kids/detskaya-odezhda/)
 
 
-## [Сертификат ТР ТС 008/2011 на спортивные товары](https://redico.ru/produkciya/sport/sertifikat-tr-ts-008-2011/)
 
+## [Детская посуда и соски](https://redico.ru/produkciya/kids/detskaya-posuda-i-soski/)
 
+Укажите возраст ребёнка и состав каждого материала, который касается пищи или рта. Опишите способы нагрева и стерилизации.
 
-## [Сертификат ТР ТС 017/2011 на спортивные товары](https://redico.ru/produkciya/sport/sertifikat-tr-ts-017-2011/)
+## [Детские горшки](https://redico.ru/produkciya/kids/detskie-gorshki/)
 
 
 
-## [Сертификат ТР ТС 019/2011 на спортивные товары](https://redico.ru/produkciya/sport/sertifikat-tr-ts-019-2011/)
+## [Детские книги и издания](https://redico.ru/produkciya/kids/detskie-knigi-i-izdaniya/)
 
 
 
-## [Документы на спортивный инвентарь](https://redico.ru/produkciya/sport/sportivnyy-inventar/)
+## [Детские комбинезоны](https://redico.ru/produkciya/kids/detskie-kombinezony/)
 
 
 
-## [Светоотражающий жилет](https://redico.ru/produkciya/sport/svetootrazhayuschiy-zhilet/)
+## [Детские кроватки](https://redico.ru/produkciya/kids/detskie-krovatki/)
 
 
 
-## [Тренажёры и спортивные комплексы](https://redico.ru/produkciya/sport/trenazhery-i-shvedskie-stenki/)
+## [Детские матрасы](https://redico.ru/produkciya/kids/detskie-matrasy/)
 
 
 
-## [Тренажёры и требования к ним](https://redico.ru/produkciya/sport/trenazhery/)
+## [Детские автокресла, автолюльки и бустеры](https://redico.ru/produkciya/kids/detskie-uderzhivayuschie-ustroystva/)
 
 
 
-## [Сертификация трубки для дайвинга](https://redico.ru/produkciya/sport/trubka-dlya-dayvinga/)
+## [Детские ванночки](https://redico.ru/produkciya/kids/detskie-vannochki/)
 
 
 
-## [Туристический котелок](https://redico.ru/produkciya/sport/turisticheskiy-kotelok/)
+## [О продукции](https://redico.ru/produkciya/kids/detskie-velosipedy-i-samokaty/)
 
-Туристический котелок: требования по материалу и назначению, ПП РФ № 2425, испытания, образцы и расчёт оформления в REDICO.
 
-## [Велоформа](https://redico.ru/produkciya/sport/veloforma/)
 
+## [Документы, стоимость и сроки оформления](https://redico.ru/produkciya/kids/dokumenty-i-ceny/)
 
+Детские товары — сертификат, декларация или СГР. Для расчёта нужны возрастная группа, назначение, материалы, артикулы, упаковка и данные об изготовителе.
 
-## [Сертификация вертикального велотренажёра](https://redico.ru/produkciya/sport/vertikalnyy-velotrenazher/)
+## [Электронные игрушки](https://redico.ru/produkciya/kids/elektronnye-igrushki/)
 
+Сертификация электронных игрушек. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
+## [Электронный конструктор](https://redico.ru/produkciya/kids/elektronnyy-konstruktor/)
 
-## [Средства связи](https://redico.ru/produkciya/svyaz/)
+Сертификация электронных конструкторов. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
-Опишите функцию устройства в сети оператора или предприятия. Сопоставьте интерфейсы и программные версии по моделям.
+## [Детские фломастеры](https://redico.ru/produkciya/kids/flomastery-detskie/)
 
-## [Автоматизированная система расчётов](https://redico.ru/produkciya/svyaz/avtomatizirovannaya-sistema-raschetov/)
+Декларирование детских фломастеров. Как определить форму сертификации, подготовить образцы и пройти испытания. от 10 000 ₽ по схеме 1д.
 
+## [Игровые наборы](https://redico.ru/produkciya/kids/igrovye-nabory/)
 
+Игровые наборы. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним возраст, назначение и конструкцию.
 
-## [Bluetooth-адаптер для аудиосистемы](https://redico.ru/produkciya/svyaz/bluetooth-adapter-dlya-audiosistemy/)
+## [Игрушка для ванной](https://redico.ru/produkciya/kids/igrushka-dlya-vannoy/)
 
+Сертификация игрушек для ванной. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
+## [Игрушка-каталка](https://redico.ru/produkciya/kids/igrushka-katalka/)
 
-## [Декларация ССС на средства связи](https://redico.ru/produkciya/svyaz/deklaraciya-sss/)
 
 
+## [Игрушки для песочницы](https://redico.ru/produkciya/kids/igrushki-dlya-pesochnicy/)
 
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/svyaz/dokumenty-i-ceny/)
+Сертификация игрушек для песочницы. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
+## [Детские игрушки](https://redico.ru/produkciya/kids/igrushki/)
 
+Укажите возраст ребёнка, материалы и принцип действия игрушки. Приложите фото мелких деталей, отсека питания и предупреждений на упаковке.
 
-## [Кабель «витая пара»](https://redico.ru/produkciya/svyaz/kabel-vitaya-para/)
+## [Интерактивная мягкая игрушка](https://redico.ru/produkciya/kids/interaktivnaya-myagkaya-igrushka/)
 
+Сертификация интерактивных мягких игрушек. Как определить форму сертификации, подготовить образцы и пройти испытания. от 189 000 ₽. 30 рабочих дней.
 
+## [Цветные карандаши](https://redico.ru/produkciya/kids/karandashi-cvetnye/)
 
-## [Отказное письмо на средства связи](https://redico.ru/produkciya/svyaz/otkaznoe-pismo/)
 
 
+## [«Детские книжки-картонки»](https://redico.ru/produkciya/kids/knizhki-kartonki-detskie/)
 
-## [Приборы с беспроводными модулями](https://redico.ru/produkciya/svyaz/pribory-s-besprovodnymi-modulyami/)
+Декларация на печатные книжки-картонки для детей. Сверяем читательский возраст, тип картона, печать, покрытия и протоколы по ТР ТС 007/2011.
 
+## [Коляски 3 в 1](https://redico.ru/produkciya/kids/kolyaska-detskaya-tri-v-odnom/)
 
+Коляска детская три в одном. Сертификат ТР ТС 007/2011 для детской коляски из области регламента. Данные изготовителя, образцы, испытания, цена и сроки.
 
-## [Сертификат ССС на средства связи](https://redico.ru/produkciya/svyaz/sertifikat-sss/)
+## [Прогулочные коляски](https://redico.ru/produkciya/kids/kolyaska-progulochnaya/)
 
 
 
-## [TWS-наушники](https://redico.ru/produkciya/svyaz/tws-naushniki/)
+## [Коляски и детские автокресла](https://redico.ru/produkciya/kids/kolyaski-i-avtokresla/)
 
+Разделите коляски и удерживающие устройства. Для автокресла укажите рост и вес ребёнка, способ крепления и направление установки.
 
+## [«Колыбель детская»](https://redico.ru/produkciya/kids/kolybel-detskaya/)
 
-## [Умная розетка с Wi-Fi](https://redico.ru/produkciya/svyaz/umnaya-rozetka-s-wi-fi/)
+Сертификация детских колыбелей. Как оформить подтверждение соответствия, какие образцы, способы испытаний, цена и сроки. 185 000 ₽.
 
+## [Комбинезон для новорождённых](https://redico.ru/produkciya/kids/kombinezon-dlya-novorozhdennyh/)
 
 
-## [USB-модем 3G](https://redico.ru/produkciya/svyaz/usb-modem-3g/)
 
+## [«Печатные детские комиксы книжного формата»](https://redico.ru/produkciya/kids/komiksy-pechatnye-detskie/)
 
+Декларация на детские и подростковые комиксы книжного формата. Проверка читательского адреса, текста на иллюстрациях, печати и доказательств.
 
-## [Зоновая телефонная станция](https://redico.ru/produkciya/svyaz/zonovaya-telefonnaya-stanciya/)
+## [Постельное бельё в детскую кроватку](https://redico.ru/produkciya/kids/komplekt-postelnogo-belya-v-detskuyu-krovatku/)
 
-Зоновая телефонная станция: сертификат ССС + нотификация ФСБ. Срок — 30 рабочих дней, стоимость от 504 000 ₽. Состав заявки и расчёт по описанию товара.
 
-## [Инструмент и оснастка](https://redico.ru/produkciya/tools/)
 
-Разделите ручной инструмент, модели с приводом и сменную оснастку. Для аккумуляторных комплектов перечислите батареи и зарядные устройства.
+## [Конструкторы детские](https://redico.ru/produkciya/kids/konstruktory-detskie/)
 
-## [Безынерционный молоток](https://redico.ru/produkciya/tools/bezynercionnyy-molotok/)
+Сертификация детских конструкторов. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
-Безынерционный молоток. Как определить форму сертификации, какие сведения и образцы подготовить. Методы испытаний, стоимость по условиям проекта и срок оформления.
+## [О продукции](https://redico.ru/produkciya/kids/konstruktory-i-nastolnye-igry/)
 
-## [О продукции](https://redico.ru/produkciya/tools/cepnye-pily/)
 
-Цепная пила. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним способ привода, назначение и условия эксплуатации.
 
-## [Декларация ТР ТС 004/2011 и 020/2011 на инструмент](https://redico.ru/produkciya/tools/deklaraciya-tr-ts-004-2011-020-2011/)
+## [Детские конструкторы](https://redico.ru/produkciya/kids/konstruktory/)
 
-Декларация на электрический инструмент. Как определить форму сертификации, какие сведения и образцы подготовить. Методы испытаний, стоимость по условиям проекта и срок оформления.
 
-## [Декларация ТР ТС 010/2011 на инструмент](https://redico.ru/produkciya/tools/deklaraciya-tr-ts-010-2011/)
 
-Декларация ТР ТС 010/2011 на механизированный инструмент. Как определить форму сертификации, какие сведения и образцы подготовить. Методы испытаний, стоимость по условиям проекта и срок оформления.
+## [Кроссовки](https://redico.ru/produkciya/kids/krossovki-detskie/)
 
-## [Документы и цены · инструмент](https://redico.ru/produkciya/tools/dokumenty-i-ceny/)
+Сертификат на повседневные детские кроссовки по ТР ТС 007/2011. Что указать по размерному ряду, материалам и маркировке для испытаний.
 
-Инструмент — декларация, сертификат и условия. Для расчёта нужны тип привода, назначение, электрические параметры, комплектация и сменная оснастка.
+## [Приставные кроватки](https://redico.ru/produkciya/kids/krovatka-detskaya-pristavnaya/)
 
-## [Аккумуляторная дрель](https://redico.ru/produkciya/tools/drel-akkumulyatornaya/)
 
-Дрель аккумуляторная: форма подтверждения соответствия и условия оформления. Что передать для расчёта, проверка назначения, официальные основания, ТН ВЭД и стоимость услуг REDICO.
 
-## [Дрель сетевая](https://redico.ru/produkciya/tools/drel-setevaya/)
+## [«Кроватка детская с маятником»](https://redico.ru/produkciya/kids/krovatka-detskaya-s-mayatnikom/)
 
-Дрель сетевая: форма подтверждения соответствия и условия оформления. Что передать для расчёта, проверка назначения, официальные основания, ТН ВЭД и стоимость услуг REDICO.
+Сертификация детских кроваток с маятником. Как оформить подтверждение соответствия, какие образцы, способы испытаний, цена и сроки. 185 000 ₽.
 
-## [Дрель ударная](https://redico.ru/produkciya/tools/drel-udarnaya/)
+## [«Кухня детская игровая»](https://redico.ru/produkciya/kids/kuhnya-detskaya-igrovaya/)
 
-Дрель ударная. Материалы для заявки, методы испытаний, образцы и сроки. Как оформить требования, распространяющиеся на поставку и получить расчёт.
+Сертификация детских игровых кухонь. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
-## [Дрели и шуруповёрты](https://redico.ru/produkciya/tools/dreli-shurupoverty/)
+## [Кукла интерактивная](https://redico.ru/produkciya/kids/kukla-interaktivnaya/)
 
-Разделите сетевые и аккумуляторные модели. Укажите напряжение, частоту вращения и наличие ударного режима.
 
-## [«Эксцентриковая шлифовальная машина»](https://redico.ru/produkciya/tools/ekscentrikovaya-shlifovalnaya-mashina/)
 
+## [Кукла классическая](https://redico.ru/produkciya/kids/kukla-klassicheskaya/)
 
 
-## [О продукции](https://redico.ru/produkciya/tools/freza/)
 
-Фреза: декларация по конструкции и назначению, стоимость, схемы, материалы для оформления, ТН ВЭД и официальные основания. Расчёт REDICO.
+## [Кукла шарнирная](https://redico.ru/produkciya/kids/kukla-sharnirnaya/)
 
-## [Гравировальный фрезер](https://redico.ru/produkciya/tools/gravirovalnyy-frezer/)
 
-Гравировальный фрезер. Сертификат или декларация по типу инструмента и применимому перечню. Данные изготовителя, образцы, испытания, цена и сроки.
 
-## [Индикаторная отвёртка](https://redico.ru/produkciya/tools/indikatornaya-otvertka/)
+## [Кукольный домик с мебелью](https://redico.ru/produkciya/kids/kukolnyy-domik-s-mebelyu/)
 
-Индикаторная отвёртка. Материалы для заявки, методы испытаний, образцы и сроки. Как оформить требования, распространяющиеся на поставку и получить расчёт.
+Сертификация кукольных домиков с мебелью. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
-## [Измеритель сопротивления изоляции](https://redico.ru/produkciya/tools/izmeritel-soprotivleniya-izolyacii/)
+## [Силиконовые ложки](https://redico.ru/produkciya/kids/lozhka-detskaya-silikonovaya/)
 
 
 
-## [Метрологический статус измерительных приборов](https://redico.ru/produkciya/tools/izmeritelnye-pribory-trebovaniya-i-metrologicheskiy-status/)
+## [«Магазин игровой детский»](https://redico.ru/produkciya/kids/magazin-igrovoy-detskiy/)
 
-Для прибора проверяют электрические входы и выходы, ЭМС и конкретное назначение.
+Сертификация детских игровых магазинов. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
-## [«Клупп трубный»](https://redico.ru/produkciya/tools/klupp-trubnyy/)
+## [Магнитный конструктор](https://redico.ru/produkciya/kids/magnitnyy-konstruktor/)
 
+Магнитный конструктор: сертификат ТР ТС 008/2011. Срок — 30 рабочих дней, стоимость от 189 000 ₽. Состав заявки и расчёт по описанию товара.
 
+## [Детские манежи-кровати](https://redico.ru/produkciya/kids/manezh-krovat-detskiy/)
 
-## [Краскопульт](https://redico.ru/produkciya/tools/kraskopulty/)
 
-Краскопульт. Как определить форму сертификации, какие сведения и образцы подготовить. Методы испытаний, стоимость по условиям проекта и срок оформления.
 
-## [О продукции](https://redico.ru/produkciya/tools/lazernye-urovni/)
+## [Машинки и треки](https://redico.ru/produkciya/kids/mashinki-i-treki/)
 
-Лазерный уровень. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним способ привода, назначение и условия эксплуатации.
+Машинки и треки. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним возраст, назначение и конструкцию.
 
-## [Сертификация слесарного молотка](https://redico.ru/produkciya/tools/molotok-slesarnyy/)
+## [Металлический конструктор](https://redico.ru/produkciya/kids/metallicheskiy-konstruktor/)
 
-Как проверить назначение слесарного молотка, отличить обычную рукоятку от изолирующей и подготовить сведения для оценки модели.
 
-## [«Оснастка для перфоратора»](https://redico.ru/produkciya/tools/osnastka-dlya-perforatora/)
 
+## [Мягкие игрушки](https://redico.ru/produkciya/kids/myagkie-igrushki/)
 
+Сертификация мягких игрушек. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
-## [Отказное письмо на инструмент](https://redico.ru/produkciya/tools/otkaznoe-pismo/)
+## [Мягконабивные игрушки](https://redico.ru/produkciya/kids/myagkonabivnye-igrushki/)
 
-Отказное письмо для инструмента — когда применимо. Для расчёта нужны тип привода, назначение, электрические параметры, комплектация и сменная оснастка.
+Сертификация мягконабивных игрушек. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
-## [О продукции](https://redico.ru/produkciya/tools/otreznoy-disk/)
+## [Документы на набор детской посуды](https://redico.ru/produkciya/kids/nabor-detskoy-posudy/)
 
-Отрезной диск: декларация по конструкции и назначению, стоимость, схемы, материалы для оформления, ТН ВЭД и официальные основания. Расчёт REDICO.
+Набор детской посуды: для детей до 3 лет — СГР и декларация. Для старшей группы по перечню — сертификат. Этап СГР — 66 500 ₽ без НДС.
 
-## [Паяльный и нагревательный инструмент](https://redico.ru/produkciya/tools/payalnyy-i-nagrevatelnyy-instrument/)
+## [«Набор для рисования детский»](https://redico.ru/produkciya/kids/nabor-dlya-risovaniya-detskiy/)
 
-Сетевой бытовой нагревательный инструмент сверяют с сертификационными перечнями ТР ТС 004/2011 и 020/2011.
 
-## [О продукции](https://redico.ru/produkciya/tools/polirovalnaya-mashina/)
 
+## [Игрушечная посуда](https://redico.ru/produkciya/kids/nabor-igrushechnoy-posudy/)
 
+Сертификация наборов игрушечной посуды. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
-## [Респираторы](https://redico.ru/produkciya/tools/respirator/)
+## [Игрушки для купания](https://redico.ru/produkciya/kids/nabor-igrushek-dlya-kupaniya/)
 
+Сертификация наборов игрушек для купания. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.
 
+## [Детские куклы и наборы](https://redico.ru/produkciya/kids/nabor-kukol/)
 
-## [Сертификация резака для керамогранита](https://redico.ru/produkciya/tools/rezak-dlya-keramogranita/)
+Набор кукол: сертификат ТР ТС 008/2011. Срок — 30 рабочих дней, стоимость от 189 000 ₽. Состав заявки и расчёт по описанию товара.
 
+## [Настольные игры](https://redico.ru/produkciya/kids/nastolnye-igry/)
 
+Настольные игры: сертификат ТР ТС 008/2011. Срок — 30 рабочих дней, стоимость от 189 000 ₽. Состав заявки и расчёт по описанию товара.
 
-## [«Рубанок ручной»](https://redico.ru/produkciya/tools/rubanok-ruchnoy/)
+## [Носочки для новорождённых](https://redico.ru/produkciya/kids/nosochki-dlya-novorozhdennyh/)
 
+Носочки для новорождённых. Для самых маленьких размеров покажите шов у пальцев и состав пряжи резинки.
 
-
-## [Ручной и слесарный инструмент](https://redico.ru/produkciya/tools/ruchnoy-i-slesarnyy-instrument/)
-
-Если изделие входит в область ТР ТС 010/2011, форма подтверждения соответствия определяют по перечням к регламенту.
-
-## [Сертификат ТР ТС 004/2011 на электроинструмент: что оформлять сейчас](https://redico.ru/produkciya/tools/sertifikat-tr-ts-004-2011-020-2011/)
-
-Сертификат на электроинструмент по ТР ТС 004/2011 и 020/2011. Как определить форму сертификации, какие сведения и образцы подготовить. Методы испытаний, стоимость по условиям проекта и срок оформления.
-
-## [Сертификат ТР ТС 010/2011 на инструмент](https://redico.ru/produkciya/tools/sertifikat-tr-ts-010-2011/)
+## [Одежда для новорождённых](https://redico.ru/produkciya/kids/odezhda-dlya-novorozhdennyh/)
 
 

@@ -2,402 +2,402 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
-## [Коробка для тортов](https://redico.ru/produkciya/pack/korobka-dlya-tortov/)
+## [Кружки-хамелеоны](https://redico.ru/produkciya/home/kruzhki-hameleony/)
 
-Декларация на коробку для торта. Как проверяют основание, подложку, ручки, крышку и устойчивость при переноске. ТР ТС 005/2011. Смета и срок по программе испытаний.
+Как проходит сертификация кружек-хамелеонов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Крафтовый дой-пак](https://redico.ru/produkciya/pack/kraftovyy-doy-pak/)
+## [Кружки керамические](https://redico.ru/produkciya/home/kruzhki-keramicheskie/)
 
+Как проходит сертификация керамических кружек. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Кружки подарочные](https://redico.ru/produkciya/home/kruzhki-podarochnye/)
 
-## [Крышка для бумажного стакана](https://redico.ru/produkciya/pack/kryshka-dlya-bumazhnogo-stakana/)
+Как проходит сертификация подарочных кружек. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Кружки с крышкой](https://redico.ru/produkciya/home/kruzhki-s-kryshkoy/)
 
+Как проходит сертификация кружек с крышкой. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Крышка для ПЭТ-бутылки](https://redico.ru/produkciya/pack/kryshka-dlya-pet-butylki/)
+## [Кухонные гарнитуры](https://redico.ru/produkciya/home/kuhonnye-garnitury/)
 
 
 
-## [Крышка для пластикового стакана](https://redico.ru/produkciya/pack/kryshka-dlya-plastikovogo-stakana/)
+## [Кухонные лопатки](https://redico.ru/produkciya/home/kuhonnye-lopatki/)
 
+Как проходит сертификация кухонных лопаток. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [«Кухонные мойки»](https://redico.ru/produkciya/home/kuhonnye-moyki/)
 
-## [Крышка с контролем первого вскрытия](https://redico.ru/produkciya/pack/kryshka-s-kontrolem-pervogo-vskrytiya/)
+Кухонные мойки. Подтверждение соответствия по функции, материалу и конкретной позиции обязательных требований. Данные изготовителя, образцы, испытания, цена и сроки.
 
+## [Кухонные ножи для овощей](https://redico.ru/produkciya/home/kuhonnye-nozhi-dlya-ovoschey/)
 
+Как проходит сертификация кухонных ножей для овощей. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Крышка твист-офф](https://redico.ru/produkciya/pack/kryshka-tvist-off/)
+## [Кухонные ножи филейные](https://redico.ru/produkciya/home/kuhonnye-nozhi-fileynye/)
 
+Кухонные ножи филейные. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Кухонные ножи хлебные](https://redico.ru/produkciya/home/kuhonnye-nozhi-hlebnye/)
 
-## [Крышки и укупорочные средства](https://redico.ru/produkciya/pack/kryshki-i-ukuporka/)
+Как проходит сертификация хлебных кухонных ножей. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Кухонные ножи сантоку](https://redico.ru/produkciya/home/kuhonnye-nozhi-santoku/)
 
+Как проходит сертификация кухонных ножей сантоку. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Курьерский пакет](https://redico.ru/produkciya/pack/kurerskiy-paket/)
+## [Кухонные ножи шеф](https://redico.ru/produkciya/home/kuhonnye-nozhi-shef/)
 
+Как проходит сертификация поварских ножей шеф. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Кухонные ножи универсальные](https://redico.ru/produkciya/home/kuhonnye-nozhi-universalnye/)
 
-## [Лотки из полистирола](https://redico.ru/produkciya/pack/lotki-iz-polistirola/)
+Как проходит сертификация универсальных кухонных ножей. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Кухонные щипцы](https://redico.ru/produkciya/home/kuhonnye-schipcy/)
 
+Кухонные щипцы. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
-## [Лоток для мяса](https://redico.ru/produkciya/pack/lotok-dlya-myasa/)
+## [Кухонные вытяжки](https://redico.ru/produkciya/home/kuhonnye-vytyazhki/)
 
 
 
-## [Лоток из ПЭТ](https://redico.ru/produkciya/pack/lotok-dlya-pischevyh-produktov-iz-pet/)
+## [Кулеры для воды](https://redico.ru/produkciya/home/kulery-dlya-vody/)
 
 
 
-## [Лоток под запайку](https://redico.ru/produkciya/pack/lotok-dlya-pischevyh-produktov-pod-zapayku/)
+## [Ланч-боксы](https://redico.ru/produkciya/home/lanch-boksy/)
 
+Как проходит сертификация ланч-боксов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Как проверить садовые лейки и опрыскиватели перед продажей](https://redico.ru/produkciya/home/leyki-i-opryskivateli/)
 
-## [Лоток для яиц](https://redico.ru/produkciya/pack/lotok-dlya-yaic/)
 
-Декларация на яичные лотки. Как проверяют ячейки, штабель, крышку, картон или пластик и отбирают образцы. ТР ТС 005/2011. Смета и срок по программе испытаний.
 
-## [Мешок для сахара](https://redico.ru/produkciya/pack/meshok-dlya-sahara/)
+## [Литые алюминиевые жаровни](https://redico.ru/produkciya/home/litye-alyuminievye-zharovni/)
 
+Декларация на литые алюминиевые жаровни по п. 63.1 ПП № 2425. Код 7615 10 100 0, ГОСТ Р 56674-2024, покрытие, крышка и расчёт срока.
 
+## [Мантоварки из нержавеющей стали](https://redico.ru/produkciya/home/mantovarki-iz-nerzhaveyushchey-stali/)
 
-## [Мешок с полиэтиленовым вкладышем](https://redico.ru/produkciya/pack/meshok-s-polietilenovym-vkladyshem/)
+Декларация на наплитные мантоварки по п. 3.1 ПП № 2425. Код 7323 93 000 0, ГОСТ 27002-2020, ярусы, крышки и сведения для расчёта.
 
+## [Сертификация и декларирование мебели](https://redico.ru/produkciya/home/mebel/)
 
+Сертификация и декларирование мебели. Помогаем определить объём работ по конкретным моделям и условиям поставки.
 
-## [Металлическая канистра](https://redico.ru/produkciya/pack/metallicheskaya-kanistra/)
+## [Мерные кувшины из полипропилена](https://redico.ru/produkciya/home/mernye-kuvshiny-iz-polipropilena/)
 
+Декларация на мерные кувшины из полипропилена по п. 11.1 ПП № 2425. Код из 3924, ГОСТ Р 50962-96, шкала, крышка и расчёт.
 
+## [О продукции](https://redico.ru/produkciya/home/meshki-dlya-musora/)
 
-## [Металлическая крышка](https://redico.ru/produkciya/pack/metallicheskaya-kryshka/)
+Мешки для мусора. Как определить форму сертификации, подготовить образцы и получить расчёт стоимости и срока оформления.
 
-Как оформить требования, распространяющиеся на металлическую крышку. Винтовая, закаточная и легковскрываемая укупорка, проверка посадки, покрытия и герметичности.
+## [Модульные диваны](https://redico.ru/produkciya/home/modulnye-divany/)
 
-## [Металлическое ведро](https://redico.ru/produkciya/pack/metallicheskoe-vedro/)
+Декларация на модульные диваны. Секции, соединители, отдельные изделия и допустимые сборки. Как выбрать образцы и рассчитать оформление.
 
-Как оформить декларацию на металлическое ведро для фасовки. Какие материалы для заявки описывают крышку и покрытие, как проверяют швы и ручку.
+## [Наборы банок для хранения](https://redico.ru/produkciya/home/nabory-banok-dlya-hraneniya/)
 
-## [Металлизированный дой-пак](https://redico.ru/produkciya/pack/metallizirovannyy-doy-pak/)
+Наборы банок для хранения. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
+## [Наборы детской посуды](https://redico.ru/produkciya/home/nabory-detskoy-posudy/)
 
 
-## [Мягкий контейнер биг-бэг](https://redico.ru/produkciya/pack/myagkiy-konteyner-big-beg/)
 
+## [Наборы фарфоровой посуды](https://redico.ru/produkciya/home/nabory-farforovoy-posudy/)
 
+Как проходит сертификация наборов фарфоровой посуды. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [Когда запрашивают отказное письмо](https://redico.ru/produkciya/pack/otkaznoe-pismo/)
+## [Наборы керамической посуды](https://redico.ru/produkciya/home/nabory-keramicheskoy-posudy/)
 
+Как проходит сертификация наборов керамической посуды. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Наборы кружек](https://redico.ru/produkciya/home/nabory-kruzhek/)
 
-## [Пакет с застёжкой зип-лок](https://redico.ru/produkciya/pack/paket-s-zastezhkoy-zip-lok/)
+Как проходит сертификация наборов кружек. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Наборы кухонных ножей с подставкой](https://redico.ru/produkciya/home/nabory-kuhonnyh-nozhey-s-podstavkoy/)
 
+Наборы кухонных ножей с подставкой. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
 
-## [Пакеты для льда](https://redico.ru/produkciya/pack/pakety-dlya-lda/)
+## [Наборы кухонных принадлежностей](https://redico.ru/produkciya/home/nabory-kuhonnyh-prinadlezhnostey/)
 
 
 
-## [Пакеты с микроперфорацией для фруктов и овощей](https://redico.ru/produkciya/pack/pakety-s-mikroperforaciey-dlya-fruktov-i-ovoshchey/)
+## [Наборы пищевых контейнеров](https://redico.ru/produkciya/home/nabory-pischevyh-konteynerov/)
 
+Как проходит сертификация наборов пищевых контейнеров. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Наборы походной посуды](https://redico.ru/produkciya/home/nabory-pohodnoy-posudy/)
 
-## [ПЭТ-бутылка для молока](https://redico.ru/produkciya/pack/pet-butylka-dlya-moloka/)
+Как проходит сертификация наборов походной посуды. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Наборы стеклянной посуды](https://redico.ru/produkciya/home/nabory-steklyannoy-posudy/)
 
+Как проходит сертификация наборов стеклянной посуды. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
-## [ПЭТ-бутылка для напитков](https://redico.ru/produkciya/pack/pet-butylka-dlya-napitkov/)
+## [Наборы столовой посуды](https://redico.ru/produkciya/home/nabory-stolovoy-posudy/)
 
 
 
-## [ПЭТ-бутылка для питьевой воды](https://redico.ru/produkciya/pack/pet-butylka-dlya-pitevoy-vody/)
+## [Наборы столовых приборов из нержавеющей стали](https://redico.ru/produkciya/home/nabory-stolovyh-priborov-iz-nerzhaveyuschey-stali/)
 
+Наборы столовых приборов из нержавеющей стали. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
 
+## [Как проверить требования к наполнителям для кошачьих лотков](https://redico.ru/produkciya/home/napolniteli-dlya-lotkov/)
 
-## [ПЭТ-бутылка для растительного масла](https://redico.ru/produkciya/pack/pet-butylka-dlya-rastitelnogo-masla/)
+Как проверить минеральный, древесный и силикагелевый наполнители. Что запросить у поставщика по добавкам, назначению и упаковке.
 
+## [Сертификация настенных и настольных часов](https://redico.ru/produkciya/home/nastennye-i-nastolnye-chasy/)
 
 
-## [ПЭТ-бутылка с широким горлом](https://redico.ru/produkciya/pack/pet-butylka-s-shirokim-gorlom/)
 
+## [Навесные шкафы](https://redico.ru/produkciya/home/navesnye-shkafy/)
 
 
-## [ПЭТ-бутылка](https://redico.ru/produkciya/pack/pet-butylka/)
 
+## [Декларация на обеденные группы](https://redico.ru/produkciya/home/obedennye-gruppy/)
 
 
-## [ПЭТ-бутылки и преформы](https://redico.ru/produkciya/pack/pet-butylki-i-preformy/)
 
+## [Обеденные столы](https://redico.ru/produkciya/home/obedennye-stoly/)
 
 
-## [Пипетка для косметики](https://redico.ru/produkciya/pack/pipetka-dlya-kosmeticheskoy-produkcii/)
 
+## [Обогреватели и климатическая техника](https://redico.ru/produkciya/home/obogrevateli-i-klimatika/)
 
 
-## [Пищевая плёнка и фольга](https://redico.ru/produkciya/pack/pischevaya-plenka-i-folga/)
 
+## [Документы на одноразовую посуду](https://redico.ru/produkciya/home/odnorazovaya-posuda/)
 
 
-## [Пищевая полиэтиленовая плёнка](https://redico.ru/produkciya/pack/pischevaya-plenka-iz-polietilena/)
 
+## [Офисные диваны](https://redico.ru/produkciya/home/ofisnye-divany/)
 
 
-## [Пищевая плёнка из ПВХ](https://redico.ru/produkciya/pack/pischevaya-plenka-iz-pvh/)
 
+## [Офисные стулья](https://redico.ru/produkciya/home/ofisnye-stulya/)
 
 
-## [Пищевая плёнка](https://redico.ru/produkciya/pack/pischevaya-plenka/)
 
+## [Ополаскиватели для посудомоечных машин](https://redico.ru/produkciya/home/opolaskivateli-dlya-posudomoechnyh-mashin/)
 
+Ополаскиватели для посудомоечных машин. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
 
-## [Пищевая упаковка](https://redico.ru/produkciya/pack/pischevaya-upakovka/)
+## [Освежители воздуха](https://redico.ru/produkciya/home/osvezhiteli-vozduha/)
 
-Определите контактирующий слой, тип пищи, температуру фасовки и срок контакта. Крышки и вкладыши перечислите отдельно.
+Освежители воздуха. Укажите назначение, состав и форму выпуска. Проверьте, нужна ли сертификация для выпуска и поставки.
 
-## [Пищевое пластиковое ведро](https://redico.ru/produkciya/pack/pischevoe-plastikovoe-vedro/)
+## [Отказное письмо на товары для дома](https://redico.ru/produkciya/home/otkaznoe-pismo/)
 
 
 
-## [Пищевые вкладыши для IBC](https://redico.ru/produkciya/pack/pischevye-vkladyshi-dlya-ibc/)
+## [Открывалки](https://redico.ru/produkciya/home/otkryvalki/)
 
+Как проходит сертификация открывалок. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [О продукции](https://redico.ru/produkciya/home/paroochistiteli/)
 
-## [Пластиковая бочка](https://redico.ru/produkciya/pack/plastikovaya-bochka/)
 
-Как оформить декларацию на пластиковую бочку для обычной продукции. Разбираем комплектацию, проверку герметичности и устойчивость к нагрузке.
 
-## [Декларация на пластиковый контейнер для салатов](https://redico.ru/produkciya/pack/plastikovyy-konteyner-dlya-salatov/)
+## [О продукции](https://redico.ru/produkciya/home/parovaya-shvabra/)
 
 
 
-## [Пластиковый контейнер под запайку](https://redico.ru/produkciya/pack/plastikovyy-konteyner-pod-zapayku/)
+## [Подносы и предметы сервировки](https://redico.ru/produkciya/home/podnosy-i-servirovka/)
 
 
 
-## [Пластиковый контейнер с крышкой](https://redico.ru/produkciya/pack/plastikovyy-konteyner-s-kryshkoy/)
+## [Полки и вешалки](https://redico.ru/produkciya/home/polki-i-veshalki/)
 
 
 
-## [Стакан из ПЭТ](https://redico.ru/produkciya/pack/plastikovyy-stakan-iz-pet/)
+## [Сертификация полотенец и текстиля для ванной](https://redico.ru/produkciya/home/polotenca-i-tekstil-dlya-vannoy/)
 
 
 
-## [Полипропиленовый стакан](https://redico.ru/produkciya/pack/plastikovyy-stakan-iz-polipropilena/)
+## [Половники](https://redico.ru/produkciya/home/polovniki/)
 
-Пластиковый стакан из полипропилена: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
 
-## [Полиэтиленовая плёнка в рукаве](https://redico.ru/produkciya/pack/polietilenovaya-plenka-rukav/)
 
+## [Посуда и кухонные принадлежности](https://redico.ru/produkciya/home/posuda-i-kuhonnye-prinadlezhnosti/)
 
+Перечислите материалы основы и покрытия. Укажите виды пищи, предельную температуру и допустимость использования в духовке.
 
-## [Полиэтиленовая термоусадочная плёнка](https://redico.ru/produkciya/pack/polietilenovaya-termousadochnaya-plenka/)
+## [Стеклянная посуда](https://redico.ru/produkciya/home/posuda-iz-stekla/)
 
+Стеклянная посуда. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
 
+## [Как проверить соответствие предметов интерьера и декора](https://redico.ru/produkciya/home/predmety-interera-i-dekor/)
 
-## [Полимерная канистра](https://redico.ru/produkciya/pack/polimernaya-kanistra/)
 
 
+## [Противни](https://redico.ru/produkciya/home/protivni/)
 
-## [Полимерная крышка с дозатором](https://redico.ru/produkciya/pack/polimernaya-kryshka-s-dozatorom/)
 
 
+## [Пружинные матрасы](https://redico.ru/produkciya/home/pruzhinnye-matrasy/)
 
-## [Полимерный флакон](https://redico.ru/produkciya/pack/polimernyy-flakon/)
+Декларация на пружинные матрасы по ТР ТС 025/2012. Тип блока, пределы метода ГОСТ 14314-94, образцы, материалы и стоимость.
 
+## [Прямые диваны](https://redico.ru/produkciya/home/pryamye-divany/)
 
 
-## [Полипропиленовый мешок](https://redico.ru/produkciya/pack/polipropilenovyy-meshok/)
 
+## [Раскладные столы](https://redico.ru/produkciya/home/raskladnye-stoly/)
 
 
-## [Преформа для ПЭТ-бутылки](https://redico.ru/produkciya/pack/preforma-dlya-pet-butylki/)
 
+## [Распашные шкафы](https://redico.ru/produkciya/home/raspashnye-shkafy/)
 
+Нужна ли декларация на распашные шкафы. Испытания корпуса, петель и штанг, отбор образцов, комплектность и стоимость.
 
-## [Реторт-пакеты для готовых блюд](https://redico.ru/produkciya/pack/retort-pakety-dlya-gotovyh-blyud/)
+## [Разделочные доски пластиковые](https://redico.ru/produkciya/home/razdelochnye-doski-plastikovye/)
 
+Как проходит сертификация пластиковых разделочных досок. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Роботы-пылесосы с лидаром](https://redico.ru/produkciya/home/roboty-pylesosy-s-lidarom/)
 
-## [Рифлёный вакуумный пакет](https://redico.ru/produkciya/pack/riflenyy-vakuumnyy-paket/)
 
 
+## [Роботы-пылесосы с влажной уборкой](https://redico.ru/produkciya/home/roboty-pylesosy-s-vlazhnoy-uborkoy/)
 
-## [Рулон для вакуумной упаковки](https://redico.ru/produkciya/pack/rulon-dlya-vakuumnoy-upakovki/)
 
-Рулон для вакуумной упаковки: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
 
-## [Самосборный гофрокороб](https://redico.ru/produkciya/pack/samosbornyy-gofrokorob/)
+## [Роботы-пылесосы со станцией самоочистки](https://redico.ru/produkciya/home/roboty-pylesosy-so-stanciey-samoochistki/)
 
+Сертификат на робот-пылесос со станцией. Проверка зарядки, эвакуации мусора и защиты. Смета по моделям и станциям. Срок сертификата — 30 рабочих дней.
 
+## [О продукции](https://redico.ru/produkciya/home/rulonnye-shtory-i-zhalyuzi/)
 
-## [Сэмплер для косметики](https://redico.ru/produkciya/pack/sempler-dlya-kosmeticheskoy-produkcii/)
 
 
+## [Садовые кресла](https://redico.ru/produkciya/home/sadovye-kresla/)
 
-## [Сетчатый мешок](https://redico.ru/produkciya/pack/setchatyy-meshok/)
 
 
+## [О продукции](https://redico.ru/produkciya/home/sadovye-svetilniki/)
 
-## [Сейф-пакет](https://redico.ru/produkciya/pack/seyf-paket/)
 
 
+## [Сертификация садовых зонтов](https://redico.ru/produkciya/home/sadovye-zonty/)
 
-## [Стеклянная тара](https://redico.ru/produkciya/pack/steklotara/)
+Что проверить у уличного зонта с центральной или боковой стойкой. Как учесть основание, сменный купол и встроенную подсветку.
 
+## [Сертификат ТР ТС 004/2011 и 020/2011 на товары для дома](https://redico.ru/produkciya/home/sertifikat-tr-ts-004-2011-020-2011/)
 
 
-## [Стеклянная банка для консервирования](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-konservirovaniya/)
 
-Как подтверждают соответствие банок для консервирования. Какие образцы нужны и как проверяют тепловой удар и герметичность крышки.
+## [О продукции](https://redico.ru/produkciya/home/seyfy-i-metallicheskaya-mebel/)
 
-## [Стеклянная банка для мёда](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-meda/)
 
 
+## [Сертификация шезлонгов](https://redico.ru/produkciya/home/shezlongi/)
 
-## [Стеклянная банка для соусов](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-sousov/)
 
 
+## [Шкафы-зеркала](https://redico.ru/produkciya/home/shkafy-zerkala/)
 
-## [Стеклянная банка для специй](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-speciy/)
 
 
+## [Шкафы](https://redico.ru/produkciya/home/shkafy/)
 
-## [Стеклянная банка с бугельной крышкой](https://redico.ru/produkciya/pack/steklyannaya-banka-s-bugelnoy-kryshkoy/)
 
 
+## [О продукции](https://redico.ru/produkciya/home/shtorki-dlya-vannoy/)
 
-## [Стеклянная банка твист-офф](https://redico.ru/produkciya/pack/steklyannaya-banka-tvist-off/)
 
-Декларация на банки твист-офф. Какие чертежи и крышки передать, как проверяют посадку, герметичность и термостойкость банки.
 
-## [Стеклянная банка](https://redico.ru/produkciya/pack/steklyannaya-banka/)
+## [Шумовки](https://redico.ru/produkciya/home/shumovki/)
 
 
 
-## [Стеклянная бутылка для напитков](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-napitkov/)
+## [Скамейки садовые](https://redico.ru/produkciya/home/skameyki-sadovye/)
 
 
 
-## [Стеклянная бутылка для пива](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-piva/)
+## [Сковороды-гриль](https://redico.ru/produkciya/home/skovorody-gril/)
 
 
 
-## [Стеклянная бутылка для растительного масла](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-rastitelnogo-masla/)
+## [Сковороды с керамическим покрытием](https://redico.ru/produkciya/home/skovorody-s-keramicheskim-pokrytiem/)
 
-Какие материалы для заявки и образцы нужны для декларации на бутылки для растительного масла. Как проверяют дозатор, закрытие и пищевой контакт.
 
-## [Стеклянная бутылка для вина](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-vina/)
 
+## [Сковороды с титановым покрытием](https://redico.ru/produkciya/home/skovorody-s-titanovym-pokrytiem/)
 
 
-## [Стеклянная бутылка](https://redico.ru/produkciya/pack/steklyannaya-butylka/)
 
+## [Сковороды садж](https://redico.ru/produkciya/home/skovorody-sadzh/)
 
 
-## [Стеклянные ампулы для косметики](https://redico.ru/produkciya/pack/steklyannye-ampuly-dlya-kosmetiki/)
 
+## [Сковороды вок](https://redico.ru/produkciya/home/skovorody-vok/)
 
 
-## [Стеклянный парфюмерный флакон](https://redico.ru/produkciya/pack/steklyannyy-parfyumernyy-flakon/)
 
+## [Сковороды](https://redico.ru/produkciya/home/skovorody/)
 
 
-## [Стреппинг-лента](https://redico.ru/produkciya/pack/strepping-lenta/)
 
+## [Соль для посудомоечных машин](https://redico.ru/produkciya/home/sol-dlya-posudomoechnyh-mashin/)
 
 
-## [Стретч-плёнка для машинной упаковки](https://redico.ru/produkciya/pack/stretch-plenka-dlya-mashinnoy-upakovki/)
 
+## [Сотейники](https://redico.ru/produkciya/home/soteyniki/)
 
 
-## [Стретч-плёнка для ручной упаковки](https://redico.ru/produkciya/pack/stretch-plenka-dlya-ruchnoy-upakovki/)
 
+## [Средства для мытья посуды](https://redico.ru/produkciya/home/sredstva-dlya-mytya-posudy/)
 
+Разделите средства для ручной и машинной мойки. Укажите концентрацию рабочего раствора и способ ополаскивания посуды.
 
-## [Стретч-худы для палет](https://redico.ru/produkciya/pack/streych-hudy-dlya-pallet/)
+## [Средства для посудомоечных машин](https://redico.ru/produkciya/home/sredstva-dlya-posudomoechnyh-mashin/)
 
 
 
-## [Палетная стретч-плёнка](https://redico.ru/produkciya/pack/streych-plenka/)
+## [Средства для сантехники](https://redico.ru/produkciya/home/sredstva-dlya-santehniki/)
 
 
 
-## [Тара для опасных грузов](https://redico.ru/produkciya/pack/tara-dlya-opasnyh-gruzov/)
+## [О продукции](https://redico.ru/produkciya/home/sredstva-uhoda-za-obuvyu/)
 
 
 
-## [Термоусадочная пищевая плёнка](https://redico.ru/produkciya/pack/termousadochnaya-pischevaya-plenka/)
+## [Стаканы для виски](https://redico.ru/produkciya/home/stakany-dlya-viski/)
 
+Как проходит сертификация стаканов для виски. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
+## [Стаканы и бокалы](https://redico.ru/produkciya/home/stakany-i-bokaly/)
 
-## [Термоусадочные контрольные колпачки](https://redico.ru/produkciya/pack/termousadochnye-kontrolnye-kolpachki/)
+Уточните состав стекла и место нанесения декора. Укажите, соприкасается ли рисунок с напитком или краем губ при использовании.
 
+## [Стальные эмалированные миски](https://redico.ru/produkciya/home/stalnye-emalirovannye-miski/)
 
+Декларация на стальные эмалированные миски по п. 2.1 ПП № 2425. Код 7323 94 000 0, ГОСТ 24788-2018, крышки, наборы и данные для расчёта.
 
-## [Туба для косметики](https://redico.ru/produkciya/pack/tuba-dlya-kosmeticheskoy-produkcii/)
+## [«Статуэтки»](https://redico.ru/produkciya/home/statuetki/)
 
-Как испытать тубу для крема или геля. Проверяем корпус, донный шов после фасовки, крышку и подачу массы через штатный дозирующий узел.
 
-## [Упаковка Bag-in-Box](https://redico.ru/produkciya/pack/upakovka-bag-in-box/)
 
+## [Стеклянные фруктовницы](https://redico.ru/produkciya/home/steklyannye-fruktovnicy/)
 
 
-## [Сертификация упаковки для доставки еды](https://redico.ru/produkciya/pack/upakovka-dlya-dostavki-edy/)
 
+## [Стеклянные лимонадницы с краном](https://redico.ru/produkciya/home/steklyannye-limonadnicy-s-kranom/)
 
+Декларация на стеклянную лимонадницу с краном по п. 44.1 ПП № 2425. Код из 7013, ГОСТ 30407-2019, материалы крана и цена оформления.
 
-## [Упаковочная бумага](https://redico.ru/produkciya/pack/upakovochnaya-bumaga/)
+## [Стеллажи деревянные](https://redico.ru/produkciya/home/stellazhi-derevyannye/)
 
 
 
-## [Вакуумные пакеты](https://redico.ru/produkciya/pack/vakuumnye-pakety/)
+## [«Стеллажи для книг»](https://redico.ru/produkciya/home/stellazhi-dlya-knig/)
 
 
 
-## [Вакуумный пакет для пищевых продуктов](https://redico.ru/produkciya/pack/vakuumnyy-paket-dlya-pischevyh-produktov/)
+## [«Стеллажи угловые»](https://redico.ru/produkciya/home/stellazhi-uglovye/)
 
-
-
-## [Воздушно-пузырьковая плёнка](https://redico.ru/produkciya/pack/vozdushno-puzyrkovaya-plenka/)
-
-
-
-## [Впитывающие вкладыши для мясных лотков](https://redico.ru/produkciya/pack/vpityvayushchie-vkladyshi-dlya-myasnyh-lotkov/)
-
-
-
-## [Вспененный лоток для пищевых продуктов](https://redico.ru/produkciya/pack/vspenennyy-lotok-dlya-pischevyh-produktov/)
-
-
-
-## [Защитный уголок для упаковки](https://redico.ru/produkciya/pack/zaschitnyy-ugolok-dlya-upakovki/)
-
-Защитный уголок для упаковки: отказное письмо. Срок — 1–2 рабочих дня, стоимость от 5 600 ₽. Состав заявки и расчёт по описанию товара.
-
-## [Жестяная банка для консервов](https://redico.ru/produkciya/pack/zhestyanaya-banka-dlya-konservov/)
-
-
-
-## [Жестяная банка для напитков](https://redico.ru/produkciya/pack/zhestyanaya-banka-dlya-napitkov/)
-
-
-
-## [Жестяная банка с крышкой Easy Open](https://redico.ru/produkciya/pack/zhestyanaya-banka-s-kryshkoy-easy-open/)
-
-
-
-## [Жестяная банка](https://redico.ru/produkciya/pack/zhestyanaya-banka/)
-
-Как декларируют жестяные банки для пищевой и обычной непищевой продукции. Классификация по назначению, контроль корпуса, шва и крышки.
-
-## [Государственная регистрация](https://redico.ru/produkciya/sgr/)
-
-Сначала определите категорию по назначению и составу. Для проверки действующего документа подготовьте номер и сведения об изготовителе.
-
-## [Биологически активные добавки к пище (БАД)](https://redico.ru/produkciya/sgr/bady/)
-
-
-
-## [Декларация ТР ЕАЭС 044/2017 на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/deklaraciya-tr-eaes-044-2017/)
-
-
+Декларация для угловых стеллажей. Как оформить декларацию, какие образцы, способы испытаний, цена и сроки. от 17 100 ₽.
