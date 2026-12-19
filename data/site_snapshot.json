@@ -5,12 +5,12 @@
     "https://redico.ru/": {
       "title": "Сертификация продукции, испытания и лицензии | REDICO",
       "h1": "Сертификация продукции и услуг",
-      "sha256": "8a25940c07720b89d163b054f51840603b03080468a22dbf52da9bfb64283114"
+      "sha256": "0755d473350d161b0a2ad8be65ed3029521b071a85d0b908a97a47b098e3ec9e"
     },
     "https://redico.ru/deklaraciya/": {
       "title": "Декларация о соответствии ЕАЭС — оформление, цена и сроки в Москве",
       "h1": "Оформление декларации о соответствии ТР ТС и ЕАЭС",
-      "sha256": "8963d8b0d39db7ae0f3efc170c46a973a3855c59a0ae73b6e70328614658da8e"
+      "sha256": "611a359154c89076398fb0dbd33e7cdfddc84a659c48da67c79c36014c5e9c73"
     },
     "https://redico.ru/dobrovolnaya-sertifikaciya/": {
       "title": "Добровольная сертификация продукции и услуг — цены | REDICO",
@@ -120,7 +120,7 @@
     "https://redico.ru/otkaznoe-pismo/": {
       "title": "Отказное письмо на продукцию — проверка и оформление от 5 500 ₽",
       "h1": "Оформить отказное письмо на продукцию",
-      "sha256": "7c3cb944207821998357aa97a09ce9a2be2a326c75d7c6ada280560a51fd581c"
+      "sha256": "9bf3c7bfee5104c25281adf30cada7395dc306ed0dc8795cf7f47de5326f5a87"
     },
     "https://redico.ru/pasport-bezopasnosti-sds/": {
       "title": "Паспорт безопасности химической продукции SDS и MSDS | REDICO",
@@ -288,9 +288,9 @@
       "sha256": "1318c80f937110d0745ab7bf83f88187d4c9e4770416f12cd1d2ef9015e0d3dc"
     },
     "https://redico.ru/produkciya/food/": {
-      "title": "Декларация на продукты питания, СГР и сертификация | REDICO",
-      "h1": "Сертификация и декларирование продуктов питания",
-      "sha256": "d5b3f8dba10f5b2cc8cc7a7cc30893b0376a3a432ef59bb9756bcb1850516f6c"
+      "title": "Сертификация пищевой продукции и декларация соответствия | REDICO",
+      "h1": "Сертификация и декларирование пищевой продукции",
+      "sha256": "d2c363a1a24fc7a0c7f9ecb01ec21187f7bc72c97692f70ccf66fb4c3d069462"
     },
     "https://redico.ru/produkciya/food/bady-i-sportivnoe-pitanie/": {
       "title": "СГР на БАД и специализированное спортивное питание | REDICO",
@@ -450,7 +450,7 @@
     "https://redico.ru/protokol-ispytaniy/": {
       "title": "Протокол испытаний продукции — заказать или проверить | REDICO",
       "h1": "Протокол испытаний продукции",
-      "sha256": "8d57bfc6c226d21c64e9e92cfff20de2e36a8afc2cb0553ed37156e8a14ae9f2"
+      "sha256": "2e9bbdf473e99cb25a4ca5786513217baad3ede7b4c558bc3e150e0d6eac6f4f"
     },
     "https://redico.ru/razrabotka-obosnovaniya-bezopasnosti/": {
       "title": "Разработка обоснования безопасности оборудования | REDICO",
@@ -475,7 +475,7 @@
     "https://redico.ru/sertifikaciya-dlya-importerov/": {
       "title": "Сертификация импортной продукции для ввоза в ЕАЭС — REDICO",
       "h1": "Сертификация импортной продукции",
-      "sha256": "fed7798227aa1e43ebdc1bcb65335f1171558d1812cb353a6065bd39ab282fb4"
+      "sha256": "b24e74aae1f9c5381625c71cab7ddbeebf22ef9ce9b801525d775de465919751"
     },
     "https://redico.ru/sertifikaciya-dlya-inostrannyh-proizvoditeley/": {
       "title": "Сертификация иностранных производителей в ЕАЭС — EAC | REDICO",
@@ -515,7 +515,7 @@
     "https://redico.ru/sertifikaciya-oborudovaniya-pod-davleniem/": {
       "title": "Сертификация оборудования под давлением по ТР ТС 032/2013 | REDICO",
       "h1": "Сертификация оборудования под давлением по ТР ТС 032/2013",
-      "sha256": "e36634ba1b930e8664281c3d407c6d6fcd34e7a6c75eff4c2b95e6ee3f9a3a34"
+      "sha256": "ea452180c733fe9e15e109224df67d9913c2a87144327ce6e3ba9cb14f9f47ea"
     },
     "https://redico.ru/sertifikaciya-pod-svoim-brendom/": {
       "title": "Сертификация СТМ и декларация на товар под своим брендом | REDICO",
@@ -535,7 +535,7 @@
     "https://redico.ru/sertifikat-gost-r/": {
       "title": "Сертификат или декларация ГОСТ Р по ПП РФ № 2425 — цены | REDICO",
       "h1": "Сертификат и декларация ГОСТ Р по ПП РФ № 2425",
-      "sha256": "7e5b9b03bde23b55d0dfd02a35e2b09c4b02980c92af58f0eeea4de9a5e3f945"
+      "sha256": "5dc0119c0ab1b6f1d6aab32cc35308a059dba42d02480efebdc0b7c38cb44432"
     },
     "https://redico.ru/sertifikat-st-1/": {
       "title": "Сертификат СТ-1 — помощь в получении от 26 400 ₽ | REDICO",
@@ -545,7 +545,7 @@
     "https://redico.ru/sertifikat-tr-ts/": {
       "title": "Сертификат соответствия ТР ТС на продукцию — цена | REDICO",
       "h1": "Сертификат соответствия на продукцию по ТР ТС и ТР ЕАЭС",
-      "sha256": "79c473bd0c6cd27f475144f1a30f31991711742818f0fa5cace96cf9cda71aa4"
+      "sha256": "eae853fea66f65da075be9a45d27f3e4a58cb70aa0d4628bab884c1d5b03ba55"
     },
     "https://redico.ru/sertifikaty-proishozhdeniya/": {
       "title": "Сертификат происхождения товара — формы, сроки и проверка | REDICO",
@@ -555,7 +555,7 @@
     "https://redico.ru/sgr/": {
       "title": "СГР на продукцию — оформление свидетельства, цена | REDICO",
       "h1": "Свидетельство о государственной регистрации продукции (СГР)",
-      "sha256": "5e7a1329579e1597a61d10336f3c60f709d6d0102acd224b24670fb1f4ad2b11"
+      "sha256": "bee12d8509f9c8368372080cb1c5dc7730e8c2ddadbbc7bc89c14e644a29aa8c"
     },
     "https://redico.ru/tamozhennym-brokeram/": {
       "title": "Проверка документов для таможенных брокеров — ввоз в РФ | REDICO",
@@ -578,9 +578,9 @@
       "sha256": "8a8666aadac5bdf3b0b9ee43d269a6ab6e3d94e651e38a17e62354ba9b1d0f01"
     },
     "https://redico.ru/zaklyuchenie-fstek/": {
-      "title": "Идентификационное заключение ФСТЭК — цена, сроки и документы | REDICO",
+      "title": "Идентификационное заключение ФСТЭК — стоимость и сроки | REDICO",
       "h1": "Идентификационное заключение ФСТЭК",
-      "sha256": "8518ad55ae1eb6c97a7d938ce604035a5de4d75b0f1e5220ab301e0860692a84"
+      "sha256": "be70ecf411c36fee249034fa9bb0563024c47aaf07e0fb15e2a9f9587289622d"
     },
     "https://redico.ru/zaklyuchenie-fsvts/": {
       "title": "Заключение ФСВТС о назначении продукции | REDICO",
@@ -597,7 +597,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/deklaraciya/",
-      "first_observed_on": "2026-12-18"
+      "first_observed_on": "2026-12-19"
     },
     {
       "kind": "page_content_changed",
@@ -612,12 +612,22 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/otkaznoe-pismo/",
-      "first_observed_on": "2026-12-18"
+      "first_observed_on": "2026-12-19"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/food/",
+      "first_observed_on": "2026-12-19"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/protokol-ispytaniy/",
+      "first_observed_on": "2026-12-19"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikaciya-dlya-importerov/",
-      "first_observed_on": "2026-12-18"
+      "first_observed_on": "2026-12-19"
     },
     {
       "kind": "page_content_changed",
@@ -637,7 +647,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikaciya-oborudovaniya-pod-davleniem/",
-      "first_observed_on": "2026-12-18"
+      "first_observed_on": "2026-12-19"
     },
     {
       "kind": "page_content_changed",
@@ -651,13 +661,18 @@
     },
     {
       "kind": "page_content_changed",
+      "source_url": "https://redico.ru/sertifikat-gost-r/",
+      "first_observed_on": "2026-12-19"
+    },
+    {
+      "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikat-tr-ts/",
-      "first_observed_on": "2026-12-18"
+      "first_observed_on": "2026-12-19"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sgr/",
-      "first_observed_on": "2026-12-18"
+      "first_observed_on": "2026-12-19"
     },
     {
       "kind": "page_content_changed",
@@ -667,7 +682,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/zaklyuchenie-fstek/",
-      "first_observed_on": "2026-12-18"
+      "first_observed_on": "2026-12-19"
     },
     {
       "kind": "page_content_changed",
