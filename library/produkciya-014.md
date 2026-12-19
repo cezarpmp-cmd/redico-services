@@ -2,6 +2,186 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Крышки и укупорочные средства](https://redico.ru/produkciya/pack/kryshki-i-ukuporka/)
+
+
+
+## [Курьерский пакет](https://redico.ru/produkciya/pack/kurerskiy-paket/)
+
+
+
+## [Лотки из полистирола](https://redico.ru/produkciya/pack/lotki-iz-polistirola/)
+
+
+
+## [Лоток для мяса](https://redico.ru/produkciya/pack/lotok-dlya-myasa/)
+
+
+
+## [Лоток из ПЭТ](https://redico.ru/produkciya/pack/lotok-dlya-pischevyh-produktov-iz-pet/)
+
+
+
+## [Лоток под запайку](https://redico.ru/produkciya/pack/lotok-dlya-pischevyh-produktov-pod-zapayku/)
+
+
+
+## [Лоток для яиц](https://redico.ru/produkciya/pack/lotok-dlya-yaic/)
+
+
+
+## [Мешок для сахара](https://redico.ru/produkciya/pack/meshok-dlya-sahara/)
+
+
+
+## [Мешок с полиэтиленовым вкладышем](https://redico.ru/produkciya/pack/meshok-s-polietilenovym-vkladyshem/)
+
+
+
+## [Металлическая канистра](https://redico.ru/produkciya/pack/metallicheskaya-kanistra/)
+
+
+
+## [Металлическая крышка](https://redico.ru/produkciya/pack/metallicheskaya-kryshka/)
+
+
+
+## [Металлическое ведро](https://redico.ru/produkciya/pack/metallicheskoe-vedro/)
+
+
+
+## [Металлизированный дой-пак](https://redico.ru/produkciya/pack/metallizirovannyy-doy-pak/)
+
+
+
+## [Мягкий контейнер биг-бэг](https://redico.ru/produkciya/pack/myagkiy-konteyner-big-beg/)
+
+
+
+## [Когда запрашивают отказное письмо](https://redico.ru/produkciya/pack/otkaznoe-pismo/)
+
+
+
+## [Пакет с застёжкой зип-лок](https://redico.ru/produkciya/pack/paket-s-zastezhkoy-zip-lok/)
+
+
+
+## [Пакеты для льда](https://redico.ru/produkciya/pack/pakety-dlya-lda/)
+
+
+
+## [Пакеты с микроперфорацией для фруктов и овощей](https://redico.ru/produkciya/pack/pakety-s-mikroperforaciey-dlya-fruktov-i-ovoshchey/)
+
+
+
+## [ПЭТ-бутылка для молока](https://redico.ru/produkciya/pack/pet-butylka-dlya-moloka/)
+
+
+
+## [ПЭТ-бутылка для напитков](https://redico.ru/produkciya/pack/pet-butylka-dlya-napitkov/)
+
+
+
+## [ПЭТ-бутылка для питьевой воды](https://redico.ru/produkciya/pack/pet-butylka-dlya-pitevoy-vody/)
+
+
+
+## [ПЭТ-бутылка для растительного масла](https://redico.ru/produkciya/pack/pet-butylka-dlya-rastitelnogo-masla/)
+
+
+
+## [ПЭТ-бутылка с широким горлом](https://redico.ru/produkciya/pack/pet-butylka-s-shirokim-gorlom/)
+
+
+
+## [ПЭТ-бутылка](https://redico.ru/produkciya/pack/pet-butylka/)
+
+
+
+## [ПЭТ-бутылки и преформы](https://redico.ru/produkciya/pack/pet-butylki-i-preformy/)
+
+
+
+## [Пипетка для косметики](https://redico.ru/produkciya/pack/pipetka-dlya-kosmeticheskoy-produkcii/)
+
+
+
+## [Пищевая плёнка и фольга](https://redico.ru/produkciya/pack/pischevaya-plenka-i-folga/)
+
+
+
+## [Пищевая полиэтиленовая плёнка](https://redico.ru/produkciya/pack/pischevaya-plenka-iz-polietilena/)
+
+
+
+## [Пищевая плёнка из ПВХ](https://redico.ru/produkciya/pack/pischevaya-plenka-iz-pvh/)
+
+
+
+## [Пищевая плёнка](https://redico.ru/produkciya/pack/pischevaya-plenka/)
+
+
+
+## [Пищевая упаковка](https://redico.ru/produkciya/pack/pischevaya-upakovka/)
+
+Определите контактирующий слой, тип пищи, температуру фасовки и срок контакта. Крышки и вкладыши перечислите отдельно.
+
+## [Пищевое пластиковое ведро](https://redico.ru/produkciya/pack/pischevoe-plastikovoe-vedro/)
+
+
+
+## [Пищевые вкладыши для IBC](https://redico.ru/produkciya/pack/pischevye-vkladyshi-dlya-ibc/)
+
+
+
+## [Пластиковая бочка](https://redico.ru/produkciya/pack/plastikovaya-bochka/)
+
+
+
+## [Декларация на пластиковый контейнер для салатов](https://redico.ru/produkciya/pack/plastikovyy-konteyner-dlya-salatov/)
+
+
+
+## [Пластиковый контейнер под запайку](https://redico.ru/produkciya/pack/plastikovyy-konteyner-pod-zapayku/)
+
+
+
+## [Пластиковый контейнер с крышкой](https://redico.ru/produkciya/pack/plastikovyy-konteyner-s-kryshkoy/)
+
+
+
+## [Стакан из ПЭТ](https://redico.ru/produkciya/pack/plastikovyy-stakan-iz-pet/)
+
+
+
+## [Полипропиленовый стакан](https://redico.ru/produkciya/pack/plastikovyy-stakan-iz-polipropilena/)
+
+
+
+## [Полиэтиленовая плёнка в рукаве](https://redico.ru/produkciya/pack/polietilenovaya-plenka-rukav/)
+
+
+
+## [Полиэтиленовая термоусадочная плёнка](https://redico.ru/produkciya/pack/polietilenovaya-termousadochnaya-plenka/)
+
+
+
+## [Полимерная канистра](https://redico.ru/produkciya/pack/polimernaya-kanistra/)
+
+
+
+## [Полимерная крышка с дозатором](https://redico.ru/produkciya/pack/polimernaya-kryshka-s-dozatorom/)
+
+
+
+## [Полимерный флакон](https://redico.ru/produkciya/pack/polimernyy-flakon/)
+
+
+
+## [Полипропиленовый мешок](https://redico.ru/produkciya/pack/polipropilenovyy-meshok/)
+
+
+
 ## [Преформа для ПЭТ-бутылки](https://redico.ru/produkciya/pack/preforma-dlya-pet-butylki/)
 
 
@@ -219,185 +399,5 @@
 
 
 ## [Витамин D3](https://redico.ru/produkciya/sgr/vitamin-d3/)
-
-
-
-## [Вода артезианская питьевая](https://redico.ru/produkciya/sgr/voda-artezianskaya-pitevaya/)
-
-
-
-## [Вода питьевая для приготовления детского питания](https://redico.ru/produkciya/sgr/voda-pitevaya-dlya-prigotovleniya-detskogo-pitaniya/)
-
-
-
-## [Загрузка фильтрующая для воды](https://redico.ru/produkciya/sgr/zagruzka-filtruyuschaya-dlya-vody/)
-
-
-
-## [Транспорт, спецтехника и навесное оборудование](https://redico.ru/produkciya/spec/)
-
-Уточните, что поставляется отдельно от базовой машины. Для навесного оборудования опишите крепление, привод и совместимые модели.
-
-## [Автосцепка железнодорожная](https://redico.ru/produkciya/spec/avtoscepka-zheleznodorozhnaya/)
-
-
-
-## [Судовые](https://redico.ru/produkciya/spec/batareya-akkumulyatornaya-sudovaya/)
-
-
-
-## [Декларация ТР ТС 010/2011 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/deklaraciya-tr-ts-010-2011/)
-
-
-
-## [Декларация ТР ТС 014/2011 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/deklaraciya-tr-ts-014-2011/)
-
-
-
-## [Оборудование маломерных судов: что подлежит сертификации по ТР ТС 026/2012](https://redico.ru/produkciya/spec/deklaraciya-tr-ts-026-2012/)
-
-
-
-## [Компоненты тракторов: что сертифицируется по ТР ТС 031/2012](https://redico.ru/produkciya/spec/deklaraciya-tr-ts-031-2012/)
-
-
-
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/spec/dokumenty-i-ceny/)
-
-
-
-## [Лента разметочная дорожная](https://redico.ru/produkciya/spec/lenta-razmetochnaya-dorozhnaya/)
-
-
-
-## [Отказное письмо на транспорт и спецтехнику](https://redico.ru/produkciya/spec/otkaznoe-pismo/)
-
-
-
-## [Отражатель радиолокационный судовой](https://redico.ru/produkciya/spec/otrazhatel-radiolokacionnyy-sudovoy/)
-
-
-
-## [Отвал снегоуборочный навесной для трактора](https://redico.ru/produkciya/spec/otval-snegouborochnyy-navesnoy-dlya-traktora/)
-
-
-
-## [Навесной плуг](https://redico.ru/produkciya/spec/plug-navesnoy/)
-
-
-
-## [Сертификат ТР ТС 001/2011 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/sertifikat-tr-ts-001-2011/)
-
-
-
-## [Сертификат ТР ТС 003/2011 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/sertifikat-tr-ts-003-2011/)
-
-
-
-## [Сертификат ТР ТС 014/2011 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/sertifikat-tr-ts-014-2011/)
-
-
-
-## [Сертификат ТР ТС 026/2012 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/sertifikat-tr-ts-026-2012/)
-
-
-
-## [Сертификат ТР ТС 031/2012 на транспорт и спецтехнику](https://redico.ru/produkciya/spec/sertifikat-tr-ts-031-2012/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/spec/snegohody-i-vezdehody/)
-
-
-
-## [Транец лодочный](https://redico.ru/produkciya/spec/tranec-lodochnyy/)
-
-
-
-## [Вал отбора мощности трактора](https://redico.ru/produkciya/spec/val-otbora-moschnosti-traktora/)
-
-
-
-## [Спортивные товары и инвентарь](https://redico.ru/produkciya/sport/)
-
-Укажите вид спорта, возраст пользователя и допустимую нагрузку. Отдельно отметьте изделия, которые защищают от падения или удара.
-
-## [Альпинистская оттяжка](https://redico.ru/produkciya/sport/alpinistskaya-ottyazhka/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/sport/binokl/)
-
-
-
-## [Декларация ТР ТС 004/2011 и 020/2011 на спортивные товары](https://redico.ru/produkciya/sport/deklaraciya-tr-ts-004-2011-020-2011/)
-
-
-
-## [Декларация ТР ТС 017/2011 на спортивные товары](https://redico.ru/produkciya/sport/deklaraciya-tr-ts-017-2011/)
-
-
-
-## [Декларация ТР ТС 019/2011 на спортивные товары](https://redico.ru/produkciya/sport/deklaraciya-tr-ts-019-2011/)
-
-
-
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/sport/dokumenty-i-ceny/)
-
-
-
-## [Электроника для спорта и туризма](https://redico.ru/produkciya/sport/elektronnye-ustroystva-dlya-sporta-i-turizma/)
-
-
-
-## [EZ-гриф для штанги](https://redico.ru/produkciya/sport/ez-grif-dlya-shtangi/)
-
-
-
-## [Ласты детские](https://redico.ru/produkciya/sport/lasty-detskie/)
-
-
-
-## [Отказное письмо на спортивные товары](https://redico.ru/produkciya/sport/otkaznoe-pismo/)
-
-
-
-## [Профессиональная беговая дорожка](https://redico.ru/produkciya/sport/professionalnaya-begovaya-dorozhka/)
-
-
-
-## [Санки-коляска](https://redico.ru/produkciya/sport/sanki-kolyaska/)
-
-
-
-## [Сертификат ТР ТС 008/2011 на спортивные товары](https://redico.ru/produkciya/sport/sertifikat-tr-ts-008-2011/)
-
-
-
-## [Сертификат ТР ТС 017/2011 на спортивные товары](https://redico.ru/produkciya/sport/sertifikat-tr-ts-017-2011/)
-
-
-
-## [Сертификат ТР ТС 019/2011 на спортивные товары](https://redico.ru/produkciya/sport/sertifikat-tr-ts-019-2011/)
-
-
-
-## [Документы на спортивный инвентарь](https://redico.ru/produkciya/sport/sportivnyy-inventar/)
-
-
-
-## [Светоотражающий жилет](https://redico.ru/produkciya/sport/svetootrazhayuschiy-zhilet/)
-
-
-
-## [Тренажёры и спортивные комплексы](https://redico.ru/produkciya/sport/trenazhery-i-shvedskie-stenki/)
-
-
-
-## [Тренажёры и требования к ним](https://redico.ru/produkciya/sport/trenazhery/)
-
-
-
-## [Туристический котелок](https://redico.ru/produkciya/sport/turisticheskiy-kotelok/)
 
 

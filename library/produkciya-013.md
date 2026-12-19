@@ -2,6 +2,182 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Туристическая одежда, костюмы и текстиль](https://redico.ru/produkciya/light/turisticheskaya-odezhda-kostyumy-i-tekstil/)
+
+
+
+## [Сертификация валенок](https://redico.ru/produkciya/light/valenki/)
+
+
+
+## [«Вечерние и свадебные платья»](https://redico.ru/produkciya/light/vechernie-i-svadebnye-platya/)
+
+
+
+## [Верхняя одежда](https://redico.ru/produkciya/light/verhnyaya-odezhda/)
+
+Опишите верх, подкладку и утеплитель каждой модели. Укажите сезон, возраст и наличие заявленных защитных свойств.
+
+## [Медицинские изделия](https://redico.ru/produkciya/med/)
+
+Сопоставьте назначение в инструкции с описанием на упаковке. Отметьте принадлежности с собственными функциями.
+
+## [Аппарат магнитотерапии](https://redico.ru/produkciya/med/apparat-magnitoterapii/)
+
+
+
+## [Аппарат УЗИ ветеринарный](https://redico.ru/produkciya/med/apparat-uzi-veterinarnyy/)
+
+
+
+## [Автоклав медицинский](https://redico.ru/produkciya/med/avtoklav-medicinskiy/)
+
+
+
+## [Бандаж на плечевой сустав](https://redico.ru/produkciya/med/bandazh-na-plechevoy-sustav/)
+
+
+
+## [Декларация ТР ТС 004/2011 и 020/2011 на медицинские изделия](https://redico.ru/produkciya/med/deklaraciya-tr-ts-004-2011-020-2011/)
+
+
+
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/med/dokumenty-i-ceny/)
+
+
+
+## [Глюкометр](https://redico.ru/produkciya/med/glyukometr/)
+
+
+
+## [Лабораторные центрифуги](https://redico.ru/produkciya/med/laboratornye-centrifugi/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/med/medicinskaya-mebel/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/med/medicinskie-krovati/)
+
+
+
+## [Отказное письмо на медицинские изделия](https://redico.ru/produkciya/med/otkaznoe-pismo/)
+
+
+
+## [Регистрационное удостоверение Росздравнадзора (ИВД) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-ivd/)
+
+
+
+## [Регистрационное удостоверение Росздравнадзора (класс 1) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-1/)
+
+
+
+## [Регистрационное удостоверение Росздравнадзора (класс 2а) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-2a/)
+
+
+
+## [Регистрационное удостоверение Росздравнадзора (класс 2б) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-2b/)
+
+
+
+## [Ролик массажный](https://redico.ru/produkciya/med/rolik-massazhnyy/)
+
+
+
+## [СГР Роспотребнадзора на медицинские изделия](https://redico.ru/produkciya/med/sgr-rospotrebnadzora/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/med/shirma-medicinskaya/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/med/shtativ-dlya-infuziy/)
+
+
+
+## [Автоматический тонометр](https://redico.ru/produkciya/med/tonometr-avtomaticheskiy/)
+
+
+
+## [Радиооборудование и шифрование](https://redico.ru/produkciya/notif/)
+
+Подготовьте сведения о радиомодулях и функциях шифрования по каждой версии. Проверьте охват имеющихся записей.
+
+## [Декларация ССС на радиооборудование](https://redico.ru/produkciya/notif/deklaraciya-sss/)
+
+
+
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/notif/dokumenty-i-ceny/)
+
+
+
+## [GSM-репитер](https://redico.ru/produkciya/notif/gsm-repiter/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/notif/indukcionnaya-plita/)
+
+
+
+## [Криптомаршрутизатор](https://redico.ru/produkciya/notif/kriptomarshrutizator/)
+
+
+
+## [Криптошлюз](https://redico.ru/produkciya/notif/kriptoshlyuz/)
+
+
+
+## [Лицензия ФСБ на радиооборудование](https://redico.ru/produkciya/notif/licenziya-fsb/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/notif/mediakonverter/)
+
+
+
+## [Оптические и тепловизионные приборы](https://redico.ru/produkciya/notif/opticheskie-i-teplovizionnye-pribory/)
+
+
+
+## [Отказное письмо на радиооборудование](https://redico.ru/produkciya/notif/otkaznoe-pismo/)
+
+
+
+## [Промышленный маршрутизатор](https://redico.ru/produkciya/notif/promyshlennyy-marshrutizator/)
+
+
+
+## [Радиочастотный чип для маркировки животных](https://redico.ru/produkciya/notif/radiochastotnyy-chip-dlya-markirovki-zhivotnyh/)
+
+
+
+## [Разрешение на ввоз РЭС и ВЧУ на радиооборудование](https://redico.ru/produkciya/notif/razreshenie-na-vvoz-res-i-vchu/)
+
+
+
+## [Сертификат ССС на радиооборудование](https://redico.ru/produkciya/notif/sertifikat-sss/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/notif/sistema-hraneniya-dannyh/)
+
+
+
+## [Система подавления сигналов дронов](https://redico.ru/produkciya/notif/sistema-podavleniya-signalov-dronov/)
+
+
+
+## [Документы на умную розетку с Wi‑Fi](https://redico.ru/produkciya/notif/umnaya-rozetka-wi-fi/)
+
+
+
+## [Заключение ФСТЭК на радиооборудование](https://redico.ru/produkciya/notif/zaklyuchenie-fstek/)
+
+
+
 ## [Заключение ФСВТС на радиооборудование](https://redico.ru/produkciya/notif/zaklyuchenie-fsvts/)
 
 
@@ -223,181 +399,5 @@
 
 
 ## [Крышка твист-офф](https://redico.ru/produkciya/pack/kryshka-tvist-off/)
-
-
-
-## [Крышки и укупорочные средства](https://redico.ru/produkciya/pack/kryshki-i-ukuporka/)
-
-
-
-## [Курьерский пакет](https://redico.ru/produkciya/pack/kurerskiy-paket/)
-
-
-
-## [Лотки из полистирола](https://redico.ru/produkciya/pack/lotki-iz-polistirola/)
-
-
-
-## [Лоток для мяса](https://redico.ru/produkciya/pack/lotok-dlya-myasa/)
-
-
-
-## [Лоток из ПЭТ](https://redico.ru/produkciya/pack/lotok-dlya-pischevyh-produktov-iz-pet/)
-
-
-
-## [Лоток под запайку](https://redico.ru/produkciya/pack/lotok-dlya-pischevyh-produktov-pod-zapayku/)
-
-
-
-## [Лоток для яиц](https://redico.ru/produkciya/pack/lotok-dlya-yaic/)
-
-
-
-## [Мешок для сахара](https://redico.ru/produkciya/pack/meshok-dlya-sahara/)
-
-
-
-## [Мешок с полиэтиленовым вкладышем](https://redico.ru/produkciya/pack/meshok-s-polietilenovym-vkladyshem/)
-
-
-
-## [Металлическая канистра](https://redico.ru/produkciya/pack/metallicheskaya-kanistra/)
-
-
-
-## [Металлическая крышка](https://redico.ru/produkciya/pack/metallicheskaya-kryshka/)
-
-
-
-## [Металлическое ведро](https://redico.ru/produkciya/pack/metallicheskoe-vedro/)
-
-
-
-## [Металлизированный дой-пак](https://redico.ru/produkciya/pack/metallizirovannyy-doy-pak/)
-
-
-
-## [Мягкий контейнер биг-бэг](https://redico.ru/produkciya/pack/myagkiy-konteyner-big-beg/)
-
-
-
-## [Когда запрашивают отказное письмо](https://redico.ru/produkciya/pack/otkaznoe-pismo/)
-
-
-
-## [Пакет с застёжкой зип-лок](https://redico.ru/produkciya/pack/paket-s-zastezhkoy-zip-lok/)
-
-
-
-## [Пакеты для льда](https://redico.ru/produkciya/pack/pakety-dlya-lda/)
-
-
-
-## [Пакеты с микроперфорацией для фруктов и овощей](https://redico.ru/produkciya/pack/pakety-s-mikroperforaciey-dlya-fruktov-i-ovoshchey/)
-
-
-
-## [ПЭТ-бутылка для молока](https://redico.ru/produkciya/pack/pet-butylka-dlya-moloka/)
-
-
-
-## [ПЭТ-бутылка для напитков](https://redico.ru/produkciya/pack/pet-butylka-dlya-napitkov/)
-
-
-
-## [ПЭТ-бутылка для питьевой воды](https://redico.ru/produkciya/pack/pet-butylka-dlya-pitevoy-vody/)
-
-
-
-## [ПЭТ-бутылка для растительного масла](https://redico.ru/produkciya/pack/pet-butylka-dlya-rastitelnogo-masla/)
-
-
-
-## [ПЭТ-бутылка с широким горлом](https://redico.ru/produkciya/pack/pet-butylka-s-shirokim-gorlom/)
-
-
-
-## [ПЭТ-бутылка](https://redico.ru/produkciya/pack/pet-butylka/)
-
-
-
-## [ПЭТ-бутылки и преформы](https://redico.ru/produkciya/pack/pet-butylki-i-preformy/)
-
-
-
-## [Пипетка для косметики](https://redico.ru/produkciya/pack/pipetka-dlya-kosmeticheskoy-produkcii/)
-
-
-
-## [Пищевая плёнка и фольга](https://redico.ru/produkciya/pack/pischevaya-plenka-i-folga/)
-
-
-
-## [Пищевая полиэтиленовая плёнка](https://redico.ru/produkciya/pack/pischevaya-plenka-iz-polietilena/)
-
-
-
-## [Пищевая плёнка из ПВХ](https://redico.ru/produkciya/pack/pischevaya-plenka-iz-pvh/)
-
-
-
-## [Пищевая плёнка](https://redico.ru/produkciya/pack/pischevaya-plenka/)
-
-
-
-## [Пищевая упаковка](https://redico.ru/produkciya/pack/pischevaya-upakovka/)
-
-Определите контактирующий слой, тип пищи, температуру фасовки и срок контакта. Крышки и вкладыши перечислите отдельно.
-
-## [Пищевое пластиковое ведро](https://redico.ru/produkciya/pack/pischevoe-plastikovoe-vedro/)
-
-
-
-## [Пищевые вкладыши для IBC](https://redico.ru/produkciya/pack/pischevye-vkladyshi-dlya-ibc/)
-
-
-
-## [Пластиковая бочка](https://redico.ru/produkciya/pack/plastikovaya-bochka/)
-
-
-
-## [Пластиковый контейнер под запайку](https://redico.ru/produkciya/pack/plastikovyy-konteyner-pod-zapayku/)
-
-
-
-## [Пластиковый контейнер с крышкой](https://redico.ru/produkciya/pack/plastikovyy-konteyner-s-kryshkoy/)
-
-
-
-## [Стакан из ПЭТ](https://redico.ru/produkciya/pack/plastikovyy-stakan-iz-pet/)
-
-
-
-## [Полипропиленовый стакан](https://redico.ru/produkciya/pack/plastikovyy-stakan-iz-polipropilena/)
-
-
-
-## [Полиэтиленовая плёнка в рукаве](https://redico.ru/produkciya/pack/polietilenovaya-plenka-rukav/)
-
-
-
-## [Полиэтиленовая термоусадочная плёнка](https://redico.ru/produkciya/pack/polietilenovaya-termousadochnaya-plenka/)
-
-
-
-## [Полимерная канистра](https://redico.ru/produkciya/pack/polimernaya-kanistra/)
-
-
-
-## [Полимерная крышка с дозатором](https://redico.ru/produkciya/pack/polimernaya-kryshka-s-dozatorom/)
-
-
-
-## [Полимерный флакон](https://redico.ru/produkciya/pack/polimernyy-flakon/)
-
-
-
-## [Полипропиленовый мешок](https://redico.ru/produkciya/pack/polipropilenovyy-meshok/)
 
 

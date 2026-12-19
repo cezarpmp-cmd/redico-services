@@ -2,6 +2,162 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Сертификация сушилок для белья](https://redico.ru/produkciya/home/sushilki-dlya-belya/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/home/sushilki-dlya-obuvi/)
+
+
+
+## [Таблетки для посудомоечных машин](https://redico.ru/produkciya/home/tabletki-dlya-posudomoechnyh-mashin/)
+
+
+
+## [Сертификация тёрок и кухонных приспособлений](https://redico.ru/produkciya/home/terki-i-kuhonnye-gadzhety/)
+
+
+
+## [Термоконтейнеры](https://redico.ru/produkciya/home/termokonteynery/)
+
+
+
+## [Термокружки](https://redico.ru/produkciya/home/termokruzhki/)
+
+
+
+## [Термосы-чайники](https://redico.ru/produkciya/home/termosy-chayniki/)
+
+
+
+## [Детский термос](https://redico.ru/produkciya/home/termosy-detskie/)
+
+
+
+## [Термосы для еды](https://redico.ru/produkciya/home/termosy-dlya-edy/)
+
+
+
+## [Термосы для напитков](https://redico.ru/produkciya/home/termosy-dlya-napitkov/)
+
+
+
+## [Термосы походные](https://redico.ru/produkciya/home/termosy-pohodnye/)
+
+
+
+## [Термосы с помпой](https://redico.ru/produkciya/home/termosy-s-pompoy/)
+
+
+
+## [Термосы вакуумные](https://redico.ru/produkciya/home/termosy-vakuumnye/)
+
+
+
+## [Угловые диваны](https://redico.ru/produkciya/home/uglovye-divany/)
+
+
+
+## [Венчики](https://redico.ru/produkciya/home/venchiki/)
+
+
+
+## [Винные шкафы](https://redico.ru/produkciya/home/vinnye-shkafy/)
+
+
+
+## [Детские товары и игрушки](https://redico.ru/produkciya/kids/)
+
+Для игрушек укажите возраст и принцип действия, для посуды и одежды опишите материал и характер контакта.
+
+## [«Автокресло детское каркасное»](https://redico.ru/produkciya/kids/avtokreslo-detskoe-karkasnoe/)
+
+
+
+## [Автокресла с ISOFIX](https://redico.ru/produkciya/kids/avtokreslo-detskoe-s-krepleniem-isofix/)
+
+
+
+## [Автокресла i-Size](https://redico.ru/produkciya/kids/avtokreslo-detskoe-standarta-i-size/)
+
+
+
+## [Бизиборд развивающий](https://redico.ru/produkciya/kids/bizibord-razvivayuschiy/)
+
+
+
+## [Блочный конструктор](https://redico.ru/produkciya/kids/blochnyy-konstruktor/)
+
+
+
+## [Детское боди](https://redico.ru/produkciya/kids/bodi-detskoe/)
+
+
+
+## [Ботинки детские зимние](https://redico.ru/produkciya/kids/botinki-detskie-zimnie/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/kids/butylochki-dlya-kormleniya/)
+
+
+
+## [Декларация ТР ТС 004/2011 и 020/2011 на детские товары](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-004-2011-020-2011/)
+
+
+
+## [Декларация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-007-2011/)
+
+
+
+## [Деревянные игрушки](https://redico.ru/produkciya/kids/derevyannye-igrushki/)
+
+
+
+## [Деревянные пазлы-вкладыши](https://redico.ru/produkciya/kids/derevyannye-pazly-vkladyshi/)
+
+
+
+## [Детская мебель и предметы для детской комнаты](https://redico.ru/produkciya/kids/detskaya-mebel-i-predmety-detskoy-komnaty/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/kids/detskaya-mebel/)
+
+
+
+## [Детская обувь](https://redico.ru/produkciya/kids/detskaya-obuv/)
+
+Разделите модели по возрасту ребёнка и сезону. Укажите материалы верха, подкладки, стельки и подошвы для каждого артикула.
+
+## [Документы на детскую одежду](https://redico.ru/produkciya/kids/detskaya-odezhda/)
+
+
+
+## [Детская посуда и соски](https://redico.ru/produkciya/kids/detskaya-posuda-i-soski/)
+
+Укажите возраст ребёнка и состав каждого материала, который касается пищи или рта. Опишите способы нагрева и стерилизации.
+
+## [Детские горшки](https://redico.ru/produkciya/kids/detskie-gorshki/)
+
+
+
+## [Детские книги и издания](https://redico.ru/produkciya/kids/detskie-knigi-i-izdaniya/)
+
+
+
+## [Детские комбинезоны](https://redico.ru/produkciya/kids/detskie-kombinezony/)
+
+
+
+## [Детские кроватки](https://redico.ru/produkciya/kids/detskie-krovatki/)
+
+
+
+## [Детские матрасы](https://redico.ru/produkciya/kids/detskie-matrasy/)
+
+
+
 ## [Детские автокресла, автолюльки и бустеры](https://redico.ru/produkciya/kids/detskie-uderzhivayuschie-ustroystva/)
 
 
@@ -243,161 +399,5 @@
 
 
 ## [Поильники](https://redico.ru/produkciya/kids/poilnik-detskiy/)
-
-
-
-## [«Ученические портфели»](https://redico.ru/produkciya/kids/portfeli-uchenicheskie/)
-
-
-
-## [Силиконовые прорезыватели](https://redico.ru/produkciya/kids/prorezyvatel-silikonovyy/)
-
-
-
-## [Радиоуправляемые игрушки](https://redico.ru/produkciya/kids/radioupravlyaemye-igrushki/)
-
-
-
-## [Школьные ранцы и рюкзаки](https://redico.ru/produkciya/kids/rancy-i-ryukzaki-shkolnye/)
-
-
-
-## [Школьные ранцы](https://redico.ru/produkciya/kids/ranec-shkolnyy/)
-
-
-
-## [Развивающие коврики](https://redico.ru/produkciya/kids/razvivayuschie-kovriki/)
-
-
-
-## [Резиновая обувь детская](https://redico.ru/produkciya/kids/rezinovaya-obuv-detskaya/)
-
-
-
-## [Роботы-игрушки](https://redico.ru/produkciya/kids/roboty-igrushki/)
-
-
-
-## [Детские самокаты](https://redico.ru/produkciya/kids/samokat-detskiy/)
-
-
-
-## [Сандалии](https://redico.ru/produkciya/kids/sandalii-detskie/)
-
-
-
-## [Резиновые сапоги](https://redico.ru/produkciya/kids/sapogi-rezinovye-detskie/)
-
-
-
-## [Сертификат ТР ЕАЭС 042/2017 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-eaes-042-2017/)
-
-
-
-## [Сертификат ТР ТС 007/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-007-2011/)
-
-
-
-## [Сертификат ТР ТС 008/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-008-2011/)
-
-
-
-## [Сертификат ТР ТС 018/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-018-2011/)
-
-
-
-## [Сертификат ТР ТС 025/2012 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-025-2012/)
-
-
-
-## [СГР и последующая декларация](https://redico.ru/produkciya/kids/sgr-tr-ts-007-2011/)
-
-
-
-## [Школьная форма](https://redico.ru/produkciya/kids/shkolnaya-forma/)
-
-
-
-## [Школьная мебель](https://redico.ru/produkciya/kids/shkolnaya-mebel/)
-
-
-
-## [Слайм](https://redico.ru/produkciya/kids/slaym/)
-
-
-
-## [Слаймы и кинетический песок](https://redico.ru/produkciya/kids/slaymy-i-kineticheskiy-pesok/)
-
-
-
-## [Молочная соска](https://redico.ru/produkciya/kids/soska-molochnaya/)
-
-
-
-## [Соска-пустышка](https://redico.ru/produkciya/kids/soska-pustyshka/)
-
-
-
-## [Соски и пустышки](https://redico.ru/produkciya/kids/soski-i-pustyshki/)
-
-
-
-## [Стульчики для кормления](https://redico.ru/produkciya/kids/stulchiki-dlya-kormleniya/)
-
-
-
-## [Тапочки детские](https://redico.ru/produkciya/kids/tapochki-detskie/)
-
-
-
-## [Тарелки на присоске](https://redico.ru/produkciya/kids/tarelka-detskaya-na-prisoske/)
-
-
-
-## [Туфли школьные](https://redico.ru/produkciya/kids/tufli-shkolnye/)
-
-
-
-## [Валенки и сапоги](https://redico.ru/produkciya/kids/valenki-i-sapogi-detskie/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/kids/velosiped-detskiy-dvuhkolesnyy/)
-
-
-
-## [Трёхколёсные велосипеды](https://redico.ru/produkciya/kids/velosiped-detskiy-trehkolesnyy/)
-
-
-
-## [Верхняя одежда](https://redico.ru/produkciya/kids/verhnyaya-detskaya-odezhda/)
-
-
-
-## [Вязаные игрушки ручной работы](https://redico.ru/produkciya/kids/vyazanye-igrushki/)
-
-
-
-## [«Жилет светоотражающий детский»](https://redico.ru/produkciya/kids/zhilet-svetootrazhayuschiy-detskiy/)
-
-
-
-## [Подъёмное оборудование](https://redico.ru/produkciya/lift/)
-
-Уточните, что перемещает установка, как она закреплена и в каком составе поставляется. Отдельно опишите запасные части.
-
-## [Аквапарк — комплекс водных аттракционов](https://redico.ru/produkciya/lift/akvapark-kompleks-vodnyh-attrakcionov/)
-
-
-
-## [Аттракцион «Мельница»](https://redico.ru/produkciya/lift/attrakcion-melnica/)
-
-
-
-## [Блок аварийного питания лифта](https://redico.ru/produkciya/lift/blok-avariynogo-pitaniya-lifta/)
-
-
-
-## [Декларация ТР ЕАЭС 038/2016 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-eaes-038-2016/)
 
 

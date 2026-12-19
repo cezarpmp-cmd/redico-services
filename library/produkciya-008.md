@@ -2,6 +2,54 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [ТР ЕАЭС 047/2018 на алкогольную продукцию: что оформлять до 2027 года](https://redico.ru/produkciya/food/deklaraciya-tr-eaes-047-2018/)
+
+
+
+## [Декларация ТР ТС 021/2011, 022/2011 и 015/2011 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-015-2011/)
+
+
+
+## [Декларация ТР ТС 021/2011, 022/2011 и 023/2011 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-023-2011/)
+
+
+
+## [Декларация ТР ТС 021/2011, 022/2011 и 024/2011 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-024-2011/)
+
+
+
+## [Декларация ТР ТС 021/2011, 022/2011 и 029/2012 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-029-2012/)
+
+
+
+## [Декларация ТР ТС 021/2011, 022/2011 и 033/2013 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-033-2013/)
+
+
+
+## [Декларация ТР ТС 021/2011, 022/2011 и 034/2013 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-034-2013/)
+
+
+
+## [Декларация по ТР ТС 021/2011 и 022/2011](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011/)
+
+
+
+## [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 040/2016 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-040-2016/)
+
+
+
+## [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 044/2017 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-044-2017/)
+
+
+
+## [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 051/2021 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-051-2021/)
+
+
+
+## [Декларация ТР ТС 035/2014 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-035-2014/)
+
+
+
 ## [Документы, стоимость и сроки](https://redico.ru/produkciya/food/dokumenty-i-ceny/)
 
 
@@ -31,6 +79,14 @@
 
 
 ## [Хлопья овсяные](https://redico.ru/produkciya/food/hlopya-ovsyanye/)
+
+
+
+## [Декларация на хумус и растительные закуски](https://redico.ru/produkciya/food/humus-i-zakuski/)
+
+
+
+## [Оценка соответствия икры и рыбных деликатесов](https://redico.ru/produkciya/food/ikra-i-rybnye-delikatesy/)
 
 
 
@@ -94,11 +150,23 @@
 
 
 
+## [Оценка соответствия крем-мёда с добавками и без них](https://redico.ru/produkciya/food/krem-med/)
+
+
+
 ## [«Крупа гречневая»](https://redico.ru/produkciya/food/krupa-grechnevaya/)
 
 
 
 ## [О продукции](https://redico.ru/produkciya/food/krupa-risovaya/)
+
+
+
+## [Декларация на крупы быстрого приготовления](https://redico.ru/produkciya/food/krupy-bystrogo-prigotovleniya/)
+
+
+
+## [Декларирование кваса и ферментированных напитков](https://redico.ru/produkciya/food/kvas-i-fermentirovannye-napitki/)
 
 
 
@@ -110,7 +178,7 @@
 
 
 
-## [Молочные продукты ↗ Уточните долю молочных компонентов, технологию и условия хранения.](https://redico.ru/produkciya/food/molochnaya-produkciya/)
+## [О продукции](https://redico.ru/produkciya/food/molochnaya-produkciya/)
 
 
 
@@ -122,7 +190,7 @@
 
 
 
-## [Мясо и полуфабрикаты ↗ Опишите вид сырья, степень готовности и состав полуфабриката.](https://redico.ru/produkciya/food/myasnaya-produkciya/)
+## [О продукции](https://redico.ru/produkciya/food/myasnaya-produkciya/)
 
 
 
@@ -142,15 +210,15 @@
 
 
 
-## [Питьевая вода ↗ Опишите источник, обработку и назначение, в том числе возраст потребителя.](https://redico.ru/produkciya/food/pitevaya-i-mineralnaya-voda/)
-
-
-
 ## [Полуфабрикаты хлебобулочные замороженные Стадия готовности и холодовая цепь](https://redico.ru/produkciya/food/polufabrikaty-hlebobulochnye-zamorozhennye/)
 
 
 
 ## [О продукции](https://redico.ru/produkciya/food/polufabrikaty-i-gotovye-blyuda/)
+
+
+
+## [Декларирование попкорна](https://redico.ru/produkciya/food/popkorn/)
 
 
 
@@ -162,7 +230,11 @@
 
 
 
-## [Продукты питания и напитки](https://redico.ru/produkciya/food/produkty-pitaniya-i-napitki/)
+## [Документы на продукты и напитки](https://redico.ru/produkciya/food/produkty-pitaniya-i-napitki/)
+
+
+
+## [Декларация соответствия на пряники](https://redico.ru/produkciya/food/pryaniki/)
 
 
 
@@ -178,11 +250,11 @@
 
 
 
-## [Рыба и морепродукты ↗ Укажите вид рыбы, разделку, способ консервирования и упаковку.](https://redico.ru/produkciya/food/ryba-i-moreprodukty/)
-
-
-
 ## [СГР Роспотребнадзора на пищевую продукцию](https://redico.ru/produkciya/food/sgr-rospotrebnadzora/)
+
+
+
+## [Декларирование шоколада и какао-продуктов](https://redico.ru/produkciya/food/shokolad-i-kakao-produkty/)
 
 
 
@@ -190,11 +262,15 @@
 
 
 
-## [Соки и напитки ↗ Пришлите долю сока, состав, способ обработки и данные об упаковке.](https://redico.ru/produkciya/food/soki-i-bezalkogolnye-napitki/)
+## [О продукции](https://redico.ru/produkciya/food/soki-i-bezalkogolnye-napitki/)
 
 
 
 ## [О продукции](https://redico.ru/produkciya/food/soki-i-nektary-fruktovye/)
+
+
+
+## [Декларация соответствия на пищевую соль](https://redico.ru/produkciya/food/sol-pischevaya/)
 
 
 
@@ -230,6 +306,14 @@
 
 
 
+## [Декларация на творожные десерты](https://redico.ru/produkciya/food/tvorozhnye-deserty/)
+
+
+
+## [Декларирование уксуса и пищевых кислот](https://redico.ru/produkciya/food/uksus-i-pischevye-kisloty/)
+
+
+
 ## [О продукции](https://redico.ru/produkciya/food/uksus-yablochnyy/)
 
 
@@ -243,6 +327,10 @@
 
 
 ## [Йогурт с наполнителем](https://redico.ru/produkciya/food/yogurt-s-napolnitelem/)
+
+
+
+## [Декларирование замороженной выпечки](https://redico.ru/produkciya/food/zamorozhennaya-vypechka/)
 
 
 
@@ -311,93 +399,5 @@
 
 
 ## [Полиэтиленовый отвод](https://redico.ru/produkciya/gostr/polietilenovyy-otvod/)
-
-
-
-## [никель-кадмиевых батарей](https://redico.ru/produkciya/gostr/schelochnoy-nikel-kadmievyy-akkumulyator/)
-
-
-
-## [Сертификат ГОСТ Р (ПП РФ 2425) на продукцию из перечней ПП РФ № 2425](https://redico.ru/produkciya/gostr/sertifikat-gost-r-pp-rf-2425/)
-
-
-
-## [Масляный трансформатор](https://redico.ru/produkciya/gostr/transformator-silovoy-maslyanyy/)
-
-
-
-## [Сухой силовой трансформатор](https://redico.ru/produkciya/gostr/transformator-silovoy-suhoy/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/gostr/transformator-toka/)
-
-
-
-## [Товары для дома](https://redico.ru/produkciya/home/)
-
-Для посуды укажите возраст и условия контакта с пищей. Для мебели уточните назначение помещения и пользователя.
-
-## [Антибактериальные средства для мытья посуды](https://redico.ru/produkciya/home/antibakterialnye-sredstva-dlya-mytya-posudy/)
-
-
-
-## [Бальзамы для мытья посуды](https://redico.ru/produkciya/home/balzamy-dlya-mytya-posudy/)
-
-
-
-## [Банки для хранения керамические](https://redico.ru/produkciya/home/banki-dlya-hraneniya-keramicheskie/)
-
-
-
-## [Банки для хранения пластиковые](https://redico.ru/produkciya/home/banki-dlya-hraneniya-plastikovye/)
-
-
-
-## [Банки для хранения стеклянные с крышкой](https://redico.ru/produkciya/home/banki-dlya-hraneniya-steklyannye-s-kryshkoy/)
-
-
-
-## [Банки для хранения вакуумные](https://redico.ru/produkciya/home/banki-dlya-hraneniya-vakuumnye/)
-
-
-
-## [Банки для сыпучих продуктов](https://redico.ru/produkciya/home/banki-dlya-sypuchih-produktov/)
-
-
-
-## [Банки герметичные](https://redico.ru/produkciya/home/banki-germetichnye/)
-
-
-
-## [Банки с дозатором](https://redico.ru/produkciya/home/banki-s-dozatorom/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/home/bespruzhinnye-matrasy/)
-
-
-
-## [Блинные сковороды](https://redico.ru/produkciya/home/blinnye-skovorody/)
-
-
-
-## [Бокалы для коктейлей](https://redico.ru/produkciya/home/bokaly-dlya-kokteyley/)
-
-
-
-## [Бокалы для пива](https://redico.ru/produkciya/home/bokaly-dlya-piva/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/home/bokaly-dlya-shampanskogo/)
-
-
-
-## [Бокалы для вина](https://redico.ru/produkciya/home/bokaly-dlya-vina/)
-
-
-
-## [Чайные сервизы детские](https://redico.ru/produkciya/home/chaynye-servizy-detskie/)
 
 

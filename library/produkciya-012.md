@@ -2,6 +2,162 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [«Ученические портфели»](https://redico.ru/produkciya/kids/portfeli-uchenicheskie/)
+
+
+
+## [Силиконовые прорезыватели](https://redico.ru/produkciya/kids/prorezyvatel-silikonovyy/)
+
+
+
+## [Радиоуправляемые игрушки](https://redico.ru/produkciya/kids/radioupravlyaemye-igrushki/)
+
+
+
+## [Школьные ранцы и рюкзаки](https://redico.ru/produkciya/kids/rancy-i-ryukzaki-shkolnye/)
+
+
+
+## [Школьные ранцы](https://redico.ru/produkciya/kids/ranec-shkolnyy/)
+
+
+
+## [Развивающие коврики](https://redico.ru/produkciya/kids/razvivayuschie-kovriki/)
+
+
+
+## [Резиновая обувь детская](https://redico.ru/produkciya/kids/rezinovaya-obuv-detskaya/)
+
+
+
+## [Роботы-игрушки](https://redico.ru/produkciya/kids/roboty-igrushki/)
+
+
+
+## [Детские самокаты](https://redico.ru/produkciya/kids/samokat-detskiy/)
+
+
+
+## [Сандалии](https://redico.ru/produkciya/kids/sandalii-detskie/)
+
+
+
+## [Резиновые сапоги](https://redico.ru/produkciya/kids/sapogi-rezinovye-detskie/)
+
+
+
+## [Сертификат ТР ЕАЭС 042/2017 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-eaes-042-2017/)
+
+
+
+## [Сертификат ТР ТС 007/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-007-2011/)
+
+
+
+## [Сертификат ТР ТС 008/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-008-2011/)
+
+
+
+## [Сертификат ТР ТС 018/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-018-2011/)
+
+
+
+## [Сертификат ТР ТС 025/2012 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-025-2012/)
+
+
+
+## [СГР и последующая декларация](https://redico.ru/produkciya/kids/sgr-tr-ts-007-2011/)
+
+
+
+## [Школьная форма](https://redico.ru/produkciya/kids/shkolnaya-forma/)
+
+
+
+## [Школьная мебель](https://redico.ru/produkciya/kids/shkolnaya-mebel/)
+
+
+
+## [Слайм](https://redico.ru/produkciya/kids/slaym/)
+
+
+
+## [Слаймы и кинетический песок](https://redico.ru/produkciya/kids/slaymy-i-kineticheskiy-pesok/)
+
+
+
+## [Молочная соска](https://redico.ru/produkciya/kids/soska-molochnaya/)
+
+
+
+## [Соска-пустышка](https://redico.ru/produkciya/kids/soska-pustyshka/)
+
+
+
+## [Соски и пустышки](https://redico.ru/produkciya/kids/soski-i-pustyshki/)
+
+
+
+## [Стульчики для кормления](https://redico.ru/produkciya/kids/stulchiki-dlya-kormleniya/)
+
+
+
+## [Тапочки детские](https://redico.ru/produkciya/kids/tapochki-detskie/)
+
+
+
+## [Тарелки на присоске](https://redico.ru/produkciya/kids/tarelka-detskaya-na-prisoske/)
+
+
+
+## [Туфли школьные](https://redico.ru/produkciya/kids/tufli-shkolnye/)
+
+
+
+## [Валенки и сапоги](https://redico.ru/produkciya/kids/valenki-i-sapogi-detskie/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/kids/velosiped-detskiy-dvuhkolesnyy/)
+
+
+
+## [Трёхколёсные велосипеды](https://redico.ru/produkciya/kids/velosiped-detskiy-trehkolesnyy/)
+
+
+
+## [Верхняя одежда](https://redico.ru/produkciya/kids/verhnyaya-detskaya-odezhda/)
+
+
+
+## [Вязаные игрушки ручной работы](https://redico.ru/produkciya/kids/vyazanye-igrushki/)
+
+
+
+## [«Жилет светоотражающий детский»](https://redico.ru/produkciya/kids/zhilet-svetootrazhayuschiy-detskiy/)
+
+
+
+## [Подъёмное оборудование](https://redico.ru/produkciya/lift/)
+
+Уточните, что перемещает установка, как она закреплена и в каком составе поставляется. Отдельно опишите запасные части.
+
+## [Аквапарк — комплекс водных аттракционов](https://redico.ru/produkciya/lift/akvapark-kompleks-vodnyh-attrakcionov/)
+
+
+
+## [Аттракцион «Мельница»](https://redico.ru/produkciya/lift/attrakcion-melnica/)
+
+
+
+## [Блок аварийного питания лифта](https://redico.ru/produkciya/lift/blok-avariynogo-pitaniya-lifta/)
+
+
+
+## [Декларация ТР ЕАЭС 038/2016 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-eaes-038-2016/)
+
+
+
 ## [Декларация ТР ТС 004/2011 и 020/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-ts-004-2011-020-2011/)
 
 
@@ -102,6 +258,10 @@
 
 
 
+## [Сертификация флисовой одежды](https://redico.ru/produkciya/light/flisovaya-odezhda/)
+
+
+
 ## [Футболка хлопковая](https://redico.ru/produkciya/light/futbolka-hlopkovaya/)
 
 
@@ -119,6 +279,10 @@
 
 
 ## [О продукции](https://redico.ru/produkciya/light/golovnye-ubory-i-aksessuary/)
+
+
+
+## [Сертификация горнолыжных костюмов](https://redico.ru/produkciya/light/gornolyzhnye-kostyumy/)
 
 
 
@@ -202,11 +366,19 @@
 
 
 
+## [Сертификация швейной фурнитуры](https://redico.ru/produkciya/light/shveynaya-furnitura/)
+
+
+
 ## [Скатерть-клеёнка](https://redico.ru/produkciya/light/skatert-kleenka/)
 
 
 
 ## [О продукции](https://redico.ru/produkciya/light/specodezhda/)
+
+
+
+## [Сертификация спортивной обуви](https://redico.ru/produkciya/light/sportivnaya-obuv/)
 
 
 
@@ -227,177 +399,5 @@
 
 
 ## [Туфли лодочки](https://redico.ru/produkciya/light/tufli-lodochki/)
-
-
-
-## [Туристическая одежда, костюмы и текстиль](https://redico.ru/produkciya/light/turisticheskaya-odezhda-kostyumy-i-tekstil/)
-
-
-
-## [«Вечерние и свадебные платья»](https://redico.ru/produkciya/light/vechernie-i-svadebnye-platya/)
-
-
-
-## [Верхняя одежда](https://redico.ru/produkciya/light/verhnyaya-odezhda/)
-
-Опишите верх, подкладку и утеплитель каждой модели. Укажите сезон, возраст и наличие заявленных защитных свойств.
-
-## [Медицинские изделия](https://redico.ru/produkciya/med/)
-
-Сопоставьте назначение в инструкции с описанием на упаковке. Отметьте принадлежности с собственными функциями.
-
-## [Аппарат магнитотерапии](https://redico.ru/produkciya/med/apparat-magnitoterapii/)
-
-
-
-## [Аппарат УЗИ ветеринарный](https://redico.ru/produkciya/med/apparat-uzi-veterinarnyy/)
-
-
-
-## [Автоклав медицинский](https://redico.ru/produkciya/med/avtoklav-medicinskiy/)
-
-
-
-## [Бандаж на плечевой сустав](https://redico.ru/produkciya/med/bandazh-na-plechevoy-sustav/)
-
-
-
-## [Декларация ТР ТС 004/2011 и 020/2011 на медицинские изделия](https://redico.ru/produkciya/med/deklaraciya-tr-ts-004-2011-020-2011/)
-
-
-
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/med/dokumenty-i-ceny/)
-
-
-
-## [Глюкометр](https://redico.ru/produkciya/med/glyukometr/)
-
-
-
-## [Лабораторные центрифуги](https://redico.ru/produkciya/med/laboratornye-centrifugi/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/med/medicinskaya-mebel/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/med/medicinskie-krovati/)
-
-
-
-## [Отказное письмо на медицинские изделия](https://redico.ru/produkciya/med/otkaznoe-pismo/)
-
-
-
-## [Регистрационное удостоверение Росздравнадзора (ИВД) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-ivd/)
-
-
-
-## [Регистрационное удостоверение Росздравнадзора (класс 1) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-1/)
-
-
-
-## [Регистрационное удостоверение Росздравнадзора (класс 2а) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-2a/)
-
-
-
-## [Регистрационное удостоверение Росздравнадзора (класс 2б) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-2b/)
-
-
-
-## [Ролик массажный](https://redico.ru/produkciya/med/rolik-massazhnyy/)
-
-
-
-## [СГР Роспотребнадзора на медицинские изделия](https://redico.ru/produkciya/med/sgr-rospotrebnadzora/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/med/shirma-medicinskaya/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/med/shtativ-dlya-infuziy/)
-
-
-
-## [Автоматический тонометр](https://redico.ru/produkciya/med/tonometr-avtomaticheskiy/)
-
-
-
-## [Радиооборудование и шифрование](https://redico.ru/produkciya/notif/)
-
-Подготовьте сведения о радиомодулях и функциях шифрования по каждой версии. Проверьте охват имеющихся записей.
-
-## [Декларация ССС на радиооборудование](https://redico.ru/produkciya/notif/deklaraciya-sss/)
-
-
-
-## [Документы, стоимость и сроки](https://redico.ru/produkciya/notif/dokumenty-i-ceny/)
-
-
-
-## [GSM-репитер](https://redico.ru/produkciya/notif/gsm-repiter/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/notif/indukcionnaya-plita/)
-
-
-
-## [Криптомаршрутизатор](https://redico.ru/produkciya/notif/kriptomarshrutizator/)
-
-
-
-## [Криптошлюз](https://redico.ru/produkciya/notif/kriptoshlyuz/)
-
-
-
-## [Лицензия ФСБ на радиооборудование](https://redico.ru/produkciya/notif/licenziya-fsb/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/notif/mediakonverter/)
-
-
-
-## [Оптические и тепловизионные приборы](https://redico.ru/produkciya/notif/opticheskie-i-teplovizionnye-pribory/)
-
-
-
-## [Отказное письмо на радиооборудование](https://redico.ru/produkciya/notif/otkaznoe-pismo/)
-
-
-
-## [Промышленный маршрутизатор](https://redico.ru/produkciya/notif/promyshlennyy-marshrutizator/)
-
-
-
-## [Радиочастотный чип для маркировки животных](https://redico.ru/produkciya/notif/radiochastotnyy-chip-dlya-markirovki-zhivotnyh/)
-
-
-
-## [Разрешение на ввоз РЭС и ВЧУ на радиооборудование](https://redico.ru/produkciya/notif/razreshenie-na-vvoz-res-i-vchu/)
-
-
-
-## [Сертификат ССС на радиооборудование](https://redico.ru/produkciya/notif/sertifikat-sss/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/notif/sistema-hraneniya-dannyh/)
-
-
-
-## [Система подавления сигналов дронов](https://redico.ru/produkciya/notif/sistema-podavleniya-signalov-dronov/)
-
-
-
-## [Документы на умную розетку с Wi‑Fi](https://redico.ru/produkciya/notif/umnaya-rozetka-wi-fi/)
-
-
-
-## [Заключение ФСТЭК на радиооборудование](https://redico.ru/produkciya/notif/zaklyuchenie-fstek/)
 
 

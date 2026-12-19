@@ -390,14 +390,14 @@
 
 
 
+## [Проверка требований к щелочному моющему концентрату](https://redico.ru/produkciya/chem/schelochnoy-moyuschiy-koncentrat/)
+
+
+
 ## [Сертификат ТР ЕАЭС 043/2017 на химическую продукцию](https://redico.ru/produkciya/chem/sertifikat-tr-eaes-043-2017/)
 
 
 
 ## [Сертификат ТР ТС 006/2011 на химическую продукцию](https://redico.ru/produkciya/chem/sertifikat-tr-ts-006-2011/)
-
-
-
-## [СГР Роспотребнадзора на химическую продукцию](https://redico.ru/produkciya/chem/sgr-rospotrebnadzora/)
 
 

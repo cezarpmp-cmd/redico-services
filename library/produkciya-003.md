@@ -2,6 +2,10 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [СГР Роспотребнадзора на химическую продукцию](https://redico.ru/produkciya/chem/sgr-rospotrebnadzora/)
+
+
+
 ## [О продукции](https://redico.ru/produkciya/chem/silikonovyy-germetik/)
 
 
@@ -286,6 +290,10 @@
 
 
 
+## [Декларация на увлажняющий крем для лица](https://redico.ru/produkciya/cosm/uvlazhnyayuschiy-krem-dlya-lica/)
+
+
+
 ## [Влажные салфетки детские ↗](https://redico.ru/produkciya/cosm/vlazhnye-salfetki-detskie/)
 
 
@@ -391,13 +399,5 @@
 Сертификация бытовой техники. Помогаем определить объём работ по конкретным моделям и условиям поставки.
 
 ## [Бытовой оверлок](https://redico.ru/produkciya/elec/bytovoy-overlok/)
-
-
-
-## [Бытовой тестомес](https://redico.ru/produkciya/elec/bytovoy-testomes/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/elec/bytovye-elektronnye-vesy/)
 
 

@@ -2,6 +2,30 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [«Модуль SFP»](https://redico.ru/produkciya/elec/modul-sfp/)
+
+
+
+## [«Монитор для работы с графикой»](https://redico.ru/produkciya/elec/monitor-dlya-raboty-s-grafikoy/)
+
+
+
+## [«Монитор с USB-C»](https://redico.ru/produkciya/elec/monitor-s-usb-c/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/elec/monitory/)
+
+
+
+## [Мороженица](https://redico.ru/produkciya/elec/morozhenica/)
+
+
+
+## [Морозильник малогабаритный](https://redico.ru/produkciya/elec/morozilnik-malogabaritnyy/)
+
+
+
 ## [Морозильник вертикальный](https://redico.ru/produkciya/elec/morozilnik-vertikalnyy/)
 
 
@@ -354,6 +378,10 @@
 
 
 
+## [Сертификация студийного освещения](https://redico.ru/produkciya/elec/studiynoe-osveschenie/)
+
+
+
 ## [О продукции](https://redico.ru/produkciya/elec/sushilka-dlya-ovoschey-i-fruktov/)
 
 
@@ -371,33 +399,5 @@
 
 
 ## [Техника для дома](https://redico.ru/produkciya/elec/tehnika-dlya-doma/)
-
-
-
-## [Техника для ванной и постирочной](https://redico.ru/produkciya/elec/tehnika-dlya-vannoy/)
-
-
-
-## [Телескопическая кухонная вытяжка](https://redico.ru/produkciya/elec/teleskopicheskaya-kuhonnaya-vytyazhka/)
-
-
-
-## [Телевизор LED](https://redico.ru/produkciya/elec/televizor-led/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/elec/teploventilyator/)
-
-
-
-## [Термопот](https://redico.ru/produkciya/elec/termopot/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/elec/tochki-dostupa/)
-
-
-
-## [Торговая электроника и терминалы](https://redico.ru/produkciya/elec/torgovaya-elektronika-i-terminaly/)
 
 

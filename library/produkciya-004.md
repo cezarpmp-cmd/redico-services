@@ -2,6 +2,14 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Бытовой тестомес](https://redico.ru/produkciya/elec/bytovoy-testomes/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/elec/bytovye-elektronnye-vesy/)
+
+
+
 ## [Чайник электрический дорожный](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-dorozhnyy/)
 
 
@@ -71,6 +79,10 @@
 
 
 ## [Духовой шкаф с пиролитической очисткой](https://redico.ru/produkciya/elec/duhovoy-shkaf-s-piroliticheskoy-ochistkoy/)
+
+
+
+## [Сертификация духовых шкафов и варочных панелей](https://redico.ru/produkciya/elec/duhovye-shkafy-i-paneli/)
 
 
 
@@ -146,6 +158,10 @@
 
 
 
+## [Сертификация фото- и видеотехники](https://redico.ru/produkciya/elec/foto-i-videotehnika/)
+
+
+
 ## [Гаджеты и цифровые устройства](https://redico.ru/produkciya/elec/gadzhety-i-cifrovye-ustroystva/)
 
 
@@ -199,6 +215,10 @@
 
 
 ## [О продукции](https://redico.ru/produkciya/elec/igrovye-konsoli/)
+
+
+
+## [Сертификация настольных индукционных плиток](https://redico.ru/produkciya/elec/indukcionnye-plitki/)
 
 
 
@@ -342,6 +362,10 @@
 
 
 
+## [Сертификация микрофонов и аудиотехники](https://redico.ru/produkciya/elec/mikrofony-i-audiotehnika/)
+
+
+
 ## [Микрофоны](https://redico.ru/produkciya/elec/mikrofony/)
 
 
@@ -375,29 +399,5 @@
 
 
 ## [Мобильный кондиционер](https://redico.ru/produkciya/elec/mobilnyy-kondicioner/)
-
-
-
-## [«Модуль SFP»](https://redico.ru/produkciya/elec/modul-sfp/)
-
-
-
-## [«Монитор для работы с графикой»](https://redico.ru/produkciya/elec/monitor-dlya-raboty-s-grafikoy/)
-
-
-
-## [«Монитор с USB-C»](https://redico.ru/produkciya/elec/monitor-s-usb-c/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/elec/monitory/)
-
-
-
-## [Мороженица](https://redico.ru/produkciya/elec/morozhenica/)
-
-
-
-## [Морозильник малогабаритный](https://redico.ru/produkciya/elec/morozilnik-malogabaritnyy/)
 
 
