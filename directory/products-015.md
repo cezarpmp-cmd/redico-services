@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Косметические аксессуары и наборы](https://redico.ru/produkciya/cosm/kosmeticheskie-aksessuary-i-nabory/)
 - [Косметические средства: общие карточки](https://redico.ru/produkciya/cosm/kosmeticheskie-sredstva-obschie-kartochki/)
 - [Косметический карандаш — декларация и испытания](https://redico.ru/produkciya/cosm/kosmeticheskiy-karandash/)
 - [Косметический концентрат — декларация и оформление](https://redico.ru/produkciya/cosm/kosmeticheskiy-koncentrat/)
@@ -151,4 +152,3 @@
 - [Охлаждающий крем для ног — декларация и испытания](https://redico.ru/produkciya/cosm/ohlazhdayuschiy-krem-dlya-nog/)
 - [Декларация на охлаждающий лосьон после загара по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/ohlazhdayuschiy-loson-posle-zagara/)
 - [Ополаскиватель для полости рта антибактериальный — сертификация и оформление](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-antibakterialnyy/)
-- [Ополаскиватель для полости рта без спирта — сертификация и оформление](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-bez-spirta/)

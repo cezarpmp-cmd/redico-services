@@ -87,6 +87,7 @@
 - [Напольный отпариватель для одежды](https://redico.ru/produkciya/elec/napolnyy-otparivatel-dlya-odezhdy/)
 - [Нужен ли сертификат на СИЗ, спецодежду и медтовары](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-siz-i-medtovary/)
 - [Нужен ли сертификат на мебель и домашний текстиль](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-mebel-i-tekstil/)
+- [Нужен ли сертификат на одежду и обувь для собак и кошек?](https://redico.ru/enciklopediya-sertifikacii-produkcii/zootovary-odezhda-i-obuv-dlya-zhivotnyh/)
 - [Нужен ли сертификат на одежду, обувь и аксессуары](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-odezhdu-i-aksessuary/)
 - [Область применения ТР ТС 007: что входит и что исключено](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-oblast-primeneniya-i-isklyucheniya/)
 - [Обои текстильные — сертификация и испытания](https://redico.ru/produkciya/build/oboi-tekstilnye/)
@@ -151,4 +152,3 @@
 - [Подтверждение соответствия одежды и текстильных изделий по ТР ТС 017/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-tekstil-i-odezhda/)
 - [Подтверждение соответствия постельного белья и домашнего текстиля](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-postelnoe-bele-i-domashniy-tekstil/)
 - [Полки для обуви — декларация и испытания](https://redico.ru/produkciya/home/polki-dlya-obuvi/)
-- [Полки и шкафы для обуви](https://redico.ru/produkciya/home/polki-i-shkafy-dlya-obuvi/)

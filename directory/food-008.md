@@ -2,6 +2,8 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Электрическая помпа для питьевой воды — сертификат и санитарные подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-pompa-dlya-vody/)
+- [Электрическая яйцеварка — сертификат, испытания и требования к ввозу](https://redico.ru/produkciya/elec/elektricheskaya-yaytsevarka/)
 - [Электрические грелки, одеяла и матрацы: сертификация по ТР ТС 004/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-91-07-obogrev-tela/)
 - [Электрические параметры источника света по ГОСТ 17616-2025](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-17616-2025-elektricheskie-parametry-istochnika-sveta/)
 - [Электрический автомат для надевания бахил. Что проверить перед ввозом?](https://redico.ru/produkciya/equip/elektricheskiy-avtomat-dlya-nadevaniya-bahil/)

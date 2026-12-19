@@ -2,6 +2,8 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Радионяня — сертификация при ввозе](https://redico.ru/produkciya/notif/radionyanya/)
+- [Радиостанции и радиоэлектронные средства](https://redico.ru/produkciya/notif/radiostancii-i-radioelektronnye-sredstva/)
 - [Радиостанция LPD/PMR — проверка условий ввоза и подтверждения соответствия на РЭС и ВЧУ](https://redico.ru/produkciya/notif/radiostanciya-lpd-pmr/)
 - [Радиостанция Си-Би диапазона — проверка условий ввоза и подтверждения соответствия на РЭС и ВЧУ](https://redico.ru/produkciya/notif/radiostanciya-si-bi-diapazona/)
 - [Радиостанция для такси — проверка условий ввоза и подтверждения соответствия на РЭС и ВЧУ](https://redico.ru/produkciya/notif/radiostanciya-dlya-taksi/)
@@ -150,5 +152,3 @@
 - [Сертификация производства: что это и чем отличается от сертификации продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-proizvodstva/)
 - [Сертификация пултрузионных композитных профилей по ПП 2425: ГОСТ 33344-2015](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-profili-pultruzionnye/)
 - [Сертификация роутеров и сетевого оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-routerov/)
-- [Сертификация саморасширяющейся ленты ПСУЛ](https://redico.ru/produkciya/build/lenta-psul/)
-- [Сертификация светодиодных ламп и светильников](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-svetodiodnyh-lamp/)

@@ -2,6 +2,10 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Перечень стандартов к ТР ТС 021/2011 и выбор методов испытаний](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-021-perechni-standartov-i-metody-ispytaniy/)
+- [Периферия для компьютеров: сертификация по ТР ТС 004/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-91-20-periferiya-pevm/)
+- [Печенье для детского питания — СГР, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/pechene-dlya-detskogo-pitaniya/)
+- [Печи для бань — электрические, газовые и дровяные модели](https://redico.ru/produkciya/home/pechi-dlya-ban/)
 - [Печи для пиццы — сертификат или декларация](https://redico.ru/produkciya/equip/pechi-dlya-piccy/)
 - [Печи обжига — сертификат или декларация](https://redico.ru/produkciya/equip/pechi-obzhiga/)
 - [Пиво и пивные напитки: декларация или сертификат](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-piva/)
@@ -84,7 +88,6 @@
 - [Приёмка первого тиража этикеток для пищевой СТМ](https://redico.ru/enciklopediya-sertifikacii-produkcii/pishchevaya-stm-pervaya-pechat-etiketki/)
 - [Программа испытаний для государственной регистрации](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-ispytaniya-po-gruppam-produkcii/)
 - [Продовольственное эмбарго: что запрещено к ввозу и как проверить товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/prodovolstvennoe-embargo-zapret-vvoza/)
-- [Продукты питания и напитки](https://redico.ru/produkciya/food/produkty-pitaniya-i-napitki/)
 - [Проектор 4K — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/proektor-4k/)
 - [Проектор LED — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/proektor-led/)
 - [Прожекторы с датчиком движения — сертификация, испытания и сроки](https://redico.ru/produkciya/home/prozhektory-s-datchikom-dvizheniya/)
@@ -149,6 +152,3 @@
 - [СГР на низкобелковую продукцию диетического лечебного питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-nizkobelkovoe-lechebnoe-pitanie/)
 - [СГР на обогащённую пищевую продукцию — когда нужна регистрация](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-obogashchennye-pishchevye-produkty/)
 - [СГР на питьевую воду для детского питания: нормы, обработка, упаковка и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-voda-dlya-detskogo-pitaniya/)
-- [СГР на пищевую продукцию с ГМО: регистрация линии, досье, маркировка и контроль](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-iz-gmo/)
-- [СГР на продукты для питания беременных и кормящих женщин](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-pitanie-beremennyh-i-kormyashchih/)
-- [СГР на продукты прикорма: возраст, состав, испытания и маркировка детского питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkty-prikorma-detskoe-pitanie/)

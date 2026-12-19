@@ -2,6 +2,8 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Таможня запросила идентификационное заключение ФСТЭК](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhnya-zaprosila-identifikacionnoe-zaklyuchenie-fstek/)
+- [Таможня и ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tamozhnya-i-vvoz/)
 - [Таможня изменила код ТН ВЭД: что делать с доначислением, документами и следующими поставками](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhnya-izmenila-kod-tnved/)
 - [Таможня не приняла отказное письмо: что делать и какой документ нужен](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhnya-ne-prinyala-otkaznoe-pismo/)
 - [Таможня требует СГР, а товар не из перечня: как доказать, что регистрация не нужна](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-tamozhnya-trebuet-na-tovar-ne-iz-perechnya/)
@@ -150,5 +152,3 @@
 - [Цифровой диктофон с Bluetooth — сертификация при ввозе](https://redico.ru/produkciya/notif/cifrovoy-diktofon-s-bluetooth/)
 - [Часть партии без сертификата или декларации: как выпустить остальные товары и что делать с остатком](https://redico.ru/enciklopediya-sertifikacii-produkcii/chast-partii-bez-dokumenta-vypusk-ostalnyh/)
 - [Что будет, если ввезти товар без сертификата: таможня, хранение, ответственность](https://redico.ru/enciklopediya-sertifikacii-produkcii/chto-budet-esli-vvezti-tovar-bez-sertifikata/)
-- [Что делать, если нотификацию ФСБ аннулировали](https://redico.ru/enciklopediya-sertifikacii-produkcii/annulirovanie-notifikacii-fsb/)
-- [Что не входит в перечни ПП 2425: частые ошибки при выборе документа](https://redico.ru/enciklopediya-sertifikacii-produkcii/chto-ne-vhodit-v-perechen-pp-2425/)

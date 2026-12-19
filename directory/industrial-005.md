@@ -2,10 +2,12 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Сертификация автоклавов: применимые регламенты, блокировка крышки и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-avtoklavov/)
 - [Сертификация автоматических выключателей и щитового оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-avtomaticheskih-vyklyuchateley/)
 - [Сертификация автосервиса и СТО: обязательна ли и что можно получить](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-avtoservisa-sto/)
 - [Сертификация автосервисного оборудования по ТР ТС 010: подъёмники, шиномонтаж, стенды](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-avtoservisnoe/)
 - [Сертификация аквариумного оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-akvariumnogo-oborudovaniya/)
+- [Сертификация аквариумов и комплектов с оборудованием](https://redico.ru/produkciya/home/akvariumy/)
 - [Сертификация батутов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-batutov/)
 - [Сертификация батутов: детские, спортивные, аттракционные](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-batutov-polnyy-razbor/)
 - [Сертификация бытовых деревообрабатывающих станков](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-01-stanki-derevoobrabatyvayushchie-bytovye/)
@@ -150,5 +152,3 @@
 - [ТР ТС 004/2011 «О безопасности низковольтного оборудования»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-obzor/)
 - [ТР ТС 004/2011: подтверждение соответствия низковольтного оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-nizkovoltnoe-oborudovanie/)
 - [ТР ТС 010 или ТР ТС 004: по какому регламенту подтверждать оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-ili-tr-ts-004-vybor-reglamenta/)
-- [ТР ТС 010 или ТР ТС 012: оборудование для взрывоопасной зоны — один регламент или оба](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-ili-tr-ts-012-oborudovanie-dlya-vzryvoopasnoy-zony/)
-- [ТР ТС 010 или ТР ТС 032: машина, в состав которой входит сосуд или трубопровод под давлением](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-ili-tr-ts-032-mashina-s-sosudom-pod-davleniem/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Как узнать, является ли устройство РЭС или ВЧУ](https://redico.ru/enciklopediya-sertifikacii-produkcii/yavlyaetsya-li-ustroystvo-res/)
 - [Как читать документы на светодиодные ленты и блоки питания: чек-лист проверки и красные флаги](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-dokumentov-na-svetodiodnye-lenty-i-bloki-pitaniya/)
 - [Как читать образец сертификата соответствия ЕАЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-obrazec/)
 - [Как читать перечни ПП № 2425 на примере товара](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-kak-chitat-perechen/)
@@ -151,4 +152,3 @@
 - [Любительская радиосвязь: ввоз трансиверов и разрешения](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-lyubitelskaya-radiosvyaz/)
 - [МФУ с Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/mfu-s-wi-fi/)
 - [Майнеры и ASIC-оборудование для криптовалют: ввоз и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-maynerov/)
-- [Макет этикетки детской обуви перед импортом](https://redico.ru/enciklopediya-sertifikacii-produkcii/maket-etiketki-detskaya-obuv-import/)

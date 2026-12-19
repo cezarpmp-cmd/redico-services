@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Лабораторное оборудование](https://redico.ru/produkciya/equip/laboratornoe-oborudovanie/)
 - [Лабораторные центрифуги](https://redico.ru/produkciya/equip/laboratornye-centrifugi-karty/)
 - [Лабораторный планшет: назначение и сертификация](https://redico.ru/produkciya/med/planshet-laboratornyy/)
 - [Лазерное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-lazernoe-oborudovanie/)
@@ -151,4 +152,3 @@
 - [Окрасочное оборудование](https://redico.ru/produkciya/equip/okrasochnoe-oborudovanie/)
 - [Окрасочное оборудование: камеры, порошковая окраска, сушка](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-lakokrasochnoe-i-okrasochnoe/)
 - [Опасные производственные объекты: признаки, классы опасности, регистрация](https://redico.ru/enciklopediya-sertifikacii-produkcii/opo-registraciya-i-klassy-opasnosti/)
-- [Оператор связи требует документы на оборудование: что предоставить по ПП № 1387](https://redico.ru/enciklopediya-sertifikacii-produkcii/operator-svyazi-trebuet-dokumenty-na-oborudovanie-pp-1387/)

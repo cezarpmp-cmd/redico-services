@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Макет этикетки детской обуви перед импортом](https://redico.ru/enciklopediya-sertifikacii-produkcii/maket-etiketki-detskaya-obuv-import/)
 - [Малярный скотч — сертификация и оформление](https://redico.ru/produkciya/pack/malyarnyy-skotch/)
 - [Маркировка велосипедов и велосипедных рам](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-velosipedov/)
 - [Маркировка детских товаров по ТР ТС 007: обязательные сведения, язык и запреты](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-markirovka-detskoy-produkcii/)
@@ -40,6 +41,7 @@
 - [Моечные станции CIP: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-cip-moechnye-stancii/)
 - [Можно ли изменить лицензию Минпромторга после выдачи](https://redico.ru/enciklopediya-sertifikacii-produkcii/oshibka-v-licenzii-minpromtorga-kogda-nuzhna-novaya/)
 - [Можно ли использовать нотификацию другого импортёра](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-drugogo-importera/)
+- [Можно ли оформить сертификат до ввоза товара?](https://redico.ru/enciklopediya-sertifikacii-produkcii/mozhno-li-oformit-sertifikat-do-vvoza-tovara/)
 - [Мойки высокого давления: документы на бытовые, аккумуляторные и профессиональные аппараты](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-moek-vysokogo-davleniya/)
 - [Моноблок — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/monoblok/)
 - [Морская УКВ-радиостанция — требования к радиоэлектронному устройству](https://redico.ru/produkciya/notif/morskaya-ukv-radiostanciya/)
@@ -150,5 +152,3 @@
 - [Отказное письмо: когда требуется, что подтверждает и как оформляется](https://redico.ru/enciklopediya-sertifikacii-produkcii/otkaznoe-pismo-polnoe-rukovodstvo/)
 - [Отказное письмо: образец, содержание и проверка обоснования](https://redico.ru/enciklopediya-sertifikacii-produkcii/otkaznoe-pismo-obrazec/)
 - [Отличия швейных и трикотажных изделий: материал, группы ТН ВЭД, испытания, заявка](https://redico.ru/enciklopediya-sertifikacii-produkcii/shveynye-i-trikotazhnye-izdeliya-otlichiya/)
-- [Отрезной диск по камню — декларация и оформление](https://redico.ru/produkciya/tools/otreznoy-disk-po-kamnyu/)
-- [Отрезной диск по металлу — декларация и оформление](https://redico.ru/produkciya/tools/otreznoy-disk-po-metallu/)

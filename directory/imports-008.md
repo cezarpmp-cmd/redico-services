@@ -2,6 +2,8 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Сертификация саморасширяющейся ленты ПСУЛ](https://redico.ru/produkciya/build/lenta-psul/)
+- [Сертификация светодиодных ламп и светильников](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-svetodiodnyh-lamp/)
 - [Сертификация сельхозпродукции: овощи, фрукты, зелень](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-selhozproduktsii/)
 - [Сертификация серверного оборудования и систем хранения данных](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-servernogo-oborudovaniya/)
 - [Сертификация стеклокомпозитных труб и фитингов по ПП 2425: ГОСТ 32661-2014](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-truby-steklokompozitnye/)
@@ -150,5 +152,3 @@
 - [Таможенный транзит](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhennyy-tranzit/)
 - [Таможня запросила дополнительные документы — как подготовить ответ](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhnya-zaprosila-dokumenty/)
 - [Таможня запросила заключение ФСВТС на гражданский товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhnya-zaprosila-zaklyuchenie-fsvts/)
-- [Таможня запросила идентификационное заключение ФСТЭК](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhnya-zaprosila-identifikacionnoe-zaklyuchenie-fstek/)
-- [Таможня и ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tamozhnya-i-vvoz/)

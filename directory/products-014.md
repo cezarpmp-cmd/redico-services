@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Ускоритель твердения бетона — сертификация и испытания](https://redico.ru/produkciya/chem/uskoritel-tverdeniya-betona/)
 - [Узел запорной арматуры магистрального трубопровода — сертификация](https://redico.ru/produkciya/chem/uzel-zapornoy-armatury-magistralnogo-truboprovoda/)
 - [Водонефтяная эмульсия промысловой подготовки — сертификация и оформление](https://redico.ru/produkciya/chem/vodoneftyanaya-emulsiya-promyslovoy-podgotovki/)
 - [Водорастворимое минеральное удобрение — регистрация и декларация в РФ](https://redico.ru/produkciya/chem/vodorastvorimoe-mineralnoe-udobrenie/)
@@ -151,4 +152,3 @@
 - [Декларация на кондиционер для волос по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/kondicioner-dlya-volos/)
 - [Кондиционер для белья — СГР, декларация и сертификация бытовой химии](https://redico.ru/produkciya/cosm/kondicionery-dlya-belya/)
 - [Консилер — декларация или СГР](https://redico.ru/produkciya/cosm/konsilery/)
-- [Косметические аксессуары и наборы](https://redico.ru/produkciya/cosm/kosmeticheskie-aksessuary-i-nabory/)

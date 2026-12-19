@@ -2,6 +2,11 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Креатин, L-карнитин, аминокислоты, жиросжигатели и предтренировочные комплексы: БАД или питание для спортсменов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sportivnoe-pitanie-aminokisloty-kreatin-karnitin/)
+- [Крем на сметане — декларация, пробы и протокол](https://redico.ru/produkciya/food/krem-na-smetane/)
+- [Кухонные таймеры — сертификация, испытания и сроки](https://redico.ru/produkciya/home/kuhonnye-taymery/)
+- [Лабораторные испытания пищевой продукции — программа и образцы](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-pishchevoy-produkcii/)
+- [Лабораторные исследования готовых блюд на пищевую ценность — расчёт на порцию](https://redico.ru/enciklopediya-sertifikacii-produkcii/laboratornye-issledovaniya-gotovyh-blyud-na-pishchevuyu-cennost/)
 - [Лабораторные исследования молочной сыворотки — содержание лактозы](https://redico.ru/enciklopediya-sertifikacii-produkcii/laboratornye-issledovaniya-molochnoy-syvorotki/)
 - [Лабораторные исследования мяса на белок — база пересчёта](https://redico.ru/enciklopediya-sertifikacii-produkcii/laboratornye-issledovaniya-myasa-na-belok/)
 - [Лабораторные исследования мясных полуфабрикатов — доля панировки](https://redico.ru/enciklopediya-sertifikacii-produkcii/laboratornye-issledovaniya-myasnyh-polufabrikatov/)
@@ -60,7 +65,6 @@
 - [Молочная соска](https://redico.ru/produkciya/kids/soska-molochnaya/)
 - [Молочник — декларация и оформление](https://redico.ru/produkciya/gostr/molochnik/)
 - [Молочные консервы сгущённые — декларация, пробы и протокол](https://redico.ru/produkciya/food/molochnye-konservy-sguschennye/)
-- [Молочные продукты ↗ Уточните долю молочных компонентов, технологию и условия хранения.](https://redico.ru/produkciya/food/molochnaya-produkciya/)
 - [Молочный жир в шоколаде по ГОСТ 31722-2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-31722-2012-molochnyy-zhir-v-shokolade/)
 - [Монитор видеодомофона — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/monitor-videodomofona/)
 - [Моноблок розлива и укупорки: декларация, документы и испытания пищевой линии](https://redico.ru/enciklopediya-sertifikacii-produkcii/monoblok-rozliva-i-ukuporki-deklaraciya-ispytaniya/)
@@ -148,7 +152,3 @@
 - [Пенное моющее средство для пищевых производств — сертификация по назначению](https://redico.ru/produkciya/chem/pennoe-moyuschee-sredstvo-dlya-pischevyh-proizvodstv/)
 - [Передача рецептуры пищевой СТМ на завод](https://redico.ru/enciklopediya-sertifikacii-produkcii/peredacha-receptury-kontraktnomu-proizvoditelyu-stm/)
 - [Перечень продукции, подлежащей СГР: указатель по видам с разборами](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-perechen-ukazatel-po-vidam-produkcii/)
-- [Перечень стандартов к ТР ТС 021/2011 и выбор методов испытаний](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-021-perechni-standartov-i-metody-ispytaniy/)
-- [Периферия для компьютеров: сертификация по ТР ТС 004/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-91-20-periferiya-pevm/)
-- [Печенье для детского питания — СГР, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/pechene-dlya-detskogo-pitaniya/)
-- [Печи для бань — электрические, газовые и дровяные модели](https://redico.ru/produkciya/home/pechi-dlya-ban/)

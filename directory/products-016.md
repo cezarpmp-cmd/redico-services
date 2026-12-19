@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Ополаскиватель для полости рта без спирта — сертификация и оформление](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-bez-spirta/)
 - [Ополаскиватель для полости рта детский — государственная регистрация и подготовка к оформлению](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-detskiy/)
 - [Ополаскиватель для полости рта для дёсен — сертификация и оформление](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-dlya-desen/)
 - [Ополаскиватель для полости рта концентрированный — сертификация и оформление](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-koncentrirovannyy/)
@@ -151,4 +152,3 @@
 - [Стик солнцезащитный — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/stik-solncezaschitnyy/)
 - [Стикини для солярия — сертификация и оформление](https://redico.ru/produkciya/cosm/stikini-dlya-solyariya/)
 - [О продукции](https://redico.ru/produkciya/cosm/stiralnye-poroshki/)
-- [Стойкая краска для волос — проверка требований к сертификации и испытания](https://redico.ru/produkciya/cosm/stoykaya-kraska-dlya-volos/)

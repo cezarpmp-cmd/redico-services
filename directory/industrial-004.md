@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Оператор связи требует документы на оборудование: что предоставить по ПП № 1387](https://redico.ru/enciklopediya-sertifikacii-produkcii/operator-svyazi-trebuet-dokumenty-na-oborudovanie-pp-1387/)
 - [Ополаскиватель для пищевого оборудования — сертификация по назначению](https://redico.ru/produkciya/chem/opolaskivatel-dlya-pischevogo-oborudovaniya/)
 - [Опрессовочные насосы и гидроиспытательные стенды: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-opressovochnyh-nasosov/)
 - [Опрыскиватели и системы капельного полива: сертификат, декларация или отказное письмо](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-opryskivateley-i-kapelnogo-poliva/)
@@ -151,4 +152,3 @@
 - [Сертификат промышленной безопасности и экспертиза: в чём разница](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-promyshlennoy-bezopasnosti/)
 - [Сертификат связи на оборудование тактовой сетевой синхронизации](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-svyazi-na-oborudovanie-taktovoy-sinhronizacii/)
 - [Сертификация ИСО 55001: система менеджмента активов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-iso-55001/)
-- [Сертификация автоклавов: применимые регламенты, блокировка крышки и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-avtoklavov/)

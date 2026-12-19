@@ -2,6 +2,11 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Испытания аварийных светильников — переход на резервное питание](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-avariynyh-svetil-nikov/)
+- [Испытания автотракторного электрооборудования по ГОСТ 3940-2004](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-avtotraktornogo-elektrooborudovaniya-gost-3940-2004/)
+- [Испытания алюминиевых банок для напитков — целостность лакового покрытия](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-alyuminievyh-banok-dlya-napitkov/)
+- [Испытания безалкогольных напитков на сахар — содержание отдельных сахаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-bezalkogolnyh-napitkov-na-sahar/)
+- [Испытания блоков питания для ПК — нагрузка по выходным линиям](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-blokov-pitaniya-dlya-pk/)
 - [Испытания бумажных стаканов — стойкость к горячему напитку](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-bumazhnyh-stakanov/)
 - [Испытания варёных мясных колбас по ГОСТ 23670-2019](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-varenyh-myasnyh-kolbas-gost-23670-2019/)
 - [Испытания вкладышей для пищевой тары — целостность при извлечении](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vkladyshey-dlya-pishchevoy-tary/)
@@ -147,8 +152,3 @@
 - [Кофейные сливки: молочные и немолочные — какой регламент применять](https://redico.ru/enciklopediya-sertifikacii-produkcii/kofejnye-slivki-molochnye-i-nemolochnye-reglament/)
 - [Кофемолки: какие документы нужны на электрические жерновые, ножевые и ручные модели](https://redico.ru/enciklopediya-sertifikacii-produkcii/kofemolki-dokumenty/)
 - [Красители в мясных продуктах по ГОСТ ISO 13496-2024](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-iso-13496-2024-krasiteli-v-myasnyh-produktah/)
-- [Креатин, L-карнитин, аминокислоты, жиросжигатели и предтренировочные комплексы: БАД или питание для спортсменов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sportivnoe-pitanie-aminokisloty-kreatin-karnitin/)
-- [Крем на сметане — декларация, пробы и протокол](https://redico.ru/produkciya/food/krem-na-smetane/)
-- [Кухонные таймеры — сертификация, испытания и сроки](https://redico.ru/produkciya/home/kuhonnye-taymery/)
-- [Лабораторные испытания пищевой продукции — программа и образцы](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-pishchevoy-produkcii/)
-- [Лабораторные исследования готовых блюд на пищевую ценность — расчёт на порцию](https://redico.ru/enciklopediya-sertifikacii-produkcii/laboratornye-issledovaniya-gotovyh-blyud-na-pishchevuyu-cennost/)

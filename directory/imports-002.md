@@ -140,6 +140,7 @@
 - [Декларация о соответствии или декларация на товары: чем отличаются и когда нужны обе](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-o-sootvetstvii-ili-deklaraciya-na-tovary/)
 - [Декларация оформлена на поставщика, а не на вас: можно ли по ней продавать и ввозить товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-oformlena-na-postavshchika/)
 - [Декларация соответствия на свежие яблоки](https://redico.ru/produkciya/food/yabloki-svezhie/)
+- [Декларирование азиатских продуктов при импорте](https://redico.ru/produkciya/food/aziatskie-produkty/)
 - [Декларирование алкогольной продукции по ТР ЕАЭС 047/2018: кто заявитель, какие схемы и протоколы, как связано с ЕГАИС и марками](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklarirovanie-alkogolya-tr-eaes-047-shemy-zayavitel-protokoly/)
 - [Декларирование торгового и холодильного оборудования по ТР ТС 010](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-torgovoe-i-holodilnoe/)
 - [Демисезонная куртка — декларация и оформление](https://redico.ru/produkciya/light/demisezonnaya-kurtka/)
@@ -151,4 +152,3 @@
 - [Детские велокресла и крепления для перевозки детей на велосипеде](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-velokresla-i-kreplenie/)
 - [Детские часы с GPS — сертификация при ввозе](https://redico.ru/produkciya/notif/detskie-chasy-s-gps/)
 - [Дефектоскопы и толщиномеры для неразрушающего контроля: документы при ввозе](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-defektoskopov-i-tolshchinomerov/)
-- [Джемпер кашемировый — декларация и оформление](https://redico.ru/produkciya/light/dzhemper-kashemirovyy/)

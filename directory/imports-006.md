@@ -2,6 +2,8 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Отрезной диск по камню — декларация и оформление](https://redico.ru/produkciya/tools/otreznoy-disk-po-kamnyu/)
+- [Отрезной диск по металлу — декларация и оформление](https://redico.ru/produkciya/tools/otreznoy-disk-po-metallu/)
 - [Отсрочка и рассрочка таможенных платежей](https://redico.ru/enciklopediya-sertifikacii-produkcii/otsrochka-tamozhennyh-platezhey/)
 - [Офисные канцтовары — когда нужна сертификация для продажи и импорта](https://redico.ru/produkciya/home/ofisnye-kancelyarskie-tovary/)
 - [Оформить СБКТС на ввозимый автомобиль: осмотр, доработки и электронный паспорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-sbkts/)
@@ -150,5 +152,3 @@
 - [Радиомодуль Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/radiomodul-wi-fi/)
 - [Радионавигационное оборудование: ГЛОНАСС, GPS, документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-radionavigacionnoe-oborudovanie/)
 - [Радионяни — сертификация, условия и оформление](https://redico.ru/produkciya/elec/radionyani/)
-- [Радионяня — сертификация при ввозе](https://redico.ru/produkciya/notif/radionyanya/)
-- [Радиостанции и радиоэлектронные средства](https://redico.ru/produkciya/notif/radiostancii-i-radioelektronnye-sredstva/)

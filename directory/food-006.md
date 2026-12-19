@@ -2,6 +2,9 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [СГР на пищевую продукцию с ГМО: регистрация линии, досье, маркировка и контроль](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-iz-gmo/)
+- [СГР на продукты для питания беременных и кормящих женщин](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-pitanie-beremennyh-i-kormyashchih/)
+- [СГР на продукты прикорма: возраст, состав, испытания и маркировка детского питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkty-prikorma-detskoe-pitanie/)
 - [СГР на продукцию нового вида: признаки новизны, досье безопасности и порядок регистрации](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-novogo-vida/)
 - [СГР на специализированную пищевую продукцию для питания спортсменов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-pitanie-dlya-sportsmenov/)
 - [СГР на специализированную продукцию для энтерального питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-produkciyu-dlya-enteralnogo-pitaniya/)
@@ -123,7 +126,6 @@
 - [Снежок — декларация, пробы и протокол](https://redico.ru/produkciya/food/snezhok/)
 - [Соевая детская смесь — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/soevaya-detskaya-smes/)
 - [Соки для детского питания — соки для указанного возраста](https://redico.ru/produkciya/food/soki-dlya-detskogo-pitaniya/)
-- [Соки и напитки ↗ Пришлите долю сока, состав, способ обработки и данные об упаковке.](https://redico.ru/produkciya/food/soki-i-bezalkogolnye-napitki/)
 - [Соки и нектары для детского питания — СГР, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/soki-i-nektary-dlya-detskogo-pitaniya/)
 - [Солод и солодовые экстракты: какие документы нужны пивоварам, пекарям и импортёрам](https://redico.ru/enciklopediya-sertifikacii-produkcii/solod-i-solodovye-ekstrakty-dokumenty/)
 - [Соль в мясной продукции по ГОСТ 9957-2015](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-9957-2015-sol-v-myasnoy-produkcii/)
@@ -150,5 +152,3 @@
 - [Стаканы для попкорна — декларация на пищевую упаковку](https://redico.ru/produkciya/pack/stakany-dlya-popkorna/)
 - [Стаканы и бокалы](https://redico.ru/produkciya/home/stakany-i-bokaly/)
 - [Стартовая культура для пищевых производств — СГР и оформление](https://redico.ru/produkciya/sgr/startovaya-kultura-dlya-pischevyh-proizvodstv/)
-- [Стевия, эритрит, сукралоза: пищевая добавка, продукт или БАД](https://redico.ru/enciklopediya-sertifikacii-produkcii/sladkie-zameniteli-stevia-eritrit-status/)
-- [Стеклянная бутылка для напитков](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-napitkov/)

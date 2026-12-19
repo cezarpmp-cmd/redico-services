@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Стойкая краска для волос — проверка требований к сертификации и испытания](https://redico.ru/produkciya/cosm/stoykaya-kraska-dlya-volos/)
 - [Декларация на сухой шампунь по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/suhie-shampuni/)
 - [Сухое масло для тела — декларация на косметику и проверка состава](https://redico.ru/produkciya/cosm/suhoe-maslo-dlya-tela/)
 - [Сыворотка для кожи головы — декларация и испытания](https://redico.ru/produkciya/cosm/syvorotka-dlya-kozhi-golovy/)
@@ -60,6 +61,7 @@
 - [Увлажняющая сыворотка для лица — декларация и испытания](https://redico.ru/produkciya/cosm/uvlazhnyayuschaya-syvorotka-dlya-lica/)
 - [Увлажняющий бальзам для волос — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/uvlazhnyayuschiy-balzam-dlya-volos/)
 - [Увлажняющий гель для душа — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/uvlazhnyayuschiy-gel-dlya-dusha/)
+- [Декларация на увлажняющий крем для лица](https://redico.ru/produkciya/cosm/uvlazhnyayuschiy-krem-dlya-lica/)
 - [Увлажняющий крем для рук — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/uvlazhnyayuschiy-krem-dlya-ruk/)
 - [Увлажняющий крем для тела — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/uvlazhnyayuschiy-krem-dlya-tela/)
 - [Ватные диски и палочки — проверка требований по материалу и назначению](https://redico.ru/produkciya/cosm/vatnye-diski-i-palochki/)
@@ -150,5 +152,3 @@
 - [Бытовой удлинитель — сертификация](https://redico.ru/produkciya/elec/bytovoy-udlinitel/)
 - [Бытовой водоочиститель — сертификация и испытания](https://redico.ru/produkciya/elec/bytovoy-vodoochistitel/)
 - [Бытовые электронные термометры — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/bytovye-elektronnye-termometry/)
-- [О продукции](https://redico.ru/produkciya/elec/bytovye-elektronnye-vesy/)
-- [Бюджетный планшет — сертификация, условия и оформление](https://redico.ru/produkciya/elec/byudzhetnyy-planshet/)

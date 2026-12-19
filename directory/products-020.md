@@ -2,6 +2,12 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Напольный отпариватель для одежды](https://redico.ru/produkciya/elec/napolnyy-otparivatel-dlya-odezhdy/)
+- [Насадки для автомобильного пылесоса — сертификация и оформление](https://redico.ru/produkciya/elec/nasadki-dlya-avtomobilnogo-pylesosa/)
+- [Насадки для машинок для стрижки — сертификация и оформление](https://redico.ru/produkciya/elec/nasadki-dlya-mashinok-dlya-strizhki/)
+- [Настенный проекционный экран — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/nastennyy-proekcionnyy-ekran/)
+- [Настенный стабилизатор напряжения — сертификация](https://redico.ru/produkciya/elec/nastennyy-stabilizator-napryazheniya/)
+- [Сертификат на настенный светильник — цена, подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/nastennyy-svetilnik/)
 - [О продукции](https://redico.ru/produkciya/elec/nastolnye-lampy/)
 - [Сертификация настольного аэрогриля — подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/nastolnyy-aerogril/)
 - [Сертификат на настольный светильник: цена, подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/nastolnyy-svetilnik/)
@@ -146,9 +152,3 @@
 - [Саундбар — сертификация, условия и оформление](https://redico.ru/produkciya/elec/saundbar/)
 - [Сценическая ферма — сертификация и оформление](https://redico.ru/produkciya/elec/scenicheskaya-ferma/)
 - [Сценический стробоскоп — сертификация](https://redico.ru/produkciya/elec/scenicheskiy-stroboskop/)
-- [Сценический светодиодный прожектор — сертификация](https://redico.ru/produkciya/elec/scenicheskiy-svetodiodnyy-prozhektor/)
-- [Счётчик посетителей — сертификация, условия и оформление](https://redico.ru/produkciya/elec/schetchik-posetiteley/)
-- [О продукции](https://redico.ru/produkciya/elec/schetchiki-banknot/)
-- [Счётчики и электроизмерительные приборы](https://redico.ru/produkciya/elec/schetchiki-elektroenergii/)
-- [Щитовой электросчётчик — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/schitovoy-elektroschetchik/)
-- [Сенсорный умный выключатель — сертификация и испытания](https://redico.ru/produkciya/elec/sensornyy-umnyy-vyklyuchatel/)

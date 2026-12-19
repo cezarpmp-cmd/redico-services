@@ -2,6 +2,8 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [ТР ТС 010 или ТР ТС 012: оборудование для взрывоопасной зоны — один регламент или оба](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-ili-tr-ts-012-oborudovanie-dlya-vzryvoopasnoy-zony/)
+- [ТР ТС 010 или ТР ТС 032: машина, в состав которой входит сосуд или трубопровод под давлением](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-ili-tr-ts-032-mashina-s-sosudom-pod-davleniem/)
 - [ТР ТС 010/2011 для машин и оборудования: область, сертификат или декларация, испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-polnyy-razbor/)
 - [ТР ТС 010/2011 о безопасности машин: изменения 2026 года, сертификат и декларация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-obzor/)
 - [ТР ТС 012/2011 «О безопасности оборудования для работы во взрывоопасных средах»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-012-obzor/)

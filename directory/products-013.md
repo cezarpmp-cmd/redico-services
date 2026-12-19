@@ -53,6 +53,7 @@
 - [Щёлочь аналитической чистоты — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/scheloch-analiticheskoy-chistoty/)
 - [Щёлочь техническая — сертификация и оформление](https://redico.ru/produkciya/chem/scheloch-tehnicheskaya/)
 - [Щелочное моющее средство для пищевых производств — сертификация по назначению](https://redico.ru/produkciya/chem/schelochnoe-moyuschee-sredstvo-dlya-pischevyh-proizvodstv/)
+- [Проверка требований к щелочному моющему концентрату](https://redico.ru/produkciya/chem/schelochnoy-moyuschiy-koncentrat/)
 - [Серная кислота техническая — сертификация и оформление](https://redico.ru/produkciya/chem/sernaya-kislota-tehnicheskaya/)
 - [Серосодержащее удобрение — регистрация и декларация в РФ](https://redico.ru/produkciya/chem/serosoderzhaschee-udobrenie/)
 - [Сертификат ТР ЕАЭС 043/2017 на химическую продукцию](https://redico.ru/produkciya/chem/sertifikat-tr-eaes-043-2017/)
@@ -151,4 +152,3 @@
 - [Умягчитель воды — сертификация по назначению](https://redico.ru/produkciya/chem/umyagchitel-vody/)
 - [Универсальный моющий концентрат — сертификация по назначению](https://redico.ru/produkciya/chem/universalnyy-moyuschiy-koncentrat/)
 - [Усилитель стирки — сертификация по назначению](https://redico.ru/produkciya/chem/usilitel-stirki/)
-- [Ускоритель твердения бетона — сертификация и испытания](https://redico.ru/produkciya/chem/uskoritel-tverdeniya-betona/)

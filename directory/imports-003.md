@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Джемпер кашемировый — декларация и оформление](https://redico.ru/produkciya/light/dzhemper-kashemirovyy/)
 - [Джемпер оверсайз — декларация и оформление](https://redico.ru/produkciya/light/dzhemper-oversayz/)
 - [Джемпер пуловер — декларация и оформление](https://redico.ru/produkciya/light/dzhemper-pulover/)
 - [Джемпер хлопковый — декларация и оформление](https://redico.ru/produkciya/light/dzhemper-hlopkovyy/)
@@ -151,4 +152,3 @@
 - [Как проверить, подлежит ли товар маркировке «Честный ЗНАК»: по коду ТН ВЭД и постановлению](https://redico.ru/enciklopediya-sertifikacii-produkcii/podlezhit-li-tovar-markirovke-chestnyy-znak/)
 - [Как растаможить товар из Китая: документы, платежи и порядок](https://redico.ru/enciklopediya-sertifikacii-produkcii/kak-rastamozhit-tovar-iz-kitaya/)
 - [Как сопоставить код ТН ВЭД и ОКПД 2: порядок действий и типичные ошибки](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-i-okpd-2-kak-sopostavit-kody/)
-- [Как узнать, является ли устройство РЭС или ВЧУ](https://redico.ru/enciklopediya-sertifikacii-produkcii/yavlyaetsya-li-ustroystvo-res/)

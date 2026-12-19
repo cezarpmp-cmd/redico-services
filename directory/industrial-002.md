@@ -118,6 +118,7 @@
 - [Как подтвердить гражданское назначение б/у оборудования для ФСВТС](https://redico.ru/enciklopediya-sertifikacii-produkcii/zaklyuchenie-fsvts-na-bu-oborudovanie/)
 - [Как подтвердить сейсмостойкость оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/seysmostoykost-oborudovaniya/)
 - [Как проверить сертификат соответствия средств связи в реестре Минцифры](https://redico.ru/enciklopediya-sertifikacii-produkcii/reestr-sertifikatov-sredstv-svyazi-mincifry/)
+- [Как проходит оценка соответствия заточных станков и точил](https://redico.ru/enciklopediya-sertifikacii-produkcii/zatochnye-stanki-i-tochila-dokumenty/)
 - [Как связать серийный номер медицинского оборудования с РУ при приёмке?](https://redico.ru/enciklopediya-sertifikacii-produkcii/seriynyy-nomer-medoborudovaniya-i-ru/)
 - [Как составить программу испытаний электрооборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-elektrooborudovaniya/)
 - [Какие документы нужны на упаковочное оборудование: ТР ТС 010, защита и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-upakovochnogo-oborudovaniya/)
@@ -151,4 +152,3 @@
 - [Кронштейны для телевизоров — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/kronshteyny-dlya-televizorov/)
 - [Кузнечно-прессовое оборудование — декларация ТР ТС 010/2011](https://redico.ru/produkciya/equip/kuznechno-pressovoe/)
 - [Кухонные вытяжки и бытовые вентиляторы: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-bytovyh-vytyazhek/)
-- [Лабораторное оборудование](https://redico.ru/produkciya/equip/laboratornoe-oborudovanie/)
