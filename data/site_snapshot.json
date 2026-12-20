@@ -5,7 +5,7 @@
     "https://redico.ru/": {
       "title": "Сертификация продукции, испытания и лицензии | REDICO",
       "h1": "Сертификация продукции и услуг",
-      "sha256": "0755d473350d161b0a2ad8be65ed3029521b071a85d0b908a97a47b098e3ec9e"
+      "sha256": "92ace35a23b433629c0f152abf798e09ed20922240d8b51c27ab3e494fddaefb"
     },
     "https://redico.ru/deklaraciya/": {
       "title": "Декларация о соответствии ЕАЭС — оформление, цена и сроки в Москве",
@@ -20,7 +20,7 @@
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-ozon/": {
       "title": "Документы для Ozon: подготовка и загрузка сертификата — REDICO",
       "h1": "Документы для Ozon перед публикацией карточки",
-      "sha256": "cde80fd61d6652fe93f2067e13d3ea6b5ffc2bfb4b7eb0abe288e8d0ea29333f"
+      "sha256": "c7aeee8c5177533c5befc2289bd47e7d8cae43f11601dcacdc976d338d5038a6"
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-wildberries/": {
       "title": "Документы для Wildberries — сертификаты, декларации, отказные",
@@ -30,7 +30,7 @@
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-detskaya-posuda-i-izdeliya-po-uhodu/": {
       "title": "СГР на детскую посуду и соски — условия и стоимость — REDICO",
       "h1": "Документы на детскую посуду, соски и изделия по уходу",
-      "sha256": "60f0b36324533d7519d841c8850bd66cabf1973d9275f7f5c337248ccb2341ca"
+      "sha256": "f7950028779fe90bab83e3a64eeb27b695ebc7fe207eab6b8203a70397dbfa9b"
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-dieticheskoe-lechebnoe-i-profilakticheskoe-pitanie/": {
       "title": "СГР на лечебное и профилактическое питание — оформление — REDICO",
@@ -38,9 +38,9 @@
       "sha256": "dd94ad11c1ee7cdaa001a9f7008dc4cae2190e2a6e33bcb9cf7ddadc6e7a570e"
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-ili-deklaraciya-na-kosmetiku/": {
-      "title": "Когда на косметику нужен СГР, а когда декларация — REDICO",
-      "h1": "СГР или декларация на косметику: как определить",
-      "sha256": "b74d78530b5d1a233ed7da1c65d5b9a94dac4b4fa26bb2b875df780b045ae48e"
+      "title": "СГР или декларация на косметику по ТР ТС 009/2011 | REDICO",
+      "h1": "СГР или декларация на косметику — как выбрать документ",
+      "sha256": "38d547424c68e05972c2d55602b7f2c3c4931e0840e90fbcaed954407c3bfbc6"
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-lakokrasochnye-materialy/": {
       "title": "СГР на краски, лаки и эмали — документы и расчёт — REDICO",
@@ -65,7 +65,7 @@
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-kontaktiruyushchaya-s-pishchey/": {
       "title": "Пищевой контакт и СГР. Как проверить применимость — REDICO",
       "h1": "Контакт с пищей: как выбрать режим для упаковки, посуды и оборудования",
-      "sha256": "1ed595b2c581ceee16575bcc014efd2e22741f5fdf5673d1e162d43e28e9663c"
+      "sha256": "489444f5858f10e160c39b12ac9cb8769bd78a470ec489c11e33da4d0434519c"
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkty-prikorma-detskoe-pitanie/": {
       "title": "СГР на прикорм. Каши, пюре и другие продукты — REDICO",
@@ -108,9 +108,9 @@
       "sha256": "92cdf9d006db81d0c19d576e5905fe093491f47d54f8a07cc664374ee154c106"
     },
     "https://redico.ru/notifikaciya/": {
-      "title": "Нотификация ФСБ и КНБ — реестр ЕАЭС, оформление от 30 000 ₽ | REDICO",
-      "h1": "Нотификация ФСБ и КНБ для ввоза товаров в ЕАЭС",
-      "sha256": "afdfdc05335cccaf9fa95b70522105372e9147da75933bfd17439637d896de98"
+      "title": "Нотификация ФСБ и КНБ — проверка в реестре и стоимость | REDICO",
+      "h1": "Нотификация ФСБ и КНБ — проверим вашу модель",
+      "sha256": "86c4e0e2f71cc5689beeb7288d5a2bc2a02ce3fa7747d8711d1b4a2957b7de97"
     },
     "https://redico.ru/oformlenie-sertifikata-proishozhdeniya/": {
       "title": "Сертификат происхождения общей формы: оформление | REDICO",
@@ -195,12 +195,12 @@
     "https://redico.ru/produkciya/cosm/": {
       "title": "Декларация и СГР на косметику по ТР ТС 009/2011 | REDICO",
       "h1": "Декларация и СГР на косметику и парфюмерию",
-      "sha256": "ad5f2cffe9eef62e709667da5ae1148b3c8d2800a7a2dc3cdf5f26711b20267f"
+      "sha256": "91861e78b870d966dbf5425a173af40a06e963119e265edd549c573bf6254ff6"
     },
     "https://redico.ru/produkciya/cosm/detskaya-kosmetika/": {
-      "title": "СГР на детскую косметику — оформление и испытания | REDICO",
+      "title": "Детская косметика — оформление СГР в России и испытания",
       "h1": "СГР на детскую косметику по ТР ТС 009/2011",
-      "sha256": "27b8d7d8852ec496cf36cc7294c9aacc62642540da6ed8529726e263a5c09f0e"
+      "sha256": "b9856ed278acb0e62788a624540260073134aa3808326c92007498ad1042a873"
     },
     "https://redico.ru/produkciya/cosm/dezinficiruyuschie-sredstva/": {
       "title": "СГР на дезинфицирующие средства — оформление и расчёт | REDICO",
@@ -208,14 +208,14 @@
       "sha256": "9f8ab8a7bc68a1bb0667df7a700115ca67e46d907361a14d1a754cf19e7191ff"
     },
     "https://redico.ru/produkciya/cosm/pomady-i-bleski-dlya-gub/": {
-      "title": "Помады и блески для губ: сертификация и оформление | REDICO",
-      "h1": "Помады и блески для губ",
-      "sha256": "d51254098a8709e0a51ee619c5e53c14a0412b36160b01a6e0126b41c17d6e39"
+      "title": "Помады и блески для губ — декларация по ТР ТС 009/2011 | REDICO",
+      "h1": "Помады и блески для губ — декларация и испытания",
+      "sha256": "04eb5b5c42d08967d2487589d619460081a198a018484db1f67ba6d934d73c9a"
     },
     "https://redico.ru/produkciya/elec/": {
       "title": "Сертификация электроники — сертификаты и декларации | REDICO",
       "h1": "Сертификация электроники и электротехники",
-      "sha256": "ebc8788b62ae831c60822c23d3c87e1096689c9a0c5054f871e9007ec65ad7bc"
+      "sha256": "a58f561d264f6ade2ebe961d5d77d10f16280d4fada421d6b74dedc2976847a6"
     },
     "https://redico.ru/produkciya/elec/akkumulyatory/": {
       "title": "Аккумуляторы и пауэрбанки — документы для ввоза и продажи | REDICO",
@@ -225,62 +225,62 @@
     "https://redico.ru/produkciya/elec/bytovaya-tehnika/": {
       "title": "Сертификация бытовой техники по ТР ТС 004 и 020 | REDICO",
       "h1": "Сертификаты и декларации на бытовую технику",
-      "sha256": "e9449dd2c3c9666785193690778a66802df9dad029fa83a14ff7751ff676640a"
+      "sha256": "833a8065863b71c624b661ea8543ab419c444a43ef2acd57e750945ecd833d6f"
     },
     "https://redico.ru/produkciya/elec/kabel-i-provod/": {
       "title": "Кабель и провод — подтверждение соответствия ЕАЭС, испытания и сроки | REDICO",
-      "h1": "Кабель и провод — подтверждение соответствия ЕАЭС, испытания и сроки",
-      "sha256": "83ae7f704c6f991ecb6ed935ff7b8bb72147eacd78432ed32e3fc2084f6c4217"
+      "h1": "Кабель и провод — сертификация и испытания",
+      "sha256": "c5e9fac0591f6a9ae63c7bbcf8bf8f6068d5ccb8517e59e3212b9379cab50a11"
     },
     "https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/": {
-      "title": "Системы накопления энергии и батарейные шкафы — документы | REDICO",
-      "h1": "Системы накопления энергии и батарейные шкафы",
-      "sha256": "2cad44dec0afff05eb09d8e19e3f193f113b781a28a0b02bb8ca71537ab7339b"
+      "title": "Системы накопления энергии и батарейные шкафы — сертификация и испытания",
+      "h1": "Системы накопления энергии и батарейные шкафы — сертификация и испытания",
+      "sha256": "5f7bc336dc8b5378cea1297ff7a9335d8bd1038cf78e014311628a0f2ffa0a74"
     },
     "https://redico.ru/produkciya/equip/": {
-      "title": "Сертификация оборудования по ТР ТС 010/2011 — каталог | REDICO",
-      "h1": "Сертификация машин и оборудования",
-      "sha256": "67c605d954da67d3dc8ace9c88da2d33095aee80b992c3aac30a1763809368b8"
+      "title": "Сертификация промышленного оборудования и машин | REDICO",
+      "h1": "Сертификация промышленного оборудования",
+      "sha256": "2cd4e9a62832430100cec4506233e3e1419e5534416f6b1c7c2d4f4ef4580b3d"
     },
     "https://redico.ru/produkciya/equip/generatory-i-elektrostancii/": {
-      "title": "Генераторы и электростанции: декларация и расчёт стоимости | REDICO",
-      "h1": "Генераторы и электростанции — декларация по типу оборудования",
-      "sha256": "6a5e87cb95b1f298979f074c2029107fc292c81f00adc0aec486b676ce8fba56"
+      "title": "Генераторы и электростанции — оценка по ТР ТС 010/2011",
+      "h1": "Генераторы и электростанции — оценка по ТР ТС 010/2011",
+      "sha256": "4ea4917b837be70b428eeb9cc932c18a9683833bf16f717f9eff3e734a6bf655"
     },
     "https://redico.ru/produkciya/equip/konveyery-i-transportery/": {
-      "title": "Конвейеры и транспортёры — сертификат или декларация ТР ТС 010 | REDICO",
-      "h1": "Конвейеры и транспортёры — проверка требований к сертификации по ТР ТС 010/2011",
-      "sha256": "600eb02e86633eb5a8a2063da55d74593ee1d20dae25073a5279a17ba20cf0ef"
+      "title": "Конвейеры и транспортёры — оценка по ТР ТС 010/2011 | REDICO",
+      "h1": "Конвейеры и транспортёры — оценка по ТР ТС 010/2011",
+      "sha256": "ef4903ef4b9682548504f7705a23a2262bd9b7e6144618dee45fa2200a66f909"
     },
     "https://redico.ru/produkciya/equip/laboratornye-pribory-i-rashodniki/": {
       "title": "Лабораторное оборудование — сертификация и регистрация | REDICO",
       "h1": "Документы на лабораторное оборудование и расходные материалы",
-      "sha256": "52366392df1376b29cf78f3d96dc3af92c3061188bf6103a8602aca64685fea6"
+      "sha256": "38634f7fe25be71a61c3be0ff32ccb0dfb54f1f202a0f2d7d48bc5ef18f547d5"
     },
     "https://redico.ru/produkciya/equip/nasosnoe-oborudovanie/": {
       "title": "Насосное оборудование — сертификация и испытания | REDICO",
-      "h1": "Насосное оборудование — сертификация и испытания",
-      "sha256": "0756e65019f9d32e294aa095b5f9123a619f3c1ed863c4d59f429b17bf549e01"
+      "h1": "Насосное оборудование — оценка по ТР ТС 010/2011",
+      "sha256": "9b2976ed5a569b5c9090afbadfd1a074c508c6ef9512a4565cc46d6c9764a4ae"
     },
     "https://redico.ru/produkciya/equip/promyshlennye-izmeritelnye-pribory/": {
       "title": "Промышленные средства измерений — утверждение типа и поверка | REDICO",
       "h1": "Документы на промышленные измерительные приборы",
-      "sha256": "1809b2df4964c35c96b2acd67f2efb4e530cb790f6fa223063c88a598b32e885"
+      "sha256": "fb2218792fe567f1f3e8f110fe0f6c58ad77b332afe4d79be0ababbef4a5340d"
     },
     "https://redico.ru/produkciya/equip/roboty-i-avtomatizaciya/": {
       "title": "Сертификация промышленных роботов и производственных линий | REDICO",
       "h1": "Промышленные роботы и линии автоматизации",
-      "sha256": "09b6df2180cc1635353823fcc826c5832e76660c3a526df6e4826e41ef9f7b79"
+      "sha256": "f191fba1fbe963780220963024bb2f5522e2835e64f688562534d8119d6193b7"
     },
     "https://redico.ru/produkciya/equip/separatory-i-centrifugi/": {
-      "title": "Сепараторы и центрифуги — сертификация и испытания | REDICO",
-      "h1": "Сепараторы и промышленные центрифуги",
-      "sha256": "c3bc31b6121e50e586c2376db13d171102ee54d854b49c8eefa197d3635fc2d3"
+      "title": "Сепараторы и центрифуги — оценка по ТР ТС 010/2011 | REDICO",
+      "h1": "Сепараторы и центрифуги — оценка по ТР ТС 010/2011",
+      "sha256": "00a2b5f623e79b8acd45c2974185432fcde522f8b4d1cac64607ce22148bf0ce"
     },
     "https://redico.ru/produkciya/equip/vodopodgotovka-i-filtraciya/": {
       "title": "Фильтры и установки водоподготовки — документы и СГР | REDICO",
       "h1": "Документы на фильтры и оборудование для водоподготовки",
-      "sha256": "fe5b879ed570ce1f0c8c7a3c1116c0607cb7d25151377f3e8a2a4901b3394014"
+      "sha256": "9b9d1a0925179b8c63771938114d8caf790360eb42b8d380d2b1e5eac4d584a1"
     },
     "https://redico.ru/produkciya/fire/": {
       "title": "Пожарная сертификация продукции и испытания | REDICO",
@@ -345,12 +345,12 @@
     "https://redico.ru/produkciya/kids/": {
       "title": "Сертификация детских товаров — сертификат, декларация и СГР | REDICO",
       "h1": "Сертификация детских товаров и игрушек",
-      "sha256": "a70ec14e9635f4ccb0c725631a1006cb43ac88355afac15b9088b57f753da746"
+      "sha256": "6b6ecd028dfe1a190625d9ca78f940c85d412f635103a299027f432c07a05ec7"
     },
     "https://redico.ru/produkciya/kids/detskaya-obuv/": {
       "title": "Сертификат на детскую обувь по ТР ТС 007/2011 | REDICO",
-      "h1": "Сертификат на повседневную детскую обувь",
-      "sha256": "3d70a542a6bec50ecb5f122ec5544ad477dba5d991946364679c5a99d7dbcff5"
+      "h1": "Сертификат на детскую обувь по ТР ТС 007/2011",
+      "sha256": "1f7952d36d9f928154ac89feed806f3ba397ae4840e92c2d34d3a6a87847772c"
     },
     "https://redico.ru/produkciya/kids/detskaya-posuda-i-soski/": {
       "title": "Детская посуда и соски — проверка требований к сертификации и испытания | REDICO",
@@ -375,22 +375,22 @@
     "https://redico.ru/produkciya/light/": {
       "title": "Сертификация одежды, обуви и текстиля по ТР ТС 017 | REDICO",
       "h1": "Сертификация одежды, обуви и текстиля",
-      "sha256": "26ed7104d770683519394ebf43d2e5ae84ab3c2adea831b9c219123396338fe1"
+      "sha256": "0131b68a1a4576d3ae2ac307283716d297df891d5c364443d2e25d8471c37fbc"
     },
     "https://redico.ru/produkciya/light/hudi-i-svitshoty/": {
-      "title": "Худи и свитшоты: декларация ТР ТС 017, цена | REDICO",
-      "h1": "Худи и свитшоты — декларация и оформление",
-      "sha256": "f0de33c1e19ee47996b27f593f0577ee3e052f207bc318b215dabec4029fca0d"
+      "title": "Декларация на худи и свитшоты для взрослых | REDICO",
+      "h1": "Декларация на худи и свитшоты для взрослых",
+      "sha256": "31ae48c6f577e26fe0b3a314fe44bbbed51ac308701d51ba366567b2e9ebd5b6"
     },
     "https://redico.ru/produkciya/light/trikotazh-i-futbolki/": {
-      "title": "Футболки и трикотаж — сертификат или декларация ТР ТС 017 | REDICO",
-      "h1": "Футболки и трикотаж — сертификация по виду и назначению изделия",
-      "sha256": "6db0e0c72ea18fe84582cbebdff9b7d510d2e2426a3ed258af8cf6e47e3b0d90"
+      "title": "Футболки и трикотаж — сертификат или декларация | REDICO",
+      "h1": "Футболки и трикотаж — сертификат или декларация",
+      "sha256": "940074d8e51753a246cc6531c5417a539fadbc8a3147a4d0db85283a017d19cb"
     },
     "https://redico.ru/produkciya/light/verhnyaya-odezhda/": {
-      "title": "Верхняя одежда — декларация ТР ТС 017 и маркировка | REDICO",
-      "h1": "Верхняя одежда — декларация на взрослую одежду по слою",
-      "sha256": "e7ba168c41e2f3a1c9fc9ffc0a6130bb6de8a4939e4cb830869f191ebca29c6e"
+      "title": "Декларирование верхней одежды для взрослых | REDICO",
+      "h1": "Декларирование верхней одежды для взрослых",
+      "sha256": "9ae22798c805e6d3d47be5d744089f5fedccd1cf29fcda356f6084c8a4dd0e7d"
     },
     "https://redico.ru/produkciya/med/": {
       "title": "Регистрация и сертификация медицинских изделий | REDICO",
@@ -405,12 +405,12 @@
     "https://redico.ru/produkciya/pack/": {
       "title": "Декларирование упаковки и укупорочных средств | REDICO",
       "h1": "Декларация на упаковку и укупорочные средства",
-      "sha256": "8f3c5a840a61c52884ef2bdf36fef78e18026066cf5a049db6b8843ad2a638a7"
+      "sha256": "898e260d4e984ed818e5d3df5ababd445f60362891309190c4bf56fb9b1b1759"
     },
     "https://redico.ru/produkciya/pack/pischevaya-upakovka/": {
       "title": "Декларация на пищевую упаковку по ТР ТС 005/2011 | REDICO",
       "h1": "Декларирование пищевой упаковки и укупорочных средств",
-      "sha256": "d52331917935763fd7d3aec486e7b03def612e631b275b54ce16a74e15f3bf85"
+      "sha256": "2d5e475db7cb0ae5d469637f2394f6f82ed48db04ac1d1555aa7afefae8e265a"
     },
     "https://redico.ru/produkciya/sgr/": {
       "title": "СГР на продукцию — перечни товаров и проверка в реестре | REDICO",
@@ -435,12 +435,12 @@
     "https://redico.ru/produkciya/tools/": {
       "title": "Сертификация инструмента и оснастки | REDICO",
       "h1": "Сертификация инструмента и оснастки",
-      "sha256": "c7ae69acf90108387e7c5fe23b76fc4223f40ddf233a93c178f27e077a992fb8"
+      "sha256": "51049943ecc4be1598d169ec32e8e56eec7282e8cfc3abd5f0f46c3b548e5f8f"
     },
     "https://redico.ru/produkciya/tools/dreli-shurupoverty/": {
-      "title": "Дрель-шуруповёрт — сертификация инструмента | REDICO",
-      "h1": "Дрель-шуруповёрт — сертификация инструмента",
-      "sha256": "ccaa87e0618a48ae81b24e5ba6748979aa5a8954d863a906affa480f69034dd0"
+      "title": "Дрель-шуруповёрт — оценка по ТР ТС 010/2011 | REDICO",
+      "h1": "Дрель-шуруповёрт — оценка по ТР ТС 010/2011",
+      "sha256": "04b79dbb722865b868dad902f452258ac497d04997cf33cfc79a33ee63e804b8"
     },
     "https://redico.ru/produkciya/tools/sredstva-individualnoy-zashchity/": {
       "title": "Сертификация СИЗ и декларация на спецодежду по ТР ТС 019 | REDICO",
@@ -450,7 +450,7 @@
     "https://redico.ru/protokol-ispytaniy/": {
       "title": "Протокол испытаний продукции — заказать или проверить | REDICO",
       "h1": "Протокол испытаний продукции",
-      "sha256": "2e9bbdf473e99cb25a4ca5786513217baad3ede7b4c558bc3e150e0d6eac6f4f"
+      "sha256": "34cc157d8c420b2ccd69977eaff48b8f36c6c3ab61702f64a7f3f7f43b56573a"
     },
     "https://redico.ru/razrabotka-obosnovaniya-bezopasnosti/": {
       "title": "Разработка обоснования безопасности оборудования | REDICO",
@@ -465,7 +465,7 @@
     "https://redico.ru/ru-medizdeliya/": {
       "title": "Регистрация медицинских изделий в РФ и ЕАЭС — цена, сроки, РУ | REDICO",
       "h1": "Регистрация медицинских изделий в России и ЕАЭС",
-      "sha256": "4ed44a08604a160c9232088726a2b5cff752d6905346c129a21cff505a1ca12f"
+      "sha256": "f8fa7cc93401c9b317af33589f7abcdfb3b05c59cc05b8efbc0c302082bb48ad"
     },
     "https://redico.ru/sanitarno-gigienicheskie-ispytaniya/": {
       "title": "Санитарно-гигиенические испытания продукции и упаковки | REDICO",
@@ -475,7 +475,7 @@
     "https://redico.ru/sertifikaciya-dlya-importerov/": {
       "title": "Сертификация импортной продукции для ввоза в ЕАЭС — REDICO",
       "h1": "Сертификация импортной продукции",
-      "sha256": "b24e74aae1f9c5381625c71cab7ddbeebf22ef9ce9b801525d775de465919751"
+      "sha256": "9318b5a926fa0932e54993bb8cc0508de17b0e8641374354b319ce3a13b00d08"
     },
     "https://redico.ru/sertifikaciya-dlya-inostrannyh-proizvoditeley/": {
       "title": "Сертификация иностранных производителей в ЕАЭС — EAC | REDICO",
@@ -483,9 +483,9 @@
       "sha256": "26ff8ae60889b261c276dc9700576a23fe0e260be3666907ed24f2aedca80302"
     },
     "https://redico.ru/sertifikaciya-dlya-marketpleysov/": {
-      "title": "Сертификация товаров для маркетплейсов — цена и документы | REDICO",
-      "h1": "Сертификация товаров для маркетплейсов",
-      "sha256": "9ac804864c4248a5d0c0d0c9efdc05613466ed377472038a2f7906014ae850a5"
+      "title": "Сертификация товаров для маркетплейсов — расчёт по карточке | REDICO",
+      "h1": "Сертификация товаров для маркетплейсов — подберём документ",
+      "sha256": "33fad6b939701b729d9ee045c36ea97f9dad204f294f1fc9a62966e5e4cf46b6"
     },
     "https://redico.ru/sertifikaciya-dlya-proizvoditeley/": {
       "title": "Сертификация продукции собственного производства — ТУ, цены | REDICO",
@@ -509,8 +509,8 @@
     },
     "https://redico.ru/sertifikaciya-mashin-i-oborudovaniya/": {
       "title": "Сертификация машин и оборудования по ТР ТС 010/2011 — цена | REDICO",
-      "h1": "Сертификация машин и оборудования",
-      "sha256": "24b22d35386a80b2ff425d8a4aeb1586926d49a06aee3bb12441606f12c8e92f"
+      "h1": "Сертификация машин и оборудования по ТР ТС 010/2011",
+      "sha256": "f002517ae57bde041c928a3346f6f27387d26beaaa66736437fcbf0d8be3f481"
     },
     "https://redico.ru/sertifikaciya-oborudovaniya-pod-davleniem/": {
       "title": "Сертификация оборудования под давлением по ТР ТС 032/2013 | REDICO",
@@ -535,17 +535,17 @@
     "https://redico.ru/sertifikat-gost-r/": {
       "title": "Сертификат или декларация ГОСТ Р по ПП РФ № 2425 — цены | REDICO",
       "h1": "Сертификат и декларация ГОСТ Р по ПП РФ № 2425",
-      "sha256": "5dc0119c0ab1b6f1d6aab32cc35308a059dba42d02480efebdc0b7c38cb44432"
+      "sha256": "8b080d848ebbdcb936ff62a7f42954a1cbebcf83da00c809abd099471790e2d6"
     },
     "https://redico.ru/sertifikat-st-1/": {
       "title": "Сертификат СТ-1 — помощь в получении от 26 400 ₽ | REDICO",
       "h1": "Сертификат о происхождении товара СТ-1",
-      "sha256": "024bae59aa7da36034f2739869a99a84d5897731f3da1bbe26d8a125adf8451a"
+      "sha256": "86d509d109731f4836e0dda01e61b7b644844c860b7283e1a9c9074f268eea33"
     },
     "https://redico.ru/sertifikat-tr-ts/": {
-      "title": "Сертификат соответствия ТР ТС на продукцию — цена | REDICO",
-      "h1": "Сертификат соответствия на продукцию по ТР ТС и ТР ЕАЭС",
-      "sha256": "eae853fea66f65da075be9a45d27f3e4a58cb70aa0d4628bab884c1d5b03ba55"
+      "title": "Сертификат соответствия ТР ТС и ТР ЕАЭС — стоимость и сроки | REDICO",
+      "h1": "Сертификат соответствия ТР ТС — рассчитайте стоимость",
+      "sha256": "43cb0aa4ead274ad87d352b0464fc4516649d5d98bcbf661fc4ae9ab1bd007b9"
     },
     "https://redico.ru/sertifikaty-proishozhdeniya/": {
       "title": "Сертификат происхождения товара — формы, сроки и проверка | REDICO",
@@ -580,7 +580,7 @@
     "https://redico.ru/zaklyuchenie-fstek/": {
       "title": "Идентификационное заключение ФСТЭК — стоимость и сроки | REDICO",
       "h1": "Идентификационное заключение ФСТЭК",
-      "sha256": "be70ecf411c36fee249034fa9bb0563024c47aaf07e0fb15e2a9f9587289622d"
+      "sha256": "2a4b57519a9cacf3a661d5532271eb88b1bc666da5a36b48c5ef39d9d72fcbd4"
     },
     "https://redico.ru/zaklyuchenie-fsvts/": {
       "title": "Заключение ФСВТС о назначении продукции | REDICO",
@@ -590,7 +590,7 @@
     "https://redico.ru/zaklyuchenie-tpp-bu/": {
       "title": "Акт экспертизы ТПП на б/у оборудование | REDICO",
       "h1": "Акт экспертизы ТПП на подержанное оборудование",
-      "sha256": "aed666df6d258c9956501cf53246b4fa402e7b7d649debb5b4bfc9c24a67a064"
+      "sha256": "8bf67ef03c9b86084c5fa683fd4fdd0d8b8950f4b53f9d8418c4e1aa7cf1ba49"
     }
   },
   "review_queue": [
@@ -601,13 +601,33 @@
     },
     {
       "kind": "page_content_changed",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-ozon/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-detskaya-posuda-i-izdeliya-po-uhodu/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-ili-deklaraciya-na-kosmetiku/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-kontaktiruyushchaya-s-pishchey/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
       "source_url": "https://redico.ru/licenziya-res-vchu/",
       "first_observed_on": "2026-12-18"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/notifikaciya/",
-      "first_observed_on": "2026-12-18"
+      "first_observed_on": "2026-12-20"
     },
     {
       "kind": "page_content_changed",
@@ -616,23 +636,158 @@
     },
     {
       "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/cosm/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/cosm/detskaya-kosmetika/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/cosm/pomady-i-bleski-dlya-gub/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/elec/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/elec/bytovaya-tehnika/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/elec/kabel-i-provod/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/equip/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/equip/generatory-i-elektrostancii/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/equip/konveyery-i-transportery/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/equip/laboratornye-pribory-i-rashodniki/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/equip/nasosnoe-oborudovanie/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/equip/promyshlennye-izmeritelnye-pribory/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/equip/roboty-i-avtomatizaciya/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/equip/separatory-i-centrifugi/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/equip/vodopodgotovka-i-filtraciya/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/food/",
       "first_observed_on": "2026-12-19"
     },
     {
       "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/kids/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/kids/detskaya-obuv/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/light/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/light/hudi-i-svitshoty/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/light/trikotazh-i-futbolki/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/light/verhnyaya-odezhda/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/pack/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/pack/pischevaya-upakovka/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/tools/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/tools/dreli-shurupoverty/",
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
       "source_url": "https://redico.ru/protokol-ispytaniy/",
-      "first_observed_on": "2026-12-19"
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/ru-medizdeliya/",
+      "first_observed_on": "2026-12-20"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikaciya-dlya-importerov/",
-      "first_observed_on": "2026-12-19"
+      "first_observed_on": "2026-12-20"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikaciya-dlya-marketpleysov/",
-      "first_observed_on": "2026-12-18"
+      "first_observed_on": "2026-12-20"
     },
     {
       "kind": "page_content_changed",
@@ -643,6 +798,11 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikaciya-iso-9001/",
       "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/sertifikaciya-mashin-i-oborudovaniya/",
+      "first_observed_on": "2026-12-20"
     },
     {
       "kind": "page_content_changed",
@@ -662,12 +822,17 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikat-gost-r/",
-      "first_observed_on": "2026-12-19"
+      "first_observed_on": "2026-12-20"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/sertifikat-st-1/",
+      "first_observed_on": "2026-12-20"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikat-tr-ts/",
-      "first_observed_on": "2026-12-19"
+      "first_observed_on": "2026-12-20"
     },
     {
       "kind": "page_content_changed",
@@ -682,12 +847,17 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/zaklyuchenie-fstek/",
-      "first_observed_on": "2026-12-19"
+      "first_observed_on": "2026-12-20"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/zaklyuchenie-fsvts/",
       "first_observed_on": "2026-12-18"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/zaklyuchenie-tpp-bu/",
+      "first_observed_on": "2026-12-20"
     }
   ]
 }
