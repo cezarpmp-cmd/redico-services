@@ -2,6 +2,9 @@
 
 [Все страницы раздела](fire.md) · [Навигатор](README.md)
 
+- [Пожарная колонка — декларация и испытания](https://redico.ru/produkciya/fire/kolonka-pozharnaya/)
+- [Пожарная продукция при приёмке объекта: какие документы соответствия предъявлять](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-produkciya-v-proekte-i-priemke-kakie-dokumenty/)
+- [Пожарная сертификация](https://redico.ru/uslugi/pozharnaya-sertifikaciya/)
 - [Пожарная сертификация негорючего кабельного короба](https://redico.ru/produkciya/fire/korob-kabelnyy-negoryuchiy/)
 - [Пожарная сертификация отделочных материалов](https://redico.ru/produkciya/build/pozharnye-dokumenty-na-otdelochnye-materialy/)
 - [Пожарная сертификация продукции: сертификат или декларация, испытания и порядок](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-sertifikaciya/)

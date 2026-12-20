@@ -5,6 +5,7 @@
 - [Блог Статьи о сертификации продукции](https://redico.ru/blog/)
 - [ЕАЭС обновляет перечень веществ, для ввоза которых нужна лицензия](https://redico.ru/blog/material/eek-158-licenziya-na-vvoz-2027/)
 - [Для оборудования Ex i обновлены стандарты по ТР ТС 012/2011](https://redico.ru/blog/material/ex-i-gost-31610-11-2025-reshenie-eek-160/)
+- [Россия установила лимит ввоза ГХФУ-141b на 2027 год](https://redico.ru/blog/material/limity-vvoza-ghfu-141b-2027/)
 - [Промышленные репелленты: когда меняются санитарные требования](https://redico.ru/blog/material/promyshlennye-repellenty-reshenie-eek-154/)
 - [/blog/material/rediconsult-4938/](https://redico.ru/blog/material/rediconsult-4938/)
 - [/blog/material/rediconsult-4940/](https://redico.ru/blog/material/rediconsult-4940/)

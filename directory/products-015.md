@@ -57,7 +57,7 @@
 - [Маска для волос для объёма — декларация и испытания](https://redico.ru/produkciya/cosm/maska-dlya-volos-dlya-obema/)
 - [Маска для волос глубокого действия — декларация и испытания](https://redico.ru/produkciya/cosm/maska-dlya-volos-glubokogo-deystviya/)
 - [Маска для волос против выпадения — декларация и оформление](https://redico.ru/produkciya/cosm/maska-dlya-volos-protiv-vypadeniya/)
-- [Маски для лица](https://redico.ru/produkciya/cosm/maski-dlya-lica-karty/)
+- [Виды масок для лица](https://redico.ru/produkciya/cosm/maski-dlya-lica-karty/)
 - [Маска для лица — проверка требований к сертификации по назначению косметики](https://redico.ru/produkciya/cosm/maski-dlya-lica/)
 - [Маски для волос](https://redico.ru/produkciya/cosm/maski-dlya-volos-karty/)
 - [Маска для волос — декларация или СГР](https://redico.ru/produkciya/cosm/maski-dlya-volos/)

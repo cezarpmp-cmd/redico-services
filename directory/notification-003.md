@@ -2,6 +2,9 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [Таможня требует нотификацию ФСБ, а её нет: что делать с грузом](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhnya-trebuet-notifikaciyu-fsb/)
+- [Телевизор с сетевым адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/televizor-s-setevym-adapterom/)
+- [Тепловычислитель с радиомодулем — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/teplovychislitel-s-radiomodulem/)
 - [Терминал видеоконференцсвязи — сертификация при ввозе](https://redico.ru/produkciya/notif/terminal-videokonferencsvyazi/)
 - [Терминал самообслуживания — сертификация при ввозе](https://redico.ru/produkciya/notif/terminal-samoobsluzhivaniya/)
 - [Терминалы ЭРА-ГЛОНАСС и телематические блоки: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-terminalov-era-glonass/)
@@ -36,7 +39,6 @@
 - [Шифровальное оборудование для собственных нужд: подготовка заключения на ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/shifrovalnoe-oborudovanie-sobstvennye-nuzhdy-zaklyuchenie/)
 - [Шифровальные средства и экспортный контроль](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-shifrovalnye-sredstva-i-eksportnyy-kontrol/)
 - [Шлем виртуальной реальности — сертификация при ввозе](https://redico.ru/produkciya/notif/shlem-virtualnoy-realnosti/)
-- [Шлюз LoRaWAN — сертификация при ввозе](https://redico.ru/produkciya/notif/shlyuz-lorawan/)
 - [Шлюз умного дома Zigbee: порядок оформления и нотификация ФСБ](https://redico.ru/produkciya/notif/shlyuz-umnogo-doma-zigbee/)
 - [Экшн-камера — сертификация при ввозе](https://redico.ru/produkciya/notif/ekshn-kamera/)
 - [Электроника из Шэньчжэня оптом: ТР ТС 004, 020, ТР ЕАЭС 037, нотификация ФСБ и технологический сбор](https://redico.ru/enciklopediya-sertifikacii-produkcii/elektronika-iz-shenchzhenya-optom-dokumenty-i-notifikaciya/)

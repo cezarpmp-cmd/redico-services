@@ -62,6 +62,7 @@
 - [Документы на товары для ухода за одеждой и обувью: механика, электроприборы, химия](https://redico.ru/enciklopediya-sertifikacii-produkcii/tovary-dlya-uhoda-za-odezhdoy/)
 - [Документы на холодильную витрину, камеру и чиллер: регламенты, давление, хладагент](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kholodilnogo-oborudovaniya/)
 - [Документы на электрокамины и тепловые пушки: электрические, газовые и дизельные модели](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektrokaminov-i-teplovyh-pushek/)
+- [Документы, стоимость и сроки](https://redico.ru/produkciya/lift/dokumenty-i-ceny/)
 - [Домашнее спа: документы на солярий, парогенератор для бани и ИК-кровать](https://redico.ru/enciklopediya-sertifikacii-produkcii/domashnee-spa-solyarii-parogeneratory-dokumenty/)
 - [Домкраты и подъёмные столы: сертификация по ТР ТС 010, испытания и удержание груза](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-domkratov-i-podemnyh-stolov/)
 - [Дробильно-размольное оборудование: декларация по ТР ТС 010/2011 и требования безопасности](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-16-oborudovanie-drobilno-razmolnoe/)
@@ -151,4 +152,3 @@
 - [Кромкооблицовочные станки — сертификат или декларация](https://redico.ru/produkciya/equip/derevoobrabatyvayuschie-stanki-kromkooblicovochnye/)
 - [Кронштейны для телевизоров — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/kronshteyny-dlya-televizorov/)
 - [Кузнечно-прессовое оборудование — декларация ТР ТС 010/2011](https://redico.ru/produkciya/equip/kuznechno-pressovoe/)
-- [Кухонные вытяжки и бытовые вентиляторы: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-bytovyh-vytyazhek/)

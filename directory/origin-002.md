@@ -2,8 +2,11 @@
 
 [Все страницы раздела](origin.md) · [Навигатор](README.md)
 
+- [Соус на аквафабе. Документы и наименование](https://redico.ru/enciklopediya-sertifikacii-produkcii/sousy-na-akvafabe-dokumenty-i-nazvanie/)
+- [Специальные документы: гигиенический, ветеринарный, фитосанитарный, СТ-1](https://redico.ru/enciklopediya-sertifikacii-produkcii/specialnye-dokumenty-ceny-i-naznachenie/)
 - [Сроки выпуска товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/sroki-vypuska-tovarov/)
 - [Страна происхождения товара](https://redico.ru/enciklopediya-sertifikacii-produkcii/opredelenie-strany-proishozhdeniya/)
+- [Строительное сырьё](https://redico.ru/produkciya/build/stroitelnoe-syre/)
 - [Съедобные водоросли: нори, вакаме, ламинария, морская капуста и напитки на их основе](https://redico.ru/enciklopediya-sertifikacii-produkcii/vodorosli-pishchevye-nori-vakame-laminariya/)
 - [ТН ВЭД группы 02–04: мясо, рыба, молочная продукция — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-02-04-chto-sertificiruetsya/)
 - [ТР ЕАЭС 044/2017: упакованная питьевая вода и природная минеральная вода](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-044-pitevaya-voda/)

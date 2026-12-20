@@ -2,6 +2,8 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [Нотификация ФСБ: что это и на какие товары она нужна](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-fsb-chto-eto/)
+- [Нотификация в ЕАЭС: как выбрать страну регистрации и проверить запись](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-v-eaes-rossiya-kazahstan-kirgiziya-armeniya/)
 - [Нотификация для свободной таможенной зоны и свободного склада](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-dlya-svobodnoy-tamozhennoy-zony-i-sklada/)
 - [Нотификация на базовые станции: пункт 8 перечня 2.19](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-bazovye-stancii/)
 - [Нотификация на видеонаблюдение и устройства умного дома](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-videonablyudenie-i-umnyy-dom/)
@@ -31,6 +33,7 @@
 - [Нужна ли нотификация ФСБ при ввозе техники для личного пользования](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-dlya-lichnogo-polzovaniya/)
 - [Нужна ли нотификация ФСБ при реимпорте оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-pri-reimporte-oborudovaniya/)
 - [Нужна ли нотификация ФСБ при таможенном транзите](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-pri-tamozhennom-tranzite/)
+- [О продукции](https://redico.ru/produkciya/elec/routery-i-setevoe-oborudovanie/)
 - [Оборудование Wi-Fi 6 — сертификация при ввозе](https://redico.ru/produkciya/notif/oborudovanie-wi-fi-6/)
 - [Оборудование магистральной ВОЛС: сертификат связи](https://redico.ru/produkciya/svyaz/oborudovanie-magistralnoy-volokonno-opticheskoy-linii-svyazi/)
 - [Оборудование управления сетью электросвязи: сертификат связи](https://redico.ru/produkciya/svyaz/oborudovanie-avtomatizirovannoy-sistemy-upravleniya-setyu-elektrosvyazi/)
@@ -149,6 +152,3 @@
 - [ТР ЕАЭС 041/2017 о безопасности химической продукции: статус и подготовка к запуску](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-obzor/)
 - [ТР ЕАЭС 041: химическая продукция, классификация и паспорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-himicheskaya-produkciya/)
 - [ТР ТС 008/2011 о безопасности игрушек: что считается игрушкой, исключения и сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-obzor/)
-- [Таможня требует нотификацию ФСБ, а её нет: что делать с грузом](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhnya-trebuet-notifikaciyu-fsb/)
-- [Телевизор с сетевым адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/televizor-s-setevym-adapterom/)
-- [Тепловычислитель с радиомодулем — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/teplovychislitel-s-radiomodulem/)

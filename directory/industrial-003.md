@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Кухонные вытяжки и бытовые вентиляторы: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-bytovyh-vytyazhek/)
 - [Лабораторное оборудование](https://redico.ru/produkciya/equip/laboratornoe-oborudovanie/)
 - [Лабораторные центрифуги](https://redico.ru/produkciya/equip/laboratornye-centrifugi-karty/)
 - [Лабораторный планшет: назначение и сертификация](https://redico.ru/produkciya/med/planshet-laboratornyy/)
@@ -76,6 +77,8 @@
 - [Нужна ли нотификация ФСБ при реимпорте оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-pri-reimporte-oborudovaniya/)
 - [Нужно ли СГР на многоразовую ёмкость для пищевого производства](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-emkosti-dlya-pishchevogo-proizvodstva/)
 - [Нужны ли документы на б/у оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-bu-oborudovaniya/)
+- [О продукции](https://redico.ru/produkciya/elec/kommutatory/)
+- [О продукции](https://redico.ru/produkciya/equip/tokarnye-stanki/)
 - [Область применения ТР ТС 004: диапазон напряжений и исключения](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-oblast-primeneniya-i-isklyucheniya/)
 - [Область применения ТР ТС 016: что входит и где границы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-016-oblast-primeneniya-i-granicy/)
 - [Оборудование DECT и радиоудлинители: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-dect-i-radioudlinateli/)
@@ -149,6 +152,3 @@
 - [Образцы для выставки: нужны ли документы о соответствии](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-obraztsov-dlya-vystavki/)
 - [Огнетушители: как комплектовать образцы для испытаний и сверять маркировку](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ognetushiteley/)
 - [Однофазный электросчётчик — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/odnofaznyy-elektroschetchik/)
-- [Окрасочное оборудование](https://redico.ru/produkciya/equip/okrasochnoe-oborudovanie/)
-- [Окрасочное оборудование: камеры, порошковая окраска, сушка](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-lakokrasochnoe-i-okrasochnoe/)
-- [Опасные производственные объекты: признаки, классы опасности, регистрация](https://redico.ru/enciklopediya-sertifikacii-produkcii/opo-registraciya-i-klassy-opasnosti/)

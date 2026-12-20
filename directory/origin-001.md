@@ -3,6 +3,7 @@
 [Все страницы раздела](origin.md) · [Навигатор](README.md)
 
 - [Wildberries вернул другой товар. Как проверить сертификат или декларацию](https://redico.ru/enciklopediya-sertifikacii-produkcii/wildberries-vernul-drugoy-tovar-kak-proverit-dokumenty/)
+- [«Крупа гречневая»](https://redico.ru/produkciya/food/krupa-grechnevaya/)
 - [Агропродукция и корма](https://redico.ru/produkciya/agro/)
 - [Аквакультура и дикий вылов: разница в документах](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-040-akvakultura-i-dikiy-vylov/)
 - [Акт приёма образцов в испытательной лаборатории — состояние при передаче](https://redico.ru/enciklopediya-sertifikacii-produkcii/akt-priema-obrazcov-v-ispytatelnoy-laboratorii/)
@@ -117,6 +118,7 @@
 - [Рассада и саженцы — фитосанитарная сертификация саженцев](https://redico.ru/produkciya/agro/rassada-i-sazhency/)
 - [Реестр российской промышленной продукции: зачем и как попасть](https://redico.ru/enciklopediya-sertifikacii-produkcii/reestr-rossiyskoy-promyshlennoy-produkcii/)
 - [Реэкспорт через ОАЭ: страна происхождения против страны отправления, преференции соглашения ЕАЭС–ОАЭ и документы ЕАС](https://redico.ru/enciklopediya-sertifikacii-produkcii/reeksport-cherez-oae-strana-proishozhdeniya/)
+- [Рыба и морепродукты — ветсанэкспертиза или декларация](https://redico.ru/produkciya/food/ryba-i-moreprodukty/)
 - [СГР на детские молочные смеси: состав, испытания, маркировка и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-smesi-dlya-detey-rannego-vozrasta/)
 - [Санкционные ограничения и коды ТН ВЭД: как проверить свой товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/sankcionnye-ogranicheniya-i-kody-tn-ved/)
 - [Сахара в молочной продукции по ГОСТ Р 54667-2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-r-54667-2011-sahara-v-molochnoy-produkcii/)
@@ -150,5 +152,3 @@
 - [Система капельного полива — проверка и отказное письмо](https://redico.ru/produkciya/agro/sistemy-kapelnogo-poliva/)
 - [Сметана деревенская — декларация, пробы и протокол](https://redico.ru/produkciya/food/smetana-derevenskaya/)
 - [Состав жировой фазы молока по ГОСТ Р 70238-2022](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-r-70238-2022-sostav-zhirovoy-fazy-moloka/)
-- [Соус на аквафабе. Документы и наименование](https://redico.ru/enciklopediya-sertifikacii-produkcii/sousy-na-akvafabe-dokumenty-i-nazvanie/)
-- [Специальные документы: гигиенический, ветеринарный, фитосанитарный, СТ-1](https://redico.ru/enciklopediya-sertifikacii-produkcii/specialnye-dokumenty-ceny-i-naznachenie/)

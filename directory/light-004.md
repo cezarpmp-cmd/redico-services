@@ -2,6 +2,12 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Термотрансферная лента для маркировки текстиля — сертификация и оформление](https://redico.ru/produkciya/pack/termotransfernaya-lenta-dlya-markirovki-tekstilya/)
+- [Ткани, трикотажные полотна и нетканые материалы: подтверждение соответствия по ТР ТС 017/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-tkani-i-netkanye-materialy/)
+- [Товары для плавания — как разделить требования к товарам для плавания](https://redico.ru/produkciya/sport/tovary-dlya-plavaniya/)
+- [Требования и испытания детской обуви по ТР ТС 007/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obuv-detskaya/)
+- [Трикотажные изделия: сертификация и декларирование по ТР ТС 017/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-trikotazhnye-izdeliya/)
+- [Туристическая одежда — сертификат или декларация](https://redico.ru/produkciya/light/turisticheskaya-odezhda/)
 - [Туристическая одежда, костюмы и текстиль](https://redico.ru/produkciya/light/turisticheskaya-odezhda-kostyumy-i-tekstil/)
 - [Туристическое снаряжение: палатки, спальники, рюкзаки, горелки](https://redico.ru/enciklopediya-sertifikacii-produkcii/turisticheskoe-snaryazhenie-dokumenty/)
 - [Тюрбан для сушки волос — декларация на текстиль для взрослых](https://redico.ru/produkciya/light/tyurban-dlya-sushki-volos/)

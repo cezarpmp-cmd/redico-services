@@ -2,6 +2,7 @@
 
 [Все страницы раздела](fire.md) · [Навигатор](README.md)
 
+- [«Кабель КВВГ»](https://redico.ru/produkciya/elec/kabel-kvvg/)
 - [АУПТ и АПС: автоматические установки пожаротушения и пожарная сигнализация](https://redico.ru/enciklopediya-sertifikacii-produkcii/aupt-i-aps/)
 - [Аварийные и эвакуационные светильники, указатели «Выход»: документы по ТР ТС 004 и 020](https://redico.ru/enciklopediya-sertifikacii-produkcii/avarijnye-i-evakuacionnye-svetilniki-dokumenty/)
 - [Автолестница пожарная](https://redico.ru/produkciya/fire/avtolestnica-pozharnaya/)
@@ -45,6 +46,7 @@
 - [Документы на линолеум: какие пожарные показатели проверяют](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-linoleuma/)
 - [Документы на напольные покрытия: ламинат, линолеум, SPC и LVT](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-napolnyh-pokrytiy/)
 - [Документы на осевые, радиальные и крышные промышленные вентиляторы](https://redico.ru/enciklopediya-sertifikacii-produkcii/osevye-radialnye-kryshnye-promyshlennye-ventilyatory-dokumenty/)
+- [Документы, стоимость и сроки](https://redico.ru/produkciya/fire/dokumenty-i-ceny/)
 - [Дымовой противопожарный клапан — сертификат на изделие](https://redico.ru/produkciya/fire/klapan-protivopozharnyy-dymovoy/)
 - [Дымогазонепроницаемая противопожарная дверь — сертификация и испытания](https://redico.ru/produkciya/fire/protivopozharnaya-dver-dymogazonepronicaemaya/)
 - [Дымоходы, сэндвич-трубы и печные трубы: сертификат и пожарные требования](https://redico.ru/enciklopediya-sertifikacii-produkcii/dymohody-i-pechnye-truby-dokumenty/)
@@ -107,6 +109,7 @@
 - [Муфта противопожарная для трубопровода — сертификация и испытания](https://redico.ru/produkciya/fire/mufta-protivopozharnaya-dlya-truboprovoda/)
 - [Напыляемый пенополиуретан и монтажная пена: сертификат, декларация или СГР — что действительно нужно](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-penopoliuretan-i-montazhnaya-pena/)
 - [Наружная стационарная пожарная лестница — сертификация и испытания](https://redico.ru/produkciya/fire/lestnica-pozharnaya-naruzhnaya-stacionarnaya/)
+- [Насос для мобильных средств пожаротушения](https://redico.ru/produkciya/fire/nasosnaya-ustanovka-pozharotusheniya/)
 - [Насос жокей пожарный — сертификация и оформление](https://redico.ru/produkciya/fire/nasos-zhokey-pozharnyy/)
 - [Нужен ли сертификат на обои, ламинат, цемент и другие стройматериалы: разбор по видам](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-stroymaterialy/)
 - [Нужна ли СГР на строительную химию: клеи, герметики и смеси](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-stroitelnaya-himiya-klei-i-smesi/)
@@ -149,6 +152,3 @@
 - [Пожарная безопасность](https://redico.ru/produkciya/fire/)
 - [Пожарная безопасность объекта: указатель по требованиям и документам](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-bezopasnost-ukazatel/)
 - [Пожарная и удельная пожарная нагрузка: определение, единицы и расчёт по СП 12.13130](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-nagruzka-udelnaya-opredelenie/)
-- [Пожарная колонка — декларация и испытания](https://redico.ru/produkciya/fire/kolonka-pozharnaya/)
-- [Пожарная продукция при приёмке объекта: какие документы соответствия предъявлять](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-produkciya-v-proekte-i-priemke-kakie-dokumenty/)
-- [Пожарная сертификация](https://redico.ru/uslugi/pozharnaya-sertifikaciya/)
