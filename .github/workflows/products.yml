@@ -19,24 +19,32 @@ jobs:
           ref: main
           fetch-depth: 0
       - run: python3 scripts/enrich.py
+      - name: Save import state for recovery
+        if: ${{ !cancelled() }}
+        run: |
+          snapshot="$RUNNER_TEMP/redico-product-import"
+          for path in data/product-last-batch.json data/product-retry.json data/product-backoff.json; do
+            if test -f "$path" && test -n "$(git status --porcelain -- "$path")"; then
+              mkdir -p "$snapshot"
+              cp "$path" "$snapshot/"
+            fi
+          done
       - run: python3 -m unittest discover -s tests
       - name: Save public index
         run: |
-          test -d products || exit 0
-          git add products data/product-*.json README.md llms.txt
+          git add -- products 'data/product-*.json' README.md llms.txt
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update REDICO product cards"
-          cp data/product-last-batch.json "$RUNNER_TEMP/redico-product-last-batch.json"
           git pull --rebase origin main
           python3 -m unittest discover -s tests
           git push origin HEAD:main
-      - name: Preserve collected cards if publication fails
+      - name: Preserve import state if publication fails
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: redico-collected-product-cards
-          path: ${{ runner.temp }}/redico-product-last-batch.json
+          name: redico-product-import
+          path: ${{ runner.temp }}/redico-product-import/
           if-no-files-found: ignore
           retention-days: 7
