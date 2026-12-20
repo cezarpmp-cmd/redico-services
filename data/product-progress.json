@@ -1,17 +1,22 @@
 {
-  "updated_at": "2026-12-19T17:55:33+00:00",
-  "workflow_run_id": "50520160626",
-  "batch": 2,
-  "batch_with_summary": 2,
-  "total": 8486,
-  "with_summary": 8486,
+  "updated_at": "2026-12-20T05:26:34+00:00",
+  "workflow_run_id": "50582196616",
+  "batch": 118,
+  "batch_with_summary": 107,
+  "total": 8604,
+  "with_summary": 8593,
   "remaining": 0,
   "retry": 0,
   "groups": 22,
-  "target_count": 8199,
+  "target_count": 7892,
   "completed_percent": 100.0,
   "batch_by_category": {
-    "food": 2
+    "cosm": 1,
+    "elec": 44,
+    "equip": 59,
+    "kids": 3,
+    "svyaz": 10,
+    "tools": 1
   },
   "remaining_by_category": {}
 }
