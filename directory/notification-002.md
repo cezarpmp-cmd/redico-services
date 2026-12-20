@@ -2,6 +2,9 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [Нотификация ФСБ и КНБ](https://redico.ru/notifikaciya/)
+- [Нотификация ФСБ при таможенном оформлении: как отразить в декларации](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-i-tamozhennoe-oformlenie-kak-otrazit-v-dt/)
+- [Нотификация ФСБ: как заказать оформление](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-fsb-zakazat/)
 - [Нотификация ФСБ: что это и на какие товары она нужна](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-fsb-chto-eto/)
 - [Нотификация в ЕАЭС: как выбрать страну регистрации и проверить запись](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-v-eaes-rossiya-kazahstan-kirgiziya-armeniya/)
 - [Нотификация для свободной таможенной зоны и свободного склада](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-dlya-svobodnoy-tamozhennoy-zony-i-sklada/)
@@ -39,6 +42,7 @@
 - [Оборудование управления сетью электросвязи: сертификат связи](https://redico.ru/produkciya/svyaz/oborudovanie-avtomatizirovannoy-sistemy-upravleniya-setyu-elektrosvyazi/)
 - [Оборудование цифрового телевещания: сертификат связи](https://redico.ru/produkciya/svyaz/oborudovanie-cifrovyh-sistem-peredachi-televizionnogo-veschaniya/)
 - [Одноплатные компьютеры и радиомодули (Raspberry Pi, ESP32): какие документы нужны на ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/odnoplatnye-kompyutery-i-radiomoduli-raspberry-pi-esp32-dokumenty/)
+- [Оптические и тепловизионные приборы](https://redico.ru/produkciya/notif/opticheskie-i-teplovizionnye-pribory/)
 - [Оптический сплиттер — декларация связи по назначению](https://redico.ru/produkciya/notif/opticheskiy-splitter/)
 - [Основные документы на продукцию и их назначение](https://redico.ru/enciklopediya-sertifikacii-produkcii/vidy-razreshitelnoy-dokumentacii/)
 - [Отказ в регистрации декларации связи: как устранить замечания и подать документы повторно](https://redico.ru/enciklopediya-sertifikacii-produkcii/otkaz-v-registracii-deklaracii-svyazi/)
@@ -148,7 +152,3 @@
 - [Считыватель смарт-карт — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-smart-kart/)
 - [ТВ-приставка Smart TV — сертификация при ввозе](https://redico.ru/produkciya/notif/tv-pristavka-smart-tv/)
 - [ТВ-приставки, Android TV Box и медиаплееры: сертификат, РЭС и нотификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tv-pristavki-android-tv-box-i-mediapleery-dokumenty/)
-- [ТН ВЭД группа 85: какие товары требуют сертификата, декларации или нотификации](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-85-chto-sertificiruetsya/)
-- [ТР ЕАЭС 041/2017 о безопасности химической продукции: статус и подготовка к запуску](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-obzor/)
-- [ТР ЕАЭС 041: химическая продукция, классификация и паспорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-himicheskaya-produkciya/)
-- [ТР ТС 008/2011 о безопасности игрушек: что считается игрушкой, исключения и сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-obzor/)

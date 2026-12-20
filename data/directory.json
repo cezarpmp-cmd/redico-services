@@ -14899,9 +14899,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/cosm/zhidkosti-dlya-snyatiya-laka/",
-    "title": null,
+    "title": "Декларация на жидкость для снятия лака и гель-лака",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/cosm/zubnaya-nit/",
@@ -15055,7 +15055,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/aktivnyy-adapter-hdmi-vga/",
-    "title": null,
+    "title": "Активный переходник HDMI–VGA для подключения дисплея",
     "section": "products",
     "in_library": false
   },
@@ -15067,7 +15067,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/aktivnyy-stilus/",
-    "title": null,
+    "title": "Активный стилус для планшета и графического дисплея",
     "section": "products",
     "in_library": false
   },
@@ -15079,7 +15079,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/analizator-spektra/",
-    "title": null,
+    "title": "Анализатор спектра радиосигналов",
     "section": "products",
     "in_library": false
   },
@@ -15091,7 +15091,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/audioadapter-usb-c-jack/",
-    "title": null,
+    "title": "Аудиоадаптер USB-C для наушников с разъёмом 3,5 мм",
     "section": "products",
     "in_library": false
   },
@@ -15199,15 +15199,15 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/biletopechatayushchie-mashiny/",
-    "title": null,
+    "title": "Билетопечатающие машины — декларация по ТР ЕАЭС 037",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/elec/biometricheskie-schityvateli/",
-    "title": null,
+    "title": "Биометрические считыватели для компьютера — декларация на поставку",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/elec/blender-izmelchitel/",
@@ -15307,7 +15307,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/bytovaya-frityurnica-dlya-masla/",
-    "title": null,
+    "title": "Бытовая фритюрница с масляной ванной",
     "section": "products",
     "in_library": false
   },
@@ -15319,7 +15319,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/bytovoy-elektricheskiy-poloter/",
-    "title": null,
+    "title": "Бытовой электрический полотёр",
     "section": "products",
     "in_library": false
   },
@@ -15379,7 +15379,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/chastotomer-elektronnyy/",
-    "title": null,
+    "title": "Электронный частотомер для измерения электрических сигналов",
     "section": "products",
     "in_library": false
   },
@@ -15421,7 +15421,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/cifrovoy-signalizator-zvuka-s-vibraciey-i-svetovoy-indikaciey/",
-    "title": null,
+    "title": "Цифровые сигнализаторы звука с вибрационной и световой индикацией",
     "section": "products",
     "in_library": false
   },
@@ -15751,7 +15751,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektricheskie-chayniki/",
-    "title": "Электрические чайники",
+    "title": "Сертификация электрических чайников для дома →",
     "section": "products",
     "in_library": true
   },
@@ -15811,7 +15811,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektrobigudi-s-nagrevayuschey-bazoy/",
-    "title": null,
+    "title": "Электробигуди с нагревающей базой",
     "section": "products",
     "in_library": false
   },
@@ -15841,7 +15841,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektrogitary/",
-    "title": null,
+    "title": "Декларация на электрогитары по ТР ЕАЭС 037/2016",
     "section": "products",
     "in_library": false
   },
@@ -15889,9 +15889,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektronnye-kalkulyatory/",
-    "title": null,
+    "title": "Декларация на электронные калькуляторы по ТР ЕАЭС 037/2016",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektronnye-knigi/",
@@ -15919,19 +15919,19 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektronnye-udarnye-ustanovki/",
-    "title": null,
+    "title": "Электронные ударные установки и барабаны — подтверждение соответствия ЕАЭС",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektronnyy-ruchnoy-videouvelichitel/",
-    "title": null,
+    "title": "Электронный ручной видеоувеличитель",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektrosauna-dlya-lica/",
-    "title": null,
+    "title": "Электросауна для лица и бытовой распариватель кожи",
     "section": "products",
     "in_library": false
   },
@@ -15967,7 +15967,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektrosushilka-dlya-ruk/",
-    "title": null,
+    "title": "Электросушилка для рук с бесконтактным включением",
     "section": "products",
     "in_library": false
   },
@@ -16099,13 +16099,13 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/generator-izmeritelnyh-signalov/",
-    "title": null,
+    "title": "Генератор измерительных сигналов для лаборатории",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/elec/generator-ozona-dlya-pomeshcheniy/",
-    "title": null,
+    "title": "Генератор озона для обработки воздуха в помещениях",
     "section": "products",
     "in_library": false
   },
@@ -16567,7 +16567,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/klavishnye-sintezatory/",
-    "title": null,
+    "title": "Сертификация клавишных синтезаторов и декларация по ТР ЕАЭС 037",
     "section": "products",
     "in_library": false
   },
@@ -16665,7 +16665,7 @@
     "url": "https://redico.ru/produkciya/elec/kompensacionnyy-provod-dlya-termopar/",
     "title": "Компенсационный провод для термопар — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/elec/komplekt-avtonomnogo-pitaniya/",
@@ -16789,7 +16789,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/kulachkovye-pereklyuchateli/",
-    "title": null,
+    "title": "Кулачковые переключатели — сертификат и код ТН ВЭД",
     "section": "products",
     "in_library": false
   },
@@ -16819,13 +16819,13 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/laboratornye-avtotransformatory-latr/",
-    "title": null,
+    "title": "Лабораторные автотрансформаторы ЛАТР — оценка соответствия",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/elec/laboratornye-istochniki-pitaniya/",
-    "title": null,
+    "title": "Лабораторные источники питания — требования к сетевым моделям",
     "section": "products",
     "in_library": false
   },
@@ -16897,7 +16897,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/magnitnye-puskateli/",
-    "title": null,
+    "title": "Магнитные пускатели для электродвигателей — подтверждение соответствия ЕАЭС",
     "section": "products",
     "in_library": false
   },
@@ -17041,7 +17041,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/mnogoslotnoe-zaryadnoe-ustroystvo/",
-    "title": null,
+    "title": "Многослотовое зарядное устройство для аккумуляторов и ТСД",
     "section": "products",
     "in_library": false
   },
@@ -17563,7 +17563,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/passivnye-akusticheskie-sistemy/",
-    "title": null,
+    "title": "Пассивные акустические системы — декларация и проверка ЭМС",
     "section": "products",
     "in_library": false
   },
@@ -17575,7 +17575,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/peredatchiki-besklyuchevogo-dostupa-avtomobilya/",
-    "title": null,
+    "title": "Передатчики системы бесключевого доступа автомобиля",
     "section": "products",
     "in_library": false
   },
@@ -17685,7 +17685,7 @@
     "url": "https://redico.ru/produkciya/elec/ploskiy-shnur-shvvp/",
     "title": "Плоский шнур ШВВП — подтверждение соответствия ЕАЭС, испытания и сроки",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/elec/ployka-dlya-volos/",
@@ -17714,6 +17714,12 @@
   {
     "url": "https://redico.ru/produkciya/elec/pogruzhnaya-blinnica/",
     "title": "Погружная блинница — сертификат на бытовой электроприбор",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/elec/pogruzhnoy-kipyatilnik/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -17869,7 +17875,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/prilavochnye-vesy-s-raschetom-stoimosti/",
-    "title": null,
+    "title": "Прилавочные электронные торговые весы с расчётом стоимости",
     "section": "products",
     "in_library": false
   },
@@ -17941,15 +17947,15 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/promyshlennye-bloki-pitaniya-na-din-reyku/",
-    "title": null,
+    "title": "Промышленные блоки питания на DIN-рейку — декларация или сертификат",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/elec/promyshlennye-regulyatory-temperatury/",
-    "title": null,
+    "title": "Промышленные регуляторы температуры и ПИД-регуляторы",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/elec/promyshlennyy-router/",
@@ -18049,7 +18055,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/razdelitelnye-transformatory/",
-    "title": null,
+    "title": "Разделительные трансформаторы — декларация для промышленной поставки",
     "section": "products",
     "in_library": false
   },
@@ -18295,7 +18301,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/shnekovaya-sokovyzhimalka/",
-    "title": null,
+    "title": "Бытовая шнековая соковыжималка",
     "section": "products",
     "in_library": false
   },
@@ -18307,7 +18313,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/shumomer-elektronnyy/",
-    "title": null,
+    "title": "Электронный шумомер для измерения уровня звука",
     "section": "products",
     "in_library": false
   },
@@ -18337,7 +18343,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/silovye-kontaktory/",
-    "title": null,
+    "title": "Сертификация силовых контакторов по ТР ТС 004/2011",
     "section": "products",
     "in_library": false
   },
@@ -18469,13 +18475,13 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/smennye-bloki-pitaniya-dlya-serverov/",
-    "title": null,
+    "title": "Сменные блоки питания для серверов",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/elec/smennye-nositeli-s-programmnym-obespecheniem/",
-    "title": null,
+    "title": "Сменные носители с программным обеспечением — декларация и ТН ВЭД",
     "section": "products",
     "in_library": false
   },
@@ -18493,7 +18499,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/sortirovshchiki-monet/",
-    "title": null,
+    "title": "Сортировщики и счётчики монет — подтверждение соответствия ЕАЭС",
     "section": "products",
     "in_library": false
   },
@@ -18655,7 +18661,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/sushuar-parikmaherskiy/",
-    "title": null,
+    "title": "Парикмахерский сушуар с колпаком",
     "section": "products",
     "in_library": false
   },
@@ -18721,7 +18727,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/tehnika-dlya-doma/",
-    "title": "Техника для дома",
+    "title": "Техника для дома →",
     "section": "products",
     "in_library": true
   },
@@ -18736,6 +18742,12 @@
     "title": "Телескопическая кухонная вытяжка",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/elec/televizionnyy-tyuner/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/elec/televizor-4k/",
@@ -18919,7 +18931,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/trekboly-dlya-kompyutera/",
-    "title": null,
+    "title": "Трекболы для компьютера — декларация и код ТН ВЭД",
     "section": "products",
     "in_library": false
   },
@@ -19147,7 +19159,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/usb-klyuchi-dlya-peredachi-dannyh/",
-    "title": null,
+    "title": "USB-ключи для передачи данных — декларация и код ТН ВЭД",
     "section": "products",
     "in_library": false
   },
@@ -19273,15 +19285,15 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/veb-kamery-dlya-pk/",
-    "title": null,
+    "title": "Веб-камеры для ПК — декларация и проверка комплектации",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/elec/vektornyy-analizator-cepey/",
-    "title": null,
+    "title": "Векторный анализатор цепей для проверки ВЧ-компонентов",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/elec/ventilyatory-kondicionery-i-obogrevateli/",
@@ -19363,13 +19375,13 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/vneshnie-lentochnye-nakopiteli-lto/",
-    "title": null,
+    "title": "Внешние ленточные накопители LTO — декларация и код ТН ВЭД",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/elec/vneshniy-zhestkiy-disk-usb/",
-    "title": null,
+    "title": "Внешний жёсткий диск с интерфейсом USB",
     "section": "products",
     "in_library": false
   },
@@ -19473,7 +19485,7 @@
     "url": "https://redico.ru/produkciya/elec/zaryadnaya-stanciya/",
     "title": "Зарядная станция — сертификат или декларация",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/elec/zaryadnye-stancii-dlya-avto/",
@@ -19495,7 +19507,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/zaryadnye-ustroystva/",
-    "title": "Блоки питания и зарядные устройства",
+    "title": "Зарядные устройства →",
     "section": "products",
     "in_library": true
   },
@@ -19603,7 +19615,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/avtomaty-razmena-banknot-i-monet/",
-    "title": null,
+    "title": "Автоматы для размена банкнот и монет — подтверждение соответствия ЕАЭС",
     "section": "products",
     "in_library": false
   },
@@ -19771,9 +19783,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/bumagodelatelnye-mashiny/",
-    "title": null,
+    "title": "Бумагоделательные машины и секции производства бумаги",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/bunker-sushilka/",
@@ -19795,7 +19807,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/butylkomoechnaya-mashina-dlya-oborotnoy-tary/",
-    "title": null,
+    "title": "Бутылкомоечная машина для оборотной стеклотары",
     "section": "products",
     "in_library": false
   },
@@ -19813,9 +19825,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/cellyulozno-bumazhnoe-oborudovanie/",
-    "title": null,
+    "title": "Целлюлозно-бумажное оборудование для подготовки массы",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/centrifuga-dekanter/",
@@ -19897,7 +19909,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/chesalnye-mashiny-dlya-tekstilnyh-volokon/",
-    "title": null,
+    "title": "Чесальная машина для подготовки текстильных волокон",
     "section": "products",
     "in_library": false
   },
@@ -19939,7 +19951,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/deklaraciya-tr-ts-010-2011/",
-    "title": "Декларация ТР ТС 010",
+    "title": "Декларация ТР ТС 010/2011 на оборудование",
     "section": "products",
     "in_library": true
   },
@@ -20029,7 +20041,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/dokumenty-i-ceny/",
-    "title": "Документы и цены по видам оборудования",
+    "title": "Документы, стоимость и сроки",
     "section": "products",
     "in_library": true
   },
@@ -20167,7 +20179,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/drobilno-sortirovochnaya-liniya/",
-    "title": null,
+    "title": "Дробильно-сортировочная линия для щебня и песка",
     "section": "products",
     "in_library": false
   },
@@ -20245,9 +20257,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/elborovye-shlifovalnye-krugi/",
-    "title": null,
+    "title": "Эльборовые шлифовальные круги из кубического нитрида бора",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/elektricheskaya-lebedka/",
@@ -20311,9 +20323,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/elektronnye-tolshchinomery/",
-    "title": null,
+    "title": "Электронные толщиномеры — сертификация прибора и измерительную систему",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/elektroraskroynaya-mashina/",
@@ -20341,7 +20353,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/fankoyl-promyshlennyy/",
-    "title": null,
+    "title": "Промышленный фанкойл для системы кондиционирования",
     "section": "products",
     "in_library": false
   },
@@ -20383,7 +20395,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/flippery-pinbol/",
-    "title": null,
+    "title": "Флипперы и автоматы для пинбола — декларация и код ТН ВЭД",
     "section": "products",
     "in_library": false
   },
@@ -20437,15 +20449,15 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/gazoplamennoe-oborudovanie/",
-    "title": null,
+    "title": "Оборудование для газопламенной обработки металлов и металлизации",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/gazoturbinnye-ustanovki/",
-    "title": null,
+    "title": "Газовые турбины и газотурбинные установки",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/gazovaya-gorelka/",
@@ -20481,7 +20493,7 @@
     "url": "https://redico.ru/produkciya/equip/gazovyy-generator/",
     "title": "Газовый генератор — сертификация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/gazovyy-kotel/",
@@ -20527,9 +20539,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/gidravlicheskie-nasosy/",
-    "title": null,
+    "title": "Декларация на гидравлические насосы по ТР ТС 010/2011",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/gidravlicheskie-telezhki/",
@@ -20593,7 +20605,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/gladilnyy-press-dlya-shveynogo-proizvodstva/",
-    "title": null,
+    "title": "Гладильный пресс для швейного производства",
     "section": "products",
     "in_library": false
   },
@@ -20617,9 +20629,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/grabelnye-reshetki-dlya-ochistki-stokov/",
-    "title": null,
+    "title": "Грабельные решётки для очистки сточных вод — декларация на оборудование",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/granulyatory/",
@@ -20635,7 +20647,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/gusenichnyy-buldozer/",
-    "title": null,
+    "title": "Гусеничный бульдозер для землеройных работ",
     "section": "products",
     "in_library": false
   },
@@ -20821,7 +20833,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/klapany-s-elektromagnitnym-upravleniem/",
-    "title": null,
+    "title": "Электромагнитные клапаны для трубопроводов — проверка декларации",
     "section": "products",
     "in_library": false
   },
@@ -20917,13 +20929,13 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/kompressory/",
-    "title": "Компрессоры и ресиверы ↗ Состав установки, рабочая среда, объём сосуда и допустимое давление.",
+    "title": "Компрессоры и ресиверы →",
     "section": "products",
     "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/koncentricheskie-klapany/",
-    "title": null,
+    "title": "Концентрические клапаны — арматура или часть компрессора",
     "section": "products",
     "in_library": false
   },
@@ -21003,11 +21015,11 @@
     "url": "https://redico.ru/produkciya/equip/konveyery/",
     "title": "Декларирование промышленных конвейеров",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/kormorezka-dlya-korneplodov/",
-    "title": null,
+    "title": "Корморезка для корнеплодов и сочных кормов",
     "section": "products",
     "in_library": false
   },
@@ -21168,6 +21180,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/equip/laboratornyy-termocikler/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/equip/lazernye-stanki/",
     "title": "Лазерные станки — сертификация",
     "section": "products",
@@ -21223,7 +21241,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/lentochnye-snovalnye-mashiny/",
-    "title": null,
+    "title": "Ленточная сновальная машина для подготовки основы",
     "section": "products",
     "in_library": false
   },
@@ -21235,9 +21253,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/lesozagotovitelnaya-tehnika/",
-    "title": null,
+    "title": "Техника для лесозаготовки, лесобирж и лесосплава",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/lifty-i-podemniki/",
@@ -21313,7 +21331,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/mashina-dlya-vspenivaniya-poliuretana/",
-    "title": null,
+    "title": "Машина для вспенивания полиуретана и заливки ППУ",
     "section": "products",
     "in_library": false
   },
@@ -21331,9 +21349,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/mashiny-dlya-dobychi-torfa/",
-    "title": null,
+    "title": "Машины для добычи и переработки торфа",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/mashiny-dlya-udaleniya-kostochek-iz-fruktov/",
@@ -21349,19 +21367,19 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/mashiny-himchistki-i-krasheniya/",
-    "title": null,
+    "title": "Машины для химчистки и крашения одежды",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/mashiny-i-oborudovanie/",
     "title": "Машины и оборудование — сертификат или декларация",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/mashiny-kleevogo-besshveynogo-skrepleniya/",
-    "title": null,
+    "title": "Машина клеевого бесшвейного скрепления книжных блоков",
     "section": "products",
     "in_library": false
   },
@@ -21399,7 +21417,7 @@
     "url": "https://redico.ru/produkciya/equip/melnica-laboratornaya/",
     "title": "Мельница лабораторная — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/melnica-molotkovaya/",
@@ -21463,7 +21481,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/metalloobrabatyvayuschie-stanki/",
-    "title": "Металлообрабатывающие станки",
+    "title": "Металлообрабатывающие станки →",
     "section": "products",
     "in_library": true
   },
@@ -21511,7 +21529,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/moduli-mezhryadnogo-ohlazhdeniya-cod-fusioncol/",
-    "title": null,
+    "title": "Модули межрядного охлаждения ЦОД Huawei FusionCol",
     "section": "products",
     "in_library": false
   },
@@ -21535,7 +21553,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/molotilki-dlya-zerna/",
-    "title": null,
+    "title": "Сертификация молотилки для зерна по ТР ТС 010/2011",
     "section": "products",
     "in_library": false
   },
@@ -21601,7 +21619,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/naklonnyy-grohot-s-promyvkoy/",
-    "title": null,
+    "title": "Наклонный грохот с системой промывки и сменными ситами",
     "section": "products",
     "in_library": false
   },
@@ -21619,9 +21637,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/nasadnye-frezy-po-derevu/",
-    "title": null,
+    "title": "Насадные фрезы по дереву и сборные цилиндрические фрезы",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/nasos-burovoy/",
@@ -21687,7 +21705,7 @@
     "url": "https://redico.ru/produkciya/equip/nasosnaya-stanciya-promyshlennaya/",
     "title": "Насосная станция промышленная — декларация и условия оценки",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/nasosnaya-stanciya-s-gidroakkumulyatorom/",
@@ -21727,15 +21745,15 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/nizkovoltnoe-oborudovanie-i-ems/",
-    "title": "Низковольтное оборудование и ЭМС",
+    "title": "Электрические узлы и оборудование",
     "section": "products",
     "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/noriya-zernovaya-kovshovaya/",
-    "title": null,
+    "title": "Зерновая нория и ковшовый элеватор для подъёма зерна",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/nozhi-gilotinnye/",
@@ -21757,31 +21775,31 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/oborudovanie-dlya-stekla-keramiki-i-kabelya/",
-    "title": null,
+    "title": "Оборудование для производства стекла, фарфора, фаянса и кабеля",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/oborudovanie-dlya-vyrabotki-volokon/",
-    "title": null,
+    "title": "Оборудование для выработки химических волокон, стекловолокна и асбестовых нитей",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/oborudovanie-dlya-zhidkogo-ammiaka/",
-    "title": null,
+    "title": "Оборудование для жидкого аммиака",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/oborudovanie-himii-i-neftegazopererabotki/",
-    "title": null,
+    "title": "Химическое и нефтегазоперерабатывающее оборудование",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/oborudovanie-pod-davleniem/",
-    "title": "Сосуды и трубопроводы",
+    "title": "О продукции",
     "section": "products",
     "in_library": true
   },
@@ -21841,9 +21859,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/otopitelnye-apparaty-na-zhidkom-i-tverdom-toplive/",
-    "title": null,
+    "title": "Водонагревательные и отопительные аппараты на жидком и твёрдом топливе",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/overlok-dlya-trikotazha/",
@@ -21853,7 +21871,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/palletnyy-konveyer-dlya-poddonov/",
-    "title": null,
+    "title": "Паллетный конвейер для транспортировки поддонов",
     "section": "products",
     "in_library": false
   },
@@ -21898,6 +21916,12 @@
     "title": "Сертификация пастеризаторов",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/equip/pech-dlya-kur-gril/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/equip/pech-indukcionnaya/",
@@ -22057,7 +22081,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/podzemnyy-karernyy-samosval/",
-    "title": null,
+    "title": "Подземный карьерный самосвал",
     "section": "products",
     "in_library": false
   },
@@ -22122,6 +22146,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/equip/polipropilenovyy-filtr-gazoochistki/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/equip/polugermetichnyy-holodilnyy-kompressor/",
     "title": "Полугерметичный холодильный компрессор — декларация и подготовка к оформлению",
     "section": "products",
@@ -22171,7 +22201,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/press-dlya-vinograda/",
-    "title": null,
+    "title": "Промышленный пресс для винограда и фруктового сока",
     "section": "products",
     "in_library": false
   },
@@ -22285,7 +22315,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/promyshlennaya-barabannaya-sushilnaya-mashina/",
-    "title": null,
+    "title": "Промышленная барабанная сушильная машина для прачечной",
     "section": "products",
     "in_library": false
   },
@@ -22333,9 +22363,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/promyshlennye-kondicionery/",
-    "title": null,
+    "title": "Промышленные кондиционеры для цехов и серверных",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/promyshlennye-koptilni/",
@@ -22351,7 +22381,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/promyshlennye-manometry/",
-    "title": "Промышленные манометры",
+    "title": "Промышленные манометры →",
     "section": "products",
     "in_library": true
   },
@@ -22455,7 +22485,7 @@
     "url": "https://redico.ru/produkciya/equip/promyshlennyy-robot-scara/",
     "title": "Промышленный робот SCARA — сертификация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/pryamostrochnaya-shveynaya-mashina/",
@@ -22566,6 +22596,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/equip/reversivnyy-klapan/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/equip/reysmusovye-stanki/",
     "title": "Рейсмусовые станки — сертификация",
     "section": "products",
@@ -22579,15 +22615,15 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/rezbonakatnye-stanki/",
-    "title": null,
+    "title": "Резьбонакатные станки для металлических заготовок",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/equip/rezcy-tokarnye-s-tverdosplavnymi-plastinami/",
-    "title": null,
+    "title": "Токарные резцы с напайными и многогранными твердосплавными пластинами",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/rizograf/",
@@ -22639,9 +22675,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/ruchnye-nasosy-dlya-bochek/",
-    "title": null,
+    "title": "Ручные бочковые насосы — как проверить сертификация",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/rukavnyy-filtr/",
@@ -22699,7 +22735,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/separatory-dlya-otdeleniya-masla-ot-vody/",
-    "title": null,
+    "title": "Сепараторы для отделения масла от воды — декларация и коды ТН ВЭД",
     "section": "products",
     "in_library": false
   },
@@ -22711,7 +22747,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/sertifikat-tr-ts-010-2011/",
-    "title": "Сертификат ТР ТС 010",
+    "title": "Сертификат ТР ТС 010/2011 на оборудование",
     "section": "products",
     "in_library": true
   },
@@ -22807,7 +22843,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/shnekovyy-maslopress-dlya-semyan/",
-    "title": null,
+    "title": "Шнековый маслопресс для отжима растительного масла",
     "section": "products",
     "in_library": false
   },
@@ -22860,6 +22896,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/equip/silovoy-modul-elektroprivoda/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/equip/skrebkovyy-konveyer/",
     "title": "Скребковый конвейер",
     "section": "products",
@@ -22885,19 +22927,19 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/smennye-patrony-osushitelya-vozduha/",
-    "title": null,
+    "title": "Сменные патроны осушителя воздуха — как определить требования к поставке",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/equip/smesitel-dlya-vosstanovleniya-moloka/",
-    "title": null,
+    "title": "Смеситель для приготовления восстановленного молока",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/equip/solnechnaya-sushilka-dlya-selhozprodukcii/",
-    "title": null,
+    "title": "Солнечная сушилка для сельскохозяйственной продукции",
     "section": "products",
     "in_library": false
   },
@@ -22918,6 +22960,12 @@
     "title": "Спиральный конвейер",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/equip/spusknoy-klapan-truboprovoda/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/equip/srednetemperaturnyy-holodilnyy-shkaf/",
@@ -22957,7 +23005,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/stanok-besstruzhechnoy-holodnoy-formovki/",
-    "title": null,
+    "title": "Станок бесстружечной холодной формовки листа и профиля",
     "section": "products",
     "in_library": false
   },
@@ -23065,7 +23113,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/statsionarnyy-smesitel-suhih-stroitelnyh-smesey/",
-    "title": null,
+    "title": "Стационарный смеситель сухих строительных смесей",
     "section": "products",
     "in_library": false
   },
@@ -23091,7 +23139,7 @@
     "url": "https://redico.ru/produkciya/equip/sterilizator-vozdushnyy/",
     "title": "Стерилизатор воздушный — сертификация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/stol-povorotnyy-frezernyy/",
@@ -23269,7 +23317,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/temperiruyuschaya-emkost-i-melnica-dlya-shokolada/",
-    "title": null,
+    "title": "Темперирующая ёмкость и шаровая мельница для шоколада",
     "section": "products",
     "in_library": false
   },
@@ -23521,13 +23569,13 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/torgovye-i-igrovye-avtomaty/",
-    "title": null,
+    "title": "Торговые и игровые автоматы — сертификация",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/tormoznaya-lenta-gidravlicheskogo-klyucha/",
-    "title": null,
+    "title": "Тормозная лента гидравлического ключа — сертификация",
     "section": "products",
     "in_library": false
   },
@@ -23599,9 +23647,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/tyagodutevye-mashiny/",
-    "title": null,
+    "title": "Тягодутьевые машины, дымососы и дутьевые вентиляторы",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/uf-printer/",
@@ -23743,7 +23791,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/ustanovka-ohlazhdeniya-uvlazhnyayushchego-rastvora/",
-    "title": null,
+    "title": "Установка охлаждения и очистки увлажняющего раствора",
     "section": "products",
     "in_library": false
   },
@@ -23851,7 +23899,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/valtsefrezernyy-stanok-s-chpu/",
-    "title": null,
+    "title": "Вальцефрезерный станок с ЧПУ для обработки валков",
     "section": "products",
     "in_library": false
   },
@@ -23995,9 +24043,9 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/vozduhonagrevateli-vozduhoohladiteli/",
-    "title": null,
+    "title": "Воздухонагреватели и воздухоохладители для вентиляции",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/vozduhovody/",
@@ -24008,6 +24056,12 @@
   {
     "url": "https://redico.ru/produkciya/equip/vozdushnye-resivery/",
     "title": "Сертификация воздушных ресиверов",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/equip/vozdushnyy-klapan-truboprovoda/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -24043,7 +24097,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/vzryvozaschischennoe-oborudovanie/",
-    "title": "Взрывозащищённое оборудование",
+    "title": "О продукции",
     "section": "products",
     "in_library": true
   },
@@ -24091,7 +24145,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/zapchasti-dlya-domashnih-filtrov-pitevoy-vody/",
-    "title": null,
+    "title": "Запчасти и сервисные комплекты для бытовых фильтров питьевой воды",
     "section": "products",
     "in_library": false
   },
@@ -24133,7 +24187,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/zernoochistitelnye-mashiny/",
-    "title": null,
+    "title": "Зерноочистительные машины и сепараторы для зерна",
     "section": "products",
     "in_library": false
   },
@@ -35341,7 +35395,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/avtomat-dlya-prigotovleniya-detskoy-smesi/",
-    "title": null,
+    "title": "Автомат для приготовления детской смеси",
     "section": "products",
     "in_library": false
   },
@@ -36883,7 +36937,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/moyka-dlya-detskih-butylochek/",
-    "title": null,
+    "title": "Бытовая машина для мытья детских бутылочек",
     "section": "products",
     "in_library": false
   },
@@ -37297,7 +37351,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/parovarka-blender-dlya-prikorma/",
-    "title": null,
+    "title": "Пароварка-блендер для детского питания",
     "section": "products",
     "in_library": false
   },
@@ -48397,7 +48451,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/pack/deklaraciya-tr-ts-005-2011/",
-    "title": "Декларация ТР ТС 005/2011",
+    "title": "Оформление декларации на упаковку — схемы и документы",
     "section": "products",
     "in_library": true
   },
@@ -48445,7 +48499,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/pack/dokumenty-i-ceny/",
-    "title": "19 500 ₽",
+    "title": "Цена декларации на упаковку и дополнительных протоколов",
     "section": "products",
     "in_library": true
   },
@@ -51225,7 +51279,7 @@
     "url": "https://redico.ru/produkciya/sgr/stanciya-vodopodgotovki/",
     "title": "Станция водоподготовки — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/sgr/startovaya-kultura-dlya-pischevyh-proizvodstv/",
@@ -51291,7 +51345,7 @@
     "url": "https://redico.ru/produkciya/sgr/ustanovka-obratnogo-osmosa/",
     "title": "Установка обратного осмоса — СГР для питьевой воды",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/sgr/vitamin-a/",
@@ -55447,7 +55501,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/svyaz/aktivnaya-gnss-antenna-s-sotovoy-antennoy/",
-    "title": null,
+    "title": "Активная GNSS-антенна с пассивной сотовой антенной — подтверждение соответствия ЕАЭС",
     "section": "products",
     "in_library": false
   },
@@ -55663,13 +55717,13 @@
   },
   {
     "url": "https://redico.ru/produkciya/svyaz/ip-videofony/",
-    "title": null,
+    "title": "IP-видеофоны — декларация на телефон с видеосвязью",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/svyaz/izmeritel-perekrestnyh-pomeh/",
-    "title": null,
+    "title": "Измеритель перекрёстных помех в линиях связи",
     "section": "products",
     "in_library": false
   },
@@ -55723,7 +55777,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/svyaz/kontroller-videokonferencsvyazi/",
-    "title": null,
+    "title": "Контроллер системы видеоконференцсвязи",
     "section": "products",
     "in_library": false
   },
@@ -56065,7 +56119,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/svyaz/peredayushchie-kontrollery-mctrl-i-komnatnye-antenny/",
-    "title": null,
+    "title": "Передающие контроллеры MCTRL и комнатные антенны",
     "section": "products",
     "in_library": false
   },
@@ -56125,7 +56179,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/svyaz/promyshlennyy-shlyuz-modbus-rtu-tcp/",
-    "title": null,
+    "title": "Промышленный шлюз Modbus RTU и Modbus TCP",
     "section": "products",
     "in_library": false
   },
@@ -56179,7 +56233,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/svyaz/rfid-sled/",
-    "title": null,
+    "title": "RFID Sled — считывающая рукоятка для терминала сбора данных",
     "section": "products",
     "in_library": false
   },
@@ -56227,7 +56281,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/svyaz/server-posledovatelnyh-portov/",
-    "title": null,
+    "title": "Сервер последовательных портов RS-232 и RS-485",
     "section": "products",
     "in_library": false
   },
@@ -56299,7 +56353,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/svyaz/taksofony/",
-    "title": null,
+    "title": "Таксофоны — декларация на новый аппарат и сменные блоки",
     "section": "products",
     "in_library": false
   },
@@ -56323,7 +56377,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/svyaz/teleksnye-apparaty/",
-    "title": null,
+    "title": "Телексные аппараты — оценка терминала для передачи сообщений",
     "section": "products",
     "in_library": false
   },
@@ -56768,6 +56822,12 @@
   {
     "url": "https://redico.ru/produkciya/tools/elektronagrevatelnyy-instrument/",
     "title": "Электронагревательный инструмент",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tools/elektronozhnicy-po-metallu/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -57777,7 +57837,7 @@
     "url": "https://redico.ru/produkciya/tools/payalnik-elektricheskiy/",
     "title": "Паяльник электрический — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/tools/payalnik-gazovyy/",
@@ -57849,7 +57909,7 @@
     "url": "https://redico.ru/produkciya/tools/perforatory/",
     "title": "Перфоратор — сертификация инструмента",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/tools/pilnaya-osnastka/",
@@ -58087,7 +58147,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/tools/ruchnoy-instrument-dlya-obvyazki-stalnoy-lentoy/",
-    "title": null,
+    "title": "Ручной инструмент для обвязки грузов стальной лентой",
     "section": "products",
     "in_library": false
   },
@@ -59061,7 +59121,7 @@
     "url": "https://redico.ru/blog/material/limity-vvoza-ghfu-141b-2027/",
     "title": "Россия установила лимит ввоза ГХФУ-141b на 2027 год",
     "section": "blog",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/blog/material/promyshlennye-repellenty-reshenie-eek-154/",

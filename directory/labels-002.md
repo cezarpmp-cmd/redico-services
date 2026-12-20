@@ -2,6 +2,8 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
+- [Декларация на взрослые лоферы](https://redico.ru/produkciya/light/tufli-lofery/)
+- [Декларация на взрослые повседневные кроссовки](https://redico.ru/produkciya/light/krossovki-povsednevnye/)
 - [Декларация на взрослые сапоги-казаки](https://redico.ru/produkciya/light/sapogi-kazaki/)
 - [Декларация на взрослые теннисные кроссовки](https://redico.ru/produkciya/light/krossovki-tennisnye/)
 - [Декларация на взрослые трейловые кроссовки](https://redico.ru/produkciya/light/krossovki-treylovye/)
@@ -81,7 +83,6 @@
 - [Документы на когтеточки и игровые комплексы для кошек](https://redico.ru/enciklopediya-sertifikacii-produkcii/kogtetochki-i-igrovye-kompleksy-dlya-koshek-dokumenty/)
 - [Документы на корма для птиц, рыб, грызунов и рептилий: состав, испытания, маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/korma-dlya-ekzoticheskih-zhivotnyh/)
 - [Документы на косметику для маркетплейсов: декларация или СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kosmetiki-dlya-marketpleysov/)
-- [Документы на кроссовки и кеды: декларация, сертификат и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/krossovki-i-kedy-dokumenty/)
 - [Документы на обувь для маркетплейсов: что нужно продавцу](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-obuvi-dlya-marketpleysov/)
 - [Документы на одежду для маркетплейсов: что нужно продавцу](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-odezhdy-dlya-marketpleysov/)
 - [Документы на освежители воздуха и автоароматизаторы: СГР, аэрозоли и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/osvezhiteli-vozduha-i-aromatizatory-dokumenty/)
@@ -151,4 +152,3 @@
 - [Испытания кабелей после транспортировки по ГОСТ 18690-2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kabeley-posle-transportirovki-gost-18690-2012/)
 - [Испытания кабельных муфт — соответствие кабельной конструкции](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kabelnyh-muft/)
 - [Испытания кнопок и клавиатур — состав эластомеров](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-knopok-i-klaviatur/)
-- [Испытания колбасок из птицы — сочетание разных видов мяса](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kolbasok-iz-pticy/)

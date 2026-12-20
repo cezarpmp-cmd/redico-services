@@ -8,6 +8,7 @@
 - [Автолестница пожарная](https://redico.ru/produkciya/fire/avtolestnica-pozharnaya/)
 - [Автомобиль пожарный первой помощи — сертификация и оформление](https://redico.ru/produkciya/fire/avtomobil-pozharnyy-pervoy-pomoschi/)
 - [Автономные извещатели и датчики газа: регламенты, испытания и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-043-avtonomnye-izveshchateli/)
+- [Акустические панели](https://redico.ru/produkciya/build/dekorativnye-akusticheskie-paneli/)
 - [Архитектурно-строительное стекло: сертификация по ПП № 2425 и программа испытаний](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-steklo-arhitekturno-stroitelnoe/)
 - [Бамбуковые панели — сертификация](https://redico.ru/produkciya/build/bambukovye-paneli/)
 - [Блок индикации пожарный — сертификация и испытания](https://redico.ru/produkciya/fire/blok-indikacii-pozharnyy/)
@@ -151,4 +152,3 @@
 - [Пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pozharnaya-bezopasnost/)
 - [Пожарная безопасность](https://redico.ru/produkciya/fire/)
 - [Пожарная безопасность объекта: указатель по требованиям и документам](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-bezopasnost-ukazatel/)
-- [Пожарная и удельная пожарная нагрузка: определение, единицы и расчёт по СП 12.13130](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-nagruzka-udelnaya-opredelenie/)

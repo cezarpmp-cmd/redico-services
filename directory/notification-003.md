@@ -2,6 +2,10 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [ТН ВЭД группа 85: какие товары требуют сертификата, декларации или нотификации](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-85-chto-sertificiruetsya/)
+- [ТР ЕАЭС 041/2017 о безопасности химической продукции: статус и подготовка к запуску](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-obzor/)
+- [ТР ЕАЭС 041: химическая продукция, классификация и паспорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-himicheskaya-produkciya/)
+- [ТР ТС 008/2011 о безопасности игрушек: что считается игрушкой, исключения и сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-obzor/)
 - [Таможня требует нотификацию ФСБ, а её нет: что делать с грузом](https://redico.ru/enciklopediya-sertifikacii-produkcii/tamozhnya-trebuet-notifikaciyu-fsb/)
 - [Телевизор с сетевым адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/televizor-s-setevym-adapterom/)
 - [Тепловычислитель с радиомодулем — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/teplovychislitel-s-radiomodulem/)

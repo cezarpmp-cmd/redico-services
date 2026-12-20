@@ -2,6 +2,9 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Декларация связи на пассивный оптический сплиттер](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-svyazi-na-opticheskiy-splitter/)
+- [Декларация связи оформлена на другого заявителя: что проверить перед поставкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-svyazi-drugogo-zayavitelya/)
+- [Декларация связи после обновления программного обеспечения оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-svyazi-pri-obnovlenii-programmnogo-obespecheniya/)
 - [Декларирование бурового оборудования по ТР ТС 010](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-burovoe/)
 - [Декларирование гидравлического и пневматического оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-gidravlika-i-pnevmatika/)
 - [Декларирование индукционных печей и литейного оборудования: документы и требования](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-plavilnoe-i-liteynoe/)
@@ -41,7 +44,6 @@
 - [Доильные установки и молочное оборудование ферм: охладители, молочное такси, маслобойки](https://redico.ru/enciklopediya-sertifikacii-produkcii/doilnye-ustanovki-i-molochnoe-oborudovanie-ferm/)
 - [Документы Минцифры на OLT в сети GPON](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-svyazi-na-olt-gpon/)
 - [Документы Минцифры на оборудование DWDM и CWDM](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-svyazi-na-dwdm-cwdm/)
-- [Документы и цены по видам оборудования](https://redico.ru/produkciya/equip/dokumenty-i-ceny/)
 - [Документы на бытовое и промышленное деревообрабатывающее оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-derevoobrabatyvayushchego-oborudovaniya/)
 - [Документы на вакуумные насосы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnyh-nasosov/)
 - [Документы на веники: банные, хозяйственные и электрические](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-venikov/)
@@ -52,6 +54,7 @@
 - [Документы на ленточнопильные и отрезные станки по металлу](https://redico.ru/enciklopediya-sertifikacii-produkcii/lentochnopilnye-i-otreznye-stanki-po-metallu-dokumenty/)
 - [Документы на мобильные кондиционеры и осушители](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-mobilnyh-kondicionerov/)
 - [Документы на оборудование детских игровых площадок](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-detskih-igrovyh-ploshchadok/)
+- [Документы на оборудование, бывшее в эксплуатации](https://redico.ru/produkciya/equip/b-u-oborudovanie/)
 - [Документы на профилегибочный станок и комплектную линию](https://redico.ru/enciklopediya-sertifikacii-produkcii/profilegibochnye-stanki-i-linii-dokumenty/)
 - [Документы на радиаторы отопления и конвекторы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-radiatorov-otopleniya/)
 - [Документы на радиорелейные станции: лицензия на ввоз, присвоение частот и регистрация](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-radiorelejnye-stancii/)
@@ -149,6 +152,3 @@
 - [Краны и грузоподъёмное оборудование](https://redico.ru/produkciya/equip/krany-i-gruzopodemnoe/)
 - [Краны по типам: козловые, мостовые, портальные, консольные, стреловые и гусеничные — какие документы нужны по ТР ТС 010](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kranov-po-tipam/)
 - [Криогенные сосуды и резервуары: подтверждение соответствия](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-032-kriogennye-sosudy/)
-- [Кромкооблицовочные станки — сертификат или декларация](https://redico.ru/produkciya/equip/derevoobrabatyvayuschie-stanki-kromkooblicovochnye/)
-- [Кронштейны для телевизоров — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/kronshteyny-dlya-televizorov/)
-- [Кузнечно-прессовое оборудование — декларация ТР ТС 010/2011](https://redico.ru/produkciya/equip/kuznechno-pressovoe/)

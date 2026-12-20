@@ -2,6 +2,8 @@
 
 [Все страницы раздела](beauty.md) · [Навигатор](README.md)
 
+- [Органайзер для косметики — сертификация и оформление](https://redico.ru/produkciya/cosm/organayzer-dlya-kosmetiki/)
+- [Отбор проб косметики по ГОСТ 29188.0-2014](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-29188-0-2014-otbor-prob-kosmetiki/)
 - [Отказное письмо на косметику и парфюмерию](https://redico.ru/produkciya/cosm/otkaznoe-pismo/)
 - [Отливанты и распив парфюмерии: документы и маркировка при продаже в розлив](https://redico.ru/enciklopediya-sertifikacii-produkcii/otlivanty-i-razliv-parfyumerii-dokumenty/)
 - [Отменяет ли маркировка «14+» требование к СГР на детскую косметику](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskaya-kosmetika-14-plus-i-sgr/)
@@ -23,6 +25,7 @@
 - [Паста для шугаринга](https://redico.ru/produkciya/cosm/pasta-dlya-shugaringa/)
 - [Патчи для глаз и патчи от прыщей: косметика, медицинское изделие или лекарство — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/patchi-dlya-glaz-kosmetika-ili-medizdelie/)
 - [Пенал-косметичка — декларация и оформление](https://redico.ru/produkciya/kids/penal-kosmetichka/)
+- [Перечень для СГР](https://redico.ru/produkciya/cosm/sgr-tr-ts-009-2011/)
 - [Пипетка для косметики](https://redico.ru/produkciya/pack/pipetka-dlya-kosmeticheskoy-produkcii/)
 - [Пластыри и перевязочные средства: медизделие, лекарство или косметика](https://redico.ru/enciklopediya-sertifikacii-produkcii/plastyri-i-perevyazochnye-sredstva/)
 - [Подарочные наборы косметики и парфюмерии: документы на набор и на каждое средство](https://redico.ru/enciklopediya-sertifikacii-produkcii/podarochnye-nabory-kosmetiki-i-parfyumerii-dokumenty/)
@@ -47,6 +50,7 @@
 - [СГР Роспотребнадзора на косметику и парфюмерию](https://redico.ru/produkciya/cosm/sgr-rospotrebnadzora/)
 - [СГР или декларация на косметику: как определить](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-ili-deklaraciya-na-kosmetiku/)
 - [СГР на антисептик для рук: регистрация кожных антисептиков](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-antiseptiki-dlya-ruk/)
+- [СГР на детский крем](https://redico.ru/produkciya/cosm/detskiy-krem/)
 - [СГР на детскую косметику и средства гигиены полости рта](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-kosmetika-detskaya-i-gigiena-polosti-rta/)
 - [СГР на коллаген, пробиотики и спортпит: что регистрировать, а что декларировать](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-kollagen-probiotiki-sportpit/)
 - [СГР на косметику особого назначения: загар, осветление кожи, депиляция, интимная гигиена](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-kosmetika-osobogo-naznacheniya/)
@@ -63,6 +67,7 @@
 - [Сертификация товаров 18+](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tovarov-18-plus/)
 - [Сколько стоят документы для запуска на маркетплейсе: бюджет по категориям и как не платить за лишнее](https://redico.ru/enciklopediya-sertifikacii-produkcii/skolko-stoyat-dokumenty-dlya-zapuska-na-marketpleyse/)
 - [Сколько хранить СГР и подтверждающие документы на косметику](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-hraneniya-dokumentov-sgr-na-kosmetiku/)
+- [Скраб для лица](https://redico.ru/produkciya/cosm/skrab-dlya-lica/)
 - [Скрабы и пилинги: как проверить рецептуру, способ применения и маркировку](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-skrabov-i-pilingov/)
 - [Солнцезащитная косметика](https://redico.ru/produkciya/cosm/solncezaschitnaya-kosmetika/)
 - [Солнцезащитные средства](https://redico.ru/produkciya/cosm/solncezaschitnye-sredstva/)

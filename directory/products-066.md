@@ -2,6 +2,16 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Строительный миксер — сертификация, испытания и сроки](https://redico.ru/produkciya/tools/stroitelnyy-mikser/)
+- [Строительный уровень — сертификация и оформление](https://redico.ru/produkciya/tools/stroitelnyy-uroven/)
+- [Стропорез — когда нужна сертификация на резак для стропов и верёвок](https://redico.ru/produkciya/tools/stroporets/)
+- [Струбцина столярная — сертификация и требования](https://redico.ru/produkciya/tools/strubcina-stolyarnaya/)
+- [Струбцина — сертификация и требования](https://redico.ru/produkciya/tools/strubcina/)
+- [Струбцины и тиски — сертификация и требования](https://redico.ru/produkciya/tools/strubciny-i-tiski/)
+- [Ступенчатое сверло — сертификация и требования](https://redico.ru/produkciya/tools/stupenchatoe-sverlo/)
+- [Сучкорез садовый — сертификация и оформление](https://redico.ru/produkciya/tools/suchkorez-sadovyy/)
+- [Сучкорез — сертификация и оформление](https://redico.ru/produkciya/tools/suchkorez/)
+- [Декларация на сумку монтажника для инструмента](https://redico.ru/produkciya/tools/sumka-montazhnika-dlya-instrumenta/)
 - [Сумки и рюкзаки для инструмента](https://redico.ru/produkciya/tools/sumki-i-ryukzaki-dlya-instrumenta/)
 - [Свёрла и коронки — сертификация и требования](https://redico.ru/produkciya/tools/sverla-i-koronki/)
 - [Сверло-балеринка — сертификация и требования](https://redico.ru/produkciya/tools/sverlo-balerinka/)

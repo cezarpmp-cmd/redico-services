@@ -2,6 +2,7 @@
 
 [Все страницы раздела](fire.md) · [Навигатор](README.md)
 
+- [Пожарная и удельная пожарная нагрузка: определение, единицы и расчёт по СП 12.13130](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-nagruzka-udelnaya-opredelenie/)
 - [Пожарная колонка — декларация и испытания](https://redico.ru/produkciya/fire/kolonka-pozharnaya/)
 - [Пожарная продукция при приёмке объекта: какие документы соответствия предъявлять](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-produkciya-v-proekte-i-priemke-kakie-dokumenty/)
 - [Пожарная сертификация](https://redico.ru/uslugi/pozharnaya-sertifikaciya/)
@@ -112,6 +113,7 @@
 - [Умный датчик дыма — сертификация и испытания](https://redico.ru/produkciya/elec/umnyy-datchik-dyma/)
 - [Фасадные HPL-панели: какие ГОСТы и пожарные документы проверить до монтажа](https://redico.ru/enciklopediya-sertifikacii-produkcii/fasadnye-hpl-paneli-gost-pozharnye-dokumenty/)
 - [Хранение, перевозка и продажа пиротехники: требования](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-006-hranenie-i-realizaciya-pirotehniki/)
+- [Цифровые сигнализаторы звука с вибрационной и световой индикацией](https://redico.ru/produkciya/elec/cifrovoy-signalizator-zvuka-s-vibraciey-i-svetovoy-indikaciey/)
 - [Шкаф пожарный для огнетушителя — декларация и испытания](https://redico.ru/produkciya/fire/shkaf-pozharnyy-dlya-ognetushitelya/)
 - [Шкафы автоматики и управления: нужен ли пожарный сертификат и какие документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnyy-sertifikat-shkafy-avtomatiki-upravleniya/)
 - [Щит пожарный — декларация и оформление](https://redico.ru/produkciya/fire/schit-pozharnyy/)
