@@ -32,7 +32,7 @@
 
 ## [Документы, стоимость и сроки](https://redico.ru/produkciya/agro/dokumenty-i-ceny/)
 
-
+Агропродукция и корма — материалы для заявки. Для расчёта нужны культура или состав, назначение, степень переработки, изготовитель и номер партии.
 
 ## [Госрегистрация кормовой добавки (Россельхознадзор) на агропродукцию и корма](https://redico.ru/produkciya/agro/gosregistraciya-kormovoy-dobavki-rosselhoznadzor/)
 
@@ -96,11 +96,11 @@
 
 ## [Удобрения и агрохимикаты](https://redico.ru/produkciya/agro/udobreniya-i-agrohimikaty/)
 
-
+Удобрения и агрохимикаты. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним назначение, состав, происхождение и форму поставки.
 
 ## [Ветеринарные препараты и кормовые добавки](https://redico.ru/produkciya/agro/veterinarnye-preparaty-i-kormovye-dobavki/)
 
-
+Для ветеринарного лекарственного средства требуется регистрация по действующим правилам.
 
 ## [Ветеринарный сертификат (Меркурий) на агропродукцию и корма](https://redico.ru/produkciya/agro/veterinarnyy-sertifikat-merkuriy/)
 
@@ -128,7 +128,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/auto/amortizator-peredniy/)
 
-
+Амортизатор передний. ТР ТС 018/2011, позиция 89. Схемы для серии и партии, образцы, испытания и стоимость.
 
 ## [Автозапчасти и автокомпоненты](https://redico.ru/produkciya/auto/avtokomponenty/)
 
@@ -140,7 +140,7 @@
 
 ## [Автомобильные детали и датчики](https://redico.ru/produkciya/auto/avtomobilnye-detali-i-datchiki/)
 
-
+Деталь автомобиля проверяют по конкретному узлу и позиции приложения 10 ТР ТС 018/2011. Для датчика отдельно определяют, есть ли функция индикации аварийного состояния из позиции 74.
 
 ## [Автомобильные электрические узлы](https://redico.ru/produkciya/auto/avtomobilnye-elektricheskie-uzly/)
 
@@ -216,7 +216,7 @@
 
 ## [Летние шины](https://redico.ru/produkciya/auto/letnie-shiny/)
 
-
+Летние шины. Оценка соответствия по ТР ТС 018/2011. Как выбрать схему, подготовить образцы и проверить протокол.
 
 ## [своя карточка](https://redico.ru/produkciya/auto/motoakkumulyatory/)
 
@@ -232,7 +232,7 @@
 
 ## [Отказное письмо на автотовары](https://redico.ru/produkciya/auto/otkaznoe-pismo/)
 
-
+Отказное письмо для автотоваров — когда применимо. Для расчёта нужны каталожный номер, назначение, тип транспортного средства, способ установки и комплектность.
 
 ## [Парктроники](https://redico.ru/produkciya/auto/parktroniki-karty/)
 
@@ -272,7 +272,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/auto/transmissionnoe-maslo/)
 
-
+Трансмиссионное масло. Как определить форму сертификации, какие сведения и образцы передать, от чего зависят испытания и стоимость. ТР ТС 030/2012.
 
 ## [Подбор документов на строительные материалы](https://redico.ru/produkciya/build/)
 
@@ -284,7 +284,7 @@
 
 ## [Анкер распорный](https://redico.ru/produkciya/build/anker-raspornyy/)
 
-
+Анкер распорный: отказное письмо. Срок — 1–2 рабочих дня, стоимость от 5 600 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Асфальтобетонная смесь горячая](https://redico.ru/produkciya/build/asfaltobetonnaya-smes-goryachaya/)
 
@@ -328,7 +328,7 @@
 
 ## [Акустические панели](https://redico.ru/produkciya/build/dekorativnye-akusticheskie-paneli/)
 
-
+Декоративные акустические панели: декларация по ПП РФ № 2425, материал основы и облицовки, монтаж, пожарные характеристики и данные для проверки.
 
 ## [О продукции](https://redico.ru/produkciya/build/dobavki-v-beton/)
 

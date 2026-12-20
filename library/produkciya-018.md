@@ -2,6 +2,166 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [О продукции](https://redico.ru/produkciya/notif/sistema-hraneniya-dannyh/)
+
+
+
+## [Система подавления сигналов дронов](https://redico.ru/produkciya/notif/sistema-podavleniya-signalov-dronov/)
+
+
+
+## [Документы на умную розетку с Wi‑Fi](https://redico.ru/produkciya/notif/umnaya-rozetka-wi-fi/)
+
+Умная розетка Wi-Fi. Для проверки необходимости нотификации укажите модель, версию ПО, функции шифрования и состав поставки.
+
+## [Заключение ФСТЭК на радиооборудование](https://redico.ru/produkciya/notif/zaklyuchenie-fstek/)
+
+
+
+## [Заключение ФСВТС на радиооборудование](https://redico.ru/produkciya/notif/zaklyuchenie-fsvts/)
+
+Заключение ФСВТС — Радиооборудование и нотификация. Для расчёта нужны модель, техническое описание, радиомодули, используемые функции и состав партии.
+
+## [Декларирование упаковки и укупорочных средств](https://redico.ru/produkciya/pack/)
+
+Декларирование упаковки и укупорочных средств. Помогаем определить объём работ по конкретным моделям и условиям поставки.
+
+## [Airless-флакон для косметики](https://redico.ru/produkciya/pack/airless-flakon-dlya-kosmeticheskoy-produkcii/)
+
+Как испытать Airless-флакон для косметики. Оцениваем сборку с насосом, работу поршня или пакета, герметичность и повторяемость выдачи дозы.
+
+## [Алюминиевая фольга для гриля](https://redico.ru/produkciya/pack/alyuminievaya-folga-dlya-grilya/)
+
+Нужна ли сертификация для фольги для гриля. Как проверить толщину, состояние полотна и доказательства пищевого контакта при заявленном нагреве.
+
+## [Алюминиевая фольга на бумажной основе](https://redico.ru/produkciya/pack/alyuminievaya-folga-na-bumazhnoy-osnove/)
+
+Алюминиевая фольга на бумажной основе: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
+
+## [Алюминиевая пищевая фольга](https://redico.ru/produkciya/pack/alyuminievaya-pischevaya-folga/)
+
+Разбираем требования, распространяющиеся на пищевую алюминиевую фольгу в рулонах. Как различить упаковку и сырьё, проверить толщину и подтвердить пищевой контакт.
+
+## [Алюминиевая туба](https://redico.ru/produkciya/pack/alyuminievaya-tuba/)
+
+Алюминиевые тубы для косметики. Какие материалы для заявки описывают материал и горловину, как проверяют колпачок, внутренний лак и закрываемый хвост.
+
+## [Алюминиевая банка](https://redico.ru/produkciya/pack/alyuminievye-banki/)
+
+Алюминиевая банка для напитков и пищевой продукции. Как подобрать крышку и образцы, проверить корпус, закаточный шов и пищевой контакт.
+
+## [Армированная клейкая лента](https://redico.ru/produkciya/pack/armirovannaya-kleykaya-lenta/)
+
+
+
+## [Армированный скотч](https://redico.ru/produkciya/pack/armirovannyy-skotch/)
+
+
+
+## [Асептические мешки для бочек](https://redico.ru/produkciya/pack/asepticheskie-meshki-dlya-bochek/)
+
+
+
+## [Баночка для косметики](https://redico.ru/produkciya/pack/banochka-dlya-kosmeticheskoy-produkcii/)
+
+
+
+## [Барьерная пищевая плёнка](https://redico.ru/produkciya/pack/barernaya-pischevaya-plenka/)
+
+Проверьте, предназначена ли плёнка для продажи в розницу по приложению 5. Приложите схему слоёв от барьерного материала… Тариф для упаковки по ТР ТС 005 — 22 500 ₽.
+
+## [Биг-бэги](https://redico.ru/produkciya/pack/big-begi/)
+
+Какие материалы для заявки и образцы нужны для оценки биг-бэга под неопасный груз и как проверяют ткань, подъёмные элементы и готовую конструкцию.
+
+## [Бумажные стаканы](https://redico.ru/produkciya/pack/bumazhnye-stakany/)
+
+
+
+## [Бумажный крафт-пакет](https://redico.ru/produkciya/pack/bumazhnyy-kraft-paket/)
+
+
+
+## [Бумажный мешок](https://redico.ru/produkciya/pack/bumazhnyy-meshok/)
+
+
+
+## [Бумажный пакет для выпечки](https://redico.ru/produkciya/pack/bumazhnyy-paket-dlya-vypechki/)
+
+Уточните температуру выпечки при фасовке, содержание жира и наличие жиростойкой пропитки. Декларация с протоколом — 22 500 ₽.
+
+## [Бумажный стакан для горячих напитков](https://redico.ru/produkciya/pack/bumazhnyy-stakan-dlya-goryachih-napitkov/)
+
+
+
+## [Бумажный стакан для холодных напитков](https://redico.ru/produkciya/pack/bumazhnyy-stakan-dlya-holodnyh-napitkov/)
+
+Бумажный стакан для холодных напитков: схемы 3д и 6д для серии, 4д для партии. Какие сведения нужны для оценки пищевой упаковки.
+
+## [Четырёхклапанный гофрокороб](https://redico.ru/produkciya/pack/chetyrehklapannyy-gofrokorob/)
+
+Как оформляют декларацию на четырёхклапанный гофрокороб. Образцы, сжатие собранного ящика, проверка клапанов и бокового шва.
+
+## [Оформление декларации на упаковку — схемы и документы](https://redico.ru/produkciya/pack/deklaraciya-tr-ts-005-2011/)
+
+
+
+## [Цена декларации на упаковку и дополнительных протоколов](https://redico.ru/produkciya/pack/dokumenty-i-ceny/)
+
+
+
+## [Дой-пак под запайку](https://redico.ru/produkciya/pack/doy-pak-pod-zapayku/)
+
+Для подбора образцов укажите состав свариваемого слоя, режим запайки и вид содержимого. Декларация с протоколом — 22 500 ₽.
+
+## [Дой-пак с зип-локом](https://redico.ru/produkciya/pack/doy-pak-s-zip-lokom/)
+
+
+
+## [Дой-пак со штуцером](https://redico.ru/produkciya/pack/doy-pak-so-shtucerom/)
+
+Укажите материал штуцера, крышки и сварного узла. Для детского пюре уточните, как ребёнок получает продукт. Декларация с протоколом — 22 500 ₽.
+
+## [Дой-паки](https://redico.ru/produkciya/pack/doy-paki/)
+
+Какая декларация нужна на дой-пак. Как выбрать схему, подготовить образцы и проверить швы, контактный слой и конструкцию пакета. Цена и срок.
+
+## [Дозатор-помпа для косметики](https://redico.ru/produkciya/pack/dozator-pompa-dlya-kosmeticheskoy-produkcii/)
+
+Дозатор-помпа для косметической продукции: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
+
+## [Еврокуб для химической продукции](https://redico.ru/produkciya/pack/evrokub-dlya-himicheskoy-produkcii/)
+
+Еврокуб для химии. Материалы для заявки и испытания и материалы для расчёта. Разбираем колба, клапан и рама, требования к образцам и порядок проверки.
+
+## [Фасовочный пакет](https://redico.ru/produkciya/pack/fasovochnyy-paket/)
+
+
+
+## [Флакон с триггером для химической продукции](https://redico.ru/produkciya/pack/flakon-s-triggernym-raspylitelem-dlya-himicheskoy-produkcii/)
+
+Декларация на флаконы с триггером для обычных бытовых средств. Проверяем корпус, горловину, герметичность и работу насоса на серийной таре.
+
+## [Флекситанки для наливных грузов](https://redico.ru/produkciya/pack/fleksitanki/)
+
+Как идентифицировать пищевой или технический флекситанк. Схемы декларирования, материалы вкладыша, клапан, образцы и требования к перевозке.
+
+## [Фольгированные крышки для йогурта](https://redico.ru/produkciya/pack/folgirovannye-kryshki-dlya-yogurta/)
+
+
+
+## [Транспортный гофрокороб](https://redico.ru/produkciya/pack/gofrokorob-transportnyy/)
+
+
+
+## [Канистра для пищевых продуктов](https://redico.ru/produkciya/pack/kanistra-dlya-pischevyh-produktov/)
+
+
+
+## [Картонная коробка](https://redico.ru/produkciya/pack/kartonnaya-korobka/)
+
+
+
 ## [Картонные подложки для тортов](https://redico.ru/produkciya/pack/kartonnye-podlozhki-dlya-tortov/)
 
 
@@ -32,11 +192,11 @@
 
 ## [Контейнер из алюминиевой фольги](https://redico.ru/produkciya/pack/konteyner-iz-alyuminievoy-folgi/)
 
-
+Уточните, служит ли контейнер тарой для готового блюда или формой для выпечки. Укажите условия нагрева. Тариф для упаковки по ТР ТС 005 — 22 500 ₽.
 
 ## [Контейнерные лайнеры для сыпучих грузов](https://redico.ru/produkciya/pack/konteynernye-laynery/)
 
-
+Контейнерные лайнеры для сыпучих грузов. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
 
 ## [Конверт с пузырьковой плёнкой](https://redico.ru/produkciya/pack/konvert-s-vozdushno-puzyrkovoy-plenkoy/)
 
@@ -64,7 +224,7 @@
 
 ## [Крышка для бумажного стакана](https://redico.ru/produkciya/pack/kryshka-dlya-bumazhnogo-stakana/)
 
-
+Покажите крышку на стакане. Важно, закрывает ли она тару при перевозке напитка или служит аксессуаром для питья. Тариф для упаковки по ТР ТС 005 — 22 500 ₽.
 
 ## [Крышка для ПЭТ-бутылки](https://redico.ru/produkciya/pack/kryshka-dlya-pet-butylki/)
 
@@ -120,7 +280,7 @@
 
 ## [Металлическая канистра](https://redico.ru/produkciya/pack/metallicheskaya-kanistra/)
 
-
+Металлическая канистра для обычной непищевой продукции. Декларация на корпус и пробку, проверка герметичности и исправности ручки.
 
 ## [Металлическая крышка](https://redico.ru/produkciya/pack/metallicheskaya-kryshka/)
 
@@ -136,7 +296,7 @@
 
 ## [Мягкий контейнер биг-бэг](https://redico.ru/produkciya/pack/myagkiy-konteyner-big-beg/)
 
-
+Как оформить мягкий контейнер биг-бэг под обычный неопасный груз и какие проверки нужны для корпуса, горловины, строп и маркировки.
 
 ## [Когда запрашивают отказное письмо](https://redico.ru/produkciya/pack/otkaznoe-pismo/)
 
@@ -144,7 +304,7 @@
 
 ## [Пакет с застёжкой зип-лок](https://redico.ru/produkciya/pack/paket-s-zastezhkoy-zip-lok/)
 
-
+Укажите назначение пакета, материал зип-замка и возможность повторного закрытия после вскрытия. Декларация с протоколом — 22 500 ₽.
 
 ## [Пакеты для льда](https://redico.ru/produkciya/pack/pakety-dlya-lda/)
 
@@ -164,7 +324,7 @@
 
 ## [ПЭТ-бутылка для питьевой воды](https://redico.ru/produkciya/pack/pet-butylka-dlya-pitevoy-vody/)
 
-
+Как оформить декларацию на ПЭТ-бутылку для питьевой воды. Проверяем органолептические показатели контакта, герметичность и размеры горловины.
 
 ## [ПЭТ-бутылка для растительного масла](https://redico.ru/produkciya/pack/pet-butylka-dlya-rastitelnogo-masla/)
 
@@ -188,7 +348,7 @@
 
 ## [Пищевая плёнка и фольга](https://redico.ru/produkciya/pack/pischevaya-plenka-i-folga/)
 
-
+Как проверяют пищевую плёнку из ПЭ и ПВХ, алюминиевую и ламинированную фольгу. Образцы, модельные среды и редакции ГОСТ.
 
 ## [Пищевая полиэтиленовая плёнка](https://redico.ru/produkciya/pack/pischevaya-plenka-iz-polietilena/)
 
@@ -208,7 +368,7 @@
 
 ## [Пищевое пластиковое ведро](https://redico.ru/produkciya/pack/pischevoe-plastikovoe-vedro/)
 
-
+Декларация на пищевые пластиковые вёдра с крышкой. Проверяем контактный пластик, плотность посадки крышки и контроль первого открывания.
 
 ## [Пищевые вкладыши для IBC](https://redico.ru/produkciya/pack/pischevye-vkladyshi-dlya-ibc/)
 
@@ -232,172 +392,12 @@
 
 ## [Стакан из ПЭТ](https://redico.ru/produkciya/pack/plastikovyy-stakan-iz-pet/)
 
-
+Для ПЭТ-стакана важны назначение, допустимая температура и способ закрытия после наполнения. Тариф для упаковки по ТР ТС 005 — 22 500 ₽.
 
 ## [Полипропиленовый стакан](https://redico.ru/produkciya/pack/plastikovyy-stakan-iz-polipropilena/)
 
 Пластиковый стакан из полипропилена: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Полиэтиленовая плёнка в рукаве](https://redico.ru/produkciya/pack/polietilenovaya-plenka-rukav/)
-
-
-
-## [Полиэтиленовая термоусадочная плёнка](https://redico.ru/produkciya/pack/polietilenovaya-termousadochnaya-plenka/)
-
-
-
-## [Полимерная канистра](https://redico.ru/produkciya/pack/polimernaya-kanistra/)
-
-Полимерная канистра: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
-
-## [Полимерная крышка с дозатором](https://redico.ru/produkciya/pack/polimernaya-kryshka-s-dozatorom/)
-
-
-
-## [Полимерный флакон](https://redico.ru/produkciya/pack/polimernyy-flakon/)
-
-
-
-## [Полипропиленовый мешок](https://redico.ru/produkciya/pack/polipropilenovyy-meshok/)
-
-
-
-## [Преформа для ПЭТ-бутылки](https://redico.ru/produkciya/pack/preforma-dlya-pet-butylki/)
-
-
-
-## [Реторт-пакеты для готовых блюд](https://redico.ru/produkciya/pack/retort-pakety-dlya-gotovyh-blyud/)
-
-Декларация на реторт-пакеты для готовых блюд. Как выбрать схему ТР ТС 005/2011, подготовить состав слоёв и согласовать испытания. Стоимость и сроки.
-
-## [Рифлёный вакуумный пакет](https://redico.ru/produkciya/pack/riflenyy-vakuumnyy-paket/)
-
-Испытания рифлёных вакуумных пакетов. Структура полотна, каналы, пищевой контакт и шов. ТР ТС 005/2011. Смета и срок по программе испытаний.
-
-## [Рулон для вакуумной упаковки](https://redico.ru/produkciya/pack/rulon-dlya-vakuumnoy-upakovki/)
-
-Рулон для вакуумной упаковки: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
-
-## [Самосборный гофрокороб](https://redico.ru/produkciya/pack/samosbornyy-gofrokorob/)
-
-
-
-## [Сэмплер для косметики](https://redico.ru/produkciya/pack/sempler-dlya-kosmeticheskoy-produkcii/)
-
-Семплер для косметической продукции: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
-
-## [Сетчатый мешок](https://redico.ru/produkciya/pack/setchatyy-meshok/)
-
-
-
-## [Сейф-пакет](https://redico.ru/produkciya/pack/seyf-paket/)
-
-
-
-## [Стеклянная тара](https://redico.ru/produkciya/pack/steklotara/)
-
-
-
-## [Стеклянная банка для консервирования](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-konservirovaniya/)
-
-Как подтверждают соответствие банок для консервирования. Какие образцы нужны и как проверяют тепловой удар и герметичность крышки.
-
-## [Стеклянная банка для мёда](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-meda/)
-
-
-
-## [Стеклянная банка для соусов](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-sousov/)
-
-
-
-## [Стеклянная банка для специй](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-speciy/)
-
-
-
-## [Стеклянная банка с бугельной крышкой](https://redico.ru/produkciya/pack/steklyannaya-banka-s-bugelnoy-kryshkoy/)
-
-Что требуется для декларации на стеклянные банки с бугельной крышкой. Испытания замка, прокладки и собранной укупорки.
-
-## [Стеклянная банка твист-офф](https://redico.ru/produkciya/pack/steklyannaya-banka-tvist-off/)
-
-Декларация на банки твист-офф. Какие чертежи и крышки передать, как проверяют посадку, герметичность и термостойкость банки.
-
-## [Стеклянная банка](https://redico.ru/produkciya/pack/steklyannaya-banka/)
-
-
-
-## [Стеклянная бутылка для напитков](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-napitkov/)
-
-
-
-## [Стеклянная бутылка для пива](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-piva/)
-
-
-
-## [Стеклянная бутылка для растительного масла](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-rastitelnogo-masla/)
-
-Какие материалы для заявки и образцы нужны для декларации на бутылки для растительного масла. Как проверяют дозатор, закрытие и пищевой контакт.
-
-## [Стеклянная бутылка для вина](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-vina/)
-
-
-
-## [Стеклянная бутылка](https://redico.ru/produkciya/pack/steklyannaya-butylka/)
-
-
-
-## [Стеклянные ампулы для косметики](https://redico.ru/produkciya/pack/steklyannye-ampuly-dlya-kosmetiki/)
-
-
-
-## [Стеклянный парфюмерный флакон](https://redico.ru/produkciya/pack/steklyannyy-parfyumernyy-flakon/)
-
-
-
-## [Стреппинг-лента](https://redico.ru/produkciya/pack/strepping-lenta/)
-
-
-
-## [Стретч-плёнка для машинной упаковки](https://redico.ru/produkciya/pack/stretch-plenka-dlya-mashinnoy-upakovki/)
-
-
-
-## [Стретч-плёнка для ручной упаковки](https://redico.ru/produkciya/pack/stretch-plenka-dlya-ruchnoy-upakovki/)
-
-
-
-## [Стретч-худы для палет](https://redico.ru/produkciya/pack/streych-hudy-dlya-pallet/)
-
-Что нужно для оформления стретч-худа и как проверяют посадку эластичного колпака, верхний шов и сохранность упаковки паллеты.
-
-## [Палетная стретч-плёнка](https://redico.ru/produkciya/pack/streych-plenka/)
-
-Палетная стретч-плёнка. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним назначение плёнки и вид выпуска.
-
-## [Тара для опасных грузов](https://redico.ru/produkciya/pack/tara-dlya-opasnyh-gruzov/)
-
-
-
-## [Термоусадочная пищевая плёнка](https://redico.ru/produkciya/pack/termousadochnaya-pischevaya-plenka/)
-
-
-
-## [Термоусадочные контрольные колпачки](https://redico.ru/produkciya/pack/termousadochnye-kontrolnye-kolpachki/)
-
-
-
-## [Туба для косметики](https://redico.ru/produkciya/pack/tuba-dlya-kosmeticheskoy-produkcii/)
-
-Как испытать тубу для крема или геля. Проверяем корпус, донный шов после фасовки, крышку и подачу массы через штатный дозирующий узел.
-
-## [Упаковка Bag-in-Box](https://redico.ru/produkciya/pack/upakovka-bag-in-box/)
-
-
-
-## [Сертификация упаковки для доставки еды](https://redico.ru/produkciya/pack/upakovka-dlya-dostavki-edy/)
-
-
-
-## [Упаковочная бумага](https://redico.ru/produkciya/pack/upakovochnaya-bumaga/)
 
 

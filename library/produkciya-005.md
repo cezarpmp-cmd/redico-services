@@ -44,7 +44,7 @@
 
 ## [Мелки для волос](https://redico.ru/produkciya/cosm/melki-dlya-volos/)
 
-
+Мелки для волос. Уточните, как закрепляется цвет и удаляется ли он при первом мытье. Для детского набора укажите возраст и пигменты каждого мелка.
 
 ## [Детская мицеллярная вода](https://redico.ru/produkciya/cosm/micellyarnaya-voda-detskaya/)
 
@@ -188,7 +188,7 @@
 
 ## [Набор для ухода за ресницами и бровями](https://redico.ru/produkciya/cosm/nabor-dlya-uhoda-za-resnicami-i-brovyami/)
 
-
+Набор для ухода за ресницами и бровями. Покажите назначение каждого флакона.
 
 ## [Набор для загара в солярии](https://redico.ru/produkciya/cosm/nabor-dlya-zagara-v-solyarii/)
 
@@ -292,7 +292,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/cosm/otbelivateli-i-pyatnovyvoditeli/)
 
-
+Отбеливатели и пятновыводители. СГР для бытовой химии из перечня № 299 и проверка декларации РФ. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [Средство для отбеливания зубов](https://redico.ru/produkciya/cosm/otbelivayuschee-sredstvo-dlya-zubov/)
 
@@ -300,7 +300,7 @@
 
 ## [Отказное письмо на косметику и парфюмерию](https://redico.ru/produkciya/cosm/otkaznoe-pismo/)
 
-
+Для косметики в области ТР ТС 009/2011 письмо не заменяет декларацию или СГР. Уточните, что поставляете — готовое средство, аксессуар или сырьё.
 
 ## [Оттеночная краска для волос](https://redico.ru/produkciya/cosm/ottenochnaya-kraska-dlya-volos/)
 
@@ -308,7 +308,7 @@
 
 ## [Оттеночный шампунь](https://redico.ru/produkciya/cosm/ottenochnyy-shampun/)
 
-
+Оттеночный шампунь. Выясните, придаёт ли шампунь цвет волосам при мытье или только поддерживает ранее полученный оттенок.
 
 ## [Палетка теней для век](https://redico.ru/produkciya/cosm/paletka-teney-dlya-vek/)
 
@@ -320,7 +320,7 @@
 
 ## [Парфюмерия и косметика](https://redico.ru/produkciya/cosm/parfyumeriya-i-kosmetika/)
 
-
+Парфюмерия и косметика. Разделите ассортимент по назначению и типу основы.
 
 ## [Виды парфюмерной продукции](https://redico.ru/produkciya/cosm/parfyumeriya-karty/)
 

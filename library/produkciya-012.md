@@ -2,17 +2,177 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [О продукции](https://redico.ru/produkciya/equip/svarochnoe-oborudovanie/)
+
+Декларация на сварочные аппараты ММА, MIG/MAG и TIG, промышленные установки и материалы. Проверка декларации, комплектации и условий расчёта.
+
+## [Сверлильные станки](https://redico.ru/produkciya/equip/sverlilnye-stanki/)
+
+Декларация на сверлильный станок по металлу: декларация ТР ТС 010/2011, проверка подачи, оснастки и защиты. Условия тарифа, исходные материалы и порядок оформления.
+
+## [Тали и лебёдки](https://redico.ru/produkciya/equip/tali-i-lebedki/)
+
+
+
+## [Тепловой насос воздух-вода](https://redico.ru/produkciya/equip/teplovoy-nasos-vozduh-voda/)
+
+Тепловой насос воздух-вода: выбор сертификата или декларации по назначению и комплектности. Требования ЕАЭС, материалы для заявки, образцы и расчёт REDICO.
+
+## [О продукции](https://redico.ru/produkciya/equip/tokarnye-stanki/)
+
+Декларация на промышленные токарные станки по металлу. Для расчёта проверим назначение, модельный ряд, тип управления и комплект оснастки.
+
+## [«Токарный патрон самоцентрирующийся»](https://redico.ru/produkciya/equip/tokarnyy-patron-samocentriruyuschiysya/)
+
+
+
+## [Торговые и игровые автоматы — документы на конкретную комплектацию](https://redico.ru/produkciya/equip/torgovye-i-igrovye-avtomaty/)
+
+Как подготовить вендинговый или игровой автомат к проверке. Что указать по питанию, купюроприёмнику, выдаче товара и замене электронных модулей.
+
+## [Трансформаторы, КТП и высоковольтное оборудование](https://redico.ru/produkciya/equip/transformatory/)
+
+
+
+## [Трёхфазный генератор](https://redico.ru/produkciya/equip/trehfaznyy-generator/)
+
+
+
+## [Трубопроводная арматура](https://redico.ru/produkciya/equip/truboprovodnaya-armatura/)
+
+Трубопроводная арматура. Проверьте, нужна ли сертификация. Уточните требования к образцам и данные для расчёта цены и срока.
+
+## [Тягодутьевые машины, дымососы и дутьевые вентиляторы](https://redico.ru/produkciya/equip/tyagodutevye-mashiny/)
+
+Какие данные нужны для оценки дымососа котельной, как отличить его от вентилятора общего назначения и подтвердить испытания для разных исполнений.
+
+## [Упаковочные линии](https://redico.ru/produkciya/equip/upakovochnye-linii/)
+
+Нужна ли декларация для упаковочной линии. Как определить границы комплекта, проверить модули, программу испытаний и требования ТР ТС 010.
+
+## [Упаковочные машины](https://redico.ru/produkciya/equip/upakovochnye-mashiny/)
+
+
+
+## [Утверждение типа СИ на оборудование](https://redico.ru/produkciya/equip/utverzhdenie-tipa-si/)
+
+
+
+## [«Узкопроходный штабелёр»](https://redico.ru/produkciya/equip/uzkoprohodnyy-shtabeler/)
+
+Узкопроходный штабелёр. Проверьте, нужна ли сертификация. Уточните требования к образцам и данные для расчёта цены и срока.
+
+## [Сертификация вакуумных печей](https://redico.ru/produkciya/equip/vakuumnye-pechi/)
+
+
+
+## [Весовое оборудование](https://redico.ru/produkciya/equip/vesovoe-oborudovanie/)
+
+
+
+## [Вибрационный конвейер](https://redico.ru/produkciya/equip/vibracionnyy-konveyer/)
+
+Как оформить вибрационный конвейер: транспортная функция, отличие от технологической машины, состав заявки и условия базового тарифа.
+
+## [Винтовой конвейер](https://redico.ru/produkciya/equip/vintovoy-konveyer/)
+
+
+
+## [Водоподготовка и фильтрация](https://redico.ru/produkciya/equip/vodopodgotovka-i-filtraciya/)
+
+Разделите станцию, фильтрующие материалы и реагенты. Укажите назначение воды и все поверхности, контактирующие с ней.
+
+## [Воздухонагреватели и воздухоохладители для вентиляции](https://redico.ru/produkciya/equip/vozduhonagrevateli-vozduhoohladiteli/)
+
+Как определить применимость пункта 40 ТР ТС 010 для калорифера, охладителя воздуха или секции вентиляционной установки. Материалы для заявки и примеры испытаний.
+
+## [О продукции](https://redico.ru/produkciya/equip/vzryvozaschischennoe-oborudovanie/)
+
+
+
+## [Пожарная безопасность](https://redico.ru/produkciya/fire/)
+
+Разделите средства пожарной защиты и строительные материалы. Согласуйте, какой показатель требуется подтвердить в конкретном исполнении.
+
+## [Автолестница пожарная](https://redico.ru/produkciya/fire/avtolestnica-pozharnaya/)
+
+Как проходит сертификация пожарных автолестниц. Требования к образцам, применимые испытания, стоимость и срок оформления в REDICO.
+
+## [Батарея газового пожаротушения](https://redico.ru/produkciya/fire/batareya-gazovogo-pozharotusheniya/)
+
+Батарея газового пожаротушения: сертификат ТР ЕАЭС 043/2017 + сертификат ТР ТС 032/2013. Срок — 30 рабочих дней, стоимость от 403 200 ₽.
+
+## [Декларация ТР ЕАЭС 043/2017 на продукцию пожарной безопасности](https://redico.ru/produkciya/fire/deklaraciya-tr-eaes-043-2017/)
+
+Декларация ТР ЕАЭС 043/2017 на пожарную продукцию. Какие сведения нужны по модели и партии. Проверка требований и расчёт оформления.
+
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/fire/dokumenty-i-ceny/)
+
+Пожарная продукция — декларация или сертификат. Для расчёта нужны модель, назначение, материалы и технические характеристики. Приложите требования проекта к готовому изделию.
+
+## [Гидрант пожарный надземный](https://redico.ru/produkciya/fire/gidrant-pozharnyy-nadzemnyy/)
+
+Гидрант пожарный надземный. Наземная установка, выходы и условия среды. Как определить форму сертификации, подготовить образцы и получить расчёт стоимости.
+
+## [Гидрант пожарный подземный](https://redico.ru/produkciya/fire/gidrant-pozharnyy-podzemnyy/)
+
+
+
+## [Испытание на огнестойкость строительной конструкции](https://redico.ru/produkciya/fire/ispytanie-na-ognestoykost-stroitelnoy-konstrukcii/)
+
+
+
+## [Дымовой извещатель](https://redico.ru/produkciya/fire/izveschatel-pozharnyy-dymovoy-avtonomnyy/)
+
+
+
+## [Насос для мобильных средств пожаротушения](https://redico.ru/produkciya/fire/nasosnaya-ustanovka-pozharotusheniya/)
+
+Насосная установка пожаротушения — материалы для заявки и испытания. Готовая установка и её пожарное назначение. Поможем определить программу проверки и данные для расчёта.
+
+## [Оборудование противодымной вентиляции](https://redico.ru/produkciya/fire/oborudovanie-protivodymnoy-ventilyacii/)
+
+
+
+## [Пожарные документы на порошковый огнетушитель](https://redico.ru/produkciya/fire/ognetushitel-poroshkovyy-zakachnoy/)
+
+Как проходит сертификация закачных порошковых огнетушителей. Требования к образцам, применимые испытания, стоимость и срок оформления в REDICO.
+
+## [Огнезащита железобетонных и металлических конструкций](https://redico.ru/produkciya/fire/ognezaschita-zhelezobetonnyh-i-metallicheskih-konstrukciy/)
+
+
+
+## [Огнезащитные составы и покрытия](https://redico.ru/produkciya/fire/ognezaschitnye-sostavy-i-pokrytiya/)
+
+Как проходит сертификация огнезащитных составов и покрытий. Требования к образцам, применимые испытания, стоимость и срок оформления в REDICO.
+
+## [Протокол огневых испытаний на продукцию пожарной безопасности](https://redico.ru/produkciya/fire/protokol-ognevyh-ispytaniy/)
+
+
+
+## [Сертификат ТР ЕАЭС 043/2017 на продукцию пожарной безопасности](https://redico.ru/produkciya/fire/sertifikat-tr-eaes-043-2017/)
+
+Сертификат ТР ЕАЭС 043/2017 на пожарную продукцию. Какие сведения нужны по модели и партии. Проверка требований и расчёт оформления.
+
+## [Сигнализаторы давления и потока](https://redico.ru/produkciya/fire/signalizatory-davleniya-i-potoka/)
+
+
+
+## [Ворота противопожарные](https://redico.ru/produkciya/fire/vorota-protivopozharnye/)
+
+
+
 ## [Декларирование пищевой продукции](https://redico.ru/produkciya/food/)
 
 Декларирование пищевой продукции. Помогаем определить объём работ по конкретным моделям и условиям поставки.
 
 ## [О продукции](https://redico.ru/produkciya/food/alkogolnaya-produkciya/)
 
-
+Алкогольная продукция — декларация и условия обращения. Для проверки укажите вид напитка, крепость, состав и страну поставки.
 
 ## [О продукции](https://redico.ru/produkciya/food/arahis-zharenyy/)
 
-
+Арахис жареный: материалы для заявки, образцы и методики испытаний. Декларация от 17 100 ₽ при одном протоколе, около 10 рабочих дней.
 
 ## [Декларирование азиатских продуктов при импорте](https://redico.ru/produkciya/food/aziatskie-produkty/)
 
@@ -40,7 +200,7 @@
 
 ## [Декларация ТР ТС 021/2011, 022/2011 и 015/2011 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-015-2011/)
 
-
+Зерно и продукты из зерна. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
 
 ## [Декларация ТР ТС 021/2011, 022/2011 и 023/2011 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-023-2011/)
 
@@ -52,7 +212,7 @@
 
 ## [Декларация ТР ТС 021/2011, 022/2011 и 029/2012 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-029-2012/)
 
-
+Пищевые добавки, ароматизаторы и вспомогательные средства — ТР ТС 029/2012. Для расчёта нужны рецептура, технология, способ обработки, вид упаковки, срок годности и маркировка.
 
 ## [Декларация ТР ТС 021/2011, 022/2011 и 033/2013 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-033-2013/)
 
@@ -228,7 +388,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/food/napitki-bezalkogolnye-gazirovannye/)
 
-
+Декларация на безалкогольные газированные напитки. Подберём регламенты и испытания по рецептуре, пищевым добавкам и ассортименту.
 
 ## [Отказное письмо на пищевую продукцию](https://redico.ru/produkciya/food/otkaznoe-pismo/)
 
@@ -241,163 +401,3 @@
 ## [Пищевые добавки и ароматизаторы](https://redico.ru/produkciya/food/pischevye-dobavki-i-aromatizatory/)
 
 
-
-## [Полуфабрикаты хлебобулочные замороженные Стадия готовности и холодовая цепь](https://redico.ru/produkciya/food/polufabrikaty-hlebobulochnye-zamorozhennye/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/food/polufabrikaty-i-gotovye-blyuda/)
-
-
-
-## [Декларирование попкорна](https://redico.ru/produkciya/food/popkorn/)
-
-Как подготовить требования, распространяющиеся на готовый попкорн и набор для микроволновой печи. Состав покрытия, добавки, выбор образцов и инструкция.
-
-## [О продукции](https://redico.ru/produkciya/food/preservy-rybnye/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/food/produkty-kislomolochnye/)
-
-
-
-## [Документы на продукты и напитки](https://redico.ru/produkciya/food/produkty-pitaniya-i-napitki/)
-
-Подготовим расчёт декларации для пищевой продукции общего назначения. По составу и технологии определим регламенты, программу испытаний и состав заявки.
-
-## [Декларация соответствия на пряники](https://redico.ru/produkciya/food/pryaniki/)
-
-
-
-## [«Ряженка классическая»](https://redico.ru/produkciya/food/ryazhenka-klassicheskaya/)
-
-
-
-## [«Ряженка обезжиренная»](https://redico.ru/produkciya/food/ryazhenka-obezzhirennaya/)
-
-Ряженка обезжиренная. Декларация, пробы и протокол. Пониженный жир в топлёной основе. От 17 100 ₽.
-
-## [«Ряженка термостатная»](https://redico.ru/produkciya/food/ryazhenka-termostatnaya/)
-
-
-
-## [СГР Роспотребнадзора на пищевую продукцию](https://redico.ru/produkciya/food/sgr-rospotrebnadzora/)
-
-СГР для пищевой продукции — когда оформляют. Для расчёта нужны рецептура, технология, способ обработки, вид упаковки, срок годности и маркировка.
-
-## [Декларирование шоколада и какао-продуктов](https://redico.ru/produkciya/food/shokolad-i-kakao-produkty/)
-
-Как подготовить требования, распространяющиеся на шоколад, какао-порошок и какао-масло. Разбор состава плитки, начинки, требований к испытаниям и этикетке.
-
-## [О продукции](https://redico.ru/produkciya/food/sok-vinogradnyy/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/food/soki-i-bezalkogolnye-napitki/)
-
-Уточним требования к сокам, нектарам, морсам и другим напиткам. По составу и технологии определим, применяется ли ТР ТС 023/2011, и рассчитаем испытания.
-
-## [О продукции](https://redico.ru/produkciya/food/soki-i-nektary-fruktovye/)
-
-
-
-## [Декларация соответствия на пищевую соль](https://redico.ru/produkciya/food/sol-pischevaya/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/food/sousy-i-ketchupy/)
-
-Соусы и кетчупы: материалы для заявки, образцы и методики испытаний. Декларация от 17 100 ₽ при одном протоколе, около 10 рабочих дней.
-
-## [О продукции](https://redico.ru/produkciya/food/specii-i-pischevye-dobavki/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/food/syr-gauda/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/food/syr-parmezan/)
-
-Декларация на сыр пармезан по ТР ТС 033/2013. Подберём испытания по составу, выдержке и виду фасовки. От 17 100 ₽ при одном протоколе.
-
-## [О продукции](https://redico.ru/produkciya/food/syry-i-molochnye-delikatesy/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/food/syry-plavlenye/)
-
-Декларация на плавленые сыры по ТР ТС 033/2013. Подберём испытания по рецептуре и технологии плавления. От 17 100 ₽ при одном протоколе.
-
-## [О продукции](https://redico.ru/produkciya/food/tvorog-i-tvorozhnye-izdeliya/)
-
-
-
-## [Творог зернёный](https://redico.ru/produkciya/food/tvorog-zernenyy/)
-
-
-
-## [Декларация на творожные десерты](https://redico.ru/produkciya/food/tvorozhnye-deserty/)
-
-
-
-## [Декларирование уксуса и пищевых кислот](https://redico.ru/produkciya/food/uksus-i-pischevye-kisloty/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/food/uksus-yablochnyy/)
-
-Пищевой яблочный уксус подпадает под исключение из декларирования по статье 23 ТР ТС 021/2011. Сверим состав, назначение и требования к маркировке.
-
-## [О продукции](https://redico.ru/produkciya/food/vino-igristoe/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/food/viski/)
-
-
-
-## [Йогурт с наполнителем](https://redico.ru/produkciya/food/yogurt-s-napolnitelem/)
-
-Йогурт с наполнителем. Декларация, пробы и протокол. Рецептура фруктового наполнителя. От 17 100 ₽.
-
-## [Декларирование замороженной выпечки](https://redico.ru/produkciya/food/zamorozhennaya-vypechka/)
-
-
-
-## [Документы на зерно и крупы](https://redico.ru/produkciya/food/zerno-i-krupy/)
-
-Уточните, какая декларация нужна на зерно и крупы с учётом их назначения и переработки. Проверьте требования к образцам и перечень испытаний.
-
-## [Продукция по ПП РФ № 2425](https://redico.ru/produkciya/gostr/)
-
-Для проверки по российским перечням укажите назначение, материал и код товара, если он известен. Отметьте, какие технические регламенты ЕАЭС уже проверили.
-
-## [Промышленные литиевые АКБ](https://redico.ru/produkciya/gostr/akkumulyator-litiy-ionnyy-promyshlennyy/)
-
-Аккумулятор литий-ионный промышленный: декларация ГОСТ Р (ПП РФ 2425). Срок — После согласования программы испытаний, стоимость от 23 900 ₽.
-
-## [Анкерный болт](https://redico.ru/produkciya/gostr/ankernyy-bolt/)
-
-Анкерный болт. В исходных материалах указаны разные материалы для заявки. Перечень нужно уточнить для конкретной модели.
-
-## [Автотрансформатор силовой](https://redico.ru/produkciya/gostr/avtotransformator-silovoy/)
-
-
-
-## [Банка для сыпучих продуктов](https://redico.ru/produkciya/gostr/banka-dlya-sypuchih-produktov/)
-
-
-
-## [Щелочные батарейки](https://redico.ru/produkciya/gostr/batareyka-schelochnaya/)
-
-Батарейка щелочная: декларация ГОСТ Р (ПП РФ 2425). Срок — После согласования программы испытаний, стоимость от 23 900 ₽.
-
-## [Батарейка солевая](https://redico.ru/produkciya/gostr/batareyka-solevaya/)
-
-Батарейка солевая: декларация ГОСТ Р (ПП РФ 2425). Срок — 10 рабочих дней, стоимость от 23 900 ₽. Состав заявки и расчёт по описанию товара.
-
-## [Болт с шестигранной головкой](https://redico.ru/produkciya/gostr/bolt-s-shestigrannoy-golovkoy/)
-
-Болт с шестигранной головкой. В исходных материалах указаны разные материалы для заявки. Перечень нужно уточнить для конкретной модели.

@@ -132,7 +132,7 @@
 
 ## [Косметический концентрат](https://redico.ru/produkciya/cosm/kosmeticheskiy-koncentrat/)
 
-
+Косметический концентрат. Выясните, поставляется ли концентрат как сырьё для производства или готовое средство для разведения перед применением.
 
 ## [Косметический парафин](https://redico.ru/produkciya/cosm/kosmeticheskiy-parafin/)
 
@@ -208,11 +208,11 @@
 
 ## [Крем для ног от трещин](https://redico.ru/produkciya/cosm/krem-dlya-nog-ot-treschin/)
 
-
+Крем для ног от трещин. Проверьте, описывает ли инструкция уход за сухой огрубевшей кожей пяток или нанесение на открытые трещины и раны.
 
 ## [Крем для ног против натоптышей](https://redico.ru/produkciya/cosm/krem-dlya-nog-protiv-natoptyshey/)
 
-
+Крем для ног против натоптышей. Как выбрать между декларацией и СГР, сверить этикетку и состав перед испытаниями.
 
 ## [Крем для ног с мочевиной](https://redico.ru/produkciya/cosm/krem-dlya-nog-s-mochevinoy/)
 

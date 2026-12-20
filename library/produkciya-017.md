@@ -2,9 +2,169 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Пассажирский лифт](https://redico.ru/produkciya/lift/lift-passazhirskiy/)
+
+
+
+## [Сертификат ТР ЕАЭС 038/2016 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/sertifikat-tr-eaes-038-2016/)
+
+Сертификация аттракционов по ТР ЕАЭС 038/2016. Как определить применимый регламент и форму оценки. Материалы для заявки и программа испытаний.
+
+## [Сертификат ТР ТС 011/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/sertifikat-tr-ts-011-2011/)
+
+
+
+## [Оценка соответствия одежды и текстиля для взрослых](https://redico.ru/produkciya/light/)
+
+Оценка соответствия одежды и текстиля для взрослых. Помогаем определить объём работ по конкретным моделям и условиям поставки.
+
+## [Бижутерия, заколки и аксессуары](https://redico.ru/produkciya/light/aksessuary-bizhuteriya-zakolki-uhod-za-obuvyu/)
+
+
+
+## [Банное полотенце](https://redico.ru/produkciya/light/bannoe-polotence/)
+
+Банное полотенце: декларация ТР ТС 017/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
+
+## [О продукции](https://redico.ru/produkciya/light/bryuki-dzhoggery/)
+
+Брюки джоггеры. Для джоггеров укажите состав резинки по низу штанин и материала пояса. Отметьте утеплённые варианты, если в ассортименте есть модели с начёсом.
+
+## [О продукции](https://redico.ru/produkciya/light/chulochno-nosochnye-izdeliya/)
+
+
+
+## [Декларация ТР ТС 007/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-007-2011/)
+
+
+
+## [Декларация ТР ТС 017/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-017-2011/)
+
+
+
+## [Детский купальный костюм](https://redico.ru/produkciya/light/detskiy-kupalnyy-kostyum/)
+
+Как оформить требования, распространяющиеся на детский купальный костюм по ТР ТС 007/2011. Возраст, контактные детали, назначение детской модели для купания. Порядок испытаний, образцы, тарифы и сроки.
+
+## [Детский плед](https://redico.ru/produkciya/light/detskiy-pled/)
+
+
+
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/light/dokumenty-i-ceny/)
+
+
+
+## [«Джемпер кардиган»](https://redico.ru/produkciya/light/dzhemper-kardigan/)
+
+Джемпер кардиган: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
+
+## [«Джемпер с горлом»](https://redico.ru/produkciya/light/dzhemper-s-gorlom/)
+
+Джемпер с горлом: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
+
+## [Джемпер шерстяной](https://redico.ru/produkciya/light/dzhemper-sherstyanoy/)
+
+Джемпер шерстяной: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
+
+## [«Джемпер жилет вязаный»](https://redico.ru/produkciya/light/dzhemper-zhilet-vyazanyy/)
+
+Джемпер жилет вязаный: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
+
+## [Сертификация флисовой одежды](https://redico.ru/produkciya/light/flisovaya-odezhda/)
+
+
+
+## [Футболка хлопковая](https://redico.ru/produkciya/light/futbolka-hlopkovaya/)
+
+Футболка хлопковая: сертификат или декларация по ТР ТС 017. Основание, материалы для оформления, стоимость и подбор кода ТН ВЭД.
+
+## [Футболка спортивная — сертификат или декларация](https://redico.ru/produkciya/light/futbolka-sportivnaya/)
+
+Футболка спортивная: сертификат или декларация по ТР ТС 017. Основание, материалы для оформления, стоимость и подбор кода ТН ВЭД.
+
+## [Футболки и лонгсливы](https://redico.ru/produkciya/light/futbolki-i-longslivy/)
+
+Проверим, нужна ли декларация или сертификат на футболки и лонгсливы. Для расчёта укажите назначение, возраст, состав ткани и контакт с кожей.
+
+## [Футболки-поло](https://redico.ru/produkciya/light/futbolki-polo/)
+
+Футболки-поло. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
+
+## [Гольфы следки](https://redico.ru/produkciya/light/golfy-sledki/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/light/golovnye-ubory-i-aksessuary/)
+
+
+
+## [Сертификация горнолыжных костюмов](https://redico.ru/produkciya/light/gornolyzhnye-kostyumy/)
+
+Как проверить куртки, брюки и комбинезоны для горных лыж и учесть возраст, состав утеплителя и назначение экипировки.
+
+## [Худи и свитшоты](https://redico.ru/produkciya/light/hudi-i-svitshoty/)
+
+Сравните состав основного полотна, подкладки и манжет. Укажите возраст покупателя и способ ношения изделия относительно других слоёв одежды.
+
+## [Худи и толстовки в каталоге](https://redico.ru/produkciya/light/hudi-i-tolstovki/)
+
+Худи и толстовки. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним слой изделия, возраст и состав материалов.
+
+## [Худи на флисе](https://redico.ru/produkciya/light/hudi-na-flise/)
+
+Худи на флисе: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
+
+## [Кожаные куртки](https://redico.ru/produkciya/light/kozhanye-kurtki/)
+
+Декларация на кожаные куртки для взрослых по ТР ТС 017/2011. Что указать по виду кожи, подкладке, назначению и маркировке.
+
+## [Куртки](https://redico.ru/produkciya/light/kurtki/)
+
+Декларация на куртки для взрослых по ТР ТС 017/2011. Для расчёта нужны этикетки, состав верха и подкладки, назначение и перечень моделей.
+
+## [Майки](https://redico.ru/produkciya/light/mayki/)
+
+Майки. Укажите в описании назначение майки и способ ношения, включая использование в качестве белья. От этого зависит, как описать слой одежды и условия носки.
+
+## [О продукции](https://redico.ru/produkciya/light/noski/)
+
+Носки. Сравните по артикулам расцветки пятки, мыска и основной части носка. Это поможет выбрать участок для проверки стойкости окраски.
+
+## [О продукции](https://redico.ru/produkciya/light/obuv-povsednevnaya/)
+
+
+
+## [Одежда для взрослых](https://redico.ru/produkciya/light/odezhda-dlya-vzroslyh/)
+
+Оформление сертификата или декларации соответствия на одежду для взрослых. Пришлите ассортимент, состав и данные о фабрике для расчёта испытаний.
+
+## [Условия для повседневной одежды](https://redico.ru/produkciya/light/odezhda-povsednevnaya/)
+
+Повседневная одежда. Уточните, какие вещи рассчитаны на прямой контакт с телом, а какие надевают поверх белья.
+
+## [Отказное письмо на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/otkaznoe-pismo/)
+
+
+
+## [Пальто кашемировое](https://redico.ru/produkciya/light/palto-kashemirovoe/)
+
+Пальто кашемировое: декларирование по ТР ТС 017. Основание, материалы для оформления, стоимость и подбор кода ТН ВЭД.
+
+## [Пальто шерстяное](https://redico.ru/produkciya/light/palto-sherstyanoe/)
+
+Пальто шерстяное: декларирование по ТР ТС 017. Основание, материалы для оформления, стоимость и подбор кода ТН ВЭД.
+
+## [Пальто — декларация по ТР ТС 017](https://redico.ru/produkciya/light/palto/)
+
+Пальто: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
+
+## [«Пиджак двубортный»](https://redico.ru/produkciya/light/pidzhak-dvubortnyy/)
+
+
+
 ## [«Пиджак льняной»](https://redico.ru/produkciya/light/pidzhak-lnyanoy/)
 
-
+Пиджак льняной. Уточните, доходит ли подкладка льняного пиджака до низа спинки или закрывает только плечи.
 
 ## [«Пиджак вельветовый»](https://redico.ru/produkciya/light/pidzhak-velvetovyy/)
 
@@ -12,7 +172,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/light/polotenca/)
 
-
+Полотенца: декларация по виду и назначению, схемы 017, стоимость и условия, материалы для заявки, испытания, ТН ВЭД. Разбор продукции и расчёт REDICO.
 
 ## [О продукции](https://redico.ru/produkciya/light/postelnoe-bele/)
 
@@ -28,7 +188,7 @@
 
 ## [Сертификат ТР ТС 019/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/sertifikat-tr-ts-019-2011/)
 
-
+Сертификат на защитную одежду и обувь — ТР ТС 019/2011. Какие сведения нужны по модели и партии. Проверка требований и расчёт оформления.
 
 ## [Сертификация швейной фурнитуры](https://redico.ru/produkciya/light/shveynaya-furnitura/)
 
@@ -108,7 +268,7 @@
 
 ## [Декларация ТР ТС 004/2011 и 020/2011 на медицинские изделия](https://redico.ru/produkciya/med/deklaraciya-tr-ts-004-2011-020-2011/)
 
-
+Электрические медицинские изделия — область ТР ТС 004/2011 и 020/2011. Что меняет назначение, указанное изготовителем?
 
 ## [Документы, стоимость и сроки](https://redico.ru/produkciya/med/dokumenty-i-ceny/)
 
@@ -124,7 +284,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/med/medicinskaya-mebel/)
 
-
+Медицинская мебель — регистрация или оценка по назначению. Для проверки укажите назначение мебели, функции регулирования и условия применения.
 
 ## [О продукции](https://redico.ru/produkciya/med/medicinskie-krovati/)
 
@@ -176,7 +336,7 @@
 
 ## [Автоматический тонометр](https://redico.ru/produkciya/med/tonometr-avtomaticheskiy/)
 
-
+Проверьте, какие требования к сертификации распространяются на автоматический тонометр: место измерения, манжеты, алгоритм, целевые пользователи и версии прибора. Проверка регистрации и метрологических требований.
 
 ## [Радиооборудование и шифрование](https://redico.ru/produkciya/notif/)
 
@@ -216,7 +376,7 @@
 
 ## [Оптические и тепловизионные приборы](https://redico.ru/produkciya/notif/opticheskie-i-teplovizionnye-pribory/)
 
-
+Оптические и тепловизионные приборы. Для проверки необходимости нотификации укажите модель, версию ПО, функции шифрования и состав поставки.
 
 ## [Отказное письмо на радиооборудование](https://redico.ru/produkciya/notif/otkaznoe-pismo/)
 
@@ -241,163 +401,3 @@
 ## [Шлюз LoRaWAN](https://redico.ru/produkciya/notif/shlyuz-lorawan/)
 
 карточка оборудования связи и применимости документов.
-
-## [О продукции](https://redico.ru/produkciya/notif/sistema-hraneniya-dannyh/)
-
-
-
-## [Система подавления сигналов дронов](https://redico.ru/produkciya/notif/sistema-podavleniya-signalov-dronov/)
-
-
-
-## [Документы на умную розетку с Wi‑Fi](https://redico.ru/produkciya/notif/umnaya-rozetka-wi-fi/)
-
-
-
-## [Заключение ФСТЭК на радиооборудование](https://redico.ru/produkciya/notif/zaklyuchenie-fstek/)
-
-
-
-## [Заключение ФСВТС на радиооборудование](https://redico.ru/produkciya/notif/zaklyuchenie-fsvts/)
-
-
-
-## [Декларирование упаковки и укупорочных средств](https://redico.ru/produkciya/pack/)
-
-Декларирование упаковки и укупорочных средств. Помогаем определить объём работ по конкретным моделям и условиям поставки.
-
-## [Airless-флакон для косметики](https://redico.ru/produkciya/pack/airless-flakon-dlya-kosmeticheskoy-produkcii/)
-
-
-
-## [Алюминиевая фольга для гриля](https://redico.ru/produkciya/pack/alyuminievaya-folga-dlya-grilya/)
-
-
-
-## [Алюминиевая фольга на бумажной основе](https://redico.ru/produkciya/pack/alyuminievaya-folga-na-bumazhnoy-osnove/)
-
-Алюминиевая фольга на бумажной основе: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
-
-## [Алюминиевая пищевая фольга](https://redico.ru/produkciya/pack/alyuminievaya-pischevaya-folga/)
-
-Разбираем требования, распространяющиеся на пищевую алюминиевую фольгу в рулонах. Как различить упаковку и сырьё, проверить толщину и подтвердить пищевой контакт.
-
-## [Алюминиевая туба](https://redico.ru/produkciya/pack/alyuminievaya-tuba/)
-
-
-
-## [Алюминиевая банка](https://redico.ru/produkciya/pack/alyuminievye-banki/)
-
-
-
-## [Армированная клейкая лента](https://redico.ru/produkciya/pack/armirovannaya-kleykaya-lenta/)
-
-
-
-## [Армированный скотч](https://redico.ru/produkciya/pack/armirovannyy-skotch/)
-
-
-
-## [Асептические мешки для бочек](https://redico.ru/produkciya/pack/asepticheskie-meshki-dlya-bochek/)
-
-
-
-## [Баночка для косметики](https://redico.ru/produkciya/pack/banochka-dlya-kosmeticheskoy-produkcii/)
-
-
-
-## [Барьерная пищевая плёнка](https://redico.ru/produkciya/pack/barernaya-pischevaya-plenka/)
-
-
-
-## [Биг-бэги](https://redico.ru/produkciya/pack/big-begi/)
-
-Какие материалы для заявки и образцы нужны для оценки биг-бэга под неопасный груз и как проверяют ткань, подъёмные элементы и готовую конструкцию.
-
-## [Бумажные стаканы](https://redico.ru/produkciya/pack/bumazhnye-stakany/)
-
-
-
-## [Бумажный крафт-пакет](https://redico.ru/produkciya/pack/bumazhnyy-kraft-paket/)
-
-
-
-## [Бумажный мешок](https://redico.ru/produkciya/pack/bumazhnyy-meshok/)
-
-
-
-## [Бумажный пакет для выпечки](https://redico.ru/produkciya/pack/bumazhnyy-paket-dlya-vypechki/)
-
-
-
-## [Бумажный стакан для горячих напитков](https://redico.ru/produkciya/pack/bumazhnyy-stakan-dlya-goryachih-napitkov/)
-
-
-
-## [Бумажный стакан для холодных напитков](https://redico.ru/produkciya/pack/bumazhnyy-stakan-dlya-holodnyh-napitkov/)
-
-Бумажный стакан для холодных напитков: схемы 3д и 6д для серии, 4д для партии. Какие сведения нужны для оценки пищевой упаковки.
-
-## [Четырёхклапанный гофрокороб](https://redico.ru/produkciya/pack/chetyrehklapannyy-gofrokorob/)
-
-Как оформляют декларацию на четырёхклапанный гофрокороб. Образцы, сжатие собранного ящика, проверка клапанов и бокового шва.
-
-## [Декларация ТР ТС 005/2011](https://redico.ru/produkciya/pack/deklaraciya-tr-ts-005-2011/)
-
-
-
-## [19 500 ₽](https://redico.ru/produkciya/pack/dokumenty-i-ceny/)
-
-
-
-## [Дой-пак под запайку](https://redico.ru/produkciya/pack/doy-pak-pod-zapayku/)
-
-
-
-## [Дой-пак с зип-локом](https://redico.ru/produkciya/pack/doy-pak-s-zip-lokom/)
-
-
-
-## [Дой-пак со штуцером](https://redico.ru/produkciya/pack/doy-pak-so-shtucerom/)
-
-
-
-## [Дой-паки](https://redico.ru/produkciya/pack/doy-paki/)
-
-Какая декларация нужна на дой-пак. Как выбрать схему, подготовить образцы и проверить швы, контактный слой и конструкцию пакета. Цена и срок.
-
-## [Дозатор-помпа для косметики](https://redico.ru/produkciya/pack/dozator-pompa-dlya-kosmeticheskoy-produkcii/)
-
-Дозатор-помпа для косметической продукции: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
-
-## [Еврокуб для химической продукции](https://redico.ru/produkciya/pack/evrokub-dlya-himicheskoy-produkcii/)
-
-Еврокуб для химии. Материалы для заявки и испытания и материалы для расчёта. Разбираем колба, клапан и рама, требования к образцам и порядок проверки.
-
-## [Фасовочный пакет](https://redico.ru/produkciya/pack/fasovochnyy-paket/)
-
-
-
-## [Флакон с триггером для химической продукции](https://redico.ru/produkciya/pack/flakon-s-triggernym-raspylitelem-dlya-himicheskoy-produkcii/)
-
-
-
-## [Флекситанки для наливных грузов](https://redico.ru/produkciya/pack/fleksitanki/)
-
-Как идентифицировать пищевой или технический флекситанк. Схемы декларирования, материалы вкладыша, клапан, образцы и требования к перевозке.
-
-## [Фольгированные крышки для йогурта](https://redico.ru/produkciya/pack/folgirovannye-kryshki-dlya-yogurta/)
-
-
-
-## [Транспортный гофрокороб](https://redico.ru/produkciya/pack/gofrokorob-transportnyy/)
-
-
-
-## [Канистра для пищевых продуктов](https://redico.ru/produkciya/pack/kanistra-dlya-pischevyh-produktov/)
-
-
-
-## [Картонная коробка](https://redico.ru/produkciya/pack/kartonnaya-korobka/)
-
-

@@ -2,6 +2,14 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Блендер стационарный](https://redico.ru/produkciya/elec/blender-stacionarnyy/)
+
+
+
+## [Блендер-суповарка](https://redico.ru/produkciya/elec/blender-supovarka/)
+
+Блендер-суповарка — сертификация кухонного прибора. Для подбора материалов для заявки укажите мощность нагрева и измельчения, блокировки, объём чаши и питание.
+
 ## [Блендер вакуумный](https://redico.ru/produkciya/elec/blender-vakuumnyy/)
 
 Блендер вакуумный. Сертификат и декларация. Для расчёта укажите бытовое или профессиональное назначение, мощность, рабочие насадки и материалы пищевого контакта.
@@ -16,7 +24,7 @@
 
 ## [Бронированный кабель ВБШв](https://redico.ru/produkciya/elec/bronirovannyy-kabel-vbshv/)
 
-
+Сертификация бронированного кабеля ВБШв. Данные для расчёта: напряжение, число и сечение жил, конструкция брони и способ прокладки.
 
 ## [Бутербродница](https://redico.ru/produkciya/elec/buterbrodnica/)
 
@@ -24,7 +32,7 @@
 
 ## [Бытовая электрическая мясорубка](https://redico.ru/produkciya/elec/bytovaya-elektricheskaya-myasorubka/)
 
-
+Бытовая электрическая мясорубка. Что входит в проверку прибора со сменными насадками? Приведите мощность, частоту вращения и максимальную продолжительность работы.
 
 ## [Сертификация бытовой техники](https://redico.ru/produkciya/elec/bytovaya-tehnika/)
 
@@ -40,11 +48,11 @@
 
 ## [О продукции](https://redico.ru/produkciya/elec/bytovye-elektronnye-vesy/)
 
-
+Бытовые электронные весы. Подтверждение соответствия ЕАЭС по назначению, питанию и виду оборудования. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [Чайник электрический дорожный](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-dorozhnyy/)
 
-
+Чайник электрический дорожный. Можно ли объединить чайники разной конструкции в одном сертификате? Сопоставьте объём, мощность, тип нагревателя и защиту при работе без воды.
 
 ## [Чайник электрический металлический](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-metallicheskiy/)
 
@@ -60,7 +68,7 @@
 
 ## [Чайник электрический стеклянный](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-steklyannyy/)
 
-
+Чайник электрический стеклянный. Можно ли объединить чайники разной конструкции в одном сертификате? Сопоставьте объём, мощность, тип нагревателя и защиту при работе без воды.
 
 ## [Чайник электрический заварочный](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-zavarochnyy/)
 
@@ -68,7 +76,7 @@
 
 ## [Циклонный пылесос](https://redico.ru/produkciya/elec/ciklonnyy-pylesos/)
 
-
+Циклонный пылесос. Как оформить аккумуляторную модель с зарядной базой? Перечислите режимы всасывания, влажной уборки и сушки.
 
 ## [Декларация ТР ТС 004/2011 и 020/2011 на электронику](https://redico.ru/produkciya/elec/deklaraciya-tr-ts-004-2011-020-2011/)
 
@@ -84,7 +92,7 @@
 
 ## [Дорожный фен для волос](https://redico.ru/produkciya/elec/dorozhnyy-fen-dlya-volos/)
 
-
+Дорожный фен для волос. Когда бытовой прибор для ухода подлежит сертификации? Укажите место использования по инструкции и допустимую работу рядом с водой.
 
 ## [Дорожный утюг](https://redico.ru/produkciya/elec/dorozhnyy-utyug/)
 
@@ -108,7 +116,7 @@
 
 ## [Духовой шкаф с паром](https://redico.ru/produkciya/elec/duhovoy-shkaf-s-parom/)
 
-
+Духовой шкаф с паром. Как выбрать материалы для заявки для встроенной кухни? Укажите вид энергии, схему питания, мощность по зонам и условия встраивания.
 
 ## [Духовой шкаф с пиролитической очисткой](https://redico.ru/produkciya/elec/duhovoy-shkaf-s-piroliticheskoy-ochistkoy/)
 
@@ -130,9 +138,9 @@
 
 
 
-## [Электрические чайники](https://redico.ru/produkciya/elec/elektricheskie-chayniki/)
+## [Сертификация электрических чайников для дома →](https://redico.ru/produkciya/elec/elektricheskie-chayniki/)
 
-
+Сертификат на бытовые электрические чайники. Для выбора испытаний учитываем материал корпуса, подставку, нагревательный узел и функции управления.
 
 ## [О продукции](https://redico.ru/produkciya/elec/elektricheskie-plity/)
 
@@ -164,7 +172,11 @@
 
 ## [Электромеханическая швейная машина](https://redico.ru/produkciya/elec/elektromehanicheskaya-shveynaya-mashina/)
 
+Электромеханическая швейная машина. Имеет ли значение тип привода швейной машины? Укажите тип двигателя, частоту стежков и устройство ножной педали.
 
+## [Декларация на электронные калькуляторы по ТР ЕАЭС 037/2016](https://redico.ru/produkciya/elec/elektronnye-kalkulyatory/)
+
+Как оформить настольный, инженерный или печатающий калькулятор. Что указать в заявке по ТР ЕАЭС 037/2016 и как учесть батарейку, адаптер и цвет корпуса.
 
 ## [Электронные книги](https://redico.ru/produkciya/elec/elektronnye-knigi/)
 
@@ -188,7 +200,7 @@
 
 ## [Фен-щётка](https://redico.ru/produkciya/elec/fen-schetka/)
 
-
+Фен-щётка. Когда бытовой прибор для ухода подлежит сертификации? Укажите место использования по инструкции и допустимую работу рядом с водой.
 
 ## [Сертификация фото- и видеотехники](https://redico.ru/produkciya/elec/foto-i-videotehnika/)
 
@@ -232,7 +244,7 @@
 
 ## [Холодильник встраиваемый](https://redico.ru/produkciya/elec/holodilnik-vstraivaemyy/)
 
-
+Холодильник встраиваемый. Как проверить, охватывает ли сертификат другую модель холодильника? Сравните тип и массу хладагента, модель компрессора, число контуров и систему оттайки.
 
 ## [Холодильники](https://redico.ru/produkciya/elec/holodilniki/)
 
@@ -328,7 +340,7 @@
 
 ## [Кофеварки](https://redico.ru/produkciya/elec/kofevarki/)
 
-
+Кофеварки. Что учесть при сертификации кофемашины с капучинатором? Перечислите нагреватели, насосы, кофемолку и режимы подачи пара.
 
 ## [О продукции](https://redico.ru/produkciya/elec/kommutatory/)
 
@@ -337,6 +349,10 @@
 ## [Компактная микроволновая печь](https://redico.ru/produkciya/elec/kompaktnaya-mikrovolnovaya-pech/)
 
 
+
+## [Компенсационный провод для термопар →](https://redico.ru/produkciya/elec/kompensacionnyy-provod-dlya-termopar/)
+
+Проверьте, какие требования к сертификации распространяются на компенсационный и удлинительный провод термопары. Тип датчика, сплавы, полярность, допуски IEC 60584-3, сертификация и цены.
 
 ## [Компьютеризированная швейная машина](https://redico.ru/produkciya/elec/kompyuterizirovannaya-shveynaya-mashina/)
 
@@ -356,11 +372,11 @@
 
 ## [Кухонная техника для измельчения и приготовления продуктов](https://redico.ru/produkciya/elec/kuhonnaya-tehnika-blendery-tostery-kombayny/)
 
-
+Кухонная техника: блендеры, тостеры, комбайны. Что входит в проверку прибора со сменными насадками? Приведите мощность, частоту вращения и максимальную продолжительность работы.
 
 ## [Кухонная техника](https://redico.ru/produkciya/elec/kuhonnaya-tehnika/)
 
-
+Кухонная техника. Как отличить бытовую кухонную технику от оборудования пищеблока? Покажите назначение в инструкции, пределы непрерывной работы и допустимую загрузку.
 
 ## [Кухонная вытяжка с рециркуляцией](https://redico.ru/produkciya/elec/kuhonnaya-vytyazhka-s-recirkulyaciey/)
 
@@ -372,32 +388,16 @@
 
 ## [Купольная кухонная вытяжка](https://redico.ru/produkciya/elec/kupolnaya-kuhonnaya-vytyazhka/)
 
-
+Купольная кухонная вытяжка. Что указывать для вытяжки с двумя режимами работы? Укажите мощность привода, тип управления и встроенное освещение.
 
 ## [«KVM-переключатель»](https://redico.ru/produkciya/elec/kvm-pereklyuchatel/)
 
-
+KVM-переключатель. Сертификат или декларация ЕАЭС по назначению, питанию и перечню продукции. Данные изготовителя, образцы, испытания, цена и сроки.
 
 ## [Линейный светильник](https://redico.ru/produkciya/elec/lineynyy-svetilnik/)
 
 
 
 ## [Малолитражный водонагреватель](https://redico.ru/produkciya/elec/malolitrazhnyy-vodonagrevatel/)
-
-
-
-## [Масляный радиатор](https://redico.ru/produkciya/elec/maslyanyy-radiator/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/elec/mfu/)
-
-
-
-## [Сертификация микрофонов и аудиотехники](https://redico.ru/produkciya/elec/mikrofony-i-audiotehnika/)
-
-Что проверить для проводного микрофона, радиосистемы, усилителя и активной акустики перед поставкой.
-
-## [Микрофоны](https://redico.ru/produkciya/elec/mikrofony/)
 
 

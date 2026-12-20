@@ -2,6 +2,22 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Масляный радиатор](https://redico.ru/produkciya/elec/maslyanyy-radiator/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/elec/mfu/)
+
+МФУ. Сертификат и декларация по применимым регламентам ЕАЭС. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
+
+## [Сертификация микрофонов и аудиотехники](https://redico.ru/produkciya/elec/mikrofony-i-audiotehnika/)
+
+Что проверить для проводного микрофона, радиосистемы, усилителя и активной акустики перед поставкой.
+
+## [Микрофоны](https://redico.ru/produkciya/elec/mikrofony/)
+
+
+
 ## [Микроволновая печь с грилем](https://redico.ru/produkciya/elec/mikrovolnovaya-pech-s-grilem/)
 
 
@@ -36,7 +52,7 @@
 
 ## [«Модуль SFP»](https://redico.ru/produkciya/elec/modul-sfp/)
 
-
+Модуль SFP. Подтверждение соответствия ЕАЭС по назначению, питанию и виду оборудования. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [«Монитор для работы с графикой»](https://redico.ru/produkciya/elec/monitor-dlya-raboty-s-grafikoy/)
 
@@ -68,7 +84,7 @@
 
 ## [Морозильный ларь](https://redico.ru/produkciya/elec/morozilnyy-lar/)
 
-
+Морозильный ларь. Как проверить, охватывает ли сертификат другую модель холодильника? Сравните тип и массу хладагента, модель компрессора, число контуров и систему оттайки.
 
 ## [Мойка воздуха](https://redico.ru/produkciya/elec/moyka-vozduha/)
 
@@ -80,7 +96,7 @@
 
 ## [Мульти-сплит-система](https://redico.ru/produkciya/elec/multi-split-sistema/)
 
-
+Мульти-сплит-система. Как сверить маркировку наружного и внутреннего блока? Покажите таблицу совместимых блоков, мощность и способ подключения.
 
 ## [Мультиметр](https://redico.ru/produkciya/elec/multimetr/)
 
@@ -188,7 +204,7 @@
 
 ## [Паровой увлажнитель воздуха](https://redico.ru/produkciya/elec/parovoy-uvlazhnitel-vozduha/)
 
-
+Паровой увлажнитель воздуха. Что меняет наличие ионизатора или ультрафиолетовой лампы? Пришлите схему воздушного тракта и перечень рабочих модулей.
 
 ## [Пиццамейкер](https://redico.ru/produkciya/elec/piccameyker/)
 
@@ -216,7 +232,7 @@
 
 ## [Плита электрическая настольная](https://redico.ru/produkciya/elec/plita-elektricheskaya-nastolnaya/)
 
-
+Плита электрическая настольная. Как выбрать материалы для заявки для встроенной кухни? Укажите вид энергии, схему питания, мощность по зонам и условия встраивания.
 
 ## [Плита электрическая с духовым шкафом](https://redico.ru/produkciya/elec/plita-elektricheskaya-s-duhovym-shkafom/)
 
@@ -225,6 +241,10 @@
 ## [Плита электрическая стеклокерамическая](https://redico.ru/produkciya/elec/plita-elektricheskaya-steklokeramicheskaya/)
 
 Сертификация стеклокерамической плиты по ТР ТС 004/2011 и 020/2011. Нагрев, прочность поверхности и индикаторы. Материалы для заявки, лабораторные испытания, образцы и цена.
+
+## [Плоский шнур ШВВП →](https://redico.ru/produkciya/elec/ploskiy-shnur-shvvp/)
+
+Плоский шнур ШВВП. Сертификат ТР ТС 004/2011 для кабеля в области регламента. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [Плойка для волос](https://redico.ru/produkciya/elec/ployka-dlya-volos/)
 
@@ -260,7 +280,11 @@
 
 ## [Повербанки](https://redico.ru/produkciya/elec/poverbanki/)
 
+Повербанки. Сертификат или декларация по диапазону питания, назначению и составу комплекта. Данные изготовителя, образцы, испытания, цена и сроки.
 
+## [Промышленные регуляторы температуры и ПИД-регуляторы](https://redico.ru/produkciya/elec/promyshlennye-regulyatory-temperatury/)
+
+Как определить требования к промышленному регулятору температуры. Отличия от термометра, код 9032, схема питания и управление нагревателем.
 
 ## [Проточный водонагреватель](https://redico.ru/produkciya/elec/protochnyy-vodonagrevatel/)
 
@@ -272,7 +296,7 @@
 
 ## [резервные аккумуляторы сигнализации](https://redico.ru/produkciya/elec/rezervnyy-akkumulyator-dlya-ohrannoy-signalizacii/)
 
-
+Резервный аккумулятор для охранной сигнализации. Применяется ли ТР ЕАЭС 037/2016 к аккумулятору внутри прибора? Укажите тип элементов и номинальное напряжение сборки.
 
 ## [Рисоварка](https://redico.ru/produkciya/elec/risovarka/)
 
@@ -284,7 +308,7 @@
 
 ## [Роутер Wi-Fi 6](https://redico.ru/produkciya/elec/router-wi-fi-6/)
 
-
+Роутер Wi-Fi 6. Подтверждение соответствия ЕАЭС по назначению, питанию и виду оборудования. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [О продукции](https://redico.ru/produkciya/elec/routery-i-setevoe-oborudovanie/)
 
@@ -292,11 +316,11 @@
 
 ## [Розетка с таймером](https://redico.ru/produkciya/elec/rozetka-s-taymerom/)
 
-
+Розетки с таймером. Как оценить розетку или выключатель с дистанционным управлением? Укажите схему подключения, номинальный ток и тип допустимой нагрузки.
 
 ## [Розетки, вилки и удлинители](https://redico.ru/produkciya/elec/rozetki-i-vyklyuchateli/)
 
-
+Розетки и выключатели. Как оценить розетку или выключатель с дистанционным управлением? Укажите схему подключения, номинальный ток и тип допустимой нагрузки.
 
 ## [Ручной отпариватель](https://redico.ru/produkciya/elec/ruchnoy-otparivatel/)
 
@@ -308,7 +332,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/elec/schetchiki-banknot/)
 
-
+Счётчики банкнот. Сертификат или декларация ЕАЭС по назначению, питанию и перечню продукции. Данные изготовителя, образцы, испытания, цена и сроки.
 
 ## [Счётчики и электроизмерительные приборы](https://redico.ru/produkciya/elec/schetchiki-elektroenergii/)
 
@@ -328,7 +352,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/elec/setevye-filtry/)
 
-
+Сетевые фильтры. Нужна ли сертификация для удлинителя с USB? Покажите вилку, защитный контакт, сечение шнура и максимальную суммарную нагрузку.
 
 ## [Шуруповёрт](https://redico.ru/produkciya/elec/shurupoverty/)
 
@@ -340,7 +364,7 @@
 
 ## [Силовой кабель](https://redico.ru/produkciya/elec/silovye-kabeli/)
 
-
+Сертификат на силовые кабели в области ТР ТС 004/2011. Как подготовить перечень марок, техническую документацию и образцы для испытаний.
 
 ## [Системы накопления энергии](https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/)
 
@@ -352,7 +376,7 @@
 
 ## [Смартфон с NFC](https://redico.ru/produkciya/elec/smartfon-s-nfc/)
 
-
+Смартфон с NFC. Какие материалы для заявки проверяют отдельно на телефон и зарядку? Перечислите модели, радиодиапазоны и способы зарядки.
 
 ## [О продукции](https://redico.ru/produkciya/elec/smartfony/)
 
@@ -375,29 +399,5 @@
 
 
 ## [Стационарные аккумуляторные батареи](https://redico.ru/produkciya/elec/stacionarnye-akkumulyatornye-batarei/)
-
-
-
-## [Стайлер для волос](https://redico.ru/produkciya/elec/stayler-dlya-volos/)
-
-Сертификат на стайлер для волос. Сверка комплекта по модели базы, сменным насадкам, режимам и приложению к подтверждению соответствия.
-
-## [Стиральная машина фронтальной загрузки](https://redico.ru/produkciya/elec/stiralnaya-mashina-frontalnoy-zagruzki/)
-
-
-
-## [Стиральная машина-полуавтомат](https://redico.ru/produkciya/elec/stiralnaya-mashina-poluavtomat/)
-
-
-
-## [Стиральная машина с сушкой](https://redico.ru/produkciya/elec/stiralnaya-mashina-s-sushkoy/)
-
-
-
-## [Стиральная машина вертикальной загрузки](https://redico.ru/produkciya/elec/stiralnaya-mashina-vertikalnoy-zagruzki/)
-
-
-
-## [Стиральная машина встраиваемая](https://redico.ru/produkciya/elec/stiralnaya-mashina-vstraivaemaya/)
 
 

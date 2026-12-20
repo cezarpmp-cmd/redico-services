@@ -48,7 +48,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/build/lak/)
 
-
+Лак. Прозрачное покрытие и тип лака. Как определить форму сертификации, подготовить образцы и получить расчёт стоимости оформления.
 
 ## [О продукции](https://redico.ru/produkciya/build/lakokrasochnye-materialy/)
 
@@ -112,7 +112,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/build/podokonniki/)
 
-
+Подоконник. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним назначение и норматив на изделие.
 
 ## [Полимерная гидроизоляционная мембрана](https://redico.ru/produkciya/build/polimernaya-gidroizolyacionnaya-membrana/)
 
@@ -184,7 +184,7 @@
 
 ## [«Тротуарная плитка ромб»](https://redico.ru/produkciya/build/trotuarnaya-plitka-romb/)
 
-
+Нужна ли сертификация для ромбовидной тротуарной плитки. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [«Тротуарная плитка Старый город»](https://redico.ru/produkciya/build/trotuarnaya-plitka-staryy-gorod/)
 
@@ -224,7 +224,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/chem/akrilovyy-germetik/)
 
-
+Акриловый герметик. Как определить форму сертификации, какие сведения и образцы передать, от чего зависят испытания и стоимость. Строительные составы и покрытия.
 
 ## [Акриловый монтажный клей](https://redico.ru/produkciya/chem/akrilovyy-montazhnyy-kley/)
 
@@ -244,11 +244,11 @@
 
 ## [О продукции](https://redico.ru/produkciya/chem/butilovyy-germetik/)
 
-
+Бутиловый герметик. Как определить форму сертификации, какие сведения и образцы передать, от чего зависят испытания и стоимость. Строительные составы и покрытия.
 
 ## [Моющие средства](https://redico.ru/produkciya/chem/bytovaya-himiya-i-moyuschie-sredstva/)
 
-
+СГР нужна при попадании товара в пункт 7 раздела II Единого перечня к Решению КТС № 299 и соответствующую товарную позицию.
 
 ## [Декларация ГОСТ Р (ПП РФ 2425) на химическую продукцию](https://redico.ru/produkciya/chem/deklaraciya-gost-r-pp-rf-2425/)
 
@@ -352,7 +352,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/chem/mineralnoe-udobrenie/)
 
-
+Минеральное удобрение. Требования к сертификации для продажи в России и ЕАЭС, отбор образцов, испытания, стоимость и сроки оформления.
 
 ## [Минеральные удобрения](https://redico.ru/produkciya/chem/mineralnye-udobreniya/)
 
@@ -388,7 +388,7 @@
 
 ## [ТР ЕАЭС 039/2016 на минеральные удобрения: что оформлять сейчас](https://redico.ru/produkciya/chem/registraciya-tr-eaes-039-2016/)
 
-
+Регистрация ТР ЕАЭС 039/2016 — Химическая продукция. Состав заявки и расчёт по описанию товара.
 
 ## [Проверка требований к щелочному моющему концентрату](https://redico.ru/produkciya/chem/schelochnoy-moyuschiy-koncentrat/)
 

@@ -2,6 +2,166 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Формы для кексов](https://redico.ru/produkciya/home/formy-dlya-keksov/)
+
+Как проходит сертификация форм для кексов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Формы для выпечки разъёмные](https://redico.ru/produkciya/home/formy-dlya-vypechki-razemnye/)
+
+Как проходит сертификация разъёмных форм для выпечки. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [О продукции](https://redico.ru/produkciya/home/french-pressy-i-zavarniki/)
+
+Френч-прессы и заварочные чайники: требования по материалу и назначению, ПП РФ № 2425, испытания, образцы и расчёт оформления в REDICO.
+
+## [Гели для мытья посуды](https://redico.ru/produkciya/home/geli-dlya-mytya-posudy/)
+
+Гели для мытья посуды. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
+
+## [Гели для стирки чёрных тканей](https://redico.ru/produkciya/home/geli-dlya-stirki-chernyh-tkaney/)
+
+Гель для стирки чёрных тканей. Как определить форму сертификации, какие сведения и образцы передать, от чего зависят испытания и стоимость. Санитарные требования к бытовой химии.
+
+## [Гели для стирки](https://redico.ru/produkciya/home/geli-dlya-stirki/)
+
+Гели для стирки: состав и назначение, проверка СГР и декларации по ПП № 2425, условия и расчёт оформления в REDICO.
+
+## [Геймерские кресла](https://redico.ru/produkciya/home/geymerskie-kresla/)
+
+
+
+## [Сертификация гладильных досок](https://redico.ru/produkciya/home/gladilnye-doski/)
+
+
+
+## [Графины](https://redico.ru/produkciya/home/grafiny/)
+
+Как проходит сертификация графинов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Сертификация интерьерного текстиля](https://redico.ru/produkciya/home/interernyy-tekstil/)
+
+Как определить требования к готовым шторам, декоративным чехлам и тканям в рулонах. Что указать по составу и назначению коллекции.
+
+## [Измельчители пищевых отходов](https://redico.ru/produkciya/home/izmelchiteli-othodov/)
+
+Измельчители пищевых отходов. Сертификат или декларация ЕАЭС по назначению, питанию и перечню продукции. Данные изготовителя, образцы, испытания, цена и сроки.
+
+## [О продукции](https://redico.ru/produkciya/home/kapsuly-dlya-stirki/)
+
+Капсулы для стирки. Как определить форму сертификации, какие сведения и образцы передать, от чего зависят испытания и стоимость. Санитарные требования к бытовой химии.
+
+## [Картофелемялки](https://redico.ru/produkciya/home/kartofelemyalki/)
+
+Картофелемялки. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
+
+## [Кастрюли алюминиевые](https://redico.ru/produkciya/home/kastryuli-alyuminievye/)
+
+Как проходит сертификация алюминиевых кастрюль. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Кастрюли чугунные](https://redico.ru/produkciya/home/kastryuli-chugunnye/)
+
+Как проходит сертификация чугунных кастрюль. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Эмалированные кастрюли Материал основы, эмаль и контакт с пищей.](https://redico.ru/produkciya/home/kastryuli-emalirovannye/)
+
+Как проходит сертификация эмалированных кастрюль. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Кастрюли из нержавеющей стали](https://redico.ru/produkciya/home/kastryuli-iz-nerzhaveyuschey-stali/)
+
+Как проходит сертификация кастрюль из нержавеющей стали. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Кастрюли с антипригарным покрытием](https://redico.ru/produkciya/home/kastryuli-s-antiprigarnym-pokrytiem/)
+
+Как проходит сертификация кастрюль с антипригарным покрытием. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Кастрюли-скороварки](https://redico.ru/produkciya/home/kastryuli-skorovarki/)
+
+Как проходит сертификация кастрюль-скороварок. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Кастрюли](https://redico.ru/produkciya/home/kastryuli/)
+
+Как проходит сертификация кастрюль. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Казаны](https://redico.ru/produkciya/home/kazany/)
+
+Как проходит сертификация казанов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Как проверить клетки и лежанки для животных](https://redico.ru/produkciya/home/kletki-i-lezhanki-dlya-zhivotnyh/)
+
+Какие данные нужны для проверки клеток, переносок, мягких лежанок и моделей с подогревом. Как описать комплект и материалы.
+
+## [Кофейные сервизы](https://redico.ru/produkciya/home/kofeynye-servizy/)
+
+Как проходит сертификация кофейных сервизов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Комоды пеленальные](https://redico.ru/produkciya/home/komody-pelenalnye/)
+
+
+
+## [Комоды](https://redico.ru/produkciya/home/komody/)
+
+
+
+## [Комплекты плетёной мебели](https://redico.ru/produkciya/home/komplekty-pletenoy-mebeli/)
+
+
+
+## [Концентраты для мытья посуды](https://redico.ru/produkciya/home/koncentraty-dlya-mytya-posudy/)
+
+Концентраты для мытья посуды. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
+
+## [О продукции](https://redico.ru/produkciya/home/kondicionery-dlya-belya/)
+
+Кондиционеры для белья. СГР для бытовой химии из перечня № 299 и проверка декларации РФ. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
+
+## [Сертификация контейнеров для еды](https://redico.ru/produkciya/home/konteynery-dlya-edy/)
+
+Как отличить упаковку от бытового контейнера для еды. Что проверить у пластикового корпуса, стеклянной чаши, крышки и уплотнителя.
+
+## [Контейнеры для хранения продуктов](https://redico.ru/produkciya/home/konteynery-dlya-hraneniya-produktov/)
+
+
+
+## [Контейнеры пищевые для заморозки](https://redico.ru/produkciya/home/konteynery-pischevye-dlya-zamorozki/)
+
+Как проходит сертификация контейнеров для заморозки продуктов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Контейнеры пищевые пластиковые](https://redico.ru/produkciya/home/konteynery-pischevye-plastikovye/)
+
+Как проходит сертификация пластиковых пищевых контейнеров. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Контейнеры пищевые с делениями](https://redico.ru/produkciya/home/konteynery-pischevye-s-deleniyami/)
+
+Как проходит сертификация пищевых контейнеров с делениями. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Контейнеры пищевые стеклянные](https://redico.ru/produkciya/home/konteynery-pischevye-steklyannye/)
+
+
+
+## [Контейнеры пищевые вакуумные](https://redico.ru/produkciya/home/konteynery-pischevye-vakuumnye/)
+
+Как проходит сертификация вакуумных пищевых контейнеров. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Сертификация ковриков для ванной](https://redico.ru/produkciya/home/kovriki-dlya-vannoy/)
+
+
+
+## [Кресла офисные](https://redico.ru/produkciya/home/kresla-ofisnye/)
+
+Декларация для офисных кресел. Как оформить декларацию, какие образцы, способы испытаний, цена и сроки. от 17 100 ₽.
+
+## [Кровати с подъёмным механизмом](https://redico.ru/produkciya/home/krovati-s-podemnym-mehanizmom/)
+
+
+
+## [Детская кружка](https://redico.ru/produkciya/home/kruzhki-detskie/)
+
+Как проходит сертификация детских кружек. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
+## [Кружки фарфоровые](https://redico.ru/produkciya/home/kruzhki-farforovye/)
+
+Как проходит сертификация фарфоровых кружек. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
+
 ## [Кружки-хамелеоны](https://redico.ru/produkciya/home/kruzhki-hameleony/)
 
 Как проходит сертификация кружек-хамелеонов. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
@@ -64,7 +224,7 @@
 
 ## [Кулеры для воды](https://redico.ru/produkciya/home/kulery-dlya-vody/)
 
-
+Кулеры для воды. Условия оформления, образцы для испытаний, материалы для заявки и расчёт цены в REDICO.
 
 ## [Ланч-боксы](https://redico.ru/produkciya/home/lanch-boksy/)
 
@@ -124,7 +284,7 @@
 
 ## [Наборы кухонных принадлежностей](https://redico.ru/produkciya/home/nabory-kuhonnyh-prinadlezhnostey/)
 
-
+Наборы кухонных принадлежностей. Декларация по ПП РФ № 2425 при попадании в перечень. Укажите материал рабочих частей, покрытие, условия контакта с пищей и состав набора.
 
 ## [Наборы пищевых контейнеров](https://redico.ru/produkciya/home/nabory-pischevyh-konteynerov/)
 
@@ -140,7 +300,7 @@
 
 ## [Наборы столовой посуды](https://redico.ru/produkciya/home/nabory-stolovoy-posudy/)
 
-
+Как проходит сертификация наборов столовой посуды. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
 
 ## [Наборы столовых приборов из нержавеющей стали](https://redico.ru/produkciya/home/nabory-stolovyh-priborov-iz-nerzhaveyuschey-stali/)
 
@@ -164,7 +324,7 @@
 
 ## [Обеденные столы](https://redico.ru/produkciya/home/obedennye-stoly/)
 
-
+Декларация на обеденные столы. ГОСТ 30099-93, опоры, устойчивость, столешницы и образцы для декларирования по ТР ТС 025/2012.
 
 ## [Обогреватели и климатическая техника](https://redico.ru/produkciya/home/obogrevateli-i-klimatika/)
 
@@ -176,7 +336,7 @@
 
 ## [Офисные диваны](https://redico.ru/produkciya/home/ofisnye-divany/)
 
-
+Декларация на диваны для офисов, приёмных и зон ожидания. Механические испытания, обивка, подбор образцов и стоимость оформления.
 
 ## [Офисные стулья](https://redico.ru/produkciya/home/ofisnye-stulya/)
 
@@ -200,7 +360,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/home/paroochistiteli/)
 
-
+Пароочистители. Как оформить аккумуляторную модель с зарядной базой? Перечислите режимы всасывания, влажной уборки и сушки.
 
 ## [О продукции](https://redico.ru/produkciya/home/parovaya-shvabra/)
 
@@ -241,163 +401,3 @@
 ## [Пружинные матрасы](https://redico.ru/produkciya/home/pruzhinnye-matrasy/)
 
 Декларация на пружинные матрасы по ТР ТС 025/2012. Тип блока, пределы метода ГОСТ 14314-94, образцы, материалы и стоимость.
-
-## [Прямые диваны](https://redico.ru/produkciya/home/pryamye-divany/)
-
-
-
-## [Раскладные столы](https://redico.ru/produkciya/home/raskladnye-stoly/)
-
-
-
-## [Распашные шкафы](https://redico.ru/produkciya/home/raspashnye-shkafy/)
-
-Нужна ли декларация на распашные шкафы. Испытания корпуса, петель и штанг, отбор образцов, комплектность и стоимость.
-
-## [Разделочные доски пластиковые](https://redico.ru/produkciya/home/razdelochnye-doski-plastikovye/)
-
-Как проходит сертификация пластиковых разделочных досок. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
-
-## [Роботы-пылесосы с лидаром](https://redico.ru/produkciya/home/roboty-pylesosy-s-lidarom/)
-
-
-
-## [Роботы-пылесосы с влажной уборкой](https://redico.ru/produkciya/home/roboty-pylesosy-s-vlazhnoy-uborkoy/)
-
-
-
-## [Роботы-пылесосы со станцией самоочистки](https://redico.ru/produkciya/home/roboty-pylesosy-so-stanciey-samoochistki/)
-
-Сертификат на робот-пылесос со станцией. Проверка зарядки, эвакуации мусора и защиты. Смета по моделям и станциям. Срок сертификата — 30 рабочих дней.
-
-## [О продукции](https://redico.ru/produkciya/home/rulonnye-shtory-i-zhalyuzi/)
-
-
-
-## [Садовые кресла](https://redico.ru/produkciya/home/sadovye-kresla/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/home/sadovye-svetilniki/)
-
-
-
-## [Сертификация садовых зонтов](https://redico.ru/produkciya/home/sadovye-zonty/)
-
-Что проверить у уличного зонта с центральной или боковой стойкой. Как учесть основание, сменный купол и встроенную подсветку.
-
-## [Сертификат ТР ТС 004/2011 и 020/2011 на товары для дома](https://redico.ru/produkciya/home/sertifikat-tr-ts-004-2011-020-2011/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/home/seyfy-i-metallicheskaya-mebel/)
-
-
-
-## [Сертификация шезлонгов](https://redico.ru/produkciya/home/shezlongi/)
-
-
-
-## [Шкафы-зеркала](https://redico.ru/produkciya/home/shkafy-zerkala/)
-
-
-
-## [Шкафы](https://redico.ru/produkciya/home/shkafy/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/home/shtorki-dlya-vannoy/)
-
-
-
-## [Шумовки](https://redico.ru/produkciya/home/shumovki/)
-
-
-
-## [Скамейки садовые](https://redico.ru/produkciya/home/skameyki-sadovye/)
-
-
-
-## [Сковороды-гриль](https://redico.ru/produkciya/home/skovorody-gril/)
-
-
-
-## [Сковороды с керамическим покрытием](https://redico.ru/produkciya/home/skovorody-s-keramicheskim-pokrytiem/)
-
-
-
-## [Сковороды с титановым покрытием](https://redico.ru/produkciya/home/skovorody-s-titanovym-pokrytiem/)
-
-
-
-## [Сковороды садж](https://redico.ru/produkciya/home/skovorody-sadzh/)
-
-
-
-## [Сковороды вок](https://redico.ru/produkciya/home/skovorody-vok/)
-
-
-
-## [Сковороды](https://redico.ru/produkciya/home/skovorody/)
-
-
-
-## [Соль для посудомоечных машин](https://redico.ru/produkciya/home/sol-dlya-posudomoechnyh-mashin/)
-
-
-
-## [Сотейники](https://redico.ru/produkciya/home/soteyniki/)
-
-
-
-## [Средства для мытья посуды](https://redico.ru/produkciya/home/sredstva-dlya-mytya-posudy/)
-
-Разделите средства для ручной и машинной мойки. Укажите концентрацию рабочего раствора и способ ополаскивания посуды.
-
-## [Средства для посудомоечных машин](https://redico.ru/produkciya/home/sredstva-dlya-posudomoechnyh-mashin/)
-
-
-
-## [Средства для сантехники](https://redico.ru/produkciya/home/sredstva-dlya-santehniki/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/home/sredstva-uhoda-za-obuvyu/)
-
-
-
-## [Стаканы для виски](https://redico.ru/produkciya/home/stakany-dlya-viski/)
-
-Как проходит сертификация стаканов для виски. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.
-
-## [Стаканы и бокалы](https://redico.ru/produkciya/home/stakany-i-bokaly/)
-
-Уточните состав стекла и место нанесения декора. Укажите, соприкасается ли рисунок с напитком или краем губ при использовании.
-
-## [Стальные эмалированные миски](https://redico.ru/produkciya/home/stalnye-emalirovannye-miski/)
-
-Декларация на стальные эмалированные миски по п. 2.1 ПП № 2425. Код 7323 94 000 0, ГОСТ 24788-2018, крышки, наборы и данные для расчёта.
-
-## [«Статуэтки»](https://redico.ru/produkciya/home/statuetki/)
-
-
-
-## [Стеклянные фруктовницы](https://redico.ru/produkciya/home/steklyannye-fruktovnicy/)
-
-
-
-## [Стеклянные лимонадницы с краном](https://redico.ru/produkciya/home/steklyannye-limonadnicy-s-kranom/)
-
-Декларация на стеклянную лимонадницу с краном по п. 44.1 ПП № 2425. Код из 7013, ГОСТ 30407-2019, материалы крана и цена оформления.
-
-## [Стеллажи деревянные](https://redico.ru/produkciya/home/stellazhi-derevyannye/)
-
-
-
-## [«Стеллажи для книг»](https://redico.ru/produkciya/home/stellazhi-dlya-knig/)
-
-
-
-## [«Стеллажи угловые»](https://redico.ru/produkciya/home/stellazhi-uglovye/)
-
-Декларация для угловых стеллажей. Как оформить декларацию, какие образцы, способы испытаний, цена и сроки. от 17 100 ₽.

@@ -2,6 +2,310 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Протокол испытаний одежды — слой и состав комплекта](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-odezhdy/)
+
+В протоколе испытаний одежды сопоставьте возраст, слой, артикул и состав изделия с этикеткой. По каждой отличающейся ткани найдите обозначение образца и результаты для её назначения.
+
+## [Протокол испытаний опытной партии — переход к серийному выпуску](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-opytnoy-partii/)
+
+Применимость протокола опытной партии зависит от процедуры, отбора и различий с серийным исполнением. Укажите стадию изготовления образца, ревизию чертежа, материалы и дату утверждения серийной технологии.
+
+## [Протокол испытаний пищевой продукции — покрытие показателей смешанной рецептуры](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-pishchevoy-produkcii/)
+
+В протоколе испытаний пищевой продукции проверьте состав пробы, дату изготовления, условия хранения, применённые методы и показатели для конкретного вида продукта. Если рецептура многокомпонентная, выясните, какие части исследовали вместе и какие по отдельности.
+
+## [Протокол испытаний питьевой воды из скважины — источник и розлив](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-pitevoy-vody-iz-skvazhiny/)
+
+Нужен ли номер скважины? Если товар связывают с конкретным источником, проверьте его обозначение и путь от отбора до готовой партии.
+
+## [Протокол испытаний полиэтилена в гранулах — контрольная пластина](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-polietilena-v-granulah/)
+
+Что подтверждает испытание на отлитой пластине? Свойство материала в указанных условиях переработки. Для готовой трубы или плёнки требуется отдельная связь с технологией выпуска.
+
+## [Протокол испытаний после смены торговой марки — идентификация товара под новым брендом](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-posle-smeny-torgovoy-marki/)
+
+При смене бренда покажите связь заводской модели и нового коммерческого наименования. Приложите подтверждение изготовителя и сравнение спецификаций. Отдельно проверьте, меняется ли сам товар.
+
+## [Протокол испытаний посуды из нержавейки: как читать показатели миграции металлов](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-posudy-iz-nerzhaveyki-migraciya-metallov/)
+
+Протокол по посуде из нержавеющей стали считают годным, если лаборатория аккредитована в нужной области, образец однозначно идентифицирован, указаны стандарты и разделы из перечня ПП № 2425, описаны модельные среды и режимы, а результаты миграции металлов сопоставлены с допустимыми количествами.…
+
+## [Протокол испытаний при смене изготовителя — границы прежних доказательств](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-pri-smene-izgotovitelya/)
+
+Сверьте регистрационные сведения и фактическую площадку. Изменение названия и перенос выпуска требуют разной оценки документов.
+
+## [Протокол испытаний признан недействительным: как проверить документы и партии](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-priznan-nedeystvitelnym/)
+
+Сопоставьте номер, дату и лабораторию с решением Росаккредитации. Найдите документы, в доказательствах которых есть этот протокол, и сверьте их статус. По фактическим партиям проверьте действия в зависимости от принятого решения и применимых правил.
+
+## [Протокол испытаний пшеничной муки по сортам — сорт и единицы качества](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-pshenichnoy-muki-po-sortam/)
+
+Откуда расхождение с паспортом мельницы? Сначала сравните базу расчёта зольности, например фактическую влажность или сухое вещество, и сорт продукта.
+
+## [Протокол испытаний рыбы с указанием вида — идентификация видового состава](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-ryby-s-ukazaniem-vida/)
+
+Подтверждает ли запись названия рыбы исследование вида? Отделите сведения из маркировки от лабораторной идентификации. Для последней найдите соответствующий метод и результат.
+
+## [Протокол испытаний с субподрядом — распределение результатов](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-s-subpodryadom/)
+
+Отметьте строки, поступившие от другой лаборатории. Проверьте допустимость такого участия для цели заказа.
+
+## [Протокол испытаний СИЗ — связь с заявленными свойствами](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-siz/)
+
+Может ли один результат подтвердить несколько защитных функций? Проверьте отдельную строку для каждой функции и основание для присвоенного уровня. Общее название модели этого не показывает.
+
+## [Протокол испытаний стального проката — состояние поставки проката](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-stalnogo-prokata/)
+
+Почему в таблице несколько пределов для одной марки? В документе на прокат критерии могут зависеть от толщины и состояния поставки. Выберите строку своего изделия.
+
+## [Протокол испытаний светильников с разными драйверами — артикул источника питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-svetilnikov-s-raznymi-drayverami/)
+
+Что делать при одинаковой маркировке корпуса? Проверьте ведомость комплектующих. Различия в источнике питания и оптике могут потребовать анализа применимости результатов.
+
+## [Протокол испытаний ткани с окрашиванием — сведения об отделке рулона](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-tkani-s-okrashivaniem/)
+
+Как сверить результат по заказанному цвету? Сопоставьте шифр красителя и образец цвета с артикулом в ведомости. Общий код коллекции может объединять разные отделки.
+
+## [Протокол испытаний трансформатора — заводской лист измерений](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-transformatora/)
+
+Какая ошибка возникает при сравнении двух листов? Один номер вывода может быть прочитан как номер обмотки. Приложите к таблице заводской чертёж с легендой.
+
+## [Протокол испытаний упаковки — связь материала и готовой тары](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-upakovki/)
+
+Протокол испытаний упаковки проверяют по материалу, форме готовой тары, типу продукта и условиям контакта. Отдельно сопоставляют швы, укупорочные средства и комплект, в котором упаковка поступит на рынок.
+
+## [Протокол испытаний зерна из силоса — границы партии](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-zerna-iz-silosa/)
+
+Что проверить после перемещения в другой силос? Документируйте объём перемещения и наличие остатков другой партии. При смешении уточните, какой объект представляет старая проба.
+
+## [Протокол испытаний продукции: что содержит и как его использовать](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy/)
+
+Протокол испытаний продукции — документ с результатами проверки конкретных образцов по указанным методикам. Для сертификата или декларации сверяют идентификацию образца, обязательные показатели и требования схемы к лаборатории. Срок применения определяют по регламенту и условиям процедуры.
+
+## [Протокол на узел машины: какие испытания он покрывает](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-na-uzel-mashiny/)
+
+Протокол на узел описывает испытанную конфигурацию и условия проверки. Сверьте модель, подключение и рабочие режимы, а затем определите, что нужно подтвердить на машине в сборе.
+
+## [Протокол радиологических исследований продукции: цезий-137, стронций-90, удельная активность](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-radiologicheskih-issledovaniy/)
+
+Радиологический показатель включён не во все нормы, поэтому сначала определяют регламент и группу продукта, а уже потом заказывают исследование. Результат сравнивают с уровнем этой группы в тех же единицах. Протокол относится к исследованной пробе и не заменяет сертификат или декларацию.
+
+## [Протокол испытаний на содержание этилового спирта: зачем нужен, кто выдаёт и где требуют](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-spirtosoderzhaniya/)
+
+Протокол показывает фактическую крепость партии, и это единственный вопрос, на который он отвечает. Его используют для классификации при ввозе, как доказательство для декларации на напитки и продукты брожения, по запросам торговых сетей и заказчиков. Разрешением на оборот алкоголя, лицензией или…
+
+## [Протокол срока годности охлаждённых готовых блюд — салаты, сэндвичи и обеды](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-sroka-godnosti-gotovyh-blyud/)
+
+По охлаждённому блюду протоколы связывают с партией, составом, потребительской упаковкой и контрольными точками. Срок определяет изготовитель, опираясь на пригодные результаты. Салат со смешанной заправкой, салат с соусом в отдельной ёмкости и сэндвич из другой рецептуры оценивают с учётом их…
+
+## [Протокол срока годности тортов и пирожных с кремом](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-sroka-godnosti-tortov-i-pirozhnyh/)
+
+Для торта или пирожного с кремом срок годности устанавливает изготовитель по данным для конкретного изделия и режима хранения. Для программы передают готовый продукт в фактической упаковке. При новой начинке, порционной нарезке или продаже после размораживания оценивают, охватывают ли протоколы…
+
+## [Протокол срока годности продуктов в вакууме и МГС](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-sroka-godnosti-vakuum-i-mgs/)
+
+При смене упаковки сначала оцените, какие характеристики и операции изменились. Протоколы хранения связывают с товаром, материалом и закрытием упаковки, партией и условиями. Переход на вакуум или МГС требует оценки пригодности прежних данных и при необходимости новой программы. Безопасность…
+
+## [Протоколы срока годности йогурта, кефира и творога](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-sroka-godnosti-yogurta-kefira-i-tvoroga/)
+
+Срок годности молочного продукта устанавливает изготовитель. Для йогурта, кефира и творога сначала определяют точную категорию по ТР ТС 033/2013. В программе учитывают рецептуру, закваску, фасовку и заявленный режим. В протоколах сверяют результаты на согласованные даты, включая те показатели…
+
+## [Протокол срока годности замороженных полуфабрикатов](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-sroka-godnosti-zamorozhennyh-polufabrikatov/)
+
+Изготовитель обосновывает срок для конкретного полуфабриката в заявленной упаковке и режиме хранения. Протоколы сверяют с программой, партией и записями холодовой цепи. Для мяса и птицы проверяют профильные регламенты. Пункт 98 ТР ЕАЭС 051/2021 запрещает размораживание покрываемых этим правилом…
+
+## [Протокол на ткань детской одежды. Как проверить его пригодность](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-tkani-detskaya-odezhda-dokazatelstva/)
+
+Сравните состав, красители, обработку и поставщика. Сверьте методы, возрастную группу и требования к готовому изделию. Зафиксируйте, какие показатели закрывает документ.
+
+## [Протоколы иностранной лаборатории для декларации ЕАЭС: подойдут ли отчёты SGS и Intertek](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokoly-inostrannyh-laboratoriy-dlya-deklaracii/)
+
+Иностранный протокол подходит для декларации только при выполнении требований конкретного регламента и схемы. Если необходима аккредитованная лаборатория из Единого реестра, известный международный бренд или ISO/IEC 17025 сами по себе это условие не заменяют. При допустимых собственных…
+
+## [Протоколы лабораторий других стран ЕАЭС: можно ли на них опираться](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokoly-laboratoriy-drugih-stran-eaes/)
+
+Протокол лаборатории Казахстана или другой страны ЕАЭС можно использовать, если лаборатория включена в единый реестр союза, а вид испытаний входит в её область аккредитации на дату протокола. Страна аккредитации значения не имеет, но одной записи в реестре мало. Проверяют также методы,…
+
+## [Как проверить аккредитацию лаборатории и органа по сертификации](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverit-organ-po-sertifikacii/)
+
+Найдите испытательную лабораторию или орган по сертификации по номеру записи об аккредитации. Проверьте статус и область на дату работ. Для лаборатории сопоставьте нужные методы и адрес площадки, для органа — продукцию и регламент.
+
+## [Проверка безопасности бытовых приборов по ГОСТ IEC 60335-1-2024](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-bezopasnosti-bytovyh-priborov-gost-iec-60335-1-2024/)
+
+Общие требования к бытовым приборам сопоставьте с частной частью для конкретного устройства. Уточните совместимость редакций до передачи образца.
+
+## [Проверка безопасности первичных литиевых батарей по ГОСТ Р МЭК 60086-4-2026](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-bezopasnosti-pervichnyh-litievyh-batarey-gost-r-mek-60086-4-2026/)
+
+Сначала различите первичную батарею и перезаряжаемый аккумулятор. Сверьте в документации тип элемента, изготовителя и обозначение готовой батареи.
+
+## [Проверка безопасности пылесосов по ГОСТ IEC 60335-2-2-2024](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-bezopasnosti-pylesosov-gost-iec-60335-2-2-2024/)
+
+Укажите, предназначен ли пылесос для сбора жидкости. Попросите связать результаты с моделью, контейнером и установленной насадкой.
+
+## [Проверка безопасности светильников по ГОСТ IEC 60598-1-2017](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-bezopasnosti-svetilnikov-gost-iec-60598-1-2017/)
+
+Сначала установите тип светильника и условия монтажа. Для протокола по общим требованиям уточните, какая частная часть применима к модели.
+
+## [Как маркетплейс проверяет документы продавца](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-dokumentov-marketpleysom/)
+
+Проверка документов маркетплейсом сочетает автоматическую сверку карточки с реестрами и выборочную ручную модерацию, а порядок зависит от площадки. Сверяются номер и статус документа, дата, наименование продукции, изготовитель и вид документа; расхождение изготовителя — жёсткий стоп-фактор. Сверка…
+
+## [Как читать документы на светодиодные ленты и блоки питания: чек-лист проверки и красные флаги](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-dokumentov-na-svetodiodnye-lenty-i-bloki-pitaniya/)
+
+При проверке документа на светодиодную ленту смотрят, к какому изделию он выдан (модель, напряжение, ТН ВЭД), какие регламенты в нём названы и подходят ли они по напряжению: ТР ТС 004 применяется к сетевому блоку питания, но не к ленте 12 или 24 В. Затем документ находят в реестре и сверяют статус,…
+
+## [Проверка допусков крепёжных изделий по ГОСТ ISO 4759-1-2015](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-dopuskov-krepezhnyh-izdeliy-gost-iso-4759-1-2015/)
+
+Уточните класс точности и обозначение размера на чертеже. Поле допуска для диаметра нельзя использовать для оценки отклонения формы.
+
+## [Проверка экологических заявлений бытовой химии по ГОСТ Р 71175-2023](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-ekologicheskih-zayavleniy-bytovoy-himii-gost-r-71175-2023/)
+
+Приведите надпись дословно. Заявление об упаковке и утверждение о составе средства для стирки требуют разных доказательств.
+
+## [Фиксаторы подъёмника СТО. Как проверить документы на удержание](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-fiksatorov-podemnika-sto/)
+
+Проверьте предусмотренные функции фиксаторов и их размыкания. В протоколе укажите конструкцию подъёмника, состояние и наблюдаемую работу устройств.
+
+## [Проверка форматов бумаги по ГОСТ 9327-60](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-formatov-bumagi-gost-9327-60/)
+
+Для проверки формата нужны оба размера после обрезки. По совпадению одной стороны или общей площади нельзя подтвердить геометрию листа.
+
+## [Проверка геометрической точности станка по ГОСТ Р ИСО 230-1-2010](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-geometricheskoy-tochnosti-stanka-gost-r-iso-230-1-2010/)
+
+Для геометрической проверки укажите ось, рабочий диапазон и базу измерений. Сравнение только предельных значений может скрыть локальное отклонение.
+
+## [Проверка герметичности упаковки по ГОСТ 34760-2021](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-germetichnosti-upakovki-gost-34760-2021/)
+
+При согласовании проверки различайте обнаружение утечки и оценку способности упаковки выдерживать давление. Укажите, какое из двух свойств заявлено.
+
+## [Проверка характеристик пылесоса по ГОСТ 10280-83](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-harakteristik-pylesosa-gost-10280-83/)
+
+Мощность, потребляемая от сети, сама по себе не характеризует качество уборки. Запрашивайте результаты с указанием насадки и покрытия.
+
+## [Как проверить идентификационное заключение ФСТЭК по номеру и подписи](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-identifikacionnogo-zaklyucheniya-fstek/)
+
+Проверьте три вещи. Установите составителя по исходному документу и реквизитам, проверьте подпись, затем сравните объём вывода с моделью и операцией. Если получить подтверждение происхождения не удаётся, запросите исходный экземпляр у составителя.
+
+## [Проверка качества швейных изделий по ГОСТ 4103-82](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-kachestva-shveynyh-izdeliy-gost-4103-82/)
+
+Укажите конкретный участок дефекта пошива и обозначьте линию измерения. Для асимметричной модели приложите согласованный рисунок.
+
+## [Крепление кнопок на детской одежде. Что указать в протоколе](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-krepleniya-knopok-detskaya-odezhda/)
+
+Для каждого варианта укажите место, материал кнопки, строение ткани и усиление. Метод и критерии выбирают по области требований и фактической конструкции.
+
+## [Проверка круговой траектории станка по ГОСТ 30544-97](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-krugovoy-traektorii-stanka-gost-30544-97/)
+
+Приложите исходную диаграмму для каждой плоскости. При сравнении круговых траекторий проверьте радиус, направление движения и заданную скорость.
+
+## [Проверка макета маркировки перед печатью: заказать экспертизу этикетки](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-maketa-markirovki-pered-pechatyu/)
+
+Проверку макета маркировки заказывают до печати тиража, чтобы сопоставить сведения на этикетке с фактической продукцией, документацией и применимыми требованиями. Для расчёта передают макет в реальном размере, описание товара, варианты исполнения, данные участников и подтверждающие документы.…
+
+## [Проверка маркировки и упаковки обуви по ГОСТ 7296-2025](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-markirovki-i-upakovki-obuvi-gost-7296-2025/)
+
+Сверьте артикул на обуви, индивидуальной коробке и групповом ярлыке. При расхождении размера сохраните фото одной и той же пары.
+
+## [Проверка массы нетто рыбных пресервов по ГОСТ 26664-85](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-massy-netto-rybnyh-preservov-gost-26664-85/)
+
+В протоколе по пресервам найдите исходные массы тары и содержимого. Долю рыбы проверьте по массе нетто, сверив правила отделения заливки.
+
+## [Ограничитель грузоподъёмности крана. Как сверить испытание](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-ogranichitelya-gruzopodemnosti-krana/)
+
+Сверьте назначение устройства по паспорту, модель, исполнение датчиков и пределы для рабочей конфигурации. Запишите, какие команды блокируются или сопровождаются сигналом по схеме.
+
+## [Проверка окраски лент и тесьмы по ГОСТ 23627-89](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-okraski-lent-i-tesmy-gost-23627-89/)
+
+Если тесьма окрашивает светлую ткань, запросите оценку перехода красителя. Изменение цвета самой ленты фиксируется отдельно.
+
+## [Двуязычное руководство: заказать проверку перевода и технической согласованности](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-perevoda-rukovodstva-po-ekspluatatsii/)
+
+Проверка двуязычного руководства устанавливает, совпадают ли в языковых версиях назначение, предупреждения, характеристики и действия пользователя для конкретного изделия. Наличие русского текста ещё не подтверждает его полноту и техническую точность. REDICO помогает сопоставить версии, выделить…
+
+## [Проверка подлинности молока по ГОСТ Р 72209-2025](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-podlinnosti-moloka-gost-r-72209-2025/)
+
+Для проверки подлинности сформулируйте, какой компонент могли заменить. Общая жирность не раскрывает происхождение жировой фазы.
+
+## [Как проверить подлинность пожарного сертификата в реестре Росаккредитации](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-podlinnosti-pozharnogo-sertifikata-v-reestre/)
+
+Пожарный сертификат проверяют по записи в реестре ФГИС Росаккредитации: номер, статус, регламент ТР ЕАЭС 043/2017, срок, заявитель, изготовитель, продукция и приложение. Для серийного выпуска срок не больше 5 лет, для партии срок не устанавливается, но есть привязка к поставке. Дополнительно…
+
+## [Проверка пошива трикотажного белья по ГОСТ 10399-87](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-poshiva-trikotazhnogo-belya-gost-10399-87/)
+
+Для распускающейся строчки укажите деталь и вид шва. Пришлите фотографии лицевой и изнаночной стороны с привязкой к размеру белья.
+
+## [Проверка поверхности болтов и шпилек по ГОСТ ISO 6157-1-2015](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-poverhnosti-boltov-i-shpilek-gost-iso-6157-1-2015/)
+
+Укажите точное место обнаруженной линии и приложите масштабный снимок. Для классификации дефекта потребуются признаки, выходящие за пределы фотографии.
+
+## [Приложение к сертификату на одежду. Как сверить модели](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-prilozheniya-k-sertifikatu-na-odezhdu/)
+
+Откройте запись по номеру документа, прочтите наименование продукции и приложения. Проверьте изготовителя, заявителя, модели, состав ассортимента и статус документа.
+
+## [Проверка размеров литиевых батареек по ГОСТ Р МЭК 60086-2-2-2026](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-razmerov-litievyh-batareek-gost-r-mek-60086-2-2-2026/)
+
+Для замены батарейки сверьте код типоразмера и геометрию контактов. Похожая форма корпуса не доказывает совпадение электрических характеристик.
+
+## [Проверка размеров вилок и розеток по ГОСТ 7396.1-89](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-razmerov-vilok-i-rozetok-gost-7396-1-89/)
+
+Укажите соответствующий тип вилки и розетки. Совпадение присоединительных размеров не заменяет проверку электрических свойств контакта.
+
+## [Проверка Росаккредитации: как выявляют недостоверные документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-rosakkreditacii/)
+
+Недостоверные декларации и протоколы Росаккредитация выявляет прежде всего автоматически, сопоставляя данные реестров. Поводом для проверки становятся сроки испытаний короче длительности методик, показатели вне области аккредитации лаборатории и испытания в период её приостановки. Признанная…
+
+## [Как подготовиться к проверке Роспотребнадзора: виды мероприятий, документы, обжалование](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-rospotrebnadzora/)
+
+Чтобы подготовиться к проверке Роспотребнадзора, убедитесь, что товар соответствует декларации, этикетка достоверна, а производственный контроль и работа с обращениями покупателей налажены. Плановые выездные проверки проводят с уведомлением, а инспекционный визит, контрольную закупку и часть…
+
+## [Как проверить сертификат на детскую обувь по артикулу](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-sertifikata-detskaya-obuv-artikul/)
+
+Откройте сведения по номеру документа и приложению. Сопоставьте статус, изготовителя и описание модели с коробкой, ярлыком и спецификацией поставки.
+
+## [Как проверить сертификат на гражданское и служебное оружие](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-sertifikata-na-grazhdanskoe-i-sluzhebnoe-oruzhie/)
+
+Статья 7 Федерального закона № 150-ФЗ устанавливает обязательное подтверждение соответствия охватываемых ею моделей оружия и связанных с ним изделий. Для проверки уже выданного сертификата найдите запись Росаккредитации и сверьте модель, изготовителя, область действия и статус. Лицензии и…
+
+## [Проверка B2B-каталога: сертификаты, модели и подтверждение характеристик](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-sertifikatov-kharakteristik-v-kataloge-b2b/)
+
+Перед выпуском B2B-каталога нужно связать каждое значимое утверждение с определённой моделью, исполнением и подходящим источником. Документ о соответствии не подтверждает автоматически любые рабочие параметры или обещания продавца. Проверяют область документов, технические значения, условия…
+
+## [Проверка шероховатости древесины по ГОСТ 7016-2013](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-sherohovatosti-drevesiny-gost-7016-2013/)
+
+В отчёте найдите обозначение параметра и направление измерения. Два результата в микрометрах могут относиться к разным характеристикам рельефа.
+
+## [Проверка сортности обуви по ГОСТ 28371-89](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-sortnosti-obuvi-gost-28371-89/)
+
+Различайте дефект одной полупары и несоответствие между правой и левой. Передавайте для осмотра комплект с исходной маркировкой.
+
+## [Проверка сортности трикотажных шарфов по ГОСТ 1164-86](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-sortnosti-trikotazhnyh-sharfov-gost-1164-86/)
+
+На схеме шарфа отметьте каждую затяжку и её расположение. Для определения сорта важно соотнести вид дефекта с особенностями рисунка.
+
+## [Маркетплейс проверит старые карточки за 180 дней: как подготовить каталог к проверке документов](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-staryh-kartochek-180-dney/)
+
+Карточки, размещённые до 1 октября 2026 года, площадки проверят по государственным реестрам в течение 180 дней. Когда именно придёт очередь вашей карточки, неизвестно, поэтому готовиться нужно ко всему каталогу сразу. Выгрузите каталог, сверьте каждый документ с реестром, найдите карточки без…
+
+## [Стояночный тормоз штабелёра. Исходные данные проверки](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-stoyanochnogo-tormoza-shtabelera/)
+
+Сверьте тип привода, массу, конфигурацию и описание тормоза. Условия и критерии определяет исполнитель по применимому методу.
+
+## [Проверка товарных знаков маркетплейсами с 2027 года: что подготовить продавцу и лицензиату](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-tovarnyh-znakov-marketpleysami-s-2027/)
+
+С 1 марта 2027 года вступает в силу раздел IX правил проверки карточек, утверждённых постановлением Правительства № 821. Он устанавливает порядок отражения в карточке сведений о подтверждении права использовать товарный знак: площадка сверяет данные продавца с Государственным реестром товарных…
+
+## [Проверка упаковки бумажных рулонов по ГОСТ 1641-75](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-upakovki-bumazhnyh-rulonov-gost-1641-75/)
+
+Зафиксируйте состояние торцов до снятия обёртки. Для разбора повреждения свяжите дефект бумаги с местом нарушения наружной защиты.
+
+## [Проверка упаковки парфюмерии и косметики по ГОСТ 28303-2017](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-upakovki-parfyumerii-i-kosmetiki-gost-28303-2017/)
+
+Передайте наполненный образец в конечной комплектации, если это согласовано с лабораторией. Для протечки важно положение дозатора при перевозке.
+
+## [Проверка упаковки пряностей по ГОСТ 28750-90](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-upakovki-pryanostey-gost-28750-90/)
+
+Зафиксируйте состояние внутреннего пакета отдельно от короба. Для спора о постороннем запахе сохраните информацию о совместной перевозке.
+
 ## [Проверка упаковки жидкой парфюмерии и косметики по ГОСТ 27429-2017](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-upakovki-zhidkoy-parfyumerii-i-kosmetiki-gost-27429-2017/)
 
 При жалобе на снижение уровня жидкости сверьте массу флакона и состояние распылителя. Для сравнения нужны данные об исходном наполнении.
@@ -74,6 +378,10 @@
 
 При фасовке проверяют роль фасовщика, сведения об изготовителе, прослеживаемость и условия хранения. Состав маркировки зависит от сценария, в том числе от фасования розничной торговлей.
 
+## [Рашгард, гидрошорты и футболка для плавания при ввозе в ЕАЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/rashgard-gidroshorty-plavanie/)
+
+Как описать импортную партию одежды для воды и зала, отличить купальные шорты от пляжных и проверить назначение рашгарда с маркировкой UPF.
+
 ## [Расходы на сертификацию в налоговом учёте: как списать оплату сертификата, декларации и испытаний на ОСНО и УСН](https://redico.ru/enciklopediya-sertifikacii-produkcii/rashody-na-sertifikaciyu-v-nalogovom-uchete/)
 
 ОСНО: оплата сертификата, декларации и испытаний — прочие расходы по подп. 2 п. 1 ст. 264 НК РФ. Минфин допускает единовременное признание при методе начисления на дату документов. УСН «доходы минус расходы»: подп. 26 п. 1 ст. 346.16, расход признаётся после оплаты. На УСН «доходы» затраты базу не…
@@ -93,311 +401,3 @@
 ## [Кто отвечает за несоответствие товара: изготовитель, импортёр или продавец](https://redico.ru/enciklopediya-sertifikacii-produkcii/raspredelenie-otvetstvennosti-izgotovitel-importer-prodavec/)
 
 Продавец отвечает за свои действия при реализации и за информацию покупателю. Импортёр становится представителем изготовителя при наличии необходимых полномочий, а не только из-за ввоза. Для недостатка товара смотрите пункты 1–3 статьи 18 закона о защите прав потребителей. Если недостаток причинил…
-
-## [Как сгруппировать новые модели при расширении ассортимента](https://redico.ru/enciklopediya-sertifikacii-produkcii/rasshirenie-assortimenta-dokumenty/)
-
-Группируйте новые модели по применимому регламенту, назначению, изготовителю и характеристикам, влияющим на безопасность. Обоснуйте отличия исполнения и охват испытаний до выбора схемы и подачи документов. Проверку уже выданного документа проводите по записи и приложению.
-
-## [Таможенные споры](https://redico.ru/enciklopediya-sertifikacii-produkcii/rassmotrenie-tamozhennyh-sporov/)
-
-Таможенный спор начинается с конкретного решения — о классификации, стоимости, отказе в выпуске, стране происхождения или привлечении к ответственности; обжаловать можно и бездействие. Жалобу подают в вышестоящий таможенный орган или сразу в суд: ведомственный этап не обязателен и права на суд не…
-
-## [Растаможка автомобиля: из чего складываются платежи и как получить СБКТС и ЭПТС](https://redico.ru/enciklopediya-sertifikacii-produkcii/rastamozhka-avtomobilya/)
-
-Растаможка автомобиля включает таможенную пошлину и утилизационный сбор, а при коммерческом ввозе ещё НДС и акциз. Порядок и ставки различаются для физического лица, ввозящего машину для личного пользования, и для коммерческого ввоза. Без свидетельства о безопасности конструкции и электронного…
-
-## [Растаможка товара: что это такое, из чего состоит и сколько стоит](https://redico.ru/enciklopediya-sertifikacii-produkcii/rastamozhka-tovara/)
-
-Растаможка — разговорное название таможенного оформления при ввозе: товар заявляют таможне, подтверждают документами, уплачивают платежи и получают выпуск. Таможня проверяет код ТН ВЭД, таможенную стоимость, наличие разрешительных документов и полноту уплаты. Стоимость одной цифрой не назвать: она…
-
-## [Растительное мясо и plant-based продукты: документы, название и состав](https://redico.ru/enciklopediya-sertifikacii-produkcii/rastitelnoe-myaso-plant-based-dokumenty/)
-
-Для растительной котлеты установите белковую основу, степень готовности и форму реализации. Проверка наименования, аллергенов и инструкции приготовления особенно важна, когда оформление напоминает мясной продукт.
-
-## [Растительные масла наливом и масла для рафинации: декларирование и перевозка по ТР ТС 024/2011 после изменений Решения № 149](https://redico.ru/enciklopediya-sertifikacii-produkcii/rastitelnye-masla-nalivom-tr-ts-024-izmeneniya-149/)
-
-Для масла наливом указывают вид, технологическую стадию и назначение каждой партии. Заявитель сверяет применимые требования к оценке и транспортированию по действующей редакции ТР ТС 024/2011.
-
-## [Документы на овсяные, соевые и миндальные напитки](https://redico.ru/enciklopediya-sertifikacii-produkcii/rastitelnye-napitki-vmesto-moloka/)
-
-Для растительного напитка проверяют сырьё и фактическую рецептуру, включая жировую фазу и добавки. Наименование, аллергены и доказательства сопоставляют с выбранной категорией.
-
-## [Растворители и разбавители (ацетон, уайт-спирит): паспорт безопасности, маркировка и документы на поставку](https://redico.ru/enciklopediya-sertifikacii-produkcii/rastvoriteli-i-razbaviteli-pasport-bezopasnosti/)
-
-На растворители отдельного обязательного сертификата по техрегламенту в общем случае нет: нужны паспорт безопасности, классификация по СГС, маркировка и транспортные данные. Ацетон и толуол проверяют на режим прекурсоров, расфасованные для дома растворители — на государственную регистрацию или…
-
-## [Аддитивное производство](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-additivnoe-proizvodstvo/)
-
-
-
-## [Бытовая техника и электроника](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-bytovaya-tehnika-i-elektronika/)
-
-
-
-## [Чистые и фармацевтические производства](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-chistye-i-farmacevticheskie-proizvodstva/)
-
-
-
-## [Детские товары](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-detskie-tovary/)
-
-
-
-## [Документы и процедуры](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-dokumenty-i-procedury/)
-
-
-
-## [Экспорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-eksport/)
-
-
-
-## [Электроника и связь](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-elektronika-i-svyaz/)
-
-
-
-## [Электротехника и энергетика](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-elektrotehnika-i-energetika/)
-
-
-
-## [ГОСТ Р и добровольная сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-gost-r-i-dobrovolnaya-sertifikaciya/)
-
-
-
-## [Химия и опасные грузы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-himiya-i-opasnye-gruzy/)
-
-
-
-## [Импорт из Китая](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-import-iz-kitaya/)
-
-
-
-## [Импорт по странам](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-import-po-stranam/)
-
-
-
-## [Испытания и лаборатории](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-ispytaniya-i-laboratorii/)
-
-
-
-## [Испытательное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-ispytatelnoe-oborudovanie/)
-
-
-
-## [Косметика, санитария, медицина](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-kosmetika-sanitariya-medicina/)
-
-
-
-## [Лазерное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-lazernoe-oborudovanie/)
-
-
-
-## [Лёгкая промышленность и текстиль](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-legkaya-promyshlennost-i-tekstil/)
-
-
-
-## [Маркетплейсы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-marketpleysy/)
-
-
-
-## [Маркировка и этикетка](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-markirovka-i-etiketka/)
-
-
-
-## [Машины и оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-mashiny-i-oborudovanie/)
-
-
-
-## [Мебель](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-mebel/)
-
-
-
-## [Металлы, сырьё, материалы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-metally-syre-materialy/)
-
-
-
-## [Метрология и поверка](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-metrologiya-i-poverka/)
-
-
-
-## [Оборудование аккумуляторных производств](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-akkumulyatornyh-proizvodstv/)
-
-
-
-## [Оборудование и промышленность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-i-promyshlennost/)
-
-
-
-## [Оборудование переработки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-pererabotki/)
-
-
-
-## [Оборудование пищевых производств](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-pischevyh-proizvodstv/)
-
-
-
-## [Оборудование производства электроники](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-proizvodstva-elektroniki/)
-
-
-
-## [Ответственность и проверки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-otvetstvennost-i-proverki/)
-
-
-
-## [Пищевая продукция и напитки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pischevaya-produkciya-i-napitki/)
-
-
-
-## [Пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pozharnaya-bezopasnost/)
-
-
-
-## [Решение проблем](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-reshenie-problem/)
-
-
-
-## [Роботы и автоматизация](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-roboty-i-avtomatizaciya/)
-
-
-
-## [Санитарные документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-sanitarnye-dokumenty/)
-
-
-
-## [Сельское хозяйство и корма](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-selskoe-hozyaystvo-i-korma/)
-
-
-
-## [Сертификация по видам продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-sertifikaciya-po-vidam-produkcii/)
-
-
-
-## [Шифровальные средства и экспортный контроль](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-shifrovalnye-sredstva-i-eksportnyy-kontrol/)
-
-
-
-## [Складское оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-skladskoe-oborudovanie/)
-
-
-
-## [Средства защиты и охрана труда](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-sredstva-zaschity-i-ohrana-truda/)
-
-
-
-## [Строительство и отделка](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-stroitelstvo-i-otdelka/)
-
-
-
-## [Таможня и ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tamozhnya-i-vvoz/)
-
-
-
-## [Технические регламенты ЕАЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tehnicheskie-reglamenty-eaes/)
-
-
-
-## [Технологическое оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tehnologicheskoe-oborudovanie/)
-
-
-
-## [Товары для дома и быта](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tovary-dlya-doma-i-byta/)
-
-
-
-## [Товары для спорта и отдыха](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tovary-dlya-sporta-i-otdyha/)
-
-
-
-## [Транспорт и автокомпоненты](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-transport-i-avtokomponenty/)
-
-
-
-## [Транспорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-transport/)
-
-
-
-## [Упаковка и тара](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-upakovka-i-tara/)
-
-
-
-## [Упаковочное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-upakovochnoe-oborudovanie/)
-
-
-
-## [Водоподготовка и очистка воды](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-vodopodgotovka-i-ochistka-vody/)
-
-
-
-## [Зоотовары](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-zootovary/)
-
-
-
-## [Раздельное хранение сырья и готовой пищи](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdelnoe-hranenie-syryh-i-gotovyh-produktov/)
-
-Разделите сырьё и готовую пищу по фактическим рискам процесса. В схеме хранения укажите зоны, упаковку, перемещения, ограничения и ответственного за проверку. Сопоставьте схему с планом ХАССП площадки.
-
-## [Разделочные доски и подставки из дерева, бамбука и пластика: документы и контакт с пищей](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdelochnye-doski-iz-dereva-i-bambuka-dokumenty/)
-
-Пластиковые разделочные доски для взрослых — кухонные принадлежности из пластмасс, позиция 11.1 перечня декларирования ПП № 2425, с протоколом аккредитованной лаборатории. Деревянные и бамбуковые доски в перечне не названы; площадки просят отказное письмо. Композитные «бамбуковые» доски со…
-
-## [Документы на разъёмы питания и электромонтажные коробки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razemy-pitaniya-i-montazhnye-korobki/)
-
-По словам «разъём» или «монтажная коробка» нельзя назначить один обязательный документ. Нужны электрические параметры, описание контактов и корпуса, способ установки и состав поставки. Пустой корпус, коробка с клеммами и готовое электрическое устройство оцениваются с учётом их различий.
-
-## [Размерный ряд взрослой обуви в документах поставки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razmernyi-ryad-obuv-dokumenty-razmera/)
-
-Подготовьте таблицу соответствия размеров и артикулов. Отметьте размеры, в которых фабрика меняет форму, состав подошвы или конструкцию деталей.
-
-## [Разные варианты питания одной модели: заказать проверку маркировки и документов](https://redico.ru/enciklopediya-sertifikacii-produkcii/raznye-varianty-pitaniya-markirovka-odnoy-modeli/)
-
-Варианты питания одной модели проверяют по фактической конструкции, входным и выходным параметрам, комплекту поставки и документации каждого исполнения. Общее торговое название не подтверждает одинаковые требования и взаимозаменяемость источников питания. REDICO помогает сопоставить шильдики,…
-
-## [Разогрев еды в упаковке. Инструкция на этикетке](https://redico.ru/enciklopediya-sertifikacii-produkcii/razogrev-edy-v-upakovke-instrukciya-na-etiketke/)
-
-Согласуйте инструкцию разогрева с реальной степенью готовности блюда и условиями использования упаковки. Опишите, открывают ли крышку, снимают ли плёнку или перекладывают продукт, когда действие предусмотрено.
-
-## [Разовая и генеральная лицензии ФСТЭК на внешнеэкономические операции с продукцией двойного назначения](https://redico.ru/enciklopediya-sertifikacii-produkcii/razovaya-i-generalnaya-licenziya-fstek/)
-
-Лицензию ФСТЭК на экспорт выдают в двух видах. Разовая — на конкретную продукцию по одному договору, со страной, продавцом и покупателем, до 1 года, после госэкспертизы сделки. Генеральная — на вид продукции и страну без конкретного покупателя, только при аккредитованной ВПЭК, по решению…
-
-## [Как разрабатывают национальные стандарты: ГОСТ Р, ПНСТ, технические комитеты и участие бизнеса](https://redico.ru/enciklopediya-sertifikacii-produkcii/razrabotka-nacionalnyh-standartov-gost-r-pnst/)
-
-Закон о стандартизации задаёт последовательность: уведомление о разработке, публичное обсуждение, экспертиза в техническом комитете, решение Росстандарта. ПНСТ проходит близкий путь с другими сроками и ограничен по времени действия. Бизнес участвует через предложения в программу, роль разработчика,…
-
-## [Разработка паспорта изделия для сертификации: заказать подготовку и расчёт](https://redico.ru/enciklopediya-sertifikacii-produkcii/razrabotka-pasporta-izdeliya-dlya-sertifikacii/)
-
-Разработку паспорта изделия для сертификации заказывают для подготовки эксплуатационного документа с подтверждёнными сведениями о продукции, её идентификации, характеристиках и предусмотренных записях. Исполнитель определяет состав работы по конкретному изделию и применимым требованиям, а…
-
-## [Разработка программы и методики испытаний: заказать подготовку и расчёт](https://redico.ru/enciklopediya-sertifikacii-produkcii/razrabotka-programmy-i-metodiki-ispytaniy-zakazat/)
-
-Разработку программы и методики испытаний заказывают для описания конкретного объекта, целей, проверяемых требований, методов, условий, последовательности и формы результатов. Стоимость зависит от сложности продукции, числа исполнений, полноты исходных данных и необходимого согласования. Готовый…
-
-## [Разработка технического описания для сертификации: стоимость и заказ](https://redico.ru/enciklopediya-sertifikacii-produkcii/razrabotka-tehnicheskogo-opisaniya-dlya-sertifikacii/)
-
-Чтобы заказать техническое описание для сертификации, передайте подтверждённые сведения о назначении, моделях, характеристиках, составе или конструкции продукции и её изготовителе. Состав документа определяют по задаче оценки и применимым требованиям. Исполнитель систематизирует данные, отмечает…
-
-## [Разработка ТУ и технической документации: состав и порядок](https://redico.ru/enciklopediya-sertifikacii-produkcii/razrabotka-tu-i-tehnicheskoy-dokumentacii/)
-
-Технические условия разрабатывают, когда подходящего стандарта нет, характеристики продукции отличаются от стандартных или выпускается продукция нового вида. ТУ не могут снижать требования технических регламентов, а заявленные в них показатели потом проверяют при испытаниях. Регистрация ТУ…
-
-## [Разрешение ГУНК МВД на право ввоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/razreshenie-gunk-mvd-na-vvoz/)
-
-Порядок ввоза контролируемого вещества определяют по точной идентификации, смеси, концентрации, списку и операции. Компетентный орган и разрешительные документы проверяют по действующим основаниям. Нельзя назначать один первый этап для любых веществ и прекурсоров или выбирать процедуру по торговому…
-
-## [Разрешение КЭК: когда применяется всеобъемлющий контроль](https://redico.ru/enciklopediya-sertifikacii-produkcii/razreshenie-kek/)
-
-Пункт 2 статьи 20 закона № 183-ФЗ требует разрешения Комиссии по экспортному контролю для операций с объектами вне контрольных списков при наличии указанных в законе оснований или письменного уведомления уполномоченного органа. При достоверно известной цели из пункта 1 статьи 20 действует запрет на…
-
-## [Вывоз культурных ценностей: заключение Минкультуры](https://redico.ru/enciklopediya-sertifikacii-produkcii/razreshenie-minkultury-kulturnye-cennosti/)
-
-Для вывоза предмета, который может оказаться культурной ценностью, проводят экспертизу и получают заключение; предмет представляют эксперту физически, фотографий недостаточно. Заключение об отсутствии признаков культурной ценности — полноценный документ для таможни. Археологические предметы и вещи…
-
-## [Допуск взрывчатых веществ по ТР ТС 028/2012: разрешение на постоянное применение и сертификат соответствия — порядок и различия](https://redico.ru/enciklopediya-sertifikacii-produkcii/razreshenie-na-postoyannoe-primenenie-vzryvchatyh-veshchestv-tr-ts-028/)
-
-По ТР ТС 028/2012 промышленные взрывчатые вещества и изделия на их основе допускаются в обращение при двух условиях: Разрешение на постоянное применение от органа промышленной безопасности (после контрольных и приёмочных испытаний опытной партии и экспертизы промбезопасности) и сертификат…
-
-## [Разрешение на применение оборудования Ростехнадзора: что действует вместо него](https://redico.ru/enciklopediya-sertifikacii-produkcii/razreshenie-na-primenenie-rostehnadzora/)
-
-Разрешение на применение технических устройств на опасных производственных объектах как самостоятельный документ больше не выдаётся. Его функцию выполняют документы по применимому регламенту: сертификат или декларация по ТР ТС 010 или 032, сертификат по ТР ТС 012 для взрывозащищённого оборудования.…
-
-## [Заявление на разрешение Роскомнадзора: формы, проект заключения и технические сведения](https://redico.ru/enciklopediya-sertifikacii-produkcii/razreshenie-rkn-dokumenty/)
-
-Форму заявления на разрешение Роскомнадзора выбирают по статусу заявителя: юрлица подают приложение № 1, физлица и предприниматели — приложение № 3. К заявлению прикладывают проект заключения по приложению № 7 и технические сведения: полосу частот, шаг сетки, мощность передатчика и тип модуляции.…
