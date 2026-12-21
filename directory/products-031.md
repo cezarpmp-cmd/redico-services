@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Крупа кукурузная — помол, примеси и требования к сухому продукту](https://redico.ru/produkciya/food/krupa-kukuruznaya/)
+- [Крупа кускус — пшеничная гранула, смесь и маркировка](https://redico.ru/produkciya/food/krupa-kuskus/)
+- [Крупа манная и пшеничная — вид дробления и разграничение ассортимента](https://redico.ru/produkciya/food/krupa-mannaya-i-pshenichnaya/)
 - [Крупа овсяная — цельное зерно после переработки и режим хранения](https://redico.ru/produkciya/food/krupa-ovsyanaya/)
 - [Крупа перловая — ячмень, сортировка и фракции](https://redico.ru/produkciya/food/krupa-perlovaya/)
 - [Крупа пшённая — просо, шлифование и качество партии](https://redico.ru/produkciya/food/krupa-pshennaya/)
@@ -149,6 +152,3 @@
 - [Декларация на сладкую настойку](https://redico.ru/produkciya/food/nastoyka-sladkaya/)
 - [Нюхательный табак — декларирование готового табачного изделия](https://redico.ru/produkciya/food/nyuhatelnyy-tabak/)
 - [Оливки фаршированные — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/olivki-farshirovannye/)
-- [Оливки и маслины ассорти консервированные — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/olivki-i-masliny-assorti-konservirovannye/)
-- [Оливки и маслины без косточки — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/olivki-i-masliny-bez-kostochki/)
-- [Оливки и маслины с косточкой — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/olivki-i-masliny-s-kostochkoy/)

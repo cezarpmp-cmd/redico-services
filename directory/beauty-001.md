@@ -49,6 +49,7 @@
 - [Детская пенка для купания](https://redico.ru/produkciya/cosm/penka-dlya-kupaniya-detskaya/)
 - [Детская присыпка](https://redico.ru/produkciya/cosm/detskaya-prisypka/)
 - [Детские кремы, масла и присыпки](https://redico.ru/produkciya/cosm/detskaya-kosmetika-kremy-masla-i-prisypki/)
+- [Детские средства гигиены](https://redico.ru/produkciya/cosm/detskie-sredstva-gigieny/)
 - [Детский бальзам от опрелостей](https://redico.ru/produkciya/cosm/detskiy-balzam-ot-oprelostey/)
 - [Детский грим, краски для лица и наборы для маникюра: косметика или игрушка](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskiy-grim-i-kosmeticheskie-nabory-dlya-detey/)
 - [Детский крем для ног](https://redico.ru/produkciya/cosm/detskiy-krem-dlya-nog/)
@@ -151,4 +152,3 @@
 - [Область применения ТР ЕАЭС 041: что входит и что исключено](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-oblast-primeneniya/)
 - [Область применения ТР ТС 007: что входит и что исключено](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-oblast-primeneniya-i-isklyucheniya/)
 - [Один документ на карточку с вариациями: размеры, цвета и комплектации](https://redico.ru/enciklopediya-sertifikacii-produkcii/odin-dokument-na-kartochki-s-variaciyami-razmerov-i-cvetov/)
-- [Одна декларация на духи: как включить ароматы и объёмы](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-parfyumeriya-aromaty-i-obemy/)

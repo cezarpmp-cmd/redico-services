@@ -2,6 +2,14 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Станционное оборудование пассивной оптической сети OLT — сертификация и оформление](https://redico.ru/produkciya/svyaz/stancionnoe-oborudovanie-passivnoy-opticheskoy-seti-olt/)
+- [Станция биологической очистки — сертификация и испытания](https://redico.ru/produkciya/build/stanciya-biologicheskoy-ochistki/)
+- [Статьи о грузоподъёмном оборудовании](https://redico.ru/enciklopediya-sertifikacii-produkcii/gruzopodemnoe-oborudovanie-stati/)
+- [Стационарный смеситель сухих строительных смесей](https://redico.ru/produkciya/equip/statsionarnyy-smesitel-suhih-stroitelnyh-smesey/)
+- [Стенд контроля шума в вентканале. Как определить назначение оборудования?](https://redico.ru/produkciya/equip/stend-kontrolya-shuma-v-ventkanale/)
+- [Стендовые испытания: оборудование, режимы, протоколы](https://redico.ru/enciklopediya-sertifikacii-produkcii/stendovye-ispytaniya/)
+- [Стенды вибрационных испытаний батарей: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-stendy-vibracii-transportirovki-batarey/)
+- [Стенды герметичности аккумуляторных корпусов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-germetichnost-akkumulyatornyh-korpusov-stendy/)
 - [Стенды ресурсных испытаний арматуры: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-stendy-resursnyh-ispytaniy-armatury/)
 - [Стойловое оборудование для КРС — сертификация и оформление](https://redico.ru/produkciya/agro/stoylovoe-oborudovanie-dlya-krs/)
 - [Стреппинг-машины: как описать зону обвязки, автоматизацию и защитные устройства](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-strepping-mashiny-dlya-obvyazki/)

@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [«Монитор для работы с графикой»](https://redico.ru/produkciya/elec/monitor-dlya-raboty-s-grafikoy/)
+- [«Монитор с USB-C»](https://redico.ru/produkciya/elec/monitor-s-usb-c/)
+- [Монитор видеодомофона — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/monitor-videodomofona/)
 - [О продукции](https://redico.ru/produkciya/elec/monitory/)
 - [Сертификация моноблоков — подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/monobloki/)
 - [Мороженица](https://redico.ru/produkciya/elec/morozhenica/)
@@ -105,7 +108,7 @@
 - [Электрический подогреватель полотенец — сертификация в ЕАЭС](https://redico.ru/produkciya/elec/podogrevatel-polotenec/)
 - [Подогреватель для влажных салфеток — сертификация в ЕАЭС](https://redico.ru/produkciya/elec/podogrevatel-vlazhnyh-salfetok/)
 - [Погружная блинница — сертификат на бытовой электроприбор](https://redico.ru/produkciya/elec/pogruzhnaya-blinnica/)
-- [/produkciya/elec/pogruzhnoy-kipyatilnik/](https://redico.ru/produkciya/elec/pogruzhnoy-kipyatilnik/)
+- [Кипятильник погружной бытовой](https://redico.ru/produkciya/elec/pogruzhnoy-kipyatilnik/)
 - [Погружной термостат су-вид](https://redico.ru/produkciya/elec/pogruzhnoy-termostat-su-vid/)
 - [Полноразмерные наушники — сертификация, условия и оформление](https://redico.ru/produkciya/elec/polnorazmernye-naushniki/)
 - [Портативная акустическая система 2.0 — сертификация, условия и оформление](https://redico.ru/produkciya/elec/portativnaya-akusticheskaya-sistema-2-0/)
@@ -149,6 +152,3 @@
 - [Сертификация промышленного светильника — подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/promyshlennyy-svetilnik/)
 - [Промышленный удлинитель — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/promyshlennyy-udlinitel/)
 - [Промышленный водонагреватель — сертификация и испытания](https://redico.ru/produkciya/elec/promyshlennyy-vodonagrevatel/)
-- [Противокражные ворота — сертификация, условия и оформление](https://redico.ru/produkciya/elec/protivokrazhnye-vorota/)
-- [Проточный водонагреватель](https://redico.ru/produkciya/elec/protochnyy-vodonagrevatel/)
-- [Термостойкий провод РКГМ — сертификация, маркировка и испытания](https://redico.ru/produkciya/elec/provod-rkgm/)

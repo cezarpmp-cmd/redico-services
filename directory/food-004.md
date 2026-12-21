@@ -2,6 +2,12 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Колбаса варёная ветчинная — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/kolbasa-varenaya-vetchinnaya/)
+- [Колбаса варёно-копчёная сервелат — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/kolbasa-vareno-kopchenaya-servelat/)
+- [Колбаски полукопчёные охотничьи — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/kolbaski-polukopchenye-ohotnichi/)
+- [Колбасный шприц: декларация, стоимость и подготовка к оформлению](https://redico.ru/produkciya/equip/kolbasnyy-shpric/)
+- [Колбасы варёные — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/kolbasy-varenye/)
+- [Колбасы из мяса птицы — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/kolbasy-iz-myasa-pticy/)
 - [Кольцевые лампы, селфи-палки и штативы: какие документы нужны продавцу](https://redico.ru/enciklopediya-sertifikacii-produkcii/kolcevye-lampy-shtativy-selfi-palki-dokumenty/)
 - [Комбинированные крышки и пробки: металл, полимер и вставки](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-005-kombinirovannye-ukuporochnye-sredstva/)
 - [Комбинированный водонагреватель — сертификация по типу нагрева и назначению](https://redico.ru/produkciya/elec/kombinirovannyy-vodonagrevatel/)
@@ -146,9 +152,3 @@
 - [Нужно ли СГР на многоразовую ёмкость для пищевого производства](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-emkosti-dlya-pishchevogo-proizvodstva/)
 - [О продукции](https://redico.ru/produkciya/elec/bytovye-elektronnye-vesy/)
 - [О продукции](https://redico.ru/produkciya/elec/kommutatory/)
-- [О продукции](https://redico.ru/produkciya/elec/parovarka/)
-- [О продукции](https://redico.ru/produkciya/elec/routery-i-setevoe-oborudovanie/)
-- [О продукции](https://redico.ru/produkciya/elec/schetchiki-banknot/)
-- [О продукции](https://redico.ru/produkciya/elec/videodomofony/)
-- [О продукции](https://redico.ru/produkciya/food/alkogolnaya-produkciya/)
-- [О продукции](https://redico.ru/produkciya/food/molochnaya-produkciya/)

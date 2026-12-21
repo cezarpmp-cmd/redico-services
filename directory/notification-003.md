@@ -2,6 +2,7 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [ТВ-приставки, Android TV Box и медиаплееры: сертификат, РЭС и нотификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tv-pristavki-android-tv-box-i-mediapleery-dokumenty/)
 - [ТН ВЭД группа 85: какие товары требуют сертификата, декларации или нотификации](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-85-chto-sertificiruetsya/)
 - [ТР ЕАЭС 041/2017 о безопасности химической продукции: статус и подготовка к запуску](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-obzor/)
 - [ТР ЕАЭС 041: химическая продукция, классификация и паспорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-himicheskaya-produkciya/)

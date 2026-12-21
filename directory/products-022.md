@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Сертификация и поверка токовых клещей](https://redico.ru/produkciya/elec/tokovye-kleschi/)
+- [Торговая электроника и терминалы](https://redico.ru/produkciya/elec/torgovaya-elektronika-i-terminaly/)
+- [Торговые весы с печатью этикеток — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/torgovye-vesy-s-pechatyu-etiketok/)
 - [Тостеры](https://redico.ru/produkciya/elec/tostery/)
 - [Традиционный увлажнитель воздуха](https://redico.ru/produkciya/elec/tradicionnyy-uvlazhnitel-vozduha/)
 - [Трёхфазный электросчётчик — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/trehfaznyy-elektroschetchik/)
@@ -149,6 +152,3 @@
 - [Борторасширитель — сертификат и оформление](https://redico.ru/produkciya/equip/bortorasshiritel/)
 - [Бойлер косвенного нагрева — сертификация](https://redico.ru/produkciya/equip/boyler-kosvennogo-nagreva/)
 - [Сертификация буферных ёмкостей теплонасосных систем](https://redico.ru/produkciya/equip/bufernaya-emkost-teplonasosnoy-sistemy/)
-- [Бумагоделательные машины и секции производства бумаги](https://redico.ru/produkciya/equip/bumagodelatelnye-mashiny/)
-- [Бункер-сушилка — декларация и оформление](https://redico.ru/produkciya/equip/bunker-sushilka/)
-- [Буровая установка — декларация и испытания](https://redico.ru/produkciya/equip/burovaya-ustanovka/)

@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Кухонный ковш — декларация и оформление](https://redico.ru/produkciya/gostr/kuhonnyy-kovsh/)
+- [Кувшин стеклянный — декларация и оформление](https://redico.ru/produkciya/gostr/kuvshin-steklyannyy/)
+- [Пластмассовая садовая лейка — сертификация и испытания](https://redico.ru/produkciya/gostr/leyka-sadovaya-plastmassovaya/)
 - [Метанольное топливо — проверка требований по назначению и виду готового продукта](https://redico.ru/produkciya/gostr/metanolnoe-toplivo/)
 - [Молочник — декларация и оформление](https://redico.ru/produkciya/gostr/molochnik/)
 - [Муфта резьбовая соединительная из термопласта — сертификация и оформление](https://redico.ru/produkciya/gostr/mufta-rezbovaya-soedinitelnaya-iz-termoplasta/)
@@ -149,6 +152,3 @@
 - [Ароматические палочки — СГР, декларация и сертификация бытовой химии](https://redico.ru/produkciya/home/aromaticheskie-palochki/)
 - [Ароматические таблетки для душа — когда нужны СГР или декларация](https://redico.ru/produkciya/home/aromaticheskie-tabletki-dlya-dusha/)
 - [Ароматический диффузор — СГР, декларация и сертификация бытовой химии](https://redico.ru/produkciya/home/aromaticheskiy-diffuzor/)
-- [Ароматическое саше — СГР, декларация и сертификация бытовой химии](https://redico.ru/produkciya/home/aromaticheskoe-sashe/)
-- [Ароматизированные мешки для мусора — сертификация, испытания и сроки](https://redico.ru/produkciya/home/aromatizirovannye-meshki-dlya-musora/)
-- [Автоматические лотки для кошек — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/avtomaticheskie-lotki-dlya-koshek/)

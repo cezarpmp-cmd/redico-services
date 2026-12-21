@@ -2,6 +2,8 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Декларация на партию по схеме 4д (ТР ТС 004): нужна ли ГТД](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-4d-tr-ts-004-nuzhna-li-dt/)
+- [Декларация на перец: свежий, сушёный и переработанный](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-perec-po-vidam/)
 - [Декларация на табачную продукцию: схемы и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-tabak/)
 - [Декларация на тару и укупорку для алкогольной продукции](https://redico.ru/produkciya/food/tara-i-ukuporochnye-sredstva-dlya-alkogolnoy-produkcii/)
 - [Декларация на топливо по ТР ТС 013/2011: партия или серийный выпуск, паспорт продукции и экологический класс](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklarirovanie-topliva-tr-ts-013-partiya-ili-seriya/)
@@ -33,7 +35,6 @@
 - [Джинсы рваные — декларация и оформление](https://redico.ru/produkciya/light/dzhinsy-rvanye/)
 - [Джинсы с высокой посадкой — декларация и оформление](https://redico.ru/produkciya/light/dzhinsy-s-vysokoy-posadkoy/)
 - [Джинсы широкие — декларация и оформление](https://redico.ru/produkciya/light/dzhinsy-shirokie/)
-- [Джинсы, брюки и шорты: какая декларация нужна, что проверяют и как оформить документы для маркетплейса](https://redico.ru/enciklopediya-sertifikacii-produkcii/dzhinsy-bryuki-i-shorty-dokumenty/)
 - [Диктофоны — сертификация, условия и оформление](https://redico.ru/produkciya/elec/diktofony/)
 - [Динамические балансировочные стенды: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-dinamicheskie-balansirovochnye-stendy/)
 - [Динамический микрофон — сертификация, условия и оформление](https://redico.ru/produkciya/elec/dinamicheskiy-mikrofon/)
@@ -68,6 +69,7 @@
 - [Документы на ручной инструмент: что подлежит подтверждению](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-instrumenta-ruchnogo/)
 - [Документы на секс-игрушки и интим-товары для взрослых: продажа и ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/18-plus-seks-igrushki-dokumenty/)
 - [Документы на сено, силос и сенаж: продажа, собственное использование и ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/korma-grubye-i-sochnye/)
+- [Документы на сменную стеклянную колбу для термоса при ввозе и продаже](https://redico.ru/enciklopediya-sertifikacii-produkcii/zapasnaya-steklyannaya-kolba-dlya-termosa/)
 - [Документы на сменные УФ-лампы и комплектующие для обеззараживания воды](https://redico.ru/enciklopediya-sertifikacii-produkcii/uf-lampy-i-komplektuyushchie-dlya-obezzarazhivaniya-vody/)
 - [Документы на товар через склад ЕАЭС: заказать проверку цепочки поставки](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-tovar-cherez-sklad-eaes-zakazat/)
 - [Документы на удобрения и агрохимикаты](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-udobreniy/)
@@ -150,5 +152,3 @@
 - [Импульсные намагничивающие установки: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-impulsnye-namagnichivayushchie-ustanovki/)
 - [Индикативные цены таможни](https://redico.ru/enciklopediya-sertifikacii-produkcii/indikativnye-ceny/)
 - [Индукционные запайщики горловин: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-indukcionnye-zapayshchiki-gorlovin/)
-- [Инкотермс: базисы поставки и таможенная стоимость](https://redico.ru/enciklopediya-sertifikacii-produkcii/inkoterms/)
-- [Иностранный изготовитель и заявитель в России](https://redico.ru/enciklopediya-sertifikacii-produkcii/inostrannyy-izgotovitel-i-rossiyskiy-zayavitel/)

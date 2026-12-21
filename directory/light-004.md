@@ -2,7 +2,6 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
-- [Стельки и уход за обувью — сертификат или декларация](https://redico.ru/produkciya/light/stelki-i-uhod-za-obuvyu/)
 - [Стиральные порошки для белого белья — СГР и требования к продаже](https://redico.ru/produkciya/home/stiralnye-poroshki-dlya-belogo-belya/)
 - [Стиральные порошки для цветного белья — СГР и требования к продаже](https://redico.ru/produkciya/home/stiralnye-poroshki-dlya-cvetnogo-belya/)
 - [Стирка, сушка и глажка: сертификация приборов по ТР ТС 020 — испытания и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-020-p1-02-obrabotka-belya/)
@@ -59,10 +58,8 @@
 - [Форменная одежда — декларация по назначению форменной одежды](https://redico.ru/produkciya/light/formennaya-odezhda/)
 - [Футболки и лонгсливы: как определить слой и объединить ассортимент для испытаний](https://redico.ru/enciklopediya-sertifikacii-produkcii/futbolki-i-longslivy-dokumenty/)
 - [Химические испытания обуви по материалам деталей](https://redico.ru/enciklopediya-sertifikacii-produkcii/himicheskie-ispytaniya-obuvi/)
-- [Хозяйственный текстиль: тряпки, салфетки, перчатки, мешки](https://redico.ru/enciklopediya-sertifikacii-produkcii/hozyaystvennyy-tekstil-dokumenty/)
 - [Хром VI в коже детской обуви. Как сверить протокол](https://redico.ru/enciklopediya-sertifikacii-produkcii/hrom-vi-kozha-detskoy-obuvi-protokol/)
 - [Худи и свитшоты](https://redico.ru/produkciya/light/hudi-i-svitshoty/)
-- [Худи, свитшоты и толстовки: какая декларация нужна и чем они отличаются от футболок по документам](https://redico.ru/enciklopediya-sertifikacii-produkcii/hudi-i-svitshoty-dokumenty/)
 - [Цвета детской обуви в одной модели. Что оформить в ведомости](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskaya-obuv-cveta-odin-artikul/)
 - [Цветовые различия текстиля по ГОСТ ISO 105-J03-2023](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-iso-105-j03-2023-cvetovye-razlichiya-tekstilya/)
 - [Центрифуга для отжима белья — сертификат на бытовую модель](https://redico.ru/produkciya/elec/centrifuga-dlya-otzhima-belya/)

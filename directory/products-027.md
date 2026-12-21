@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Термопластавтомат гидравлический — декларация и оформление](https://redico.ru/produkciya/equip/termoplastavtomat-gidravlicheskiy/)
+- [Термопластавтомат вертикальный — декларация и оформление](https://redico.ru/produkciya/equip/termoplastavtomat-vertikalnyy/)
+- [Термопластавтоматы — сертификация и испытания](https://redico.ru/produkciya/equip/termoplastavtomaty/)
 - [Термопресс — сертификация и оформление](https://redico.ru/produkciya/equip/termopress/)
 - [Тестер отслаивания плёнки от лотка. Как проверить назначение и комплектность?](https://redico.ru/produkciya/equip/tester-otslaivaniya-plenki-ot-lotka/)
 - [Тестер прочности ручек пакетов. Какие характеристики нужны для оформления?](https://redico.ru/produkciya/equip/tester-prochnosti-ruchek-paketov/)
@@ -112,7 +115,7 @@
 - [Воздухонагреватели и воздухоохладители для вентиляции](https://redico.ru/produkciya/equip/vozduhonagrevateli-vozduhoohladiteli/)
 - [Воздуховоды — сертификация и испытания](https://redico.ru/produkciya/equip/vozduhovody/)
 - [Сертификация воздушных ресиверов](https://redico.ru/produkciya/equip/vozdushnye-resivery/)
-- [/produkciya/equip/vozdushnyy-klapan-truboprovoda/](https://redico.ru/produkciya/equip/vozdushnyy-klapan-truboprovoda/)
+- [Воздушный клапан для выпуска и впуска воздуха на трубопроводе](https://redico.ru/produkciya/equip/vozdushnyy-klapan-truboprovoda/)
 - [Вулканизатор — сертификат и оформление](https://redico.ru/produkciya/equip/vulkanizator/)
 - [Вулканизаторы — сертификат и оформление](https://redico.ru/produkciya/equip/vulkanizatory/)
 - [Вязальная машина — сертификация и оформление](https://redico.ru/produkciya/equip/vyazalnaya-mashina/)
@@ -149,6 +152,3 @@
 - [Дозатор пенообразователя — сертификация и испытания](https://redico.ru/produkciya/fire/dozator-penoobrazovatelya/)
 - [Деревянная противопожарная дверь — сертификация и испытания](https://redico.ru/produkciya/fire/dver-protivopozharnaya-derevyannaya/)
 - [Металлическая противопожарная дверь — сертификация и испытания](https://redico.ru/produkciya/fire/dver-protivopozharnaya-metallicheskaya/)
-- [Двуокись углерода для пожаротушения — декларация и испытания](https://redico.ru/produkciya/fire/dvuokis-ugleroda-ognetushaschaya/)
-- [Пожарный дыхательный аппарат на сжатом кислороде — сертификация и испытания](https://redico.ru/produkciya/fire/dyhatelnyy-apparat-na-szhatom-kislorode/)
-- [Пожарный дыхательный аппарат со сжатым воздухом — сертификация и испытания](https://redico.ru/produkciya/fire/dyhatelnyy-apparat-so-szhatym-vozduhom/)

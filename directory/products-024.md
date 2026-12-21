@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Холодильные шкафы — декларация и испытания](https://redico.ru/produkciya/equip/holodilnye-shkafy/)
+- [Холодильный компрессорный агрегат — декларация и испытания](https://redico.ru/produkciya/equip/holodilnyy-kompressornyy-agregat/)
+- [Холодильный шкаф со стеклянной дверью — декларация и оформление](https://redico.ru/produkciya/equip/holodilnyy-shkaf-so-steklyannoy-dveryu/)
 - [Иглоударный маркиратор для металла. Как определить форму оценки?](https://redico.ru/produkciya/equip/igloudarnyy-markirator-dlya-metalla/)
 - [Иглы для вязальных машин — сертификация и испытания](https://redico.ru/produkciya/equip/igly-dlya-vyazalnyh-mashin/)
 - [Индукционные нагреватели — сертификация и испытания](https://redico.ru/produkciya/equip/indukcionnye-nagrevateli/)
@@ -82,7 +85,7 @@
 - [Лабораторные термостаты — сертификация и испытания](https://redico.ru/produkciya/equip/laboratornye-termostaty/)
 - [Лабораторные вытяжные шкафы — декларация и подготовка к оформлению по комплектации](https://redico.ru/produkciya/equip/laboratornye-vytyazhnye-shkafy/)
 - [Лабораторный холодильный шкаф — сертификация и оформление](https://redico.ru/produkciya/equip/laboratornyy-holodilnyy-shkaf/)
-- [/produkciya/equip/laboratornyy-termocikler/](https://redico.ru/produkciya/equip/laboratornyy-termocikler/)
+- [Лабораторный термоциклер](https://redico.ru/produkciya/equip/laboratornyy-termocikler/)
 - [Лазерные станки — сертификация](https://redico.ru/produkciya/equip/lazernye-stanki/)
 - [Лазерный гравёр СО2 — сертификация и оформление](https://redico.ru/produkciya/equip/lazernyy-graver-so2/)
 - [Лазерный маркиратор — декларация и испытания](https://redico.ru/produkciya/equip/lazernyy-markirator/)
@@ -149,6 +152,3 @@
 - [Моноблочный тепловой насос — сертификация и оформление](https://redico.ru/produkciya/equip/monoblochnyy-teplovoy-nasos/)
 - [Сертификация моноблоков розлива](https://redico.ru/produkciya/equip/monoblok-rozliva/)
 - [Морозильные лари — декларация и испытания](https://redico.ru/produkciya/equip/morozilnye-lari/)
-- [Мотальная машина — декларация и испытания](https://redico.ru/produkciya/equip/motalnaya-mashina/)
-- [Мотобур — сертификат и оформление](https://redico.ru/produkciya/equip/motobur/)
-- [Мотопомпы — сертификация и испытания](https://redico.ru/produkciya/equip/motopompy/)

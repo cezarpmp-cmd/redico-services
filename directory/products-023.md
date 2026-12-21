@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Бумагоделательные машины и секции производства бумаги](https://redico.ru/produkciya/equip/bumagodelatelnye-mashiny/)
+- [Бункер-сушилка — декларация и оформление](https://redico.ru/produkciya/equip/bunker-sushilka/)
+- [Буровая установка — декларация и испытания](https://redico.ru/produkciya/equip/burovaya-ustanovka/)
 - [Буровое оборудование](https://redico.ru/produkciya/equip/burovoe-oborudovanie/)
 - [Бутылкомоечная машина для оборотной стеклотары](https://redico.ru/produkciya/equip/butylkomoechnaya-mashina-dlya-oborotnoy-tary/)
 - [Быстросъём экскаваторный — сертификация и требования](https://redico.ru/produkciya/equip/bystrosem-ekskavatornyy/)
@@ -149,6 +152,3 @@
 - [Холодильная витрина суши-кейс — декларация и оформление](https://redico.ru/produkciya/equip/holodilnaya-vitrina-sushi-keys/)
 - [Холодильное оборудование](https://redico.ru/produkciya/equip/holodilnoe-oborudovanie/)
 - [Компрессорно-конденсаторные агрегаты](https://redico.ru/produkciya/equip/holodilnye-kompressorno-kondensatornye-agregaty/)
-- [Холодильные шкафы — декларация и испытания](https://redico.ru/produkciya/equip/holodilnye-shkafy/)
-- [Холодильный компрессорный агрегат — декларация и испытания](https://redico.ru/produkciya/equip/holodilnyy-kompressornyy-agregat/)
-- [Холодильный шкаф со стеклянной дверью — декларация и оформление](https://redico.ru/produkciya/equip/holodilnyy-shkaf-so-steklyannoy-dveryu/)

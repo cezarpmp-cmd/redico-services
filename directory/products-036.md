@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Ароматическое саше — СГР, декларация и сертификация бытовой химии](https://redico.ru/produkciya/home/aromaticheskoe-sashe/)
+- [Ароматизированные мешки для мусора — сертификация, испытания и сроки](https://redico.ru/produkciya/home/aromatizirovannye-meshki-dlya-musora/)
+- [Автоматические лотки для кошек — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/avtomaticheskie-lotki-dlya-koshek/)
 - [Автоматический освежитель воздуха — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/avtomaticheskiy-osvezhitel-vozduha/)
 - [Баки для воды — сертификация и испытания](https://redico.ru/produkciya/home/baki-dlya-vody/)
 - [Бальзамы для мытья посуды — сертификация и испытания](https://redico.ru/produkciya/home/balzamy-dlya-mytya-posudy/)
@@ -149,6 +152,3 @@
 - [Кастрюли](https://redico.ru/produkciya/home/kastryuli/)
 - [Катушки для поливочного шланга — требования к сертификации](https://redico.ru/produkciya/home/katushki-dlya-polivochnogo-shlanga/)
 - [Казаны — сертификация и испытания](https://redico.ru/produkciya/home/kazany/)
-- [Кислородные отбеливатели для белья — СГР и подготовка к оформлению](https://redico.ru/produkciya/home/kislorodnye-otbelivateli-dlya-stirki/)
-- [Как проверить клетки и лежанки для животных](https://redico.ru/produkciya/home/kletki-i-lezhanki-dlya-zhivotnyh/)
-- [Декларация на книжные настенные полки по ТР ТС 025/2012](https://redico.ru/produkciya/home/knizhnye-nastennye-polki/)

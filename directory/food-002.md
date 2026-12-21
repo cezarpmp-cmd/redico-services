@@ -2,6 +2,9 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Гибкий неон и светодиодный дюралайт: документы на ленты, шнуры и блоки питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/gibkiy-neon-i-svetodiodnyy-dyuralayt-dokumenty/)
+- [Гигабитный роутер — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/gigabitnyy-router/)
+- [Гигиенический сертификат: что это и чем он заменён](https://redico.ru/enciklopediya-sertifikacii-produkcii/gigienicheskiy-sertifikat/)
 - [Гидромассажные ванночки для ног: документы и граница с медизделием](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-gidromassazhnye-vannochki-dlya-nog/)
 - [Гильотинные ножницы — сертификат или декларация](https://redico.ru/produkciya/equip/gilotinnye-nozhnicy/)
 - [Гипоаллергенная детская смесь — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/gipoallergennaya-detskaya-smes/)
@@ -60,6 +63,7 @@
 - [Декларация на стеклянные бутылки для сиропа](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-siropa/)
 - [Декларация на термоусадочный вакуумный пакет — подготовка к оформлению и испытания](https://redico.ru/produkciya/pack/termousadochnyy-vakuumnyy-paket/)
 - [Декларация на эль](https://redico.ru/produkciya/food/el/)
+- [Декларация по ТР ТС 021/2011 и 022/2011](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011/)
 - [Декларация соответствия на пищевую соль](https://redico.ru/produkciya/food/sol-pischevaya/)
 - [Декларация соответствия на пряники](https://redico.ru/produkciya/food/pryaniki/)
 - [Декларирование безалкогольных напитков и соков: идентификация, испытания и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-021-napitki-bezalkogolnye/)
@@ -148,7 +152,3 @@
 - [Дым-машины, генераторы мыльных пузырей и лазерные проекторы: документы на эффектное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/scenicheskie-effekty-dym-mashiny-lazery/)
 - [Желатин пищевой — вид животного сырья и декларация партии](https://redico.ru/produkciya/food/zhelatin-pischevoy/)
 - [Жестяная банка](https://redico.ru/produkciya/pack/zhestyanaya-banka/)
-- [Жестяная банка для напитков](https://redico.ru/produkciya/pack/zhestyanaya-banka-dlya-napitkov/)
-- [Жир в мясных продуктах по ГОСТ 23042-2015](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-23042-2015-zhir-v-myasnyh-produktah/)
-- [Жир ветеринарный из рыбы и морских млекопитающих: декларация по ПП 2425, п. 54.1 (ГОСТ 9393-82)](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-zhir-veterinarnyy-iz-ryby/)
-- [Журнал термологгера при перевозке пищевой партии](https://redico.ru/enciklopediya-sertifikacii-produkcii/zhurnal-termologgera-pri-perevozke-pishchevoy-partii/)

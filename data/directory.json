@@ -15450,6 +15450,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/elec/dekorativnyy-fontan-dlya-sadovogo-vodoema/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/elec/denezhnyy-yaschik/",
     "title": "Денежный ящик — подтверждение соответствия ЕАЭС, испытания и сроки",
     "section": "products",
@@ -15672,6 +15678,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/elec/elektricheskaya-masloboyka/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/elec/elektricheskaya-muhoboyka/",
     "title": "Электрическая мухобойка — сертификация ручной ракетки и комплекта с базой",
     "section": "products",
@@ -15850,6 +15862,12 @@
     "title": "Электрогриль",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/elec/elektrokamenka-dlya-sauny/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektrolobziki/",
@@ -17719,7 +17737,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/pogruzhnoy-kipyatilnik/",
-    "title": null,
+    "title": "Кипятильник погружной бытовой",
     "section": "products",
     "in_library": false
   },
@@ -18745,7 +18763,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/televizionnyy-tyuner/",
-    "title": null,
+    "title": "Телевизионный тюнер для эфирного и спутникового приёма",
     "section": "products",
     "in_library": false
   },
@@ -21181,7 +21199,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/laboratornyy-termocikler/",
-    "title": null,
+    "title": "Лабораторный термоциклер",
     "section": "products",
     "in_library": false
   },
@@ -21919,7 +21937,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/pech-dlya-kur-gril/",
-    "title": null,
+    "title": "Профессиональная печь для кур гриль — проверка перед ввозом",
     "section": "products",
     "in_library": false
   },
@@ -22147,7 +22165,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/polipropilenovyy-filtr-gazoochistki/",
-    "title": null,
+    "title": "Полипропиленовый фильтр для очистки газа — аппарат или картридж",
     "section": "products",
     "in_library": false
   },
@@ -22597,7 +22615,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/reversivnyy-klapan/",
-    "title": null,
+    "title": "Реверсивный клапан",
     "section": "products",
     "in_library": false
   },
@@ -22897,7 +22915,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/silovoy-modul-elektroprivoda/",
-    "title": null,
+    "title": "Силовой модуль электропривода",
     "section": "products",
     "in_library": false
   },
@@ -22963,7 +22981,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/spusknoy-klapan-truboprovoda/",
-    "title": null,
+    "title": "Спускной клапан трубопровода — как оформить дренажную арматуру",
     "section": "products",
     "in_library": false
   },
@@ -24061,7 +24079,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/vozdushnyy-klapan-truboprovoda/",
-    "title": null,
+    "title": "Воздушный клапан для выпуска и впуска воздуха на трубопроводе",
     "section": "products",
     "in_library": false
   },
@@ -35439,7 +35457,7 @@
     "url": "https://redico.ru/produkciya/kids/bizhuteriya-detskaya-iz-metalla/",
     "title": "Сертификат на детскую бижутерию из недрагоценного металла",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/bizibord-razvivayuschiy/",
@@ -35625,6 +35643,12 @@
     "url": "https://redico.ru/produkciya/kids/derevyannyy-labirint/",
     "title": "Деревянный лабиринт — оформление и испытания",
     "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/detali-dlya-igrovyh-kukol/",
+    "title": null,
+    "section": "products",
     "in_library": false
   },
   {
@@ -35643,7 +35667,7 @@
     "url": "https://redico.ru/produkciya/kids/detskaya-logicheskaya-nastolnaya-igra/",
     "title": "Детская логическая настольная игра — сертификат и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/detskaya-mebel-i-predmety-detskoy-komnaty/",
@@ -35718,6 +35742,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/kids/detskie-igralnye-karty/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/detskie-igrovye-nabory/",
     "title": "Детские игровые наборы",
     "section": "products",
@@ -35733,7 +35763,7 @@
     "url": "https://redico.ru/produkciya/kids/detskie-igrushki-mashinki-nabory-i-tvorchestvo/",
     "title": "Детские игрушки: машинки, наборы и творчество",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/detskie-karnavalnye-kostyumy/",
@@ -35780,6 +35810,12 @@
   {
     "url": "https://redico.ru/produkciya/kids/detskie-muzykalnye-instrumenty/",
     "title": "Детские музыкальные инструменты — сертификат на игрушки",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/detskie-nabory-fokusnika/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -35844,8 +35880,20 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/kids/detskiy-igrovoy-basseyn-s-zhestkimi-bortami/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/detskiy-igrovoy-garazh/",
     "title": "Детский игровой гараж — сертификат и оформление",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/detskiy-naduvnoy-basseyn-dlya-igry/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -35886,10 +35934,22 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/kids/domashniy-suhoy-basseyn-s-sharikami/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/elektronnye-igrushki/",
     "title": "Электронные игрушки",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/elektronnye-viktoriny-s-avtonomnym-blokom/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/kids/elektronnyy-konstruktor/",
@@ -36036,10 +36096,46 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/kids/igrovye-karandashi/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/igrovye-kisti-dlya-risovaniya/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/igrovye-kraski-dlya-risovaniya/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/igrovye-markery-i-flomastery/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/igrovye-nabory/",
     "title": "Игровые наборы — сертификат на игрушки",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/igrovye-predmety-dlya-rozygryshey/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/igrushechnaya-kolyaska-dlya-kukol/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/kids/igrushechnaya-mashinka-spectehnika/",
@@ -36056,6 +36152,12 @@
   {
     "url": "https://redico.ru/produkciya/kids/igrushechnye-mashinki/",
     "title": "Игрушечные машинки — оформление и испытания",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/igrushechnye-muzykalnye-ustroystva/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -36160,6 +36262,12 @@
     "title": "Цветные карандаши",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/karmannye-elektronnye-igry-dlya-detey/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/kids/karta-mira-detskaya/",
@@ -36507,7 +36615,7 @@
     "url": "https://redico.ru/produkciya/kids/kraski-i-kisti-shkolnye/",
     "title": "Краски и кисти школьные — сертификация, цена и сроки",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/kraski-palchikovye-detskie/",
@@ -36726,6 +36834,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/kids/litye-metallicheskie-igrovye-mini-modeli/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/lozhka-detskaya-silikonovaya/",
     "title": "Силиконовые ложки",
     "section": "products",
@@ -36782,6 +36896,12 @@
   {
     "url": "https://redico.ru/produkciya/kids/maska-maskaradnaya/",
     "title": "Маска маскарадная — сертификат и оформление",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/massa-dlya-lepki/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -37152,6 +37272,18 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/kids/nabory-dlya-lepki-s-formochkami/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/nabory-dlya-sborki-masshtabnyh-modeley/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/nabory-dlya-tvorchestva/",
     "title": "Наборы для творчества — сертификат на игрушки",
     "section": "products",
@@ -37190,6 +37322,12 @@
   {
     "url": "https://redico.ru/produkciya/kids/namatrasnik-detskiy/",
     "title": "Наматрасник детский — сертификат и оформление",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/napolnye-detskie-kacheli-dlya-doma/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -37296,6 +37434,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/kids/odezhda-obuv-i-aksessuary-dlya-kukol/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/odezhda-shkolnaya/",
     "title": "Одежда школьная — сертификация, испытания и сроки",
     "section": "products",
@@ -37386,6 +37530,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/kids/pedalnye-mashinki-dlya-detey/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/pelenalnyy-stolik/",
     "title": "Сертификат на пеленальный столик",
     "section": "products",
@@ -37431,7 +37581,7 @@
     "url": "https://redico.ru/produkciya/kids/perchatki-i-rukavicy-kozhanye-detskie/",
     "title": "Декларация на детские кожаные перчатки и рукавицы",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/perenosnoy-kukolnyy-domik/",
@@ -37590,6 +37740,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/kids/podvesnye-detskie-kacheli-dlya-doma/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/pogremushki/",
     "title": "Погремушки",
     "section": "products",
@@ -37600,6 +37756,12 @@
     "title": "Поильники",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/polimernaya-glina-dlya-detskoy-lepki/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/kids/polka-nastennaya-detskaya/",
@@ -37644,10 +37806,16 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/kids/prinadlezhnosti-igrushechnoy-elektricheskoy-zheleznoy-dorogi/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/prorezyvatel-derevyannyy/",
     "title": "Прорезыватель деревянный — сертификация по назначению",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/prorezyvatel-na-braslete/",
@@ -37659,7 +37827,7 @@
     "url": "https://redico.ru/produkciya/kids/prorezyvatel-s-igrushkoy/",
     "title": "Прорезыватель с игрушкой — сертификация, цена и сроки",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/prorezyvatel-silikonovyy/",
@@ -37671,7 +37839,7 @@
     "url": "https://redico.ru/produkciya/kids/prorezyvatel-vodnyy/",
     "title": "Прорезыватель водный — сертификация по назначению",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/prorezyvateli-i-pogremushki/",
@@ -38067,7 +38235,7 @@
     "url": "https://redico.ru/produkciya/kids/shkolnye-prinadlezhnosti/",
     "title": "Декларация на школьно-письменные принадлежности",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/shlem-zaschitnyy-detskiy/",
@@ -38193,7 +38361,7 @@
     "url": "https://redico.ru/produkciya/kids/steklyannaya-posuda-detskaya/",
     "title": "Детская стеклянная посуда — сертификация",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/sterilizator-butylochek/",
@@ -38382,6 +38550,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/kids/testo-dlya-lepki/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/tetrad-shkolnaya/",
     "title": "Тетрадь школьная — оформление и испытания",
     "section": "products",
@@ -38433,7 +38607,7 @@
     "url": "https://redico.ru/produkciya/kids/tovary-dlya-detey-i-podrostkov/",
     "title": "Товары для детей и подростков — сертификация",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/tovary-dlya-novorozhdennyh/",
@@ -38630,6 +38804,12 @@
   {
     "url": "https://redico.ru/produkciya/kids/zaschita-zapyastya-detskaya/",
     "title": "Защита запястья детская — сертификация и оформление",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/zavodnye-igrushki-s-pruzhinnym-mehanizmom/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -56808,6 +56988,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/tools/elektricheskiy-plug/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/tools/elektricheskiy-stepler/",
     "title": "Электрический степлер — сертификация и испытания",
     "section": "products",
@@ -56827,7 +57013,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/tools/elektronozhnicy-po-metallu/",
-    "title": null,
+    "title": "Электрические ножницы по металлу с ручным управлением",
     "section": "products",
     "in_library": false
   },

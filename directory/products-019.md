@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Холодильник мини-бар](https://redico.ru/produkciya/elec/holodilnik-mini-bar/)
+- [Холодильник многодверный](https://redico.ru/produkciya/elec/holodilnik-mnogodvernyy/)
+- [Холодильник однокамерный](https://redico.ru/produkciya/elec/holodilnik-odnokamernyy/)
 - [Холодильник Side-by-Side](https://redico.ru/produkciya/elec/holodilnik-side-by-side/)
 - [Холодильник встраиваемый](https://redico.ru/produkciya/elec/holodilnik-vstraivaemyy/)
 - [Холодильники](https://redico.ru/produkciya/elec/holodilniki-karty/)
@@ -149,6 +152,3 @@
 - [«Модуль SFP»](https://redico.ru/produkciya/elec/modul-sfp/)
 - [Модульные ИБП для дата-центров — сертификация и испытания](https://redico.ru/produkciya/elec/modulnye-ibp-dlya-cod/)
 - [Сертификация монитора 4K — подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/monitor-4k/)
-- [«Монитор для работы с графикой»](https://redico.ru/produkciya/elec/monitor-dlya-raboty-s-grafikoy/)
-- [«Монитор с USB-C»](https://redico.ru/produkciya/elec/monitor-s-usb-c/)
-- [Монитор видеодомофона — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/monitor-videodomofona/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [Нотификация OEM под своим брендом: как сверить изготовителя и модель](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-oem-svoy-brend-izgotovitel-model/)
 - [Нотификация ФСБ и КНБ](https://redico.ru/notifikaciya/)
 - [Нотификация ФСБ при таможенном оформлении: как отразить в декларации](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-i-tamozhennoe-oformlenie-kak-otrazit-v-dt/)
 - [Нотификация ФСБ: как заказать оформление](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-fsb-zakazat/)
@@ -151,4 +152,3 @@
 - [Считыватель бесконтактных карт Mifare — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-beskontaktnyh-kart-mifare/)
 - [Считыватель смарт-карт — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-smart-kart/)
 - [ТВ-приставка Smart TV — сертификация при ввозе](https://redico.ru/produkciya/notif/tv-pristavka-smart-tv/)
-- [ТВ-приставки, Android TV Box и медиаплееры: сертификат, РЭС и нотификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tv-pristavki-android-tv-box-i-mediapleery-dokumenty/)

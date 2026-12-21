@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Кислородные отбеливатели для белья — СГР и подготовка к оформлению](https://redico.ru/produkciya/home/kislorodnye-otbelivateli-dlya-stirki/)
+- [Как проверить клетки и лежанки для животных](https://redico.ru/produkciya/home/kletki-i-lezhanki-dlya-zhivotnyh/)
+- [Декларация на книжные настенные полки по ТР ТС 025/2012](https://redico.ru/produkciya/home/knizhnye-nastennye-polki/)
 - [Кофейные сервизы — сертификация и испытания](https://redico.ru/produkciya/home/kofeynye-servizy/)
 - [Кофры для одежды — требования к сертификации](https://redico.ru/produkciya/home/kofry-dlya-odezhdy/)
 - [Когтеточки — требования к сертификации](https://redico.ru/produkciya/home/kogtetochki/)
@@ -149,6 +152,3 @@
 - [Наборы кухонных ножей с подставкой — сертификация и испытания материалов](https://redico.ru/produkciya/home/nabory-kuhonnyh-nozhey-s-podstavkoy/)
 - [Наборы кухонных принадлежностей](https://redico.ru/produkciya/home/nabory-kuhonnyh-prinadlezhnostey/)
 - [Наборы настенных полок — декларация и испытания](https://redico.ru/produkciya/home/nabory-nastennyh-polok/)
-- [Наборы пищевых контейнеров — сертификация и испытания](https://redico.ru/produkciya/home/nabory-pischevyh-konteynerov/)
-- [Наборы походной посуды — сертификация и испытания](https://redico.ru/produkciya/home/nabory-pohodnoy-posudy/)
-- [Наборы пуфов — декларация и испытания](https://redico.ru/produkciya/home/nabory-pufov/)

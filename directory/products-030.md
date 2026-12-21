@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Халва узбекская — рецептура, происхождение и декларация](https://redico.ru/produkciya/food/halva-uzbekskaya/)
+- [Халва в шоколаде — состав покрытия и аллергены](https://redico.ru/produkciya/food/halva-v-shokolade/)
+- [Хек мороженый — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/hek-morozhenyy/)
 - [Хинкали — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/hinkali/)
 - [Хлеб безглютеновый — выпеченная матрица и лабораторное подтверждение](https://redico.ru/produkciya/food/hleb-bezglyutenovyy/)
 - [Хлеб бородинский — заварная рецептура и состав по спецификации](https://redico.ru/produkciya/food/hleb-borodinskiy/)
@@ -149,6 +152,3 @@
 - [Креветки мороженые — сертификация, образцы и испытания](https://redico.ru/produkciya/food/krevetki-morozhenye/)
 - [Крупа булгур — обработанная пшеница и размер фракции](https://redico.ru/produkciya/food/krupa-bulgur/)
 - [Декларация на гречневую крупу](https://redico.ru/produkciya/food/krupa-grechnevaya/)
-- [Крупа кукурузная — помол, примеси и требования к сухому продукту](https://redico.ru/produkciya/food/krupa-kukuruznaya/)
-- [Крупа кускус — пшеничная гранула, смесь и маркировка](https://redico.ru/produkciya/food/krupa-kuskus/)
-- [Крупа манная и пшеничная — вид дробления и разграничение ассортимента](https://redico.ru/produkciya/food/krupa-mannaya-i-pshenichnaya/)

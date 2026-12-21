@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Двуокись углерода для пожаротушения — декларация и испытания](https://redico.ru/produkciya/fire/dvuokis-ugleroda-ognetushaschaya/)
+- [Пожарный дыхательный аппарат на сжатом кислороде — сертификация и испытания](https://redico.ru/produkciya/fire/dyhatelnyy-apparat-na-szhatom-kislorode/)
+- [Пожарный дыхательный аппарат со сжатым воздухом — сертификация и испытания](https://redico.ru/produkciya/fire/dyhatelnyy-apparat-so-szhatym-vozduhom/)
 - [Дымовой экран — сертификация и испытания](https://redico.ru/produkciya/fire/dymovoy-ekran/)
 - [Групповой пожарный фонарь — декларация и испытания](https://redico.ru/produkciya/fire/fonar-pozharnyy-gruppovoy/)
 - [Индивидуальный пожарный фонарь — декларация и испытания](https://redico.ru/produkciya/fire/fonar-pozharnyy-individualnyy/)
@@ -149,6 +152,3 @@
 - [Прибор приёмно-контрольный и управления пожарный — сертификация и испытания](https://redico.ru/produkciya/fire/pribor-priemno-kontrolnyy-i-upravleniya-pozharnyy/)
 - [Прибор приёмно-контрольный пожарный — сертификация и испытания](https://redico.ru/produkciya/fire/pribor-priemno-kontrolnyy-pozharnyy/)
 - [Прибор управления оповещением — сертификация и испытания](https://redico.ru/produkciya/fire/pribor-upravleniya-opovescheniem/)
-- [Прибор управления пожарный — сертификация и испытания](https://redico.ru/produkciya/fire/pribor-upravleniya-pozharnyy/)
-- [Прибор управления противодымной вентиляцией — сертификация и испытания](https://redico.ru/produkciya/fire/pribor-upravleniya-protivodymnoy-ventilyaciey/)
-- [Прибор управления установкой пожаротушения — сертификация и испытания](https://redico.ru/produkciya/fire/pribor-upravleniya-ustanovkoy-pozharotusheniya/)

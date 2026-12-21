@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Наборы пищевых контейнеров — сертификация и испытания](https://redico.ru/produkciya/home/nabory-pischevyh-konteynerov/)
+- [Наборы походной посуды — сертификация и испытания](https://redico.ru/produkciya/home/nabory-pohodnoy-posudy/)
+- [Наборы пуфов — декларация и испытания](https://redico.ru/produkciya/home/nabory-pufov/)
 - [Наборы разделочных досок — сертификация и испытания](https://redico.ru/produkciya/home/nabory-razdelochnyh-dosok/)
 - [Наборы стеклянной посуды — сертификация и испытания](https://redico.ru/produkciya/home/nabory-steklyannoy-posudy/)
 - [Наборы столовой посуды](https://redico.ru/produkciya/home/nabory-stolovoy-posudy/)
@@ -149,6 +152,3 @@
 - [Сенсорные дозаторы мыла — сертификат и декларация по типу питания](https://redico.ru/produkciya/home/sensornye-dozatory-myla/)
 - [Сенсорные мусорные вёдра — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/sensornye-musornye-vedra/)
 - [Сертификат ТР ТС 004/2011 и 020/2011 на товары для дома](https://redico.ru/produkciya/home/sertifikat-tr-ts-004-2011-020-2011/)
-- [О продукции](https://redico.ru/produkciya/home/seyfy-i-metallicheskaya-mebel/)
-- [Шампуры — сертификация и испытания](https://redico.ru/produkciya/home/shampury/)
-- [Сертификация шезлонгов](https://redico.ru/produkciya/home/shezlongi/)

@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Варенье малиновое — ягодная доля и режим фасовки](https://redico.ru/produkciya/food/varene-malinovoe/)
+- [Варенье протёртое с сахаром — технология без варки и холодовая цепь](https://redico.ru/produkciya/food/varene-protertoe-s-saharom/)
+- [Варенье вишнёвое — косточки и характеристики партии](https://redico.ru/produkciya/food/varene-vishnevoe/)
 - [Варенец — декларация, пробы и протокол](https://redico.ru/produkciya/food/varenec/)
 - [Вареники — декларация, пробы и протокол](https://redico.ru/produkciya/food/vareniki/)
 - [Вермишель — сырьё, варка и отбор](https://redico.ru/produkciya/food/vermishel/)
@@ -149,6 +152,3 @@
 - [Трёхходовой кран — сертификация и испытания](https://redico.ru/produkciya/gostr/kran-trehhodovoy/)
 - [Кружка керамическая — декларация ГОСТ Р (ПП РФ 2425)](https://redico.ru/produkciya/gostr/kruzhka-keramicheskaya/)
 - [Крышка для посуды — требования и декларация ГОСТ Р (ПП РФ 2425)](https://redico.ru/produkciya/gostr/kryshka-dlya-posudy/)
-- [Кухонный ковш — декларация и оформление](https://redico.ru/produkciya/gostr/kuhonnyy-kovsh/)
-- [Кувшин стеклянный — декларация и оформление](https://redico.ru/produkciya/gostr/kuvshin-steklyannyy/)
-- [Пластмассовая садовая лейка — сертификация и испытания](https://redico.ru/produkciya/gostr/leyka-sadovaya-plastmassovaya/)

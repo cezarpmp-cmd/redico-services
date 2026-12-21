@@ -66,6 +66,7 @@
 - [Видеорегистратор NVR абонентский — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/videoregistrator-nvr-abonentskiy/)
 - [Видеорегистратор NVR — сертификация при ввозе](https://redico.ru/produkciya/notif/videoregistrator-nvr/)
 - [Видеорегистратор с SIM-картой: декларация связи и ввоз](https://redico.ru/produkciya/svyaz/videoregistrator-s-sim-kartoy/)
+- [Видеорегистратор с Wi-Fi и дальностью до 400 м. Нужна ли нотификация?](https://redico.ru/enciklopediya-sertifikacii-produkcii/videoregistrator-wi-fi-do-400-m-notifikaciya-na-modul/)
 - [Виды разрешительных документов: указатель с разграничением и порядком получения](https://redico.ru/enciklopediya-sertifikacii-produkcii/ukazatel-po-vidam-razreshitelnyh-dokumentov/)
 - [Внешний SSD с аппаратным шифрованием — сертификация при ввозе](https://redico.ru/produkciya/notif/vneshniy-ssd-s-apparatnym-shifrovaniem/)
 - [Входит ли оборудование в перечень средств связи (ПП № 113 и № 1387): как проверить по функции, коду ТН ВЭД и описанию](https://redico.ru/enciklopediya-sertifikacii-produkcii/vhodit-li-oborudovanie-v-perechen-pp-1387-kak-proverit/)
@@ -151,4 +152,3 @@
 - [Моноблок — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/monoblok/)
 - [Морская УКВ-радиостанция — требования к радиоэлектронному устройству](https://redico.ru/produkciya/notif/morskaya-ukv-radiostanciya/)
 - [Настольный компьютер — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/nastolnyy-kompyuter/)
-- [Нотификация OEM под своим брендом: как сверить изготовителя и модель](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-oem-svoy-brend-izgotovitel-model/)

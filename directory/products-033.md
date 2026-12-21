@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Смеси безглютеновые для выпечки — состав смеси и подтверждение заявления о глютене](https://redico.ru/produkciya/food/smesi-bezglyutenovye-dlya-vypechki/)
+- [Смеси для выпечки — сухая рецептура и отдельные добавки](https://redico.ru/produkciya/food/smesi-dlya-vypechki/)
+- [Смеси молочные начальные для детского питания — СГР, образцы и маркировка](https://redico.ru/produkciya/food/smesi-molochnye-nachalnye-dlya-detskogo-pitaniya/)
 - [Смеси овощные замороженные — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/smesi-ovoschnye-zamorozhennye/)
 - [Смеси приправ сухие — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/smesi-priprav-suhie/)
 - [Сметана 10 % — декларация, пробы и протокол](https://redico.ru/produkciya/food/smetana-10/)
@@ -149,6 +152,3 @@
 - [Варенье из фейхоа — плодовый состав, обработка и хранение](https://redico.ru/produkciya/food/varene-iz-feyhoa/)
 - [Варенье из сосновых шишек — декларация и испытания](https://redico.ru/produkciya/food/varene-iz-sosnovyh-shishek/)
 - [Варенье клубничное — варка, фасовка и маркировка](https://redico.ru/produkciya/food/varene-klubnichnoe/)
-- [Варенье малиновое — ягодная доля и режим фасовки](https://redico.ru/produkciya/food/varene-malinovoe/)
-- [Варенье протёртое с сахаром — технология без варки и холодовая цепь](https://redico.ru/produkciya/food/varene-protertoe-s-saharom/)
-- [Варенье вишнёвое — косточки и характеристики партии](https://redico.ru/produkciya/food/varene-vishnevoe/)

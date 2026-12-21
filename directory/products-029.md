@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Прибор управления пожарный — сертификация и испытания](https://redico.ru/produkciya/fire/pribor-upravleniya-pozharnyy/)
+- [Прибор управления противодымной вентиляцией — сертификация и испытания](https://redico.ru/produkciya/fire/pribor-upravleniya-protivodymnoy-ventilyaciey/)
+- [Прибор управления установкой пожаротушения — сертификация и испытания](https://redico.ru/produkciya/fire/pribor-upravleniya-ustanovkoy-pozharotusheniya/)
 - [Прицеп пожарный — сертификация и оформление](https://redico.ru/produkciya/fire/pricep-pozharnyy/)
 - [Привод клапана противодымной вентиляции — сертификация и оформление](https://redico.ru/produkciya/fire/privod-klapana-protivodymnoy-ventilyacii/)
 - [Дымогазонепроницаемая противопожарная дверь — сертификация и испытания](https://redico.ru/produkciya/fire/protivopozharnaya-dver-dymogazonepronicaemaya/)
@@ -149,6 +152,3 @@
 - [Халва подсолнечная — семена, жировая фаза и маркировка](https://redico.ru/produkciya/food/halva-podsolnechnaya/)
 - [Халва с изюмом — сухофрукты и выбор образца](https://redico.ru/produkciya/food/halva-s-izyumom/)
 - [Халва тахинная — кунжут и контроль сырья](https://redico.ru/produkciya/food/halva-tahinnaya/)
-- [Халва узбекская — рецептура, происхождение и декларация](https://redico.ru/produkciya/food/halva-uzbekskaya/)
-- [Халва в шоколаде — состав покрытия и аллергены](https://redico.ru/produkciya/food/halva-v-shokolade/)
-- [Хек мороженый — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/hek-morozhenyy/)

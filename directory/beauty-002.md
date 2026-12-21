@@ -2,6 +2,7 @@
 
 [Все страницы раздела](beauty.md) · [Навигатор](README.md)
 
+- [Одна декларация на духи: как включить ароматы и объёмы](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-parfyumeriya-aromaty-i-obemy/)
 - [Органайзер для косметики — сертификация и оформление](https://redico.ru/produkciya/cosm/organayzer-dlya-kosmetiki/)
 - [Отбор проб косметики по ГОСТ 29188.0-2014](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-29188-0-2014-otbor-prob-kosmetiki/)
 - [Отказное письмо на косметику и парфюмерию](https://redico.ru/produkciya/cosm/otkaznoe-pismo/)

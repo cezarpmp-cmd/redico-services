@@ -29,6 +29,7 @@
 - [Геосинтетика, геотекстиль, стеклосетка и материалы для укрепления грунтов: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-geosinteticheskih-materialov/)
 - [Государственная регистрация производственных объектов по ТР ТС 021](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-021-gosregistraciya-proizvodstvennyh-obektov/)
 - [Гребешки морские мороженые — сертификация, образцы и испытания](https://redico.ru/produkciya/food/grebeshki-morskie-morozhenye/)
+- [Декларация ТР ТС 015/2011 на агропродукцию и корма](https://redico.ru/produkciya/agro/deklaraciya-tr-ts-015-2011/)
 - [Декларация и проверка требований](https://redico.ru/produkciya/agro/podsolnechnik/)
 - [Декларация на вино с защищённым наименованием места происхождения](https://redico.ru/produkciya/food/vino-zaschischennogo-naimenovaniya-mesta-proishozhdeniya/)
 - [Декларация на граппу](https://redico.ru/produkciya/food/grappa/)
@@ -151,4 +152,3 @@
 - [Сертификация услуг и систем менеджмента](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-uslug/)
 - [Система капельного полива — проверка и отказное письмо](https://redico.ru/produkciya/agro/sistemy-kapelnogo-poliva/)
 - [Сметана деревенская — декларация, пробы и протокол](https://redico.ru/produkciya/food/smetana-derevenskaya/)
-- [Состав жировой фазы молока по ГОСТ Р 70238-2022](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-r-70238-2022-sostav-zhirovoy-fazy-moloka/)

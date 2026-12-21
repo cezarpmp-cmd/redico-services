@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Противокражные ворота — сертификация, условия и оформление](https://redico.ru/produkciya/elec/protivokrazhnye-vorota/)
+- [Проточный водонагреватель](https://redico.ru/produkciya/elec/protochnyy-vodonagrevatel/)
+- [Термостойкий провод РКГМ — сертификация, маркировка и испытания](https://redico.ru/produkciya/elec/provod-rkgm/)
 - [Проводной видеодомофон — сертификация и оформление](https://redico.ru/produkciya/elec/provodnoy-videodomofon/)
 - [Проводные наушники — сертификация, условия и оформление](https://redico.ru/produkciya/elec/provodnye-naushniki/)
 - [Прожекторы — декларация на осветительное изделие](https://redico.ru/produkciya/elec/prozhektory/)
@@ -126,7 +129,7 @@
 - [Техника для дома →](https://redico.ru/produkciya/elec/tehnika-dlya-doma/)
 - [Техника для ванной и постирочной](https://redico.ru/produkciya/elec/tehnika-dlya-vannoy/)
 - [Телескопическая кухонная вытяжка](https://redico.ru/produkciya/elec/teleskopicheskaya-kuhonnaya-vytyazhka/)
-- [/produkciya/elec/televizionnyy-tyuner/](https://redico.ru/produkciya/elec/televizionnyy-tyuner/)
+- [Телевизионный тюнер для эфирного и спутникового приёма](https://redico.ru/produkciya/elec/televizionnyy-tyuner/)
 - [Сертификация телевизора 4K — подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/televizor-4k/)
 - [Телевизор 8K — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/televizor-8k/)
 - [Телевизор LED](https://redico.ru/produkciya/elec/televizor-led/)
@@ -149,6 +152,3 @@
 - [Испытания и поверка тестера изоляции](https://redico.ru/produkciya/elec/tester-izolyacii/)
 - [Точка доступа Wi-Fi — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/tochka-dostupa-wi-fi/)
 - [О продукции](https://redico.ru/produkciya/elec/tochki-dostupa/)
-- [Сертификация и поверка токовых клещей](https://redico.ru/produkciya/elec/tokovye-kleschi/)
-- [Торговая электроника и терминалы](https://redico.ru/produkciya/elec/torgovaya-elektronika-i-terminaly/)
-- [Торговые весы с печатью этикеток — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/torgovye-vesy-s-pechatyu-etiketok/)

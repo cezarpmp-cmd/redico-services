@@ -78,6 +78,7 @@
 - [Как испытать школьные нотные тетради и альбомы для черчения](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-shkolnyh-tetradey-i-albomov-dlya-chercheniya/)
 - [Как испытывают детские зубные щётки и массажёры для дёсен](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-zubnyh-shchetok-i-massazherov-dlya-desen/)
 - [Как подобрать документы на химическую продукцию](https://redico.ru/produkciya/chem/himicheskaya-produkciya-podbor-formy-sertifikacii-po-opisaniyu/)
+- [Как сверить госрегистрацию пестицида и декларацию по пункту 9.1 ПП РФ № 2425](https://redico.ru/enciklopediya-sertifikacii-produkcii/pesticidy-registraciya-i-deklaraciya-9-1/)
 - [Кальцинированная сода техническая — сертификация и испытания](https://redico.ru/produkciya/chem/kalcinirovannaya-soda-tehnicheskaya/)
 - [Канистра для химических составов — совместимость с жидкостью и прокладкой](https://redico.ru/produkciya/pack/kanistra-dlya-himicheskih-sostavov/)
 - [Канистра для химической продукции — поставка и декларация по виду груза](https://redico.ru/produkciya/pack/kanistra-dlya-himicheskoy-produkcii/)
@@ -151,4 +152,3 @@
 - [Растворитель чистый для анализа — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-chistyy-dlya-analiza/)
 - [Реагент для бассейнов — сертификация по назначению](https://redico.ru/produkciya/chem/reagent-dlya-basseynov/)
 - [Реагенты для анализаторов — регистрация и сертификация](https://redico.ru/produkciya/med/reagenty-dlya-analizatorov/)
-- [Реагенты для водоподготовки](https://redico.ru/produkciya/chem/reagenty-dlya-vodopodgotovki-karty/)

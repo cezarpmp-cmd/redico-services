@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Оливки и маслины ассорти консервированные — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/olivki-i-masliny-assorti-konservirovannye/)
+- [Оливки и маслины без косточки — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/olivki-i-masliny-bez-kostochki/)
+- [Оливки и маслины с косточкой — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/olivki-i-masliny-s-kostochkoy/)
 - [Оливки, маслины и корнишоны консервированные — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/olivki-masliny-i-kornishony-konservirovannye/)
 - [Орех грецкий — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/oreh-greckiy/)
 - [Орех кедровый — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/oreh-kedrovyy/)
@@ -149,6 +152,3 @@
 - [Сухие сливки — сухие молочные сливки и порошковые смеси](https://redico.ru/produkciya/food/slivki-suhie/)
 - [Взбитые сливки — взбитые сливки и аэрозольное исполнение](https://redico.ru/produkciya/food/slivki-vzbitye/)
 - [Смесь прованских трав — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/smes-provanskih-trav/)
-- [Смеси безглютеновые для выпечки — состав смеси и подтверждение заявления о глютене](https://redico.ru/produkciya/food/smesi-bezglyutenovye-dlya-vypechki/)
-- [Смеси для выпечки — сухая рецептура и отдельные добавки](https://redico.ru/produkciya/food/smesi-dlya-vypechki/)
-- [Смеси молочные начальные для детского питания — СГР, образцы и маркировка](https://redico.ru/produkciya/food/smesi-molochnye-nachalnye-dlya-detskogo-pitaniya/)

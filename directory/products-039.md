@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [О продукции](https://redico.ru/produkciya/home/seyfy-i-metallicheskaya-mebel/)
+- [Шампуры — сертификация и испытания](https://redico.ru/produkciya/home/shampury/)
+- [Сертификация шезлонгов](https://redico.ru/produkciya/home/shezlongi/)
 - [Декларация на шкафы для прихожей по ТР ТС 025/2012](https://redico.ru/produkciya/home/shkafy-dlya-prihozhey/)
 - [Декларация на шкафы-галошницы по ТР ТС 025/2012](https://redico.ru/produkciya/home/shkafy-galoshnicy/)
 - [Шкафы-зеркала](https://redico.ru/produkciya/home/shkafy-zerkala/)
@@ -149,6 +152,3 @@
 - [Вазы бетонные — требования к сертификации](https://redico.ru/produkciya/home/vazy-betonnye/)
 - [Вазы декоративные — требования к сертификации](https://redico.ru/produkciya/home/vazy-dekorativnye/)
 - [Вазы для сухоцветов — требования к сертификации](https://redico.ru/produkciya/home/vazy-dlya-suhocvetov/)
-- [Вазы керамические — требования к сертификации](https://redico.ru/produkciya/home/vazy-keramicheskie/)
-- [Вазы металлические — требования к сертификации](https://redico.ru/produkciya/home/vazy-metallicheskie/)
-- [Вазы напольные — требования к сертификации](https://redico.ru/produkciya/home/vazy-napolnye/)

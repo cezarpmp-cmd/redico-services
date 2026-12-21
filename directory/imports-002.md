@@ -2,6 +2,8 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Ввоз ОРВ и ГФУ](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-ozonorazrushayushchih-i-gfu/)
+- [Ввоз РЭС и ВЧУ в ЕАЭС: как определить комплект документов](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-res-i-vchu/)
 - [Ввоз РЭС и ВЧУ в условиях, отличных от импорта](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-res-otlichnyy-ot-importa/)
 - [Ввоз РЭС и ВЧУ для ремонта в ЕАЭС с обратным вывозом](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-res-vchu-dlya-remonta-i-obratnogo-vyvoza/)
 - [Ввоз РЭС и ВЧУ физическими лицами для личного пользования](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-res-vchu-fizlicami/)
@@ -89,7 +91,7 @@
 - [Возврат РЭС и ВЧУ после ремонта за рубежом](https://redico.ru/enciklopediya-sertifikacii-produkcii/reimport-res-vchu-posle-remonta/)
 - [Возврат таможенных платежей](https://redico.ru/enciklopediya-sertifikacii-produkcii/vozvrat-tamozhennyh-platezhey/)
 - [Воздушные души для чистых помещений: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vozdushnye-dushi-dlya-chistyh-pomeshcheniy/)
-- [Войлок и фетр: какие документы нужны на материалы для рукоделия и технические полотна](https://redico.ru/enciklopediya-sertifikacii-produkcii/voylok-i-fetr-dokumenty/)
+- [Воздушный клапан для выпуска и впуска воздуха на трубопроводе](https://redico.ru/produkciya/equip/vozdushnyy-klapan-truboprovoda/)
 - [Восстановленные (refurbished) смартфоны и ноутбуки: документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/vosstanovlennye-smartfony-i-noutbuki-refurbished-dokumenty/)
 - [Временный ввоз РЭС и ВЧУ](https://redico.ru/enciklopediya-sertifikacii-produkcii/vremennyy-vvoz-res-i-vchu/)
 - [Временный ввоз товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/vremennyy-vvoz-tovarov/)
@@ -150,5 +152,3 @@
 - [Декларация на взрослые галстуки, галстуки-бабочки и платки в наборе](https://redico.ru/enciklopediya-sertifikacii-produkcii/galstuki-babochki-i-platki-v-nabore/)
 - [Декларация на готовый кладочный раствор М100 и М150](https://redico.ru/produkciya/build/gotovyy-kladochnyy-rastvor/)
 - [Декларация на косметички и несессеры: документы для продажи и ввоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kosmetichek/)
-- [Декларация на партию по схеме 4д (ТР ТС 004): нужна ли ГТД](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-4d-tr-ts-004-nuzhna-li-dt/)
-- [Декларация на перец: свежий, сушёный и переработанный](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-perec-po-vidam/)
