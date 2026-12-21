@@ -59,6 +59,19 @@ class FixtureHTTPS(HTTPSHandler):
 
 
 class ProductTests(unittest.TestCase):
+    def test_description_with_identifier_uses_clean_lead_from_same_response(self):
+        body = document().replace(DESCRIPTION, "Уточните код продукции 1234567890 по документам.")
+        body = body.replace("</body>", '<main><section class="gt-hero"><aside><p>Стоимость и сроки работ рассчитываются отдельно.</p></aside><p>'
+                            + DESCRIPTION + '</p></section></main></body>')
+        self.assertEqual(self.fetch({CARD: reply(body=body)})["summary"], DESCRIPTION)
+        self.assertEqual(self.transport.requested, [CARD])
+
+    def test_no_contact_data_or_other_product_schema_as_fallback(self):
+        schema = ('<script type="application/ld+json">{"@type":"Product","url":"' + OTHER_CARD
+                  + '","description":"' + DESCRIPTION + '"}</script>')
+        body = document(schema).replace(DESCRIPTION, "Пишите нам по адресу contact@example.org", 1)
+        self.assertEqual(self.fetch({CARD: reply(body=body)})["summary"], "")
+
     def fetch(self, replies, url=CARD):
         self.transport = FixtureHTTPS(replies)
         with patch.object(enrich, "time") as clock, patch.object(
@@ -339,6 +352,56 @@ class ImportTests(unittest.TestCase):
         with self.assertRaises(FileNotFoundError):
             enrich.run()
         self.fetch.assert_not_called()
+
+    def test_fill_only_missing_summary_without_counting_a_new_card(self):
+        self.directory(OTHER_CARD)
+        blank = dict(self.existing, summary="", note="keep")
+        render.dump("product-pages", {CARD: self.existing, OTHER_CARD: blank})
+        self.fetch.return_value = self.new
+        log = self.run_import()
+        self.fetch.assert_called_once_with(OTHER_CARD)
+        self.assertEqual(render.read("product-pages"), {
+            CARD: self.existing, OTHER_CARD: dict(blank, summary=DESCRIPTION, observed_on="2026-12-20"),
+        })
+        stats = render.read("product-progress")
+        self.assertEqual((stats["batch"], stats["batch_backfilled"], stats["target_without_summary"]), (0, 1, 0))
+        self.assertIn("backfilled=1 pending=0", log)
+        self.fetch.reset_mock()
+        self.run_import()
+        self.fetch.assert_not_called()
+
+    def test_empty_summary_gets_a_delayed_retry_even_after_initial_add(self):
+        self.directory(OTHER_CARD)
+        self.fetch.return_value = dict(self.new, summary="")
+        self.run_import()
+        self.assertEqual(render.read("product-retry"), {OTHER_CARD: "2026-12-27"})
+        self.assertEqual(render.read("product-progress")["target_without_summary"], 1)
+        self.fetch.reset_mock()
+        self.run_import()
+        self.fetch.assert_not_called()
+        self.now += timedelta(days=7)
+        self.fetch.return_value = self.new
+        self.run_import()
+        self.fetch.assert_called_once_with(OTHER_CARD)
+        self.assertEqual(render.read("product-retry"), {})
+        self.assertEqual(render.read("product-pages")[OTHER_CARD]["summary"], DESCRIPTION)
+
+    def test_new_card_first_and_never_request_cards_outside_active_queue(self):
+        self.directory(OTHER_CARD)
+        excluded = SECTION + "archive/"
+        blank = dict(self.existing, summary="")
+        render.dump("product-pages", {CARD: blank, excluded: blank})
+        self.fetch.return_value = self.new
+        with patch.object(enrich, "BATCH_SIZE", 1):
+            self.run_import()
+        self.fetch.assert_called_once_with(OTHER_CARD)
+        self.fetch.reset_mock()
+        self.fetch.side_effect = enrich.ProductRejected("http_429", status=429, retry_after="3600")
+        self.run_import()
+        self.fetch.assert_called_once_with(CARD)
+        self.assertEqual(render.read("product-pages")[CARD], blank)
+        self.assertEqual(render.read("product-pages")[excluded], blank)
+        self.assertEqual(render.read("product-backoff")["reason"], "http_429")
 
 
 if __name__ == "__main__":

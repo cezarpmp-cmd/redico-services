@@ -13,8 +13,8 @@ from urllib.error import HTTPError
 from urllib.parse import urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from library_sources import BACKOFF_HTTP, UNAVAILABLE_TITLE, noindex
-from library_sync import clean, optional
+from library_sources import BACKOFF_HTTP, UNAVAILABLE_TITLE, PageText, noindex
+from library_sync import checked_summary, clean, optional
 from render import ROOT, dump, read
 from sync_redico import HOME, HOST, MAX_BYTES, UA
 
@@ -90,6 +90,12 @@ def link_canonicals(headers):
             for name, quoted, unquoted in LINK_PARAM.findall(parameters):
                 if name.lower() == "rel" and "canonical" in (quoted or unquoted).lower().split():
                     yield href
+
+
+class ProductFields(PageText):
+    # The product lead is inside the hero. PageText excludes pricing asides,
+    # forms, navigation and hidden elements even within this scope.
+    EDITORIAL = PageText.EDITORIAL | {"gt-hero"}
 
 
 class Product(HTMLParser):
@@ -175,7 +181,19 @@ def read_product(response, expected_url):
     if not 4 <= len(title) <= 230:
         raise ProductRejected("invalid_h1", status=status)
     description = clean(page.description)
-    return {"title": title, "summary": description if 25 <= len(description) <= 550 else ""}
+    if not 25 <= len(description) <= 550:
+        # Reuse the validated response. Never bypass the contact and ID filter
+        # just because the description contains a possible commodity code.
+        description = ""
+        fields = ProductFields()
+        fields.feed(body)
+        fields.close()
+        for _, candidate in fields.candidates(expected_url):
+            fallback = clean(checked_summary(candidate, title))
+            if 25 <= len(fallback) <= 550:
+                description = fallback
+                break
+    return {"title": title, "summary": description}
 
 
 def product(url):
@@ -277,7 +295,7 @@ def render_products(folder, records, targets, added, progress):
     return groups, batch_counts, pending_counts
 
 
-def publish_products(records, targets, added, errors):
+def publish_products(records, targets, added, errors, backfilled=()):
     got = len(added)
     dump('product-last-batch', [dict(url=url, **records[url]) for url in added])
     folder=ROOT/'products';folder.mkdir(exist_ok=True)
@@ -289,6 +307,8 @@ def publish_products(records, targets, added, errors):
             i=s.index('- [');p.write_text(s[:i]+'- [Товарные карточки с сайта](products/README.md) · [Ход заполнения](data/product-progress.json)\n'+s[i:])
     stats=dict(updated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),workflow_run_id=os.getenv("GITHUB_RUN_ID"),batch=got,batch_with_summary=sum(bool(records[u]["summary"]) for u in added),total=len(records),with_summary=sum(bool(x['summary']) for x in records.values()),remaining=len(targets-records.keys()),retry=len(errors),groups=len(groups))
     stats['target_count']=len(targets)
+    stats['batch_backfilled']=len(backfilled)
+    stats['target_without_summary']=sum(not records[url]['summary'] for url in targets & records.keys())
     stats['completed_percent']=progress
     stats['batch_by_category']=dict(sorted(batch_counts.items()))
     stats['remaining_by_category']=dict(sorted(pending_counts.items()))
@@ -301,7 +321,12 @@ def publish_products(records, targets, added, errors):
         history[stats['workflow_run_id']]={k:stats[k] for k in ('updated_at','batch','batch_with_summary','total','remaining','retry')}
         dump('product-history',history)
     published_msk=datetime.fromisoformat(stats['updated_at']).astimezone(timezone(timedelta(hours=3))).strftime('%d.%m.%Y %H:%M')
-    latest=['# Последняя партия товарных карточек','','[Каталог](README.md) · [JSON](../data/product-last-batch.json) · [Прогресс](../data/product-progress.json) · [История выгрузок](../data/product-history.json) · [Повторная проверка](../data/product-retry.json)','',f'Добавлено {got} карточек. С описанием — {stats["batch_with_summary"]}. Категорий — {len(batch_counts)}. Время выгрузки — {published_msk} МСК.','',f'Заполнено {stats["target_count"] - stats["remaining"]} из {stats["target_count"]} карточек очереди ({stats["completed_percent"]}%). Вне очереди сохранено {stats["total"] - stats["target_count"] + stats["remaining"]} карточек. Осталось {stats["remaining"]}. Отложено до повторной проверки — {stats["retry"]}.','']
+    latest=['# Последняя партия товарных карточек','','[Каталог](README.md) · [JSON](../data/product-last-batch.json) · [Прогресс](../data/product-progress.json) · [История выгрузок](../data/product-history.json) · [Повторная проверка](../data/product-retry.json)','',f'Новых карточек — {got}. С описанием — {stats["batch_with_summary"]}. Категорий — {len(batch_counts)}. Время выгрузки — {published_msk} МСК.','',f'Заполнено {stats["target_count"] - stats["remaining"]} из {stats["target_count"]} карточек очереди ({stats["completed_percent"]}%). Вне очереди сохранено {stats["total"] - stats["target_count"] + stats["remaining"]} карточек. Осталось {stats["remaining"]}. Отложено до повторной проверки — {stats["retry"]}.','']
+    latest.extend([f'Карточек очереди без аннотации — {stats["target_without_summary"]}. Дополнено прежних карточек — {len(backfilled)}.', ''])
+    if backfilled:
+        latest.extend(['## Дополненные карточки', ''])
+        latest.extend(f'- [{records[url]["title"]}]({url})' for url in sorted(backfilled))
+        latest.append('')
     labels={x['url']:x['name'] for x in read('hubs')}
     current=None
     for u in sorted(added,key=lambda url:(urlsplit(url).path.split('/')[2],records[url]['title'].casefold())):
@@ -325,13 +350,14 @@ def run():
         url for row in read("directory") if row["section"] == "products" and not row["in_library"]
         if (url := product_url(row["url"]))
     }
-    pending = targets - records.keys()
+    incomplete = {url for url in targets & records.keys() if not records[url]["summary"].strip()}
+    pending = (targets - records.keys()) | incomplete
     previous_errors = optional("product-retry", {})
     errors = {url: date for url, date in previous_errors.items() if url in pending}
     due = {url: retry_time(date) for url, date in errors.items()}
     queue = sorted(
         (url for url in pending if due.get(url, started_at) <= started_at),
-        key=lambda url: (url in due, due.get(url, started_at), url.split("/")[-2], url),
+        key=lambda url: (url in incomplete, url in due, due.get(url, started_at), url.split("/")[-2], url),
     )
     previous_backoff = optional("product-backoff", {})
     backoff = {}
@@ -340,6 +366,7 @@ def run():
 
     LOG.info("Import started existing=%d pending=%d due=%d", len(records), len(pending), len(queue))
     added = {}
+    backfilled = {}
     reasons = Counter()
     checked = 0
     consecutive_transient = 0
@@ -363,10 +390,19 @@ def run():
             reason = "timeout" if isinstance(cause, TimeoutError) else "transport_error"
             rejection = ProductRejected(reason, detail=type(cause).__name__)
         else:
-            added[url] = dict(item, observed_on=day)
-            errors.pop(url, None)
+            if url not in records:
+                added[url] = dict(item, observed_on=day)
+            elif item["summary"].strip():
+                # Only fill an empty field. Keep the published title and any
+                # additional fields that the importer does not own.
+                backfilled[url] = dict(records[url], summary=item["summary"], observed_on=day)
+            if item["summary"].strip():
+                errors.pop(url, None)
+            else:
+                errors[url] = (started_at.astimezone(MOSCOW).date() + PAGE_RETRY).isoformat()
+                reasons["empty_summary"] += 1
             consecutive_transient = 0
-            if len(added) % 25 == 0:
+            if checked % 25 == 0:
                 LOG.info("Import in progress checked=%d added=%d", checked, len(added))
             continue
 
@@ -400,14 +436,17 @@ def run():
     if backoff != previous_backoff:
         save_state("product-backoff", backoff)
 
-    if added:
+    if added or backfilled:
         if records.keys() & added.keys():
             raise RuntimeError("The new batch overlaps published product URLs")
-        publish_products(records | added, targets, added, errors)
+        if not backfilled.keys() <= incomplete:
+            raise RuntimeError("Cannot replace a published product summary")
+        publish_products(records | added | backfilled, targets, added, errors, backfilled)
+    annotated = sum(bool(item["summary"]) for item in added.values())
     LOG.info(
-        "Import finished checked=%d added=%d annotated=%d pending=%d retries=%d stop=%s rejected=%s",
-        checked, len(added), sum(bool(item["summary"]) for item in added.values()),
-        len(pending) - len(added), len(errors), stop, dict(sorted(reasons.items())),
+        "Import finished checked=%d added=%d annotated=%d backfilled=%d pending=%d retries=%d stop=%s rejected=%s",
+        checked, len(added), annotated, len(backfilled),
+        len(pending) - annotated - len(backfilled), len(errors), stop, dict(sorted(reasons.items())),
     )
 
 
