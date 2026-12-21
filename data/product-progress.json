@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-20T11:11:29+00:00",
-  "workflow_run_id": "50617499070",
-  "batch": 10,
-  "batch_with_summary": 10,
-  "total": 8614,
-  "with_summary": 8603,
+  "updated_at": "2026-12-21T16:18:20+00:00",
+  "workflow_run_id": "50843773631",
+  "batch": 31,
+  "batch_with_summary": 31,
+  "total": 8645,
+  "with_summary": 8634,
   "remaining": 0,
   "retry": 0,
   "groups": 22,
-  "target_count": 7858,
+  "target_count": 7877,
   "completed_percent": 100.0,
   "batch_by_category": {
-    "elec": 2,
-    "equip": 7,
+    "elec": 3,
+    "kids": 27,
     "tools": 1
   },
   "remaining_by_category": {}
