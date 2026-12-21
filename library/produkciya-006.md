@@ -144,7 +144,7 @@
 
 ## [СГР Роспотребнадзора на косметику и парфюмерию](https://redico.ru/produkciya/cosm/sgr-rospotrebnadzora/)
 
-
+Для оформления СГР в России проверьте статус заявителя, перечень названий и комплект доказательств по статье 6 ТР ТС 009/2011.
 
 ## [Перечень для СГР](https://redico.ru/produkciya/cosm/sgr-tr-ts-009-2011/)
 
@@ -256,7 +256,7 @@
 
 ## [Спрей от выпадения волос](https://redico.ru/produkciya/cosm/sprey-ot-vypadeniya-volos/)
 
-
+Спрей от выпадения волос. Уточните, какой эффект измерял производитель — уменьшение ломкости стержня или сокращение числа выпавших волос.
 
 ## [Солнцезащитный спрей](https://redico.ru/produkciya/cosm/sprey-solncezaschitnyy/)
 
@@ -344,7 +344,7 @@
 
 ## [Детское средство для интимной гигиены](https://redico.ru/produkciya/cosm/sredstvo-dlya-intimnoy-gigieny-detskoe/)
 
-
+Детское средство для интимной гигиены. Проверьте возрастную отметку и точность описания наружного ухода. Что нужно для СГР в России.
 
 ## [Мужское средство для укладки волос](https://redico.ru/produkciya/cosm/sredstvo-dlya-ukladki-volos-muzhskoe/)
 

@@ -2,9 +2,57 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [О продукции](https://redico.ru/produkciya/notif/indukcionnaya-plita/)
+
+Индукционная плита. Сертификат ЕАЭС на бытовой прибор и проверка условий ввоза ВЧУ. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
+
+## [Криптомаршрутизатор](https://redico.ru/produkciya/notif/kriptomarshrutizator/)
+
+
+
+## [Криптошлюз](https://redico.ru/produkciya/notif/kriptoshlyuz/)
+
+
+
+## [Лицензия ФСБ на радиооборудование](https://redico.ru/produkciya/notif/licenziya-fsb/)
+
+
+
+## [О продукции](https://redico.ru/produkciya/notif/mediakonverter/)
+
+
+
+## [Оптические и тепловизионные приборы](https://redico.ru/produkciya/notif/opticheskie-i-teplovizionnye-pribory/)
+
+Оптические и тепловизионные приборы. Для проверки необходимости нотификации укажите модель, версию ПО, функции шифрования и состав поставки.
+
+## [Отказное письмо на радиооборудование](https://redico.ru/produkciya/notif/otkaznoe-pismo/)
+
+
+
+## [Промышленный маршрутизатор](https://redico.ru/produkciya/notif/promyshlennyy-marshrutizator/)
+
+
+
+## [Радиочастотный чип для маркировки животных](https://redico.ru/produkciya/notif/radiochastotnyy-chip-dlya-markirovki-zhivotnyh/)
+
+
+
+## [Разрешение на ввоз РЭС и ВЧУ на радиооборудование](https://redico.ru/produkciya/notif/razreshenie-na-vvoz-res-i-vchu/)
+
+
+
+## [Сертификат ССС на радиооборудование](https://redico.ru/produkciya/notif/sertifikat-sss/)
+
+Сертификат ССС на радиооборудование — когда требуется. Для расчёта нужны модель, техническое описание, радиомодули, используемые функции и состав партии.
+
+## [Шлюз LoRaWAN](https://redico.ru/produkciya/notif/shlyuz-lorawan/)
+
+карточка оборудования связи и применимости документов.
+
 ## [О продукции](https://redico.ru/produkciya/notif/sistema-hraneniya-dannyh/)
 
-
+Система хранения данных. По документации уточните, шифрует ли контроллер весь том или защиту обеспечивает сам накопитель.
 
 ## [Система подавления сигналов дронов](https://redico.ru/produkciya/notif/sistema-podavleniya-signalov-dronov/)
 
@@ -64,7 +112,7 @@
 
 ## [Баночка для косметики](https://redico.ru/produkciya/pack/banochka-dlya-kosmeticheskoy-produkcii/)
 
-
+Как испытать баночку для крема или геля перед оформлением декларации. Проверяем крышку, вкладыш, резьбу и герметичность представленной сборки.
 
 ## [Барьерная пищевая плёнка](https://redico.ru/produkciya/pack/barernaya-pischevaya-plenka/)
 
@@ -76,11 +124,11 @@
 
 ## [Бумажные стаканы](https://redico.ru/produkciya/pack/bumazhnye-stakany/)
 
-
+Декларация на бумажные стаканы для напитков. Как проверяют покрытие, боковой и донный шов, край и совместимость крышки. ТР ТС 005/2011. Смета и срок по программе испытаний.
 
 ## [Бумажный крафт-пакет](https://redico.ru/produkciya/pack/bumazhnyy-kraft-paket/)
 
-
+Уточните, есть ли у крафт-пакета барьерное покрытие и какая сторона соприкасается с товаром. Декларация с протоколом — 22 500 ₽.
 
 ## [Бумажный мешок](https://redico.ru/produkciya/pack/bumazhnyy-meshok/)
 
@@ -104,7 +152,7 @@
 
 ## [Оформление декларации на упаковку — схемы и документы](https://redico.ru/produkciya/pack/deklaraciya-tr-ts-005-2011/)
 
-
+Руководство по декларированию упаковки по ТР ТС 005/2011. Как определить схему, подготовить материалы для заявки и выбрать испытания.
 
 ## [Цена декларации на упаковку и дополнительных протоколов](https://redico.ru/produkciya/pack/dokumenty-i-ceny/)
 
@@ -160,7 +208,7 @@
 
 ## [Картонная коробка](https://redico.ru/produkciya/pack/kartonnaya-korobka/)
 
-
+Укажите марку картона, конструкцию замка и содержание коробки. Для пищевой продукции уточните внутреннюю обёртку. Декларация с протоколом — 22 500 ₽.
 
 ## [Картонные подложки для тортов](https://redico.ru/produkciya/pack/kartonnye-podlozhki-dlya-tortov/)
 
@@ -168,23 +216,23 @@
 
 ## [Картонный контейнер для доставки еды](https://redico.ru/produkciya/pack/kartonnyy-konteyner-dlya-dostavki-edy/)
 
-
+Опишите слой картона со стороны блюда, места сгиба и защиту швов от влаги и жира. Декларация с протоколом — 22 500 ₽.
 
 ## [Картонный ланч-бокс](https://redico.ru/produkciya/pack/kartonnyy-lanch-boks-dlya-edy/)
 
-
+Опишите внутреннее покрытие ланч-бокса, тип горячих блюд и допустимое время доставки. Декларация с протоколом — 22 500 ₽.
 
 ## [Картонный лоток для пищевых продуктов](https://redico.ru/produkciya/pack/kartonnyy-lotok-dlya-pischevyh-produktov/)
 
-
+Для картонного лотка важны состав жиростойкого покрытия и участки, где продукт касается бумаги или клеевого шва. Декларация с протоколом — 22 500 ₽.
 
 ## [Картонный тубус](https://redico.ru/produkciya/pack/kartonnyy-tubus/)
 
-
+Как оформить декларацию на картонный тубус и какие образцы подготовить. Проверка корпуса, торцевых крышек и контактного слоя.
 
 ## [Колпачок для косметической тары](https://redico.ru/produkciya/pack/kolpachok-dlya-kosmeticheskoy-tary/)
 
-
+Укажите, закрывает ли колпачок отверстие флакона или только прикрывает помпу, и касается ли он косметического средства. Тариф для упаковки по ТР ТС 005 — 22 500 ₽.
 
 ## [Контейнер для доставки еды с крышкой](https://redico.ru/produkciya/pack/konteyner-dlya-dostavki-edy-s-kryshkoy/)
 
@@ -204,7 +252,7 @@
 
 ## [Коробка для бургеров](https://redico.ru/produkciya/pack/korobka-dlya-burgerov/)
 
-
+Для бургера уточните наличие обёртки между едой и коробкой и тип жиростойкого покрытия. Декларация с протоколом — 22 500 ₽.
 
 ## [Подробнее об испытаниях](https://redico.ru/produkciya/pack/korobka-dlya-piccy/)
 
@@ -212,7 +260,7 @@
 
 ## [Коробка для суши](https://redico.ru/produkciya/pack/korobka-dlya-sushi/)
 
-
+Сообщите, соприкасается ли рыба с картоном и находится ли соус в отдельной ёмкости. Декларация с протоколом — 22 500 ₽.
 
 ## [Коробка для тортов](https://redico.ru/produkciya/pack/korobka-dlya-tortov/)
 
@@ -240,7 +288,7 @@
 
 ## [Крышка твист-офф](https://redico.ru/produkciya/pack/kryshka-tvist-off/)
 
-
+Крышки твист-офф для стеклянных банок. Подбор горловины, требования, распространяющиеся на уплотнение и покрытие, испытания герметичности и контроль закрытия.
 
 ## [Крышки и укупорочные средства](https://redico.ru/produkciya/pack/kryshki-i-ukuporka/)
 
@@ -252,15 +300,15 @@
 
 ## [Лотки из полистирола](https://redico.ru/produkciya/pack/lotki-iz-polistirola/)
 
-
+Уточните, лоток служит упаковкой или подставкой. Для фасовки продуктов сообщите температуру и срок хранения. Тариф для упаковки по ТР ТС 005 — 22 500 ₽.
 
 ## [Лоток для мяса](https://redico.ru/produkciya/pack/lotok-dlya-myasa/)
 
-
+Уточните, касается ли мясо самого лотка, вкладыша или плёнки и как долго хранится продукт в охлаждённом виде. Декларация с протоколом — 22 500 ₽.
 
 ## [Лоток из ПЭТ](https://redico.ru/produkciya/pack/lotok-dlya-pischevyh-produktov-iz-pet/)
 
-
+Уточните состав контактного слоя ПЭТ-лотка и возможность замораживания или нагрева по документации изготовителя. Декларация с протоколом — 22 500 ₽.
 
 ## [Лоток под запайку](https://redico.ru/produkciya/pack/lotok-dlya-pischevyh-produktov-pod-zapayku/)
 
@@ -300,7 +348,7 @@
 
 ## [Когда запрашивают отказное письмо](https://redico.ru/produkciya/pack/otkaznoe-pismo/)
 
-
+Отказное письмо на упаковку. Когда применимо и материалы для расчёта. Разбираем граница между письмом и декларацией, требования к образцам и порядок проверки.
 
 ## [Пакет с застёжкой зип-лок](https://redico.ru/produkciya/pack/paket-s-zastezhkoy-zip-lok/)
 
@@ -308,7 +356,7 @@
 
 ## [Пакеты для льда](https://redico.ru/produkciya/pack/pakety-dlya-lda/)
 
-
+Пакет для приготовления льда дома отличается от тары для продажи пищевого льда. Приложите инструкцию по применению. Тариф для упаковки по ТР ТС 005 — 22 500 ₽.
 
 ## [Пакеты с микроперфорацией для фруктов и овощей](https://redico.ru/produkciya/pack/pakety-s-mikroperforaciey-dlya-fruktov-i-ovoshchey/)
 
@@ -351,53 +399,5 @@
 Как проверяют пищевую плёнку из ПЭ и ПВХ, алюминиевую и ламинированную фольгу. Образцы, модельные среды и редакции ГОСТ.
 
 ## [Пищевая полиэтиленовая плёнка](https://redico.ru/produkciya/pack/pischevaya-plenka-iz-polietilena/)
-
-
-
-## [Пищевая плёнка из ПВХ](https://redico.ru/produkciya/pack/pischevaya-plenka-iz-pvh/)
-
-
-
-## [Пищевая плёнка](https://redico.ru/produkciya/pack/pischevaya-plenka/)
-
-
-
-## [Пищевая упаковка](https://redico.ru/produkciya/pack/pischevaya-upakovka/)
-
-Определите контактирующий слой, тип пищи, температуру фасовки и срок контакта. Крышки и вкладыши перечислите отдельно.
-
-## [Пищевое пластиковое ведро](https://redico.ru/produkciya/pack/pischevoe-plastikovoe-vedro/)
-
-Декларация на пищевые пластиковые вёдра с крышкой. Проверяем контактный пластик, плотность посадки крышки и контроль первого открывания.
-
-## [Пищевые вкладыши для IBC](https://redico.ru/produkciya/pack/pischevye-vkladyshi-dlya-ibc/)
-
-
-
-## [Пластиковая бочка](https://redico.ru/produkciya/pack/plastikovaya-bochka/)
-
-Как оформить декларацию на пластиковую бочку для обычной продукции. Разбираем комплектацию, проверку герметичности и устойчивость к нагрузке.
-
-## [Декларация на пластиковый контейнер для салатов](https://redico.ru/produkciya/pack/plastikovyy-konteyner-dlya-salatov/)
-
-
-
-## [Пластиковый контейнер под запайку](https://redico.ru/produkciya/pack/plastikovyy-konteyner-pod-zapayku/)
-
-
-
-## [Пластиковый контейнер с крышкой](https://redico.ru/produkciya/pack/plastikovyy-konteyner-s-kryshkoy/)
-
-Как собрать доказательства на пластиковый контейнер с крышкой. Материалы, размеры, совместимость крышек и проверка защёлки.
-
-## [Стакан из ПЭТ](https://redico.ru/produkciya/pack/plastikovyy-stakan-iz-pet/)
-
-Для ПЭТ-стакана важны назначение, допустимая температура и способ закрытия после наполнения. Тариф для упаковки по ТР ТС 005 — 22 500 ₽.
-
-## [Полипропиленовый стакан](https://redico.ru/produkciya/pack/plastikovyy-stakan-iz-polipropilena/)
-
-Пластиковый стакан из полипропилена: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
-
-## [Полиэтиленовая плёнка в рукаве](https://redico.ru/produkciya/pack/polietilenovaya-plenka-rukav/)
 
 

@@ -144,7 +144,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/cosm/tualetnaya-bumaga/)
 
-
+Туалетная бумага. Форму оценки определяют по виду, составу и группе пользователей. Для проверки укажите состав бумаги, число слоёв и заявленное назначение.
 
 ## [Туалетная вода](https://redico.ru/produkciya/cosm/tualetnaya-voda/)
 
@@ -292,7 +292,7 @@
 
 ## [Жидкая помада](https://redico.ru/produkciya/cosm/zhidkaya-pomada/)
 
-
+Жидкая помада. Опишите, образует ли помада стойкую плёнку после высыхания. Для заявления о стойкости к переносу цвета запросите условия проверки после нанесения.
 
 ## [Жидкие тени для век](https://redico.ru/produkciya/cosm/zhidkie-teni-dlya-vek/)
 
@@ -336,7 +336,7 @@
 
 ## [Травяная зубная паста](https://redico.ru/produkciya/cosm/zubnaya-pasta-travyanaya/)
 
-
+Травяная зубная паста. Расшифруйте состав растительных экстрактов, включая носители и растворители.
 
 ## [Зубная паста](https://redico.ru/produkciya/cosm/zubnaya-pasta/)
 
@@ -368,7 +368,7 @@
 
 ## [Аккумуляторы LiFePO4](https://redico.ru/produkciya/elec/akkumulyatory-lifepo4/)
 
-
+Проверьте, какие требования к сертификации распространяются на аккумуляторы LiFePO₄ для продажи и ввоза. Как проверить ячейку, батарейную сборку, модуль с BMS и комплект накопления энергии.
 
 ## [Подбор документов для аккумуляторов и пауэрбанков](https://redico.ru/produkciya/elec/akkumulyatory/)
 
@@ -376,7 +376,7 @@
 
 ## [Акустические системы](https://redico.ru/produkciya/elec/akusticheskie-sistemy/)
 
-
+Акустические системы. Как питание колонки влияет на сертификат по ЭМС? Уточните, где находятся усилитель и блок питания.
 
 ## [О продукции](https://redico.ru/produkciya/elec/avtomaticheskie-vyklyuchateli/)
 

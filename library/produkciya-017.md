@@ -2,6 +2,54 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Аквапарк — комплекс водных аттракционов](https://redico.ru/produkciya/lift/akvapark-kompleks-vodnyh-attrakcionov/)
+
+
+
+## [Аттракцион «Мельница»](https://redico.ru/produkciya/lift/attrakcion-melnica/)
+
+Аттракцион «Мельница». Как определить применимый регламент и форму оценки. Материалы для заявки и программа испытаний.
+
+## [Блок аварийного питания лифта](https://redico.ru/produkciya/lift/blok-avariynogo-pitaniya-lifta/)
+
+
+
+## [Декларация ТР ЕАЭС 038/2016 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-eaes-038-2016/)
+
+Декларация на аттракционы по ТР ЕАЭС 038/2016. Как определить применимый регламент и форму оценки. Материалы для заявки и программа испытаний.
+
+## [Декларация ТР ТС 004/2011 и 020/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-ts-004-2011-020-2011/)
+
+
+
+## [Декларация ТР ТС 010/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-ts-010-2011/)
+
+
+
+## [Комплектующие лифтов и эскалаторов: какие документы нужны](https://redico.ru/produkciya/lift/deklaraciya-tr-ts-011-2011/)
+
+Декларация на смонтированный лифт по ТР ТС 011/2011. Оценка соответствия по ТР ТС 011/2011, исходные данные для оценки и программа испытаний.
+
+## [Документы, стоимость и сроки](https://redico.ru/produkciya/lift/dokumenty-i-ceny/)
+
+Лифты, подъёмное оборудование и аттракционы. Форма оценки, материалы для заявки, испытания и сроки для разных видов оборудования.
+
+## [Гидростанция аттракциона](https://redico.ru/produkciya/lift/gidrostanciya-attrakciona/)
+
+Гидростанция аттракциона: декларация ТР ЕАЭС 038/2016. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
+
+## [Документы на карусель](https://redico.ru/produkciya/lift/karusel/)
+
+
+
+## [Лебёдка лифтовая](https://redico.ru/produkciya/lift/lebedka-liftovaya/)
+
+Лифтовая лебёдка. Оценка соответствия по ТР ТС 011/2011, исходные данные для оценки и программа испытаний.
+
+## [Лестничный подъёмник гусеничный](https://redico.ru/produkciya/lift/lestnichnyy-podemnik-gusenichnyy/)
+
+Гусеничный лестничный подъёмник. Когда применяют ТР ТС 010/2011, как выбрать форму оценки, что подготовить для испытаний.
+
 ## [Пассажирский лифт](https://redico.ru/produkciya/lift/lift-passazhirskiy/)
 
 
@@ -52,7 +100,7 @@
 
 ## [Документы, стоимость и сроки](https://redico.ru/produkciya/light/dokumenty-i-ceny/)
 
-
+Стоимость сертификации одежды, обуви и текстиля по ТР ТС 017/2011. Какие сведения собрать для расчёта сертификата, декларации и испытаний.
 
 ## [«Джемпер кардиган»](https://redico.ru/produkciya/light/dzhemper-kardigan/)
 
@@ -144,7 +192,7 @@
 
 ## [Отказное письмо на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/otkaznoe-pismo/)
 
-
+Отказное письмо для одежды, обуви и текстиля — когда применимо. Какие сведения нужны по модели и партии. Проверка требований и расчёт оформления.
 
 ## [Пальто кашемировое](https://redico.ru/produkciya/light/palto-kashemirovoe/)
 
@@ -208,7 +256,7 @@
 
 ## [Средства индивидуальной защиты](https://redico.ru/produkciya/light/sredstva-individualnoy-zaschity/)
 
-
+Проверьте, какие требования к сертификации распространяются на СИЗ по видам защитных изделий. Для расчёта нужны паспорт, артикулы, заявленные защитные свойства, комплектность и сведения об изготовителе.
 
 ## [Свитшот флисовый — декларация по ТР ТС 017](https://redico.ru/produkciya/light/svitshot-flisovyy/)
 
@@ -216,7 +264,7 @@
 
 ## [«Текстиль для гостиниц и HoReCa»](https://redico.ru/produkciya/light/tekstil-dlya-gostinic-i-horeca/)
 
-
+Текстиль для гостиниц и HoReCa — сертификат или декларация ТР ТС 017. Для проверки укажите тип изделия для HoReCa, контакт с кожей и сырьевой состав.
 
 ## [Трикотаж и футболки](https://redico.ru/produkciya/light/trikotazh-i-futbolki/)
 
@@ -264,7 +312,7 @@
 
 ## [Бандаж на плечевой сустав](https://redico.ru/produkciya/med/bandazh-na-plechevoy-sustav/)
 
-
+Бандаж на плечевой сустав: регистрационное удостоверение Росздравнадзора (класс 1). Срок — от 4 месяцев, стоимость от 2 772 000 ₽.
 
 ## [Декларация ТР ТС 004/2011 и 020/2011 на медицинские изделия](https://redico.ru/produkciya/med/deklaraciya-tr-ts-004-2011-020-2011/)
 
@@ -272,7 +320,7 @@
 
 ## [Документы, стоимость и сроки](https://redico.ru/produkciya/med/dokumenty-i-ceny/)
 
-
+Медицинские изделия — регистрация и материалы для заявки. Для расчёта нужны назначение изготовителя, принцип действия, состав изделия, расходные материалы и маркировка.
 
 ## [Глюкометр](https://redico.ru/produkciya/med/glyukometr/)
 
@@ -308,7 +356,7 @@
 
 ## [Регистрационное удостоверение Росздравнадзора (класс 2а) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-2a/)
 
-
+Регистрация медицинского изделия класса риска 2а в России. Для расчёта нужны назначение изготовителя, принцип действия, состав изделия, расходные материалы и маркировка.
 
 ## [Регистрационное удостоверение Росздравнадзора (класс 2б) на медицинские изделия](https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-2b/)
 
@@ -316,7 +364,7 @@
 
 ## [Ролик массажный](https://redico.ru/produkciya/med/rolik-massazhnyy/)
 
-
+Ролик массажный: отказное письмо. Срок — 1–2 рабочих дня, стоимость от 5 600 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Влажные салфетки для ухода и медицинских процедур](https://redico.ru/produkciya/med/salfetki-vlazhnye/)
 
@@ -328,7 +376,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/med/shirma-medicinskaya/)
 
-
+Ширма медицинская: регистрационное удостоверение Росздравнадзора (класс 1). Срок — от 4 месяцев, стоимость от 2 772 000 ₽.
 
 ## [О продукции](https://redico.ru/produkciya/med/shtativ-dlya-infuziy/)
 
@@ -353,51 +401,3 @@
 ## [GSM-репитер](https://redico.ru/produkciya/notif/gsm-repiter/)
 
 карточка радиоустройства и проверяемых требований.
-
-## [О продукции](https://redico.ru/produkciya/notif/indukcionnaya-plita/)
-
-Индукционная плита. Сертификат ЕАЭС на бытовой прибор и проверка условий ввоза ВЧУ. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
-
-## [Криптомаршрутизатор](https://redico.ru/produkciya/notif/kriptomarshrutizator/)
-
-
-
-## [Криптошлюз](https://redico.ru/produkciya/notif/kriptoshlyuz/)
-
-
-
-## [Лицензия ФСБ на радиооборудование](https://redico.ru/produkciya/notif/licenziya-fsb/)
-
-
-
-## [О продукции](https://redico.ru/produkciya/notif/mediakonverter/)
-
-
-
-## [Оптические и тепловизионные приборы](https://redico.ru/produkciya/notif/opticheskie-i-teplovizionnye-pribory/)
-
-Оптические и тепловизионные приборы. Для проверки необходимости нотификации укажите модель, версию ПО, функции шифрования и состав поставки.
-
-## [Отказное письмо на радиооборудование](https://redico.ru/produkciya/notif/otkaznoe-pismo/)
-
-
-
-## [Промышленный маршрутизатор](https://redico.ru/produkciya/notif/promyshlennyy-marshrutizator/)
-
-
-
-## [Радиочастотный чип для маркировки животных](https://redico.ru/produkciya/notif/radiochastotnyy-chip-dlya-markirovki-zhivotnyh/)
-
-
-
-## [Разрешение на ввоз РЭС и ВЧУ на радиооборудование](https://redico.ru/produkciya/notif/razreshenie-na-vvoz-res-i-vchu/)
-
-
-
-## [Сертификат ССС на радиооборудование](https://redico.ru/produkciya/notif/sertifikat-sss/)
-
-
-
-## [Шлюз LoRaWAN](https://redico.ru/produkciya/notif/shlyuz-lorawan/)
-
-карточка оборудования связи и применимости документов.

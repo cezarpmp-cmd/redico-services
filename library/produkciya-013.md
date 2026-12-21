@@ -40,7 +40,7 @@
 
 ## [«Ряженка термостатная»](https://redico.ru/produkciya/food/ryazhenka-termostatnaya/)
 
-
+Ряженка термостатная. Декларация, пробы и протокол. Сквашивание в стакане и охлаждение. От 17 100 ₽.
 
 ## [СГР Роспотребнадзора на пищевую продукцию](https://redico.ru/produkciya/food/sgr-rospotrebnadzora/)
 
@@ -76,7 +76,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/food/syr-gauda/)
 
-
+Декларация на сыр гауда по ТР ТС 033/2013. Проверим, какие варианты состава и выдержки охватывает заявка. От 17 100 ₽ при одном протоколе.
 
 ## [О продукции](https://redico.ru/produkciya/food/syr-parmezan/)
 
@@ -104,7 +104,7 @@
 
 ## [Декларирование уксуса и пищевых кислот](https://redico.ru/produkciya/food/uksus-i-pischevye-kisloty/)
 
-
+Декларирование столового уксуса и проверка пищевых кислот. Как учесть назначение, концентрацию, способ получения и требования к добавкам.
 
 ## [О продукции](https://redico.ru/produkciya/food/uksus-yablochnyy/)
 
@@ -148,7 +148,7 @@
 
 ## [Банка для сыпучих продуктов](https://redico.ru/produkciya/gostr/banka-dlya-sypuchih-produktov/)
 
-
+Банка для сыпучих продуктов: декларация ГОСТ Р (ПП РФ 2425). Срок — 10 рабочих дней, стоимость от 23 900 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Щелочные батарейки](https://redico.ru/produkciya/gostr/batareyka-schelochnaya/)
 
@@ -232,7 +232,7 @@
 
 ## [Сертификация аквариумов и комплектов с оборудованием](https://redico.ru/produkciya/home/akvariumy/)
 
-
+Что проверить при поставке пустого аквариума и набора с крышкой, светильником, фильтром и нагревателем. Как сопоставить материалы для заявки и модели.
 
 ## [Антибактериальные средства для мытья посуды](https://redico.ru/produkciya/home/antibakterialnye-sredstva-dlya-mytya-posudy/)
 

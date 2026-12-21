@@ -120,7 +120,7 @@
 
 ## [Косметические аксессуары и наборы](https://redico.ru/produkciya/cosm/kosmeticheskie-aksessuary-i-nabory/)
 
-
+Как разделить аксессуары и косметику в наборе. В описи набора выделите готовую косметику, пропитанные аппликаторы и сухие аксессуары.
 
 ## [Косметические средства](https://redico.ru/produkciya/cosm/kosmeticheskie-sredstva-obschie-kartochki/)
 
@@ -304,7 +304,7 @@
 
 ## [Лосьон для тела](https://redico.ru/produkciya/cosm/loson-dlya-tela/)
 
-
+Лосьон для тела. Уточните, наносится ли лосьон на сухую кожу после душа или используется в душе со смыванием. Приложите инструкцию для конкретной версии.
 
 ## [Лосьон после бритья](https://redico.ru/produkciya/cosm/loson-posle-britya/)
 
@@ -332,7 +332,7 @@
 
 ## [Виды масок для лица](https://redico.ru/produkciya/cosm/maski-dlya-lica-karty/)
 
-
+Виды масок для лица. Декларация и испытания по ТР ТС 009/2011. Для каждой позиции укажите, где находится активный состав и как готовят маску.
 
 ## [Маски для лица](https://redico.ru/produkciya/cosm/maski-dlya-lica/)
 

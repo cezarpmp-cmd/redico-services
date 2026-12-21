@@ -4,7 +4,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/equip/gazovoe-oborudovanie/)
 
-
+Газовое оборудование. Проверьте, нужна ли сертификация. Уточните требования к образцам и данные для расчёта цены и срока.
 
 ## [Газовые генераторы](https://redico.ru/produkciya/equip/gazovye-generatory/)
 
@@ -40,7 +40,7 @@
 
 ## [Холодильное оборудование](https://redico.ru/produkciya/equip/holodilnoe-oborudovanie/)
 
-
+Холодильное оборудование. Уточните, предназначена ли модель для выкладки товара, хранения запасов или охлаждения технологической жидкости.
 
 ## [Компрессорно-конденсаторные агрегаты](https://redico.ru/produkciya/equip/holodilnye-kompressorno-kondensatornye-agregaty/)
 
@@ -184,7 +184,7 @@
 
 ## [Насосные станции](https://redico.ru/produkciya/equip/nasosnye-stancii/)
 
-
+Декларация на промышленные насосные станции. Как по назначению, рабочей среде и составу установки определить требования и подготовить заявку.
 
 ## [Электрические узлы и оборудование](https://redico.ru/produkciya/equip/nizkovoltnoe-oborudovanie-i-ems/)
 
@@ -220,7 +220,7 @@
 
 ## [Окрасочное оборудование](https://redico.ru/produkciya/equip/okrasochnoe-oborudovanie/)
 
-
+Окрасочное оборудование. Какие окрасочные установки входят в пункт 18? Приложите схему подачи материала, данные о растворителях и вентиляции.
 
 ## [Отказное письмо на оборудование](https://redico.ru/produkciya/equip/otkaznoe-pismo/)
 
@@ -256,7 +256,7 @@
 
 ## [Вилочный погрузчик ↗ Тип привода, грузоподъёмность, высота подъёма и навесное оборудование.](https://redico.ru/produkciya/equip/pogruzchik-vilochnyy/)
 
-
+Погрузчик вилочный. Как определить форму сертификации, какие сведения и образцы подготовить. Методы испытаний, стоимость по условиям проекта и срок оформления.
 
 ## [О продукции](https://redico.ru/produkciya/equip/pogruzchiki-i-skladskaya-tehnika/)
 
@@ -284,7 +284,7 @@
 
 ## [Промышленные манометры →](https://redico.ru/produkciya/equip/promyshlennye-manometry/)
 
-
+Промышленные манометры. Как отличить измерительный прибор от электронного индикатора? Приложите паспорт с диапазоном измерений, единицами и погрешностью.
 
 ## [О продукции](https://redico.ru/produkciya/equip/promyshlennye-pechi/)
 
@@ -364,7 +364,7 @@
 
 ## [Сертификат ТР ТС 016/2011 на оборудование](https://redico.ru/produkciya/equip/sertifikat-tr-ts-016-2011/)
 
-
+Сертификация аппаратов на газообразном топливе. Проверьте, нужна ли сертификация. Уточните требования к образцам и данные для расчёта цены и срока.
 
 ## [Шиномонтажное оборудование](https://redico.ru/produkciya/equip/shinomontazhnoe-oborudovanie/)
 
@@ -376,7 +376,7 @@
 
 ## [«Штабелёр с телескопической мачтой»](https://redico.ru/produkciya/equip/shtabeler-s-teleskopicheskoy-machtoy/)
 
-
+Штабелёр с телескопической мачтой. Проверьте, нужна ли сертификация. Уточните требования к образцам и данные для расчёта цены и срока.
 
 ## [Штабелёры](https://redico.ru/produkciya/equip/shtabelery/)
 
@@ -384,7 +384,7 @@
 
 ## [Скребковый конвейер](https://redico.ru/produkciya/equip/skrebkovyy-konveyer/)
 
-
+Скребковый конвейер. На что оформляют декларацию при поставке конвейера секциями? Отметьте приводные и неприводные участки, натяжную станцию и места аварийной остановки.
 
 ## [Спиральный конвейер](https://redico.ru/produkciya/equip/spiralnyy-konveyer/)
 

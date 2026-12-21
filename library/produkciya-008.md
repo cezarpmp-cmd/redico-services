@@ -56,7 +56,7 @@
 
 ## [Чайник электрический металлический](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-metallicheskiy/)
 
-
+Чайник электрический металлический. Можно ли объединить чайники разной конструкции в одном сертификате? Сопоставьте объём, мощность, тип нагревателя и защиту при работе без воды.
 
 ## [Чайник электрический пластиковый](https://redico.ru/produkciya/elec/chaynik-elektricheskiy-plastikovyy/)
 
@@ -80,7 +80,7 @@
 
 ## [Декларация ТР ТС 004/2011 и 020/2011 на электронику](https://redico.ru/produkciya/elec/deklaraciya-tr-ts-004-2011-020-2011/)
 
-
+Декларация на электронику — ТР ТС 004/2011 и 020/2011. Какое напряжение сопоставлять с ТР ТС 004/2011?
 
 ## [Дифавтомат](https://redico.ru/produkciya/elec/differencialnyy-avtomaticheskiy-vyklyuchatel/)
 
@@ -136,7 +136,7 @@
 
 ## [Электрическая тёрка](https://redico.ru/produkciya/elec/elektricheskaya-terka/)
 
-
+Электрическая тёрка. Что входит в проверку прибора со сменными насадками? Приведите мощность, частоту вращения и максимальную продолжительность работы.
 
 ## [Сертификация электрических чайников для дома →](https://redico.ru/produkciya/elec/elektricheskie-chayniki/)
 
@@ -316,7 +316,7 @@
 
 ## [Климатический комплекс](https://redico.ru/produkciya/elec/klimaticheskiy-kompleks/)
 
-
+Климатический комплекс. Что меняет наличие ионизатора или ультрафиолетовой лампы? Пришлите схему воздушного тракта и перечень рабочих модулей.
 
 ## [Кофемашина автоматическая](https://redico.ru/produkciya/elec/kofemashina-avtomaticheskaya/)
 
@@ -348,7 +348,7 @@
 
 ## [Компактная микроволновая печь](https://redico.ru/produkciya/elec/kompaktnaya-mikrovolnovaya-pech/)
 
-
+Компактная микроволновая печь. Подойдёт ли один протокол для СВЧ-печи с грилем и без него? Укажите мощность СВЧ, нагревателя гриля и вентилятора.
 
 ## [Компенсационный провод для термопар →](https://redico.ru/produkciya/elec/kompensacionnyy-provod-dlya-termopar/)
 
@@ -380,7 +380,7 @@
 
 ## [Кухонная вытяжка с рециркуляцией](https://redico.ru/produkciya/elec/kuhonnaya-vytyazhka-s-recirkulyaciey/)
 
-
+Схему движения воздуха, наличие фильтра, возможность отвода, габариты, мотор, управление и инструкция. Сертификация бытовой сетевой вытяжки по 004/020, отдельно 037.
 
 ## [Кухонный комбайн](https://redico.ru/produkciya/elec/kuhonnyy-kombayn/)
 
