@@ -2,6 +2,11 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Импорт стройматериалов из Китая и Турции: документы до ввоза и до продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/import-stroymaterialov-iz-kitaya-i-turcii-dokumenty/)
+- [Импортная наклейка и оригинальная этикетка продукта](https://redico.ru/enciklopediya-sertifikacii-produkcii/sverka-importnoy-nakleyki-s-originalnoy-pishchevoy-etiketkoy/)
+- [Импульсные намагничивающие установки: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-impulsnye-namagnichivayushchie-ustanovki/)
+- [Индикативные цены таможни](https://redico.ru/enciklopediya-sertifikacii-produkcii/indikativnye-ceny/)
+- [Индукционные запайщики горловин: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-indukcionnye-zapayshchiki-gorlovin/)
 - [Инкотермс: базисы поставки и таможенная стоимость](https://redico.ru/enciklopediya-sertifikacii-produkcii/inkoterms/)
 - [Иностранный изготовитель и заявитель в России](https://redico.ru/enciklopediya-sertifikacii-produkcii/inostrannyy-izgotovitel-i-rossiyskiy-zayavitel/)
 - [Интернет-торговля и посылки: личное пользование или коммерция](https://redico.ru/enciklopediya-sertifikacii-produkcii/internet-torgovlya-i-posylki/)
@@ -147,8 +152,3 @@
 - [Купальник бикини — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/kupalnik-bikini/)
 - [Купальник монокини — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/kupalnik-monokini/)
 - [Купальник танкини — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/kupalnik-tankini/)
-- [Купольная IP-камера — сертификация при ввозе](https://redico.ru/produkciya/notif/kupolnaya-ip-kamera/)
-- [Курс валют для расчёта таможенных платежей: какой применяется и когда](https://redico.ru/enciklopediya-sertifikacii-produkcii/kurs-valyut-pri-rascheta-tamozhennyh-platezhey/)
-- [Куртка softshell — декларация и оформление](https://redico.ru/produkciya/light/kurtka-softshell/)
-- [Куртка кожаная бомбер — декларация и оформление](https://redico.ru/produkciya/light/kurtka-kozhanaya-bomber/)
-- [Куртка кожаная замшевая — декларация и оформление](https://redico.ru/produkciya/light/kurtka-kozhanaya-zamshevaya/)

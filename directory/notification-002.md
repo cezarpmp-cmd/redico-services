@@ -2,6 +2,7 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [Настольный компьютер — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/nastolnyy-kompyuter/)
 - [Нотификация OEM под своим брендом: как сверить изготовителя и модель](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-oem-svoy-brend-izgotovitel-model/)
 - [Нотификация ФСБ и КНБ](https://redico.ru/notifikaciya/)
 - [Нотификация ФСБ при таможенном оформлении: как отразить в декларации](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-i-tamozhennoe-oformlenie-kak-otrazit-v-dt/)
@@ -38,6 +39,7 @@
 - [Нужна ли нотификация ФСБ при реимпорте оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-pri-reimporte-oborudovaniya/)
 - [Нужна ли нотификация ФСБ при таможенном транзите](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-pri-tamozhennom-tranzite/)
 - [О продукции](https://redico.ru/produkciya/elec/routery-i-setevoe-oborudovanie/)
+- [О продукции](https://redico.ru/produkciya/elec/sredstva-svyazi-sss/)
 - [Оборудование Wi-Fi 6 — сертификация при ввозе](https://redico.ru/produkciya/notif/oborudovanie-wi-fi-6/)
 - [Оборудование магистральной ВОЛС: сертификат связи](https://redico.ru/produkciya/svyaz/oborudovanie-magistralnoy-volokonno-opticheskoy-linii-svyazi/)
 - [Оборудование управления сетью электросвязи: сертификат связи](https://redico.ru/produkciya/svyaz/oborudovanie-avtomatizirovannoy-sistemy-upravleniya-setyu-elektrosvyazi/)
@@ -94,6 +96,7 @@
 - [Радиоудлинитель телефонной линии — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/radioudlinitel-telefonnoy-linii/)
 - [Радиоуправляемая модель — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/radioupravlyaemaya-model/)
 - [Радиоуправляемый шлагбаум — сертификация при ввозе](https://redico.ru/produkciya/notif/radioupravlyaemyy-shlagbaum/)
+- [Радиочастотный чип для маркировки животных](https://redico.ru/produkciya/notif/radiochastotnyy-chip-dlya-markirovki-zhivotnyh/)
 - [Радиоэлектронные средства связи и оповещения](https://redico.ru/produkciya/notif/radioelektronnye-sredstva-svyazi-i-opovescheniya/)
 - [Раздел 2.19: перечень шифровальных средств и коды ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-perechen-2-19-po-punktam/)
 - [Разрешительные документы при ввозе электроники: регламенты, шифрование, радиочастоты](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformlenie-dokumentov-pri-vvoze-elektroniki/)
@@ -149,6 +152,3 @@
 - [Судовое радиооборудование и морская связь: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-sudovoe-radiooborudovanie/)
 - [Считыватель СКУД — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-skud/)
 - [Считыватель банковских карт — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-bankovskih-kart/)
-- [Считыватель бесконтактных карт Mifare — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-beskontaktnyh-kart-mifare/)
-- [Считыватель смарт-карт — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-smart-kart/)
-- [ТВ-приставка Smart TV — сертификация при ввозе](https://redico.ru/produkciya/notif/tv-pristavka-smart-tv/)

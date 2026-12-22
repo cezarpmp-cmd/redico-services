@@ -2,6 +2,9 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [Государственная регистрация детских молочных смесей](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-detskih-smesey/)
+- [Государственная регистрация детского питания](https://redico.ru/produkciya/food/detskoe-pitanie/)
+- [Государственная регистрация при импорте продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-import-i-tamozhnya/)
 - [Государственная регистрация производственных объектов по ТР ТС 021](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-021-gosregistraciya-proizvodstvennyh-obektov/)
 - [Готовый протеиновый коктейль — СГР и оформление](https://redico.ru/produkciya/sgr/gotovyy-proteinovyy-kokteyl/)
 - [Гранола детская — СГР, образцы и маркировка](https://redico.ru/produkciya/food/granola-detskaya/)
@@ -96,6 +99,7 @@
 - [Документы на посуду: взрослые и детские изделия, упаковка и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-posudu/)
 - [Документы на тонизирующие напитки: декларация, кофеин и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-toniziruyushchie-napitki/)
 - [Документы на упакованную артезианскую питьевую воду](https://redico.ru/produkciya/food/voda-pitevaya-artezianskaya/)
+- [Документы, стоимость и сроки](https://redico.ru/produkciya/food/dokumenty-i-ceny/)
 - [Документы, стоимость и сроки оформления](https://redico.ru/produkciya/kids/dokumenty-i-ceny/)
 - [Дымовая шашка от насекомых — государственная регистрация по действию и области применения](https://redico.ru/produkciya/chem/dymovaya-shashka-ot-nasekomyh/)
 - [Жевательные витамины для детей — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/zhevatelnye-vitaminy-dlya-detey/)
@@ -148,7 +152,3 @@
 - [Как подать заявление на СГР через Госуслуги](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-podacha-zayavleniya-cherez-gosuslugi/)
 - [Как подготовить образцы для государственной регистрации](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-otbor-obrazcov/)
 - [Как привязать несколько обязательных документов к одному товару на маркетплейсе](https://redico.ru/enciklopediya-sertifikacii-produkcii/neskolko-dokumentov-na-odin-tovar-marketpleys/)
-- [Как проверить СГР на комплект из разных товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-komplekty-iz-raznyh-tovarov/)
-- [Как проверить СГР на пилинг при изменении pH или рецептуры](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-piling-pri-izmenenii-ph-i-sostava/)
-- [Как проверить СГР при изменении упаковки продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-pri-smene-upakovki/)
-- [Как проверить СГР, оформленное другим импортёром](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispolzovanie-sgr-drugim-importerom/)

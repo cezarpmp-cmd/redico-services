@@ -2,6 +2,12 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Станок токарный с ЧПУ](https://redico.ru/produkciya/equip/stanok-tokarnyy-s-chpu/)
+- [Станок фиксации свиней — сертификация и оформление](https://redico.ru/produkciya/agro/stanok-fiksacii-sviney/)
+- [Станок фрезерный копировальный — декларация и испытания](https://redico.ru/produkciya/equip/stanok-frezernyy-kopirovalnyy/)
+- [Станок фрезерный по камню — сертификация](https://redico.ru/produkciya/equip/stanok-frezernyy-po-kamnyu/)
+- [Станок фрезерный с ЧПУ — декларация и испытания](https://redico.ru/produkciya/equip/stanok-frezernyy-s-chpu/)
+- [Станок фрезерный широкоуниверсальный — сертификация и оформление](https://redico.ru/produkciya/equip/stanok-frezernyy-shirokouniversalnyy/)
 - [Станционное оборудование пассивной оптической сети OLT — сертификация и оформление](https://redico.ru/produkciya/svyaz/stancionnoe-oborudovanie-passivnoy-opticheskoy-seti-olt/)
 - [Станция биологической очистки — сертификация и испытания](https://redico.ru/produkciya/build/stanciya-biologicheskoy-ochistki/)
 - [Статьи о грузоподъёмном оборудовании](https://redico.ru/enciklopediya-sertifikacii-produkcii/gruzopodemnoe-oborudovanie-stati/)
@@ -21,7 +27,6 @@
 - [Сушильная камера для древесины: сертификат или декларация, документы на узлы и пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-sushilnye-kamery-dlya-drevesiny/)
 - [Схемы по ТР ТС 032: какая применяется к какой категории](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-032-shemy-po-kategoriyam/)
 - [Схемы подтверждения оборудования под давлением](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-032-shemy-podtverzhdeniya/)
-- [Схемы сертификации ЕАЭС: как выбрать для серии, партии или единицы](https://redico.ru/enciklopediya-sertifikacii-produkcii/shemy-sertifikacii/)
 - [Сценический светодиодный прожектор — сертификация](https://redico.ru/produkciya/elec/scenicheskiy-svetodiodnyy-prozhektor/)
 - [Сценический стробоскоп — сертификация](https://redico.ru/produkciya/elec/scenicheskiy-stroboskop/)
 - [ТН ВЭД группа 94: мебель, светильники, матрасы и документы на них](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-94-mebel-i-svetilniki/)
@@ -71,6 +76,7 @@
 - [Туристический фильтр для воды — сертификация](https://redico.ru/produkciya/sport/turisticheskiy-filtr-dlya-vody/)
 - [Туристическое снаряжение: палатки, спальники, рюкзаки, горелки](https://redico.ru/enciklopediya-sertifikacii-produkcii/turisticheskoe-snaryazhenie-dokumenty/)
 - [Турники, брусья, гимнастические кольца и спортивные комплексы: документы и безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/sportivnyj-inventar-turniki-brusya-kolca/)
+- [Указатели уровня, смотровые стёкла и приборы безопасности по ТР ТС 032/2013](https://redico.ru/enciklopediya-sertifikacii-produkcii/ukazateli-urovnya-i-smotrovye-ustroystva-tr-ts-032/)
 - [Указатель по техническим регламентам ЕАЭС: какой регламент к какой продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/ukazatel-po-tehnicheskim-reglamentam-eaes/)
 - [Уличная IP-камера — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/ulichnaya-ip-kamera/)
 - [Уличные светодиодные прожекторы для дома и дачи: документы, IP и питание](https://redico.ru/enciklopediya-sertifikacii-produkcii/ulichnye-svetodiodnye-prozhektory-dlya-doma-i-dachi-dokumenty/)

@@ -2,6 +2,12 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [О продукции](https://redico.ru/produkciya/elec/routery-i-setevoe-oborudovanie/)
+- [О продукции](https://redico.ru/produkciya/elec/sushilka-dlya-ovoschey-i-fruktov/)
+- [О продукции](https://redico.ru/produkciya/light/polotenca/)
+- [О продукции](https://redico.ru/produkciya/notif/indukcionnaya-plita/)
+- [О продукции](https://redico.ru/produkciya/tools/freza/)
+- [О продукции](https://redico.ru/produkciya/tools/otreznoy-disk/)
 - [ОКПД 2 в документах о соответствии и карточках товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/okpd-2-v-dokumentah-i-kartochkah/)
 - [ОПИ ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/osnovnye-pravila-interpretacii/)
 - [Обеспечение уплаты таможенных платежей](https://redico.ru/enciklopediya-sertifikacii-produkcii/obespechenie-uplaty-tamozhennyh-platezhey/)
@@ -146,9 +152,3 @@
 - [Поставщик не даёт документы на товар: что делать продавцу и импортёру](https://redico.ru/enciklopediya-sertifikacii-produkcii/postavshchik-ne-daet-dokumenty-na-tovar/)
 - [Поставщик прислал ECCN 5A992.c вместо нотификации: что проверить до ввоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/eccn-5a992-c-vmesto-notifikacii/)
 - [Поставщик прислал FCC ID или документы CE: каких сведений не хватает для проверки ввоза РЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/fcc-id-ce-dokumenty-proverka-vvoza-res/)
-- [Постельное бельё из бязи — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/postelnoe-bele-iz-byazi/)
-- [Постельное бельё из перкаля — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/postelnoe-bele-iz-perkalya/)
-- [Постельное бельё из поплина — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/postelnoe-bele-iz-poplina/)
-- [Постельное бельё из ранфорса — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/postelnoe-bele-iz-ranforsa/)
-- [Постельное бельё из сатина — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/postelnoe-bele-iz-satina/)
-- [Постельное бельё из тенселя — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/postelnoe-bele-iz-tenselya/)

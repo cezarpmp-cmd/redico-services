@@ -2,6 +2,13 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Спецодежда от захвата движущимися частями механизмов: требования ТР ТС 019](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-019-specodezhda-ot-zahvata-mehanizmami/)
+- [Спецодежда: ТР ТС 017 или регламент о средствах защиты](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-specodezhda-i-razgranichenie-s-siz/)
+- [Спортивная одежда](https://redico.ru/produkciya/sport/sportivnaya-odezhda/)
+- [Спортивное бельё — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/sportivnoe-bele/)
+- [Средства индивидуальной защиты пожарных и самоспасатели по ТР ЕАЭС 043: испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-043-siz-pozharnyh-i-samospasateli/)
+- [Средства по уходу за обувью, кожей и мебелью: нужен ли СГР, или иной документ](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-sredstva-uhoda-za-obuvyu-i-kozhey/)
+- [Стельки и уход за обувью — сертификат или декларация](https://redico.ru/produkciya/light/stelki-i-uhod-za-obuvyu/)
 - [Стиральные порошки для белого белья — СГР и требования к продаже](https://redico.ru/produkciya/home/stiralnye-poroshki-dlya-belogo-belya/)
 - [Стиральные порошки для цветного белья — СГР и требования к продаже](https://redico.ru/produkciya/home/stiralnye-poroshki-dlya-cvetnogo-belya/)
 - [Стирка, сушка и глажка: сертификация приборов по ТР ТС 020 — испытания и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-020-p1-02-obrabotka-belya/)
@@ -39,7 +46,6 @@
 - [Ткани, трикотажные полотна и нетканые материалы: подтверждение соответствия по ТР ТС 017/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-tkani-i-netkanye-materialy/)
 - [Ткань, кожа или готовое изделие. Как разделить поставку материалов для пошива и интерьера](https://redico.ru/enciklopediya-sertifikacii-produkcii/materialy-dlya-poshiva-obivki-i-interera-017/)
 - [Товары для плавания — как разделить требования к товарам для плавания](https://redico.ru/produkciya/sport/tovary-dlya-plavaniya/)
-- [Требования и испытания детской обуви по ТР ТС 007/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obuv-detskaya/)
 - [Трикотажные изделия: сертификация и декларирование по ТР ТС 017/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-trikotazhnye-izdeliya/)
 - [Туристическая одежда — сертификат или декларация](https://redico.ru/produkciya/light/turisticheskaya-odezhda/)
 - [Туристическая одежда, костюмы и текстиль](https://redico.ru/produkciya/light/turisticheskaya-odezhda-kostyumy-i-tekstil/)

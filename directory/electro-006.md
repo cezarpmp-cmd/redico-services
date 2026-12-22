@@ -2,6 +2,18 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Электрический конвектор](https://redico.ru/produkciya/elec/elektricheskiy-konvektor/)
+- [Электрический котёл — сертификация и оформление](https://redico.ru/produkciya/equip/elektricheskiy-kotel/)
+- [Электрический лифт — сертификат и декларация после монтажа](https://redico.ru/produkciya/lift/lift-elektricheskiy/)
+- [Электрический паяльник — сертификат по ТР ТС 004/2011 →](https://redico.ru/produkciya/tools/payalnik-elektricheskiy/)
+- [Электрический плуг](https://redico.ru/produkciya/tools/elektricheskiy-plug/)
+- [Электрический подогреватель полотенец — сертификация в ЕАЭС](https://redico.ru/produkciya/elec/podogrevatel-polotenec/)
+- [Электрический самовар — сертификат, испытания и требования к ввозу](https://redico.ru/produkciya/elec/elektricheskiy-samovar/)
+- [Электрический степлер — сертификация и испытания](https://redico.ru/produkciya/tools/elektricheskiy-stepler/)
+- [Электрический тельфер — сертификация и испытания](https://redico.ru/produkciya/equip/elektricheskiy-telfer/)
+- [Электрический тёплый пол: нагревательные маты, кабели и терморегуляторы](https://redico.ru/enciklopediya-sertifikacii-produkcii/teplyy-pol-elektricheskiy-dokumenty/)
+- [Электрический штопор — сертификат и проверка требований](https://redico.ru/produkciya/elec/elektricheskiy-shtopor/)
+- [Электрическое сопротивление обуви по ГОСТ IEC 61340-4-3-2020](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-iec-61340-4-3-2020-elektricheskoe-soprotivlenie-obuvi/)
 - [Электрогрелки — сертификация бытового сетевого исполнения](https://redico.ru/produkciya/home/elektrogrelki/)
 - [Электродвигатели: как сверить ТР ТС 004 и раздел 28 ПП № 2425 по паспорту](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektrodvigateley/)
 - [Электрозащитные средства: боты, коврики, штанги, указатели](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektrozashchitnyh-sredstv/)

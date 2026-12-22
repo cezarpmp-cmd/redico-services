@@ -2,6 +2,8 @@
 
 [Все страницы раздела](chem.md) · [Навигатор](README.md)
 
+- [Реагент для бассейнов — сертификация по назначению](https://redico.ru/produkciya/chem/reagent-dlya-basseynov/)
+- [Реагенты для анализаторов — регистрация и сертификация](https://redico.ru/produkciya/med/reagenty-dlya-analizatorov/)
 - [Реагенты для водоподготовки](https://redico.ru/produkciya/chem/reagenty-dlya-vodopodgotovki-karty/)
 - [Реагенты для лабораторных анализаторов — сертификация и оформление](https://redico.ru/produkciya/med/reagenty-dlya-laboratornyh-analizatorov/)
 - [Регистрация биохимического анализатора](https://redico.ru/produkciya/med/analizator-biohimicheskiy/)
@@ -81,7 +83,6 @@
 - [Центрифуги и сепараторы промышленные и лабораторные: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/centrifugi-i-separatory-dokumenty/)
 - [Чернила и тонеры — сертификация и испытания](https://redico.ru/produkciya/chem/chernila-i-tonery/)
 - [Что проверить в протоколе испытаний войлока и листового фетра](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vojloka-fetra/)
-- [Школьно-письменные принадлежности и издательская продукция по ТР ТС 007/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-shkolnye-prinadlezhnosti/)
 - [Щелочные аккумуляторы и батареи: декларирование](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-akkumulyatory-shchelochnye/)
 - [Экспертиза проектной документации ТР ЕАЭС 049/2020 на химическую продукцию](https://redico.ru/produkciya/chem/ekspertiza-proektnoy-dokumentacii-tr-eaes-049-2020/)
 - [Электролизные установки для питьевой воды — СГР, декларация и ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/elektroliznye-ustanovki-dlya-vodopodgotovki-dokumenty/)

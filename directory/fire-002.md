@@ -2,6 +2,8 @@
 
 [Все страницы раздела](fire.md) · [Навигатор](README.md)
 
+- [Пожарная безопасность](https://redico.ru/produkciya/fire/)
+- [Пожарная безопасность объекта: указатель по требованиям и документам](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-bezopasnost-ukazatel/)
 - [Пожарная и удельная пожарная нагрузка: определение, единицы и расчёт по СП 12.13130](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-nagruzka-udelnaya-opredelenie/)
 - [Пожарная колонка — декларация и испытания](https://redico.ru/produkciya/fire/kolonka-pozharnaya/)
 - [Пожарная продукция при приёмке объекта: какие документы соответствия предъявлять](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-produkciya-v-proekte-i-priemke-kakie-dokumenty/)
@@ -11,6 +13,7 @@
 - [Пожарная сертификация продукции: сертификат или декларация, испытания и порядок](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-sertifikaciya/)
 - [Пожарная соединительная головка — декларация и испытания](https://redico.ru/produkciya/fire/golovka-soedinitelnaya-pozharnaya/)
 - [Пожарные автомобили и мотопомпы: сертификация по ТР ЕАЭС 043](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-043-pozharnye-avtomobili/)
+- [Пожарные автомобили на колёсном шасси](https://redico.ru/produkciya/spec/pozharnye-avtomobili-na-shassi/)
 - [Пожарные гидранты](https://redico.ru/produkciya/fire/pozharnye-gidranty/)
 - [Пожарные документы на порошковый огнетушитель](https://redico.ru/produkciya/fire/ognetushitel-poroshkovyy-zakachnoy/)
 - [Пожарные испытания](https://redico.ru/pozharnye-ispytaniya/)

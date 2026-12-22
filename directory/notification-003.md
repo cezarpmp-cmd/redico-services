@@ -2,6 +2,9 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [Считыватель бесконтактных карт Mifare — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-beskontaktnyh-kart-mifare/)
+- [Считыватель смарт-карт — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-smart-kart/)
+- [ТВ-приставка Smart TV — сертификация при ввозе](https://redico.ru/produkciya/notif/tv-pristavka-smart-tv/)
 - [ТВ-приставки, Android TV Box и медиаплееры: сертификат, РЭС и нотификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tv-pristavki-android-tv-box-i-mediapleery-dokumenty/)
 - [ТН ВЭД группа 85: какие товары требуют сертификата, декларации или нотификации](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-85-chto-sertificiruetsya/)
 - [ТР ЕАЭС 041/2017 о безопасности химической продукции: статус и подготовка к запуску](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-obzor/)

@@ -3,6 +3,7 @@
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
 - [3D-принтеры: как сравнить технологии печати и риски для испытаний](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-3d-printerov/)
+- [Bluetooth-адаптер для аудиосистемы](https://redico.ru/produkciya/svyaz/bluetooth-adapter-dlya-audiosistemy/)
 - [Bluetooth-гарнитура — сертификация при ввозе](https://redico.ru/produkciya/notif/bluetooth-garnitura/)
 - [Bluetooth-трекеры, метки и умные кольца: документы для маркетплейса](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-bluetooth-trekery-i-umnye-koltsa-dlya-marketpleysa/)
 - [DECT-телефон — сертификация при ввозе](https://redico.ru/produkciya/notif/dect-telefon/)
@@ -151,4 +152,3 @@
 - [Моноблок с беспроводным адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/monoblok-s-besprovodnym-adapterom/)
 - [Моноблок — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/monoblok/)
 - [Морская УКВ-радиостанция — требования к радиоэлектронному устройству](https://redico.ru/produkciya/notif/morskaya-ukv-radiostanciya/)
-- [Настольный компьютер — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/nastolnyy-kompyuter/)

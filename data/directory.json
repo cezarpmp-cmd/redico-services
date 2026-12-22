@@ -1770,6 +1770,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/auto/adaptivnoe-osveschenie-afs/",
+    "title": "Адаптивные системы переднего освещения AFS",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/agm-akkumulyator/",
     "title": "AGM-аккумулятор — сертификация и испытания",
     "section": "products",
@@ -1851,7 +1857,7 @@
     "url": "https://redico.ru/produkciya/auto/amortizatory/",
     "title": "Амортизаторы — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/antifriz-dlya-gruzovyh-avtomobiley/",
@@ -1908,16 +1914,34 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/apparatura-sputnikovoy-navigacii-asn/",
+    "title": "Аппаратура спутниковой навигации для транспорта",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/aptechka-avtomobilnaya/",
     "title": "Аптечка автомобильная — состав и сертификация",
     "section": "products",
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/avariynye-datchiki-i-ukazateli/",
+    "title": "Датчики и указатели аварийных состояний автомобиля",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/avtoaptechki/",
     "title": "Автомобильные аптечки — состав и сертификация",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/avtobus-m3/",
+    "title": "Автобусы и троллейбусы M3",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/avtoelektronika-i-aksessuary/",
@@ -1960,6 +1984,12 @@
     "title": "Автокосметика и полироли — сертификация по назначению",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/avtolampy-nakalivaniya/",
+    "title": "Автомобильные лампы накаливания для фар и фонарей",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/avtomagnitola-1din/",
@@ -2010,6 +2040,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/avtomobili-povyshennoy-prohodimosti-m1g-n1g/",
+    "title": "Критерии повышенной проходимости M1G и N1G",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/avtomobilnaya-antenna/",
     "title": "Автомобильная антенна — сертификация и испытания",
     "section": "products",
@@ -2026,6 +2062,12 @@
     "title": "Автомобильная лебёдка — сертификация, испытания и сроки",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/avtomobilnoe-gbo/",
+    "title": "Газобаллонное оборудование для двигателя автомобиля",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/avtomobilnye-akkumulyatory/",
@@ -2100,10 +2142,22 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/avtomobilnye-podushki-bezopasnosti/",
+    "title": "Автомобильные подушки безопасности и модули SRS",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/avtomobilnye-sidenya/",
+    "title": "Сиденья для легковых автомобилей, грузовиков и автобусов",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/avtomobilnye-stekla/",
     "title": "Автомобильные стёкла — сертификат ТР ТС 018/2011 и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/avtomobilnye-svetilniki-i-pylesosy/",
@@ -2121,7 +2175,7 @@
     "url": "https://redico.ru/produkciya/auto/avtomobilnye-zerkala/",
     "title": "Автомобильные зеркала — сертификат ТР ТС 018/2011 и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/avtomobilnyy-akkumulyator-agm/",
@@ -2193,7 +2247,7 @@
     "url": "https://redico.ru/produkciya/auto/avtomobilnyy-svet/",
     "title": "Автомобильные световые приборы — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/avtomobilnyy-usilitel/",
@@ -2265,7 +2319,7 @@
     "url": "https://redico.ru/produkciya/auto/bagazhniki-i-farkopy/",
     "title": "Багажники и фаркопы — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/balaklava-pod-motoshlem/",
@@ -2298,6 +2352,18 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/benzinovye-dvigateli/",
+    "title": "Бензиновые двигатели и другие ДВС с принудительным зажиганием",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/benzinovye-forsunki-i-sistemy-vpryska/",
+    "title": "Бензиновые форсунки и системы впрыска топлива",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/besprovodnoy-parktronik/",
     "title": "Беспроводной парктроник — сертификация, испытания и требования к комплектации",
     "section": "products",
@@ -2324,6 +2390,12 @@
   {
     "url": "https://redico.ru/produkciya/auto/bokovoe-zerkalo-zadnego-vida/",
     "title": "Боковое зеркало заднего вида",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/bokovye-gabaritnye-ogni/",
+    "title": "Боковые габаритные огни автомобилей и прицепов",
     "section": "products",
     "in_library": true
   },
@@ -2361,7 +2433,7 @@
     "url": "https://redico.ru/produkciya/auto/cep-grm/",
     "title": "Цепь ГРМ — сертификация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/cepi-korobki-peredach-kuzovnye-detali-i-tenty/",
@@ -2502,6 +2574,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/auto/detali-cpg-i-grm-dvigatelya/",
+    "title": "Детали ЦПГ и ГРМ, коленвалы, вкладыши и шатуны",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/detali-podveski/",
     "title": "Детали подвески — сертификация и испытания",
     "section": "products",
@@ -2517,7 +2595,7 @@
     "url": "https://redico.ru/produkciya/auto/dho-i-protivotumanki/",
     "title": "Дневные ходовые огни и противотуманные фары — сертификат ТР ТС 018/2011 и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/diskovye-tormoznye-kolodki/",
@@ -2538,6 +2616,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/dizelnye-dvigateli-avtomobiley/",
+    "title": "Автомобильные дизельные двигатели",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/dokumenty-i-ceny/",
     "title": "Документы, стоимость и сроки",
     "section": "products",
@@ -2547,7 +2631,13 @@
     "url": "https://redico.ru/produkciya/auto/domkraty/",
     "title": "Домкраты — проверка требований к сертификации и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/dorozhnyy-kvadricikl-l7/",
+    "title": "Дорожные квадрициклы L7",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/dver-avtomobilnaya/",
@@ -2578,6 +2668,12 @@
     "title": "EFB-аккумулятор — сертификация и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/elektromobili-i-komponenty/",
+    "title": "Электромобиль и сменные компоненты",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/elektrosamokat/",
@@ -2616,6 +2712,42 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/faroochistiteli-i-motoreduktory/",
+    "title": "Фароочистители и моторедукторы очистителей фар",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/fary-mopedov-blizhniy-dalniy/",
+    "title": "Фары ближнего и дальнего света для мопедов",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/fary-mopedov-hs2/",
+    "title": "Фары мопедов с галогенной лампой HS2",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/fary-mopedov/",
+    "title": "Передние фары мопедов",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/fary-motociklov-hs/",
+    "title": "Фары мотоциклов с галогенными лампами серии HS",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/fary-motociklov/",
+    "title": "Мотоциклетные фары головного света",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/fiksirovannyy-farkop/",
     "title": "Фиксированный фаркоп — сертификация и испытания",
     "section": "products",
@@ -2646,6 +2778,18 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/fonar-podsvetki-nomera/",
+    "title": "Фонари освещения заднего регистрационного знака",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/fonari-zadnego-hoda/",
+    "title": "Фонари заднего хода для автомобилей и прицепов",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/forsunki-stekloomyvatelya/",
     "title": "Форсунки стеклоомывателя — сертификация изделия",
     "section": "products",
@@ -2656,6 +2800,18 @@
     "title": "Топливные форсунки — сертификация и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/gabaritnye-ogni-i-stop-signaly/",
+    "title": "Габаритные и контурные огни, стоп-сигналы",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/galogennye-lampy-fary-hsb/",
+    "title": "Галогенные лампы-фары HSB",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/garazhnoe-oborudovanie/",
@@ -2679,7 +2835,7 @@
     "url": "https://redico.ru/produkciya/auto/generator-avtomobilnyy/",
     "title": "Генератор автомобильный — сертификация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/germetik-dlya-avtomobilnyh-stekol/",
@@ -2704,6 +2860,12 @@
     "title": "Гидравлический домкрат — проверка требований к сертификации и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/gidravlika-oprokidyvatelya-samosvala/",
+    "title": "Гидроцилиндры и гидрораспределители опрокидывателя самосвала",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/gidroraspredelitel/",
@@ -2745,13 +2907,19 @@
     "url": "https://redico.ru/produkciya/auto/glushiteli/",
     "title": "Глушители — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/gofra-glushitelya/",
     "title": "Гофра глушителя — сертификация и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/gruzovye-shiny/",
+    "title": "Грузовые шины и двойной индекс нагрузки",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/gsm-avtosignalizaciya/",
@@ -2775,7 +2943,7 @@
     "url": "https://redico.ru/produkciya/auto/immobilayzer/",
     "title": "Иммобилайзер — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/kamera-zadnego-vida/",
@@ -2811,7 +2979,7 @@
     "url": "https://redico.ru/produkciya/auto/kataliticheskiy-neytralizator/",
     "title": "Каталитический нейтрализатор — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/katalka-remontnaya/",
@@ -2823,7 +2991,7 @@
     "url": "https://redico.ru/produkciya/auto/katushka-zazhiganiya/",
     "title": "Катушка зажигания — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/keramicheskie-tormoznye-kolodki/",
@@ -2877,7 +3045,7 @@
     "url": "https://redico.ru/produkciya/auto/kolesnyy-krepezh/",
     "title": "Колёсный крепёж — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/kolpaki-kolesnye-dekorativnye/",
@@ -2970,10 +3138,22 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/kompressory-pnevmotormozov/",
+    "title": "Компрессоры пневматической тормозной системы",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/kondensator-dlya-avtozvuka/",
     "title": "Конденсатор для автозвука — сертификация и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/konturnaya-markirovka-gruzovikov/",
+    "title": "Светоотражающая лента для контурной маркировки транспорта",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/korob-dlya-sabvufera/",
@@ -3099,7 +3279,13 @@
     "url": "https://redico.ru/produkciya/auto/ksenonovaya-lampa-avtomobilnaya/",
     "title": "Ксеноновая лампа автомобильная — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/ksenonovye-fary/",
+    "title": "Ксеноновые и биксеноновые фары",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/kuzovnye-detali-karty/",
@@ -3118,6 +3304,18 @@
     "title": "Лампа автомобильная — сертификат по назначению и комплектности",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/legkiy-kvadricikl-l6/",
+    "title": "Лёгкие квадрициклы L6",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/legkovoy-avtomobil-m1/",
+    "title": "Легковые автомобили и минивэны M1",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/lentochnyy-parktronik/",
@@ -3141,7 +3339,7 @@
     "url": "https://redico.ru/produkciya/auto/litye-kolesnye-diski/",
     "title": "Литые колёсные диски — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/lobovoe-steklo-avtomobilya/",
@@ -3183,7 +3381,7 @@
     "url": "https://redico.ru/produkciya/auto/maslyanyy-filtr-dlya-legkovyh-avtomobiley/",
     "title": "Масляный фильтр для легковых автомобилей — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/maslyanyy-filtr-dlya-mototehniki/",
@@ -3228,6 +3426,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/mikroavtobus-m2/",
+    "title": "Автобусы и микроавтобусы M2",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/molding-avtomobilnogo-stekla/",
     "title": "Молдинг автомобильного стекла — сертификация по назначению и комплектности",
     "section": "products",
@@ -3246,6 +3450,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/moped-l1/",
+    "title": "Двухколёсные мопеды и мокики L1",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/motoakkumulyatory/",
     "title": "своя карточка",
     "section": "products",
@@ -3258,10 +3468,28 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/motocikl-l3/",
+    "title": "Двухколёсные мотоциклы и мотороллеры L3",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/motocikl-s-kolyaskoy-l4/",
+    "title": "Мотоциклы с боковой коляской L4",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/motocikletnoe-motornoe-maslo/",
     "title": "Мотоциклетное моторное масло — декларация ТР ТС 030/2012",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/motocikletnye-bampery-i-dugi/",
+    "title": "Бамперы и защитные дуги для мотоциклов",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/motocikletnye-tormoznye-kolodki/",
@@ -3351,7 +3579,7 @@
     "url": "https://redico.ru/produkciya/auto/motoshiny/",
     "title": "Мотошины — сертификат ТР ТС 018/2011 и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/motoshlem-detskiy/",
@@ -3387,7 +3615,7 @@
     "url": "https://redico.ru/produkciya/auto/motoshlem/",
     "title": "Мотошлем — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/moyka-vysokogo-davleniya/",
@@ -3438,6 +3666,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/auto/naruzhnye-antenny-avtomobiley/",
+    "title": "Наружные антенны автомобиля для радио, ТВ и навигации",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/nasos-avtomobilnyy-nozhnoy/",
     "title": "Насос автомобильный ножной — сертификация, программа испытаний и сроки",
     "section": "products",
@@ -3448,6 +3682,12 @@
     "title": "Насос гидроусилителя руля — сертификация и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/nasosy-i-cilindry-oprokidyvaniya-kabiny/",
+    "title": "Насосы и гидроцилиндры опрокидывания кабины",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/natyazhitel-remnya-grm/",
@@ -3466,6 +3706,12 @@
     "title": "Однокамерный видеорегистратор — сертификация электроники и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/ogranichiteli-skorosti-avtomobilya/",
+    "title": "Ограничители скорости для грузовиков и автобусов",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/opora-stoyki-amortizatora/",
@@ -3492,8 +3738,20 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/otdelka-salona-i-sideniy-avtobusov-m3/",
+    "title": "Материалы отделки салона и сидений автобусов M3 классов II и III",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/otkaznoe-pismo/",
     "title": "Отказное письмо на автотовары",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/otopiteli-i-ohladiteli-salona/",
+    "title": "Воздушно-жидкостные отопители и охладители салона",
     "section": "products",
     "in_library": true
   },
@@ -3570,6 +3828,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/podgolovniki-avtomobilnyh-sideniy/",
+    "title": "Подголовники автомобильных сидений",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/podkatnoy-domkrat/",
     "title": "Подкатной домкрат — проверка требований к сертификации и испытания",
     "section": "products",
@@ -3639,13 +3903,13 @@
     "url": "https://redico.ru/produkciya/auto/poluos-avtomobilnaya/",
     "title": "Полуось автомобиля — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/pompa-sistemy-ohlazhdeniya/",
     "title": "Помпа системы охлаждения — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/poperechiny-avtomobilnogo-bagazhnika/",
@@ -3681,7 +3945,13 @@
     "url": "https://redico.ru/produkciya/auto/predpuskovoy-podogrevatel-dvigatelya/",
     "title": "Предпусковой подогреватель двигателя — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/preduprezhdayuschie-ogni/",
+    "title": "Предупреждающие огни и проблесковые маячки",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/pricep-legkovoy/",
@@ -3723,7 +3993,7 @@
     "url": "https://redico.ru/produkciya/auto/prokladka-gbc/",
     "title": "Прокладка ГБЦ — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/prokladka-vypusknoy-sistemy/",
@@ -3753,7 +4023,7 @@
     "url": "https://redico.ru/produkciya/auto/protivotumannaya-fara/",
     "title": "Противотуманная фара — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/protivougonnye-sistemy/",
@@ -3777,7 +4047,7 @@
     "url": "https://redico.ru/produkciya/auto/pruzhina-podveski/",
     "title": "Пружина подвески — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/pusko-zaryadnoe-ustroystvo/",
@@ -3795,7 +4065,7 @@
     "url": "https://redico.ru/produkciya/auto/pylnik-podveski/",
     "title": "Пыльник подвески — сертификация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/radar-detektor/",
@@ -3813,7 +4083,7 @@
     "url": "https://redico.ru/produkciya/auto/radiatory-ohlazhdeniya/",
     "title": "Радиаторы охлаждения — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/rasshiritelnyy-bachok/",
@@ -3867,7 +4137,7 @@
     "url": "https://redico.ru/produkciya/auto/remen-bezopasnosti/",
     "title": "Ремень безопасности автомобиля — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/remen-grm-dlya-dizelnogo-dvigatelya/",
@@ -3909,13 +4179,13 @@
     "url": "https://redico.ru/produkciya/auto/remni-i-cepi-grm/",
     "title": "Ремни и цепи ГРМ — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/reshetka-radiatora/",
     "title": "Решётка радиатора — требования к сертификации",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/ressora-listovaya/",
@@ -3928,6 +4198,12 @@
     "title": "Рейлинги на крышу — требования к сертификации",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/rezinotkanevye-diafragmy-i-membrany/",
+    "title": "Резинотканевые тарельчатые диафрагмы и мембраны",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/rezonator-vyhlopnoy-sistemy/",
@@ -3946,6 +4222,12 @@
     "title": "Розетка прицепа — сертификация и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/ruchki-petli-i-knopki-dverey/",
+    "title": "Ручки, петли и наружные кнопки дверей автомобиля",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/rulevaya-kolonka/",
@@ -3987,13 +4269,19 @@
     "url": "https://redico.ru/produkciya/auto/rulevye-reyki/",
     "title": "Рулевые рейки — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/ruli-motocikletnogo-tipa/",
+    "title": "Рули мотоциклетного типа",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/rychag-podveski/",
     "title": "Рычаг подвески — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/salfetka-iz-mikrofibry/",
@@ -4029,7 +4317,7 @@
     "url": "https://redico.ru/produkciya/auto/sceplenie-v-sbore/",
     "title": "Сцепление в сборе — сертификация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/scepleniya/",
@@ -4083,19 +4371,19 @@
     "url": "https://redico.ru/produkciya/auto/sharovaya-opora/",
     "title": "Шаровая опора — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/shina-letnyaya-dlya-gruzovyh-avtomobiley/",
     "title": "Шина летняя для грузовых автомобилей — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/shina-letnyaya-dlya-legkovyh-avtomobiley/",
     "title": "Шина летняя для легковых автомобилей — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/shina-letnyaya-dlya-mikroavtobusov/",
@@ -4170,8 +4458,20 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/shiny-dokatki/",
+    "title": "Шины запасных колёс для временного использования",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/shiny-i-diski/",
     "title": "О продукции",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/shipy-protivoskolzheniya/",
+    "title": "Шипы противоскольжения для зимних шин",
     "section": "products",
     "in_library": true
   },
@@ -4191,7 +4491,7 @@
     "url": "https://redico.ru/produkciya/auto/shlang-gidrousilitelya-rulya/",
     "title": "Шланг гидроусилителя руля — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/shlem-dlya-elektrotransporta/",
@@ -4242,6 +4542,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/spidometry-i-datchiki-skorosti/",
+    "title": "Спидометры, их датчики и комбинации приборов",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/sportivnye-tormoznye-kolodki/",
     "title": "Спортивные тормозные колодки — сертификация и испытания",
     "section": "products",
@@ -4287,19 +4593,19 @@
     "url": "https://redico.ru/produkciya/auto/starter-avtomobilnyy/",
     "title": "Стартер автомобильный — сертификация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/starternyy-akkumulyator/",
     "title": "Стартерный аккумулятор — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/startery-i-generatory/",
     "title": "Стартеры и генераторы — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/steklo-fary/",
@@ -4311,7 +4617,7 @@
     "url": "https://redico.ru/produkciya/auto/stekloochistiteli/",
     "title": "Стеклоочистители — сертификация изделия",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/stekloomyvayuschaya-zhidkost-bez-zapaha/",
@@ -4362,6 +4668,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/stoyanochnye-ogni/",
+    "title": "Стояночные огни автомобиля",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/stoyka-stabilizatora/",
     "title": "Стойка стабилизатора — сертификация и оформление",
     "section": "products",
@@ -4383,7 +4695,7 @@
     "url": "https://redico.ru/produkciya/auto/stupichnye-podshipniki/",
     "title": "Ступичные подшипники — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/sumka-na-bak/",
@@ -4449,7 +4761,7 @@
     "url": "https://redico.ru/produkciya/auto/svechi-zazhiganiya/",
     "title": "Свечи зажигания — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/svetodiodnaya-lampa-avtomobilnaya/",
@@ -4464,10 +4776,28 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/svetotehnika-motociklov-kvadriciklov/",
+    "title": "Световые приборы мотоциклов и квадрициклов",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/svetovozvraschateli-avtomobilnye/",
+    "title": "Автомобильные световозвращатели и катафоты прицепов",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/svincovo-kislotnyy-avtomobilnyy-akkumulyator/",
     "title": "Свинцово-кислотный автомобильный аккумулятор — сертификация и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/tahografy-dlya-transporta/",
+    "title": "Автомобильные тахографы",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/telezhka-instrumentalnaya/",
@@ -4506,10 +4836,28 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/tnvd-i-dizelnye-forsunki/",
+    "title": "ТНВД, дизельные форсунки и распылители",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/tonirovochnaya-plenka/",
     "title": "Тонировочная плёнка — сертификация и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/toplivnye-filtry-benzinovyh-dvigateley/",
+    "title": "Топливные фильтры бензиновых двигателей",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/toplivnye-filtry-dizeley/",
+    "title": "Топливные фильтры дизелей и сменные элементы",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/toplivnye-nasosy/",
@@ -4521,7 +4869,7 @@
     "url": "https://redico.ru/produkciya/auto/toplivnyy-bak/",
     "title": "Топливные баки автомобилей — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/toplivnyy-filtr/",
@@ -4533,7 +4881,7 @@
     "url": "https://redico.ru/produkciya/auto/tormoznaya-kamera/",
     "title": "Тормозная камера — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/tormoznaya-zhidkost-dlya-gonochnyh-avtomobiley/",
@@ -4593,7 +4941,7 @@
     "url": "https://redico.ru/produkciya/auto/tormoznoy-baraban/",
     "title": "Тормозной барабан — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/tormoznoy-disk-dlya-vnedorozhnikov/",
@@ -4635,19 +4983,19 @@
     "url": "https://redico.ru/produkciya/auto/tormoznoy-kran/",
     "title": "Тормозной кран пневмопривода — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/tormoznoy-shlang/",
     "title": "Тормозной шланг — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/tormoznoy-support/",
     "title": "Тормозной суппорт — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/tormoznye-kolodki-dlya-gruzovyh-avtomobiley/",
@@ -4674,6 +5022,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/tormoznye-mehanizmy-v-sbore/",
+    "title": "Тормозные механизмы в сборе",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/tormoznye-zhidkosti/",
     "title": "Тормозные жидкости",
     "section": "products",
@@ -4692,10 +5046,22 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/auto/trehkolesnyy-moped-l2/",
+    "title": "Трёхколёсные мопеды L2",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/tricikl-l5/",
+    "title": "Дорожные трициклы L5",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/tros-stoyanochnogo-tormoza/",
     "title": "Трос ручника — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/trosy-upravleniya-dlya-motocikla/",
@@ -4713,7 +5079,7 @@
     "url": "https://redico.ru/produkciya/auto/turbokompressory/",
     "title": "Автомобильные турбокомпрессоры — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/tyagovo-scepnoe-ustroystvo-farkop/",
@@ -4725,7 +5091,7 @@
     "url": "https://redico.ru/produkciya/auto/tyagovo-scepnoe-ustroystvo/",
     "title": "Тягово-сцепное устройство — сертификат ТР ТС 018/2011 и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/tyagovyy-akkumulyator/",
@@ -4734,10 +5100,28 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/ukazateli-povorota/",
+    "title": "Указатели и повторители поворота",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/usiliteli-i-sabvufery/",
     "title": "Усилители и сабвуферы — сертификация электроники и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/ustroystva-ekstrennogo-vyzova-uveos/",
+    "title": "Устройства вызова экстренных оперативных служб (УВЭОС)",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/ustroystva-umensheniya-razbryzgivaniya/",
+    "title": "Устройства для уменьшения разбрызгивания из-под колёс",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/vakuumnyy-usilitel-tormozov/",
@@ -4824,6 +5208,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/vosstanovlennye-shiny/",
+    "title": "Шины с восстановленным протектором для автомобилей и прицепов",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/vozdushnyy-filtr-cilindricheskiy/",
     "title": "Воздушный фильтр цилиндрический — сертификация и испытания",
     "section": "products",
@@ -4851,7 +5241,7 @@
     "url": "https://redico.ru/produkciya/auto/vozdushnyy-filtr-panelnyy/",
     "title": "Воздушный фильтр панельный — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/vreznoy-parktronik/",
@@ -4869,7 +5259,7 @@
     "url": "https://redico.ru/produkciya/auto/vysokovoltnye-provoda-zazhiganiya/",
     "title": "Высоковольтные провода зажигания — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/vyzhimnoy-podshipnik-scepleniya/",
@@ -4890,16 +5280,46 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/zadnie-protivotumannye-fonari/",
+    "title": "Задние противотуманные фонари",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/zadnie-znaki-dlinnomernyh-ts/",
+    "title": "Задние знаки для длинномерных и тяжёлых транспортных средств",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/zadniy-fonar-avtomobilnyy/",
     "title": "Задний фонарь автомобильный — сертификация и испытания",
     "section": "products",
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/zadnyaya-i-bokovaya-zashchita-gruzovikov/",
+    "title": "Задние и боковые защитные устройства грузовиков и прицепов",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/zalivnaya-gorlovina-toplivnogo-baka/",
     "title": "Заливная горловина топливного бака — сертификация и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/zamki-avtomobilnyh-dverey/",
+    "title": "Замки дверей автомобиля",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/zapchasti-bu-i-vosstanovlennye/",
+    "title": "Запчасти с разборки и восстановленные детали",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/zapchasti-dlya-elektrosamokatov/",
@@ -4944,6 +5364,18 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/zashchitnye-peregorodki-bagazhnika/",
+    "title": "Перегородки для защиты пассажиров от смещения багажа",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/zhguty-avtomobilnoy-provodki/",
+    "title": "Жгуты автомобильной проводки",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/zhidkiy-vosk-dlya-kuzova/",
     "title": "Жидкий воск для кузова — сертификация по назначению",
     "section": "products",
@@ -4974,10 +5406,16 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/znak-tihohodnogo-transportnogo-sredstva/",
+    "title": "Задний знак тихоходного транспортного средства",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/znaki-avariynoy-ostanovki/",
     "title": "Знак аварийной остановки — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/zubya-kovsha/",
@@ -4990,6 +5428,12 @@
     "title": "Звёзды для мотоцикла — сертификация и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/zvukovye-signaly-avtomobiley/",
+    "title": "Звуковые сигналы для автомобилей и мотоциклов",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/build/",
@@ -15451,7 +15895,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/dekorativnyy-fontan-dlya-sadovogo-vodoema/",
-    "title": null,
+    "title": "Декоративный фонтан для садового водоёма с электронасосом",
     "section": "products",
     "in_library": false
   },
@@ -15679,7 +16123,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektricheskaya-masloboyka/",
-    "title": null,
+    "title": "Бытовая электрическая маслобойка — сертификат и испытания",
     "section": "products",
     "in_library": false
   },
@@ -15865,7 +16309,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/elec/elektrokamenka-dlya-sauny/",
-    "title": null,
+    "title": "Электрокаменка для сауны",
     "section": "products",
     "in_library": false
   },
@@ -25662,12 +26106,6 @@
     "in_library": false
   },
   {
-    "url": "https://redico.ru/produkciya/food/bestabachnaya-smes-dlya-kalyana/",
-    "title": "Бестабачная смесь для кальяна — сертификация",
-    "section": "products",
-    "in_library": false
-  },
-  {
     "url": "https://redico.ru/produkciya/food/biokefir/",
     "title": "Биокефир — декларация, пробы и протокол",
     "section": "products",
@@ -25683,7 +26121,7 @@
     "url": "https://redico.ru/produkciya/food/brokkoli-zamorozhennaya/",
     "title": "Брокколи замороженная — декларация, подготовка к оформлению и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/brynza/",
@@ -25719,7 +26157,7 @@
     "url": "https://redico.ru/produkciya/food/chay-chernyy/",
     "title": "Чёрный чай — чёрный листовой и пакетированный чай",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/chay-puer/",
@@ -25731,7 +26169,7 @@
     "url": "https://redico.ru/produkciya/food/chay-zelenyy/",
     "title": "Зелёный чай — зелёный лист и добавки",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/chaynyy-napitok-fruktovyy/",
@@ -25868,6 +26306,12 @@
   {
     "url": "https://redico.ru/produkciya/food/detskoe-pitanie/",
     "title": "Государственная регистрация детского питания",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/food/dieticheskoe-lechebnoe-pitanie/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -26031,7 +26475,7 @@
     "url": "https://redico.ru/produkciya/food/gorbusha-morozhenaya/",
     "title": "Горбуша мороженая — ветсанэкспертиза, сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/gorchica-i-hren-stolovye/",
@@ -26115,7 +26559,7 @@
     "url": "https://redico.ru/produkciya/food/hek-morozhenyy/",
     "title": "Хек мороженый — ветсанэкспертиза, сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/hinkali/",
@@ -26175,7 +26619,7 @@
     "url": "https://redico.ru/produkciya/food/hleb-rzhanoy/",
     "title": "Декларация на ржаной хлеб",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/hleb-tostovyy/",
@@ -27072,18 +27516,6 @@
     "in_library": false
   },
   {
-    "url": "https://redico.ru/produkciya/food/kuritelnyy-mundshtuk/",
-    "title": "Курительный мундштук — проверка подтверждения соответствия для отдельного товара",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/kuritelnyy-tabak/",
-    "title": "Курительный табак — декларация по ТР ТС 035/2014",
-    "section": "products",
-    "in_library": false
-  },
-  {
     "url": "https://redico.ru/produkciya/food/kurkuma-molotaya/",
     "title": "Куркума молотая — декларация, подготовка к оформлению и испытания",
     "section": "products",
@@ -27188,12 +27620,6 @@
   {
     "url": "https://redico.ru/produkciya/food/maconi/",
     "title": "Мацони — декларация, пробы и протокол",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/mahorka/",
-    "title": "Махорка — декларирование готового табачного изделия",
     "section": "products",
     "in_library": false
   },
@@ -27888,12 +28314,6 @@
     "in_library": false
   },
   {
-    "url": "https://redico.ru/produkciya/food/nyuhatelnyy-tabak/",
-    "title": "Нюхательный табак — декларирование готового табачного изделия",
-    "section": "products",
-    "in_library": false
-  },
-  {
     "url": "https://redico.ru/produkciya/food/olivki-farshirovannye/",
     "title": "Оливки фаршированные — декларация, подготовка к оформлению и испытания",
     "section": "products",
@@ -27984,12 +28404,6 @@
     "in_library": false
   },
   {
-    "url": "https://redico.ru/produkciya/food/papirosy/",
-    "title": "Папиросы — декларация по ТР ТС 035/2014",
-    "section": "products",
-    "in_library": false
-  },
-  {
     "url": "https://redico.ru/produkciya/food/paprika-molotaya/",
     "title": "Паприка молотая — декларация, подготовка к оформлению и испытания",
     "section": "products",
@@ -28047,7 +28461,7 @@
     "url": "https://redico.ru/produkciya/food/pechene-dlya-detskogo-pitaniya/",
     "title": "Печенье для детского питания — СГР, подготовка к оформлению и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/pechene-ovsyanoe/",
@@ -28158,6 +28572,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/food/pischevye-konservanty/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/food/pischevye-krasiteli/",
     "title": "Пищевые красители — разрешённый краситель и условия применения",
     "section": "products",
@@ -28207,7 +28627,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/food/polufabrikaty-hlebobulochnye-zamorozhennye/",
-    "title": "Полуфабрикаты хлебобулочные замороженные Стадия готовности и холодовая цепь",
+    "title": "Замороженные хлебобулочные полуфабрикаты",
     "section": "products",
     "in_library": true
   },
@@ -28656,48 +29076,6 @@
     "in_library": false
   },
   {
-    "url": "https://redico.ru/produkciya/food/sigaretnaya-bumaga/",
-    "title": "Сигаретная бумага — проверка подтверждения соответствия для отдельного товара",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/sigaretnye-filtry/",
-    "title": "Сигаретные фильтры — проверка подтверждения соответствия для отдельного товара",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/sigaretnye-gilzy/",
-    "title": "Сигаретные гильзы — проверка подтверждения соответствия для отдельного товара",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/sigarety-bez-filtra/",
-    "title": "Сигареты без фильтра — декларация по ТР ТС 035/2014",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/sigarety-s-filtrom/",
-    "title": "Сигареты с фильтром — декларация по ТР ТС 035/2014",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/sigarilly/",
-    "title": "Сигариллы — декларация по ТР ТС 035/2014",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/sigary/",
-    "title": "Сигары — декларация по ТР ТС 035/2014",
-    "section": "products",
-    "in_library": false
-  },
-  {
     "url": "https://redico.ru/produkciya/food/sirop-dlya-kofe/",
     "title": "Сироп для кофе — сироп для кофе и варианты вкусов",
     "section": "products",
@@ -28821,7 +29199,7 @@
     "url": "https://redico.ru/produkciya/food/smesi-ovoschnye-zamorozhennye/",
     "title": "Смеси овощные замороженные — декларация, подготовка к оформлению и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/smesi-priprav-suhie/",
@@ -28893,7 +29271,7 @@
     "url": "https://redico.ru/produkciya/food/sneki-risovye/",
     "title": "Снеки рисовые — способ обработки и состав покрытия",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/snezhok/",
@@ -29001,19 +29379,19 @@
     "url": "https://redico.ru/produkciya/food/sol-morskaya-pischevaya/",
     "title": "Соль морская пищевая — декларация, подготовка к оформлению и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/sol-pischevaya-ekstra/",
     "title": "Соль пищевая экстра — декларация, подготовка к оформлению и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/sol-pischevaya-gimalayskaya/",
     "title": "Соль пищевая гималайская — декларация, подготовка к оформлению и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/sol-pischevaya-krupnogo-pomola/",
@@ -29054,12 +29432,6 @@
   {
     "url": "https://redico.ru/produkciya/food/solomka-hlebnaya/",
     "title": "Соломка хлебная — добавки и хрупкая фасовка",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/sosatelnyy-tabak/",
-    "title": "Сосательный табак — запрет торговли в России",
     "section": "products",
     "in_library": false
   },
@@ -29216,6 +29588,12 @@
   {
     "url": "https://redico.ru/produkciya/food/suhofrukty/",
     "title": "Сухофрукты — декларация, маркировка и требования к ввозу",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/food/suhoy-yaichnyy-belok-pischevoy/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -29406,30 +29784,6 @@
     "in_library": false
   },
   {
-    "url": "https://redico.ru/produkciya/food/tabachnaya-kapsula-dlya-nagrevaniya/",
-    "title": "Табачная капсула для нагревания — сертификация изделия с нагреваемым табаком",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/tabachnaya-produkciya/",
-    "title": "Табачная продукция",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/tabachnye-stiki-dlya-nagrevaniya/",
-    "title": "Табачные стики для нагревания — сертификация изделия с нагреваемым табаком",
-    "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/tabak-dlya-kalyana/",
-    "title": "Табак для кальяна — декларация по ТР ТС 035/2014",
-    "section": "products",
-    "in_library": false
-  },
-  {
     "url": "https://redico.ru/produkciya/food/tamarindovaya-pasta/",
     "title": "Тамариндовая паста — декларация, состав и подготовка к оформлению для импорта",
     "section": "products",
@@ -29438,6 +29792,12 @@
   {
     "url": "https://redico.ru/produkciya/food/tara-i-ukuporochnye-sredstva-dlya-alkogolnoy-produkcii/",
     "title": "Декларация на тару и укупорку для алкогольной продукции",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/food/tehnologicheskie-vspomogatelnye-sredstva-dlya-pischevoy-produkcii/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -29523,13 +29883,7 @@
     "url": "https://redico.ru/produkciya/food/treska-morozhenaya/",
     "title": "Треска мороженая — ветсанэкспертиза, сертификация и испытания",
     "section": "products",
-    "in_library": false
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/trubochnyy-tabak/",
-    "title": "Трубочный табак — декларация по ТР ТС 035/2014",
-    "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/food/tvorog-detskiy/",
@@ -29566,12 +29920,6 @@
     "title": "Декларация на творожные десерты",
     "section": "products",
     "in_library": true
-  },
-  {
-    "url": "https://redico.ru/produkciya/food/ugol-dlya-kalyana/",
-    "title": "Уголь для кальяна — проверка подтверждения соответствия для отдельного товара",
-    "section": "products",
-    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/food/uksus-aromatizirovannyy/",
@@ -29898,6 +30246,18 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/food/yaichnyy-melanzh-pasterizovannyy/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/food/yaichnyy-poroshok-pischevoy/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/food/yayco-i-yaichnye-produkty/",
     "title": "Яйца и яичные продукты — ветсанэкспертиза и декларация",
     "section": "products",
@@ -30024,12 +30384,6 @@
     "in_library": false
   },
   {
-    "url": "https://redico.ru/produkciya/food/zhevatelnyy-tabak/",
-    "title": "Жевательный табак — декларирование готового табачного изделия",
-    "section": "products",
-    "in_library": false
-  },
-  {
     "url": "https://redico.ru/produkciya/food/zvezdochki-dlya-zavtraka/",
     "title": "Звёздочки для завтрака — декларация и испытания",
     "section": "products",
@@ -30063,7 +30417,7 @@
     "url": "https://redico.ru/produkciya/gostr/akkumulyator-svincovo-kislotnyy-starternyy/",
     "title": "Аккумулятор свинцово-кислотный стартерный — сертификация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/gostr/akkumulyator-tyagovyy/",
@@ -32742,6 +33096,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/home/kresla-dlya-zritelnyh-zalov/",
+    "title": "Кресла для зрительных залов",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/home/kresla-kachalki/",
     "title": "Кресла-качалки — декларация и испытания",
     "section": "products",
@@ -32944,6 +33304,12 @@
     "title": "Культиваторы ручные — требования к сертификации",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/home/laboratornye-stoly/",
+    "title": "Лабораторные столы",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/home/lanch-boksy/",
@@ -34182,6 +34548,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/home/sekretery/",
+    "title": "Секретер с откидной столешницей",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/home/sensornye-dozatory-myla/",
     "title": "Сенсорные дозаторы мыла — сертификат и декларация по типу питания",
     "section": "products",
@@ -34214,6 +34586,12 @@
   {
     "url": "https://redico.ru/produkciya/home/shezlongi/",
     "title": "Сертификация шезлонгов",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/home/shirmy-mebelnye/",
+    "title": "Складная мебельная ширма",
     "section": "products",
     "in_library": true
   },
@@ -34370,6 +34748,12 @@
   {
     "url": "https://redico.ru/produkciya/home/skameyki-sadovye/",
     "title": "Скамейки садовые",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/home/skami-bytovye-i-obschestvennye/",
+    "title": "Скамьи для дома и общественных помещений",
     "section": "products",
     "in_library": true
   },
@@ -34716,6 +35100,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/home/sunduki-mebelnye/",
+    "title": "Мебельный сундук для хранения",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/home/sushilki-dlya-belya-balkonnye/",
     "title": "Сушилки для белья балконные — сертификация и испытания",
     "section": "products",
@@ -34878,6 +35268,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/home/taburety/",
+    "title": "Табуреты для взрослых",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/home/tachki-sadovye/",
     "title": "Тачки садовые — требования к сертификации",
     "section": "products",
@@ -35004,16 +35400,34 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/home/torgovye-vitriny-i-prilavki/",
+    "title": "Торговые витрины и прилавки без охлаждения",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/home/torshery/",
     "title": "Торшеры — проверка требований к сертификации и испытания",
     "section": "products",
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/home/trelyazhi/",
+    "title": "Трельяж с поворотными зеркалами",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/home/trubki-dlya-kapelnogo-poliva/",
     "title": "Трубки для капельного полива — требования к сертификации",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/home/tryumo/",
+    "title": "Трюмо с зеркалом",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/home/tualetnye-stoly/",
@@ -35361,7 +35775,7 @@
     "url": "https://redico.ru/produkciya/kids/avtokreslo-detskoe-gruppy-0/",
     "title": "Автокресло детское группы 0+ — сертификат и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/avtokreslo-detskoe-gruppy-1-2-3/",
@@ -35409,7 +35823,7 @@
     "url": "https://redico.ru/produkciya/kids/avtolyulka-perenoska/",
     "title": "Автолюлька-переноска — сертификат и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/avtomat-dlya-prigotovleniya-detskoy-smesi/",
@@ -35647,7 +36061,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/detali-dlya-igrovyh-kukol/",
-    "title": null,
+    "title": "Сертификация деталей для игровых кукол при ввозе в ЕАЭС",
     "section": "products",
     "in_library": false
   },
@@ -35743,7 +36157,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/detskie-igralnye-karty/",
-    "title": null,
+    "title": "Сертификация детских игральных карт",
     "section": "products",
     "in_library": false
   },
@@ -35815,7 +36229,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/detskie-nabory-fokusnika/",
-    "title": null,
+    "title": "Сертификат на детский набор фокусника",
     "section": "products",
     "in_library": false
   },
@@ -35844,6 +36258,30 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/kids/detskie-shkafy/",
+    "title": "Детские шкафы и шкафчики",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/detskie-skami/",
+    "title": "Детская скамья для раздевалки",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/detskie-stoly/",
+    "title": "Детский письменный и растущий стол",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/detskie-taburety/",
+    "title": "Детский табурет для сидения",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/detskie-termometry/",
     "title": "Детские термометры",
     "section": "products",
@@ -35854,6 +36292,12 @@
     "title": "Детские термосы — ТР ТС 007/2011 и сертификация",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/detskie-tumby/",
+    "title": "Детская прикроватная или подкатная тумба",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/detskie-uderzhivayuschie-ustroystva/",
@@ -35881,7 +36325,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/detskiy-igrovoy-basseyn-s-zhestkimi-bortami/",
-    "title": null,
+    "title": "Детский игровой бассейн с жёсткими бортами по ТР ТС 008/2011",
     "section": "products",
     "in_library": false
   },
@@ -35893,7 +36337,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/detskiy-naduvnoy-basseyn-dlya-igry/",
-    "title": null,
+    "title": "Сертификация детского надувного бассейна для игры",
     "section": "products",
     "in_library": false
   },
@@ -35935,7 +36379,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/domashniy-suhoy-basseyn-s-sharikami/",
-    "title": null,
+    "title": "Сертификат на домашний сухой бассейн с шариками",
     "section": "products",
     "in_library": false
   },
@@ -35947,7 +36391,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/elektronnye-viktoriny-s-avtonomnym-blokom/",
-    "title": null,
+    "title": "Сертификация детских электронных викторин с автономным блоком",
     "section": "products",
     "in_library": false
   },
@@ -36097,25 +36541,25 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/igrovye-karandashi/",
-    "title": null,
+    "title": "Сертификация игровых карандашей со сменными блоками и фигурками",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/kids/igrovye-kisti-dlya-risovaniya/",
-    "title": null,
+    "title": "Сертификация игровых кистей с резервуаром и сменными насадками",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/kids/igrovye-kraski-dlya-risovaniya/",
-    "title": null,
+    "title": "Сертификат на игровые краски для росписи фигурок и печати штампами",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/kids/igrovye-markery-i-flomastery/",
-    "title": null,
+    "title": "Сертификация игровых маркеров со штампами и фломастеров для смены цвета",
     "section": "products",
     "in_library": false
   },
@@ -36127,13 +36571,13 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/igrovye-predmety-dlya-rozygryshey/",
-    "title": null,
+    "title": "Сертификация игровых предметов для розыгрышей",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/kids/igrushechnaya-kolyaska-dlya-kukol/",
-    "title": null,
+    "title": "Сертификация игрушечных колясок для кукол",
     "section": "products",
     "in_library": false
   },
@@ -36157,7 +36601,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/igrushechnye-muzykalnye-ustroystva/",
-    "title": null,
+    "title": "Сертификат на игрушечные музыкальные устройства",
     "section": "products",
     "in_library": false
   },
@@ -36265,7 +36709,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/karmannye-elektronnye-igry-dlya-detey/",
-    "title": null,
+    "title": "Сертификация карманных электронных игр для детей",
     "section": "products",
     "in_library": false
   },
@@ -36835,7 +37279,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/litye-metallicheskie-igrovye-mini-modeli/",
-    "title": null,
+    "title": "Сертификация литых металлических мини-моделей для детской игры",
     "section": "products",
     "in_library": false
   },
@@ -36901,7 +37345,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/massa-dlya-lepki/",
-    "title": null,
+    "title": "Сертификат на массу для лепки и самозатвердевающую массу",
     "section": "products",
     "in_library": false
   },
@@ -37273,13 +37717,13 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/nabory-dlya-lepki-s-formochkami/",
-    "title": null,
+    "title": "Сертификация наборов для лепки с формочками и прессом",
     "section": "products",
     "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/kids/nabory-dlya-sborki-masshtabnyh-modeley/",
-    "title": null,
+    "title": "Сертификация наборов для сборки масштабных моделей",
     "section": "products",
     "in_library": false
   },
@@ -37327,7 +37771,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/napolnye-detskie-kacheli-dlya-doma/",
-    "title": null,
+    "title": "Сертификат на напольные детские качели для дома",
     "section": "products",
     "in_library": false
   },
@@ -37435,7 +37879,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/odezhda-obuv-i-aksessuary-dlya-kukol/",
-    "title": null,
+    "title": "Сертификация одежды, обуви и аксессуаров для кукол",
     "section": "products",
     "in_library": false
   },
@@ -37531,7 +37975,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/pedalnye-mashinki-dlya-detey/",
-    "title": null,
+    "title": "Сертификация педальных машинок для детей",
     "section": "products",
     "in_library": false
   },
@@ -37741,7 +38185,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/podvesnye-detskie-kacheli-dlya-doma/",
-    "title": null,
+    "title": "Сертификация подвесных детских качелей для дома",
     "section": "products",
     "in_library": false
   },
@@ -37759,7 +38203,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/polimernaya-glina-dlya-detskoy-lepki/",
-    "title": null,
+    "title": "Сертификация полимерной глины для детской лепки",
     "section": "products",
     "in_library": false
   },
@@ -37807,7 +38251,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/prinadlezhnosti-igrushechnoy-elektricheskoy-zheleznoy-dorogi/",
-    "title": null,
+    "title": "Сертификация принадлежностей для игрушечной электрической железной дороги",
     "section": "products",
     "in_library": false
   },
@@ -38551,7 +38995,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/testo-dlya-lepki/",
-    "title": null,
+    "title": "Сертификация детского теста для лепки",
     "section": "products",
     "in_library": false
   },
@@ -38809,7 +39253,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/kids/zavodnye-igrushki-s-pruzhinnym-mehanizmom/",
-    "title": null,
+    "title": "Сертификат на заводные игрушки с пружинным механизмом",
     "section": "products",
     "in_library": false
   },
@@ -40719,7 +41163,7 @@
     "url": "https://redico.ru/produkciya/light/hudi-dvuhsloynoe/",
     "title": "Худи двухслойное — декларация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/light/hudi-i-svitshoty/",
@@ -40749,13 +41193,13 @@
     "url": "https://redico.ru/produkciya/light/hudi-oversayz/",
     "title": "Худи оверсайз — декларация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/light/hudi-s-printom/",
     "title": "Декларация на худи с принтом по ТР ТС 017/2011",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/light/hudi-sportivnoe/",
@@ -51672,14 +52116,104 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/spec/avtobetononasosy/",
+    "title": "Автобетононасосы",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtobetonosmesiteli-na-shassi/",
+    "title": "Автобетоносмесители на автомобильном шасси",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtoevakuatory/",
+    "title": "Автоэвакуаторы с платформой и частичной погрузкой",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtogudronatory/",
+    "title": "Автогудронаторы для распределения битума",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/spec/avtokrany/",
     "title": "Автокраны — сертификация и испытания",
     "section": "products",
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/spec/avtolesovozy/",
+    "title": "Автолесовозы и сортиментовозы",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtomobili-dlya-obsluzhivaniya-skvazhin/",
+    "title": "Машины для обслуживания нефтяных и газовых скважин",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtomobili-inkassatsii/",
+    "title": "Автомобили для инкассации и перевозки ценных грузов",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtomobili-s-kmu/",
+    "title": "Грузовые автомобили с краном-манипулятором",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtomobili-skoroy-pomoshchi/",
+    "title": "Автомобили скорой медицинской помощи и реанимобили",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtomobili-spasateley-i-politsii/",
+    "title": "Автомобили аварийно-спасательных служб и полиции",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtomobilnoe-shassi/",
+    "title": "Автомобильные шасси для последующей достройки",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtopoezda-s-pritsepom-rospuskom/",
+    "title": "Автопоезда с прицепом-роспуском",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/spec/avtoscepka-zheleznodorozhnaya/",
     "title": "Автосцепка железнодорожная — сертификат и оформление",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtotsementovozy/",
+    "title": "Автоцементовозы с пневматической разгрузкой",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtotsisterny-sug/",
+    "title": "Автоцистерны для СУГ на давление до 1,8 МПа",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/avtovyshki-s-rabochey-platformoy/",
+    "title": "Автовышки и автоподъёмники с рабочей платформой",
     "section": "products",
     "in_library": true
   },
@@ -51712,6 +52246,12 @@
     "title": "Байдарка — сертификация ТР ТС 026/2012 и образцы",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/benzovozy-i-toplivozapravshchiki/",
+    "title": "Бензовозы и автотопливозаправщики",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/spec/blok-dorozhnyy-vodonalivnoy/",
@@ -51834,6 +52374,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/spec/furgony-dlya-pishchevykh-produktov/",
+    "title": "Фургоны для перевозки пищевых продуктов",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/spec/gidrocikl/",
     "title": "Гидроцикл — сертификат и оформление",
     "section": "products",
@@ -51850,6 +52396,18 @@
     "title": "Грабли-ворошилка навесные — сертификация ТР ТС 010/2011 и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/gruzovoy-avtomobil-n2/",
+    "title": "Грузовые автомобили и шасси N2",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/gruzovoy-furgon-n1/",
+    "title": "Грузовые автомобили и фургоны N1",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/spec/iskusstvennaya-nerovnost-dorozhnaya/",
@@ -51918,6 +52476,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/spec/kommunalnye-i-dorozhnye-avtomobili/",
+    "title": "Коммунальные машины и автомобили для содержания дорог",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/spec/kompas-sudovoy-magnitnyy/",
     "title": "Компас судовой магнитный — сертификация и оформление",
     "section": "products",
@@ -51928,6 +52492,12 @@
     "title": "Комплект буферных устройств вагона — сертификат и оформление",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/komplekty-mebeli-dlya-sudovyh-kayut/",
+    "title": "Мебельные комплекты для судовых кают",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/spec/kontroller-dorozhnyy/",
@@ -52056,6 +52626,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/spec/molokovozy-i-pishchevye-tsisterny/",
+    "title": "Молоковозы и цистерны для пищевых жидкостей",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/spec/motoblok/",
     "title": "Мотоблок — сертификация и испытания",
     "section": "products",
@@ -52182,6 +52758,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/spec/peredvizhnye-meditsinskie-kompleksy/",
+    "title": "Передвижные медицинские комплексы на шасси",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/spec/perevod-strelochnyy-zheleznodorozhnyy/",
     "title": "Перевод стрелочный железнодорожный — сертификат и оформление",
     "section": "products",
@@ -52218,6 +52800,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/spec/polupricep-o3/",
+    "title": "Прицепы и полуприцепы O3 свыше 3,5 т и до 10 т",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/spec/polupricep-traktornyy/",
     "title": "Полуприцеп тракторный — сертификация и испытания",
     "section": "products",
@@ -52240,6 +52828,12 @@
     "title": "Понтон плавучий модульный — сертификация и оформление",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/pozharnye-avtomobili-na-shassi/",
+    "title": "Пожарные автомобили на колёсном шасси",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/spec/press-podborschik-pricepnoy/",
@@ -52276,6 +52870,18 @@
     "title": "Прицеп лодочный — ОТТС, СБКТС и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/pricep-o1/",
+    "title": "Лёгкие прицепы O1 до 750 кг",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/pricep-o2/",
+    "title": "Дорожные прицепы O2 свыше 750 кг и до 3,5 т",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/spec/pricep-samosval-traktornyy/",
@@ -52362,6 +52968,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/spec/samosvaly-i-polupritsepy/",
+    "title": "Автосамосвалы, самосвальные прицепы и полуприцепы",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/spec/schetka-kommunalnaya-navesnaya/",
     "title": "Щётка коммунальная навесная — декларация и испытания",
     "section": "products",
@@ -52404,6 +53016,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/spec/shkolnye-avtobusy/",
+    "title": "Школьные автобусы для детей от 6 до 16 лет",
+    "section": "products",
+    "in_library": true
+  },
+  {
     "url": "https://redico.ru/produkciya/spec/shpala-derevyannaya/",
     "title": "Шпала деревянная — оценка соответствия ТР ТС 003/2011 и испытания",
     "section": "products",
@@ -52432,6 +53050,12 @@
     "title": "Скрепление рельсовое промежуточное — оценка соответствия ТР ТС 003/2011 и испытания",
     "section": "products",
     "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/sluzhebnye-avtomobili-perevozka-pod-strazhey/",
+    "title": "Служебные автомобили для перевозки лиц под стражей",
+    "section": "products",
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/spec/snegohody-i-vezdehody/",
@@ -52544,6 +53168,18 @@
   {
     "url": "https://redico.ru/produkciya/spec/tranec-lodochnyy/",
     "title": "Транец лодочный",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/tyazhelyy-gruzovik-n3/",
+    "title": "Тяжёлые грузовики и седельные тягачи N3",
+    "section": "products",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/spec/tyazhelyy-polupricep-o4/",
+    "title": "Тяжёлые прицепы и полуприцепы O4 свыше 10 т",
     "section": "products",
     "in_library": true
   },
@@ -56766,6 +57402,138 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/tobacco/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/bestabachnaya-smes-dlya-kalyana/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/deklaraciya-tr-ts-035-2014/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/kuritelnyy-mundshtuk/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/kuritelnyy-tabak/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/mahorka/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/nyuhatelnyy-tabak/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/papirosy/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/sigaretnaya-bumaga/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/sigaretnye-filtry/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/sigaretnye-gilzy/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/sigarety-bez-filtra/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/sigarety-s-filtrom/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/sigarilly/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/sigary/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/sosatelnyy-tabak/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/tabachnaya-kapsula-dlya-nagrevaniya/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/tabachnye-stiki-dlya-nagrevaniya/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/tabak-dlya-kalyana/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/trubochnyy-tabak/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/ugol-dlya-kalyana/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/tobacco/zhevatelnyy-tabak/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/tools/",
     "title": "Инструмент и оснастка",
     "section": "products",
@@ -56949,7 +57717,7 @@
     "url": "https://redico.ru/produkciya/tools/drel-bezudarnaya/",
     "title": "Сертификат на безударную дрель",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/tools/drel-setevaya/",
@@ -56989,7 +57757,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/tools/elektricheskiy-plug/",
-    "title": null,
+    "title": "Электрический плуг",
     "section": "products",
     "in_library": false
   },
