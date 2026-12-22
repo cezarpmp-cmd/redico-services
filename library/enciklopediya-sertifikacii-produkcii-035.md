@@ -2,6 +2,34 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Проверка макета маркировки перед печатью: заказать экспертизу этикетки](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-maketa-markirovki-pered-pechatyu/)
+
+Проверку макета маркировки заказывают до печати тиража, чтобы сопоставить сведения на этикетке с фактической продукцией, документацией и применимыми требованиями. Для расчёта передают макет в реальном размере, описание товара, варианты исполнения, данные участников и подтверждающие документы.…
+
+## [Проверка маркировки и упаковки обуви по ГОСТ 7296-2025](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-markirovki-i-upakovki-obuvi-gost-7296-2025/)
+
+Сверьте артикул на обуви, индивидуальной коробке и групповом ярлыке. При расхождении размера сохраните фото одной и той же пары.
+
+## [Проверка массы нетто рыбных пресервов по ГОСТ 26664-85](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-massy-netto-rybnyh-preservov-gost-26664-85/)
+
+В протоколе по пресервам найдите исходные массы тары и содержимого. Долю рыбы проверьте по массе нетто, сверив правила отделения заливки.
+
+## [Ограничитель грузоподъёмности крана. Как сверить испытание](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-ogranichitelya-gruzopodemnosti-krana/)
+
+Сверьте назначение устройства по паспорту, модель, исполнение датчиков и пределы для рабочей конфигурации. Запишите, какие команды блокируются или сопровождаются сигналом по схеме.
+
+## [Проверка окраски лент и тесьмы по ГОСТ 23627-89](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-okraski-lent-i-tesmy-gost-23627-89/)
+
+Если тесьма окрашивает светлую ткань, запросите оценку перехода красителя. Изменение цвета самой ленты фиксируется отдельно.
+
+## [Двуязычное руководство: заказать проверку перевода и технической согласованности](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-perevoda-rukovodstva-po-ekspluatatsii/)
+
+Проверка двуязычного руководства устанавливает, совпадают ли в языковых версиях назначение, предупреждения, характеристики и действия пользователя для конкретного изделия. Наличие русского текста ещё не подтверждает его полноту и техническую точность. REDICO помогает сопоставить версии, выделить…
+
+## [Проверка подлинности молока по ГОСТ Р 72209-2025](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-podlinnosti-moloka-gost-r-72209-2025/)
+
+Для проверки подлинности сформулируйте, какой компонент могли заменить. Общая жирность не раскрывает происхождение жировой фазы.
+
 ## [Как проверить подлинность пожарного сертификата в реестре Росаккредитации](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-podlinnosti-pozharnogo-sertifikata-v-reestre/)
 
 Пожарный сертификат проверяют по записи в реестре ФГИС Росаккредитации: номер, статус, регламент ТР ЕАЭС 043/2017, срок, заявитель, изготовитель, продукция и приложение. Для серийного выпуска срок не больше 5 лет, для партии срок не устанавливается, но есть привязка к поставке. Дополнительно…
@@ -330,6 +358,10 @@
 
 
 
+## [Пищевая продукция](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pischevaya-produkciya/)
+
+
+
 ## [Пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pozharnaya-bezopasnost/)
 
 
@@ -367,37 +399,5 @@
 
 
 ## [Строительство и отделка](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-stroitelstvo-i-otdelka/)
-
-
-
-## [Таможня и ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tamozhnya-i-vvoz/)
-
-
-
-## [Технические регламенты ЕАЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tehnicheskie-reglamenty-eaes/)
-
-
-
-## [Технологическое оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tehnologicheskoe-oborudovanie/)
-
-
-
-## [Товары для дома и быта](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tovary-dlya-doma-i-byta/)
-
-
-
-## [Товары для спорта и отдыха](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tovary-dlya-sporta-i-otdyha/)
-
-
-
-## [Транспорт и автокомпоненты](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-transport-i-avtokomponenty/)
-
-
-
-## [Транспорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-transport/)
-
-
-
-## [Упаковка и тара](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-upakovka-i-tara/)
 
 

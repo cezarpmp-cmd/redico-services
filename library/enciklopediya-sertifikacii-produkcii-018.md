@@ -2,6 +2,30 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Испытания полиэтиленовых труб — стойкость при постоянном внутреннем давлении](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-polietilenovyh-trub/)
+
+Означает ли завершение испытания разрушение? Посмотрите причину остановки. Если достигнут плановый срок без повреждения, фактическое время до отказа неизвестно.
+
+## [Испытания поликарбоната — сравнение листов по толщине](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-polikarbonata/)
+
+Площадь по наружным размерам сотовой панели включает пустоты. Проверьте, как учтены перегородки при расчёте.
+
+## [Испытания полимерной пищевой упаковки по ГОСТ 33837-2022](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-polimernoy-pishchevoy-upakovki-gost-33837-2022/)
+
+Укажите вид пищи, температуру заполнения и продолжительность контакта. Для многослойной тары передайте состав слоя, обращённого к продукту.
+
+## [Испытания полимерных бутылей для пищевых жидкостей по ГОСТ 34534-2019](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-polimernyh-butyley-dlya-pishchevyh-zhidkostey-gost-34534-2019/)
+
+Сверьте номинальный объём розлива и полную вместимость бутыли. Для сравнения разных поставок обозначьте уровень, до которого выполнено измерение.
+
+## [Испытания полимерных фитингов — удержание трубы в соединении](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-polimernyh-fitingov/)
+
+К чему относится протокол на один фитинг? Проверьте, была ли в сборке труба нужной размерной серии. Испытание корпуса отдельно не характеризует удержание трубы.
+
+## [Испытания полимерных канистр — прочность ручки и горловины](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-polimernyh-kanistr/)
+
+Пример. При заполнении 10 л жидкостью плотностью 1,2 кг/л масса содержимого равна 12 кг. К ней прибавляют массу самой канистры.
+
 ## [Испытания полимерных средств укупорки по ГОСТ 32626-2025](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-polimernyh-sredstv-ukuporki-gost-32626-2025/)
 
 Укажите точное сочетание крышки и горловины. Для пробки с контрольным кольцом запросите раздельное описание начала открывания и отделения кольца.
@@ -377,27 +401,3 @@
 ## [Испытания резиновых и резинотканевых пластин по ГОСТ 7338-90](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-rezinovyh-i-rezinotkanevyh-plastin-gost-7338-90/)
 
 Проверьте исполнение пластины по маркировке. Если внутри есть ткань, укажите, откуда взят образец и как расположены слои.
-
-## [Испытания резиновых перчаток — разрывные свойства материала](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-rezinovyh-perchatok/)
-
-Доказывает ли прочность резины защиту от химикатов? Для такого заявления нужна отдельная оценка взаимодействия материала с заявленными веществами.
-
-## [Испытания резиновых рукавов с оплёткой по ГОСТ ISO 1436-2020](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-rezinovyh-rukavov-s-opletkoy-gost-iso-1436-2020/)
-
-Для рукава укажите тип проволочной оплётки, номинальный размер и предназначенную рабочую среду. Проверьте, заявлен рукав или сборка с арматурой.
-
-## [Испытания резиновых рукавов — изменение длины](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-rezinovyh-rukavov/)
-
-Удлинение во время проверки и после разгрузки может отличаться. Подпишите момент каждого измерения.
-
-## [Испытания резиновых смесей на морозостойкость — восстановление формы](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-rezinovyh-smesey-na-morozostoykost/)
-
-После доставки материал снова гибкий. Это наблюдение не описывает его свойства в холодном состоянии.
-
-## [Испытания резиновых уплотнительных колец — изменение размеров](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-rezinovyh-uplotnitelnyh-kolec/)
-
-Наружный диаметр совпадает, но толщина различается. До выбора аналога сравните размеры в свободном состоянии и посадочные чертежи.
-
-## [Испытания резины на разрыв — прочность и удлинение](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-reziny-na-razryv/)
-
-На технологической пластине нет шва формования, который попал в пробу из манжеты. Укажите это отличие при разборе излома.

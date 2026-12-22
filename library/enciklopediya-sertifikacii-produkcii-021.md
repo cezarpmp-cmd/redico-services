@@ -2,6 +2,30 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Испытания ткани на раздвигаемость нитей в шве — раскрытие соединения](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tkani-na-razdvigaemost-nitey-v-shve/)
+
+Строчка осталась целой, но между нитями появился просвет. Для такого случая нужна оценка раздвигаемости.
+
+## [Испытания ткани на разрыв — разрывная нагрузка](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tkani-na-razryv/)
+
+В сводке приведён один минимум. Попросите расшифровку по двум направлениям ткани.
+
+## [Испытания токарных станков с ЧПУ — реакция на открытие ограждения](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tokarnyh-stankov-s-chpu/)
+
+Версии с ручной и роботизированной подачей получают разные команды начала цикла. На схеме разграничьте управляющие сигналы станка и ячейки.
+
+## [Испытания токопроводящих жил — сопротивление постоянному току](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tokoprovodyashchih-zhil/)
+
+Сравните строку таблицы для нужного материала и класса. Одинаковое номинальное сечение ещё не определяет допустимое сопротивление.
+
+## [Испытания томатного сока — влияние добавленной соли](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tomatnogo-soka/)
+
+При сравнении двух партий томатного сока выясните, отражает ли строка сухих веществ вклад добавленной соли в каждой партии.
+
+## [Испытания томатного соуса с кусочками овощей — масса включений](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tomatnogo-sousa-s-kusochkami-ovoshchey/)
+
+Почему результаты из разных ложек отличаются? Распределение кусочков в банке неоднородно. Согласуйте, какой объём представляет проверяемая проба.
+
 ## [Испытания тонального крема — подтверждение стойкости оттенка](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tonal-nogo-krema/)
 
 При смене освещения один тон визуально выглядит теплее. Проверьте, совпадают ли условия исходной и итоговой фиксации цвета.
@@ -377,27 +401,3 @@
 ## [Испытания встраиваемых светильников — температура в потолочной нише](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vstraivaemyh-svetil-nikov/)
 
 На плане ниши отметьте положение драйвера отдельно от светового модуля, включая возможную укладку на верхнюю часть корпуса.
-
-## [Выдвижная секция ножничной платформы. Что учесть в испытаниях](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vydvizhnoi-sekcii-nozhnichnoi-platformy/)
-
-Укажите паспортные ограничения на секцию и весь рабочий настил. Согласуйте, в каких положениях секцию проверяют и как рассчитывают применимость результата для модели.
-
-## [Испытания высокопрочных болтов — нагрузка на головку](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vysokoprochnyh-boltov/)
-
-После проверки есть трещина у переходного радиуса. Сохраните фотографию и отметьте номер позиции в комплекте поставки.
-
-## [Испытания высоковольтного электродвигателя — контроль главной изоляции](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vysokovoltnogo-elektrodvigatelya/)
-
-Какие записи искать после перемотки? Укажите дату ремонта и обозначения заменённых секций. Запросите протокол на новую конфигурацию изоляции.
-
-## [Испытания вытяжек для кухни — производительность с фильтром](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vytyazhek-dlya-kuhni/)
-
-Почему расход на выходе ниже указанного? Проверьте сопротивление канала и наличие фильтров в каталожной конфигурации.
-
-## [Испытания взрослой зимней обуви — гибкость низа на холоде](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vzrosloy-zimney-obuvi/)
-
-Трещина проходит по канавке рельефа подошвы. Приложите фото с обозначением направления сгиба и толщины в этом месте.
-
-## [Испытания взрослых сандалий — крепление ремешков](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vzroslyh-sandaliy/)
-
-Если заклёпка вышла вместе с фрагментом материала, в акте опишите повреждение основы отдельно от состояния самой заклёпки.
