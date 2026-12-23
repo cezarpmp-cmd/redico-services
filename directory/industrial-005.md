@@ -2,6 +2,9 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [СГР на гидроаккумуляторы и сменные мембраны для питьевой воды](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-gidroakkumulyatory-pitevoy-vody/)
+- [СГР на продукцию для водоподготовки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-materialy-dlya-vodopodgotovki/)
+- [СГР на ультрафиолетовые установки для питьевой воды](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-uv-ustanovki-dlya-pitevoy-vody/)
 - [Садовые шланги, коннекторы и поливочное оборудование: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/dacha-polivochnoe-oborudovanie-shlangi-fitingi/)
 - [Сборный бассейн — проверка назначения и комплектации бассейна](https://redico.ru/produkciya/build/sbornye-basseyny/)
 - [Свайное, демонтажное и уплотнительное оборудование: документы на копры, ямобуры, гидромолоты и виброплиты](https://redico.ru/enciklopediya-sertifikacii-produkcii/stroitelnye-mashiny-svai-demontazh-uplotnenie/)
@@ -149,6 +152,3 @@
 - [Станок лазерной резки — сертификация и испытания](https://redico.ru/produkciya/equip/stanok-lazernoy-rezki/)
 - [Станок нанесения клеевой полосы на пакеты. Как описать комплект для оценки?](https://redico.ru/produkciya/equip/stanok-naneseniya-kleevoi-polosy-na-pakety/)
 - [Станок нарезки картонных уголков. Как определить требования к поставке?](https://redico.ru/produkciya/equip/stanok-narezki-kartonnyh-ugolkov/)
-- [Станок обжима кромки бумажных стаканчиков. Что сверить до закупки?](https://redico.ru/produkciya/equip/obzhim-kromki-bumazhnyh-stakanchikov/)
-- [Станок по лизингу или в аренду: нужны ли документы ТР ТС 010 при ввозе и передаче](https://redico.ru/enciklopediya-sertifikacii-produkcii/oborudovanie-v-lizing-arendu-ili-na-vystavku-tr-ts-010/)
-- [Станок токарный настольный — декларация и испытания](https://redico.ru/produkciya/equip/stanok-tokarnyy-nastolnyy/)

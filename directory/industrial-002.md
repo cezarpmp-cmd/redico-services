@@ -2,6 +2,9 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Декларация на мебельные настенные полки: крепление, нагрузка и ТР ТС 025/2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-nastennye-polki-tr-ts-025/)
+- [Декларация на термопластавтомат по ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/termoplastavtomaty-deklaraciya-tr-ts-010/)
+- [Декларация на токарно-винторезный станок](https://redico.ru/produkciya/equip/stanok-tokarno-vintoreznyy/)
 - [Декларация на токарно-карусельный станок](https://redico.ru/produkciya/equip/stanok-tokarno-karuselnyy/)
 - [Декларация на универсальный токарный станок](https://redico.ru/produkciya/equip/stanok-tokarnyy-universalnyy/)
 - [Декларация на этажерки по ТР ТС 025/2012: полки, опоры и устойчивость](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-etazherki-tr-ts-025/)
@@ -73,6 +76,7 @@
 - [Документы на электрокамины и тепловые пушки: электрические, газовые и дизельные модели](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektrokaminov-i-teplovyh-pushek/)
 - [Документы, стоимость и сроки](https://redico.ru/produkciya/equip/dokumenty-i-ceny/)
 - [Документы, стоимость и сроки](https://redico.ru/produkciya/lift/dokumenty-i-ceny/)
+- [Документы, стоимость и сроки](https://redico.ru/produkciya/notif/dokumenty-i-ceny/)
 - [Домашнее спа: документы на солярий, парогенератор для бани и ИК-кровать](https://redico.ru/enciklopediya-sertifikacii-produkcii/domashnee-spa-solyarii-parogeneratory-dokumenty/)
 - [Домкраты и подъёмные столы: сертификация по ТР ТС 010, испытания и удержание груза](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-domkratov-i-podemnyh-stolov/)
 - [Дробильно-размольное оборудование: декларация по ТР ТС 010/2011 и требования безопасности](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-16-oborudovanie-drobilno-razmolnoe/)
@@ -93,7 +97,6 @@
 - [Защита избыточным давлением «p»: продувка и наддув оболочки](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-012-izbytochnoe-davlenie-p/)
 - [Зеркала с LED-подсветкой для ванной: документы, влагозащита и ТР ТС 004](https://redico.ru/enciklopediya-sertifikacii-produkcii/svetodiodnye-zerkala-s-podsvetkoy-dokumenty/)
 - [Зернодробилки](https://redico.ru/produkciya/agro/zernodrobilki/)
-- [Игорь Богословов Оборудование и электротехника](https://redico.ru/istoriya/)
 - [Игровая мебель для детей: домики, спортивные уголки, игровые зоны — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/igrovaya-mebel-dlya-detey-domiki-ugolki/)
 - [Игровая приставка с сетевым модулем — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/igrovaya-pristavka-s-setevym-modulem/)
 - [Игровое и тренажёрное оборудование: ТР ТС 020 (ЭМС)](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-020-p1-09-igrovoe-i-trenazhernoe/)
@@ -149,6 +152,3 @@
 - [Комплектная производственная линия: границы оценки и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-komplektnye-linii/)
 - [Компрессорная станция магистрального газопровода — оценка объекта магистрального трубопровода и сертификация](https://redico.ru/produkciya/chem/kompressornaya-stanciya-magistralnogo-gazoprovoda/)
 - [Компрессорное оборудование по ТР ТС 010](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-kompressornoe-oborudovanie/)
-- [Контакт с пищей: как выбрать режим для упаковки, посуды и оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-kontaktiruyushchaya-s-pishchey/)
-- [Контроллер СКУД — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/kontroller-skud/)
-- [Контрольно-измерительные приборы: документы и утверждение типа](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kip/)

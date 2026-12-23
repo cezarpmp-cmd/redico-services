@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Баранки с маком — посыпка и сырьевые декларация](https://redico.ru/produkciya/food/baranki-s-makom/)
 - [Батончики злаковые — декларация, пробы и протокол](https://redico.ru/produkciya/food/batonchiki-zlakovye/)
 - [Биокефир — декларация, пробы и протокол](https://redico.ru/produkciya/food/biokefir/)
 - [О продукции](https://redico.ru/produkciya/food/brendi/)
@@ -151,4 +152,3 @@
 - [Декларация на кетчуп](https://redico.ru/produkciya/food/ketchup/)
 - [Кетчупы — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/ketchupy/)
 - [Килька в томатном соусе — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/kilka-v-tomatnom-souse/)
-- [Кимчи — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/kimchi/)

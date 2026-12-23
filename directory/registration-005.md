@@ -2,6 +2,8 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [Репеллент от насекомых — государственная регистрация по действию и области применения](https://redico.ru/produkciya/chem/repellent-ot-nasekomyh/)
+- [Репеллентное средство — проверка санитарного маршрута по назначению](https://redico.ru/produkciya/cosm/repellenty/)
 - [Решение Комиссии Таможенного союза № 299: санитарные меры](https://redico.ru/enciklopediya-sertifikacii-produkcii/npa-reshenie-299-sanitarnye-mery/)
 - [Родентицидная приманка — государственная регистрация по действию и области применения](https://redico.ru/produkciya/chem/rodenticidnaya-primanka/)
 - [Родентицидное средство для ферм — СГР и оформление](https://redico.ru/produkciya/agro/rodenticidnoe-sredstvo-dlya-ferm/)
@@ -150,5 +152,3 @@
 - [Семена огурцов — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-ogurcov/)
 - [Семена перца — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-perca/)
 - [Семена проса — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-prosa/)
-- [Семена пшеницы — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-pshenicy/)
-- [Семена райграса — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-raygrasa/)

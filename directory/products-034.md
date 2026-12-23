@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Сыр творожный классический — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-tvorozhnyy-klassicheskiy/)
 - [Сыр творожный лёгкий — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-tvorozhnyy-legkiy/)
 - [Сыр творожный с грибами — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-tvorozhnyy-s-gribami/)
 - [Сыр творожный с лососем — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-tvorozhnyy-s-lososem/)
@@ -151,4 +152,3 @@
 - [Доска разделочная деревянная — сертификация и оформление](https://redico.ru/produkciya/gostr/doska-razdelochnaya-derevyannaya/)
 - [Доска разделочная пластиковая — декларация и оформление](https://redico.ru/produkciya/gostr/doska-razdelochnaya-plastikovaya/)
 - [Дуршлаг — декларация и оформление](https://redico.ru/produkciya/gostr/durshlag/)
-- [Дюбель для газобетона — сертификация и оформление](https://redico.ru/produkciya/gostr/dyubel-dlya-gazobetona/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Документы, стоимость и сроки](https://redico.ru/produkciya/food/dokumenty-i-ceny/)
 - [Документы, стоимость и сроки](https://redico.ru/produkciya/sport/dokumenty-i-ceny/)
 - [Домашний аппарат для попкорна — сертификат на попкорницу](https://redico.ru/produkciya/elec/domashniy-apparat-dlya-popkorna/)
 - [Дорожный утюг](https://redico.ru/produkciya/elec/dorozhnyy-utyug/)
@@ -151,4 +152,3 @@
 - [Каши молочные для детского питания — СГР, образцы и маркировка](https://redico.ru/produkciya/food/kashi-molochnye-dlya-detskogo-pitaniya/)
 - [Керамическая тара: бутылки, банки, бочки и бочонки](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-005-keramicheskaya-upakovka/)
 - [Кефир детский — СГР, образцы и маркировка](https://redico.ru/produkciya/food/kefir-detskiy/)
-- [Кисели, желе, пудинги и сухие десертные смеси: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/kiseli-zhele-pudingi-i-suhie-desertnye-smesi-dokumenty/)

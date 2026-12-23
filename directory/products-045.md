@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Водная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-vodnaya/)
 - [Гребёнка эскалатора — сертификация и испытания](https://redico.ru/produkciya/lift/grebenka-eskalatora/)
 - [Кабина лифта: требования к отдельной поставке](https://redico.ru/produkciya/lift/kabina-lifta/)
 - [Качалка на пружине аттракционная — декларация и оформление](https://redico.ru/produkciya/lift/kachalka-na-pruzhine-attrakcionnaya/)
@@ -151,4 +152,3 @@
 - [О продукции](https://redico.ru/produkciya/light/chulochno-nosochnye-izdeliya/)
 - [Циновки — требования к сертификации](https://redico.ru/produkciya/light/cinovki/)
 - [Декларация ТР ТС 007/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-007-2011/)
-- [Декларация ТР ТС 017/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-017-2011/)

@@ -2,6 +2,9 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Оборудование резинового производства: вальцы, смесители, вулканизаторы и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-rezinovoe-i-shinnoe/)
+- [Оборудование с асинхронным режимом переноса ATM — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-s-asinhronnym-rezhimom-perenosa-atm/)
+- [Оборудование сети связи специального назначения — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-seti-svyazi-specialnogo-naznacheniya/)
 - [Оборудование сети технологической связи — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-seti-tehnologicheskoy-svyazi/)
 - [Оборудование системы оповещения населения — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-sistemy-opovescheniya-naseleniya/)
 - [Оборудование системы экстренного оповещения — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-sistemy-ekstrennogo-opovescheniya/)
@@ -149,6 +152,3 @@
 - [Руководство по эксплуатации и паспорт изделия: что должно быть внутри](https://redico.ru/enciklopediya-sertifikacii-produkcii/rukovodstvo-po-ekspluatacii-i-pasport/)
 - [Руководство по эксплуатации оборудования: состав, язык и носитель](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-rukovodstvo-po-ekspluatacii/)
 - [Ручное управление и оборудование автомобиля для инвалидов: что оформлять](https://redico.ru/enciklopediya-sertifikacii-produkcii/ruchnoe-upravlenie-i-oborudovanie-ts-dlya-invalidov/)
-- [СГР на гидроаккумуляторы и сменные мембраны для питьевой воды](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-gidroakkumulyatory-pitevoy-vody/)
-- [СГР на продукцию для водоподготовки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-materialy-dlya-vodopodgotovki/)
-- [СГР на ультрафиолетовые установки для питьевой воды](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-uv-ustanovki-dlya-pitevoy-vody/)

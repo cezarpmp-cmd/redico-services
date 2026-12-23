@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Облучатель бактерицидный настенный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-nastennyy/)
 - [Облучатель бактерицидный открытого типа — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-otkrytogo-tipa/)
 - [Облучатель бактерицидный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy/)
 - [Облучатель физиотерапевтический — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-fizioterapevticheskiy/)
@@ -151,4 +152,3 @@
 - [Стельки ортопедические детские — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-detskie/)
 - [Стельки ортопедические для плоскостопия — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-dlya-ploskostopiya/)
 - [Стельки ортопедические каркасные — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-karkasnye/)
-- [Стельки ортопедические силиконовые — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-silikonovye/)

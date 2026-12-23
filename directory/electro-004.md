@@ -2,6 +2,8 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Радиоуправляемые модели для хобби и FPV-оборудование: РЭС, ВЧУ и электробезопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/radioupravlyaemye-modeli-dlya-hobbi-i-fpv-oborudovanie-dokumenty/)
+- [Радиоэлектронные средства связи и оповещения](https://redico.ru/produkciya/notif/radioelektronnye-sredstva-svyazi-i-opovescheniya/)
 - [Разрешительные документы при ввозе электроники: регламенты, шифрование, радиочастоты](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformlenie-dokumentov-pri-vvoze-elektroniki/)
 - [Растаможка автомобиля: из чего складываются платежи и как получить СБКТС и ЭПТС](https://redico.ru/enciklopediya-sertifikacii-produkcii/rastamozhka-avtomobilya/)
 - [Регистрация РЭС в Роскомнадзоре: что регистрируется, что освобождено и как оформить](https://redico.ru/enciklopediya-sertifikacii-produkcii/registraciya-res/)
@@ -150,5 +152,3 @@
 - [Смартфон с ёмким аккумулятором — сертификация, условия и оформление](https://redico.ru/produkciya/elec/smartfon-s-emkim-akkumulyatorom/)
 - [Смартфоны: как сопоставить модель, нотификацию, радиомодули и комплект](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-smartfonov/)
 - [Соковыжималки: какие документы нужны на шнековые, центробежные, цитрусовые и ручные модели](https://redico.ru/enciklopediya-sertifikacii-produkcii/sokovyzhimalki-dokumenty/)
-- [Солнечные панели и фотоэлектрические модули — сертификация при ввозе и продажи](https://redico.ru/produkciya/elec/solnechnye-fotoelektricheskie-moduli/)
-- [Средства защиты лица: когда щитки декларируют, когда сертифицируют и что проверяют](https://redico.ru/enciklopediya-sertifikacii-produkcii/siz-zashchita-lica/)

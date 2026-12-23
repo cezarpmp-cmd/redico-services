@@ -2,6 +2,9 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [ТР ЕАЭС 042/2017 об оборудовании детских игровых площадок](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-042-obzor/)
+- [ТР ЕАЭС 042: оборудование детских игровых площадок](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-042-detskie-igrovye-ploshchadki/)
+- [ТР ЕАЭС 044/2017: упакованная питьевая вода и природная минеральная вода](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-044-pitevaya-voda/)
 - [ТР ТС 007/2011 «О безопасности продукции, предназначенной для детей и подростков»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obzor/)
 - [ТР ТС 008/2011 о безопасности игрушек: что считается игрушкой, исключения и сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-obzor/)
 - [ТР ТС 008/2011: сертификация игрушек — требования, испытания, маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-igrushki/)
@@ -41,7 +44,6 @@
 - [Уличные тренажёры и спортивные площадки — как отличить игрушку от игрового оборудования](https://redico.ru/produkciya/sport/ulichnye-trenazhery-i-ploschadki/)
 - [Упаковка по ТР ТС 005: как объединять материалы и готовить образцы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-005-upakovka/)
 - [Уровень звука игрушек: выбор режима измерения и проверка протокола](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-uroven-zvuka-igrushek/)
-- [Устойчивость окраски детской обуви к поту и трению](https://redico.ru/enciklopediya-sertifikacii-produkcii/ustoichivost-okraski-detskoy-obuvi-pot-trenie/)
 - [Утеплённые детские ботинки. Как описать защитную манжету](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-uteplennye-botinki-vkhod-snega/)
 - [Фитбол детский — сертификация и оформление](https://redico.ru/produkciya/sport/fitbol-detskiy/)
 - [Фитбол детский — сертификация, цена и сроки](https://redico.ru/produkciya/kids/fitbol-detskiy/)
@@ -54,7 +56,6 @@
 - [Ходунки детские — сертификация и оформление](https://redico.ru/produkciya/med/hodunki-detskie/)
 - [Ходунки и прыгунки детские — ТР ТС 007/2011 и сертификация](https://redico.ru/produkciya/kids/hodunki-i-prygunki/)
 - [Ходунки-каталка детская — сертификат и оформление](https://redico.ru/produkciya/kids/hodunki-katalka-detskaya/)
-- [Хром VI в коже детской обуви. Как сверить протокол](https://redico.ru/enciklopediya-sertifikacii-produkcii/hrom-vi-kozha-detskoy-obuvi-protokol/)
 - [Худи, свитшоты и толстовки: какая декларация нужна и чем они отличаются от футболок по документам](https://redico.ru/enciklopediya-sertifikacii-produkcii/hudi-i-svitshoty-dokumenty/)
 - [Цвета детской обуви в одной модели. Что оформить в ведомости](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskaya-obuv-cveta-odin-artikul/)
 - [Цена сертификата на игрушки, косметику, мебель и электронику: из чего складывается](https://redico.ru/enciklopediya-sertifikacii-produkcii/ceny-na-sertifikaciyu-po-tovaram/)

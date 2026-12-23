@@ -2,6 +2,8 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Декларация и СГР на антисептики и кожные антисептические средства](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-antiseptikov/)
+- [Декларация на взрослые галстуки, галстуки-бабочки и платки в наборе](https://redico.ru/enciklopediya-sertifikacii-produkcii/galstuki-babochki-i-platki-v-nabore/)
 - [Декларация на готовый кладочный раствор М100 и М150](https://redico.ru/produkciya/build/gotovyy-kladochnyy-rastvor/)
 - [Декларация на косметички и несессеры: документы для продажи и ввоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kosmetichek/)
 - [Декларация на партию по схеме 4д (ТР ТС 004): нужна ли ГТД](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-4d-tr-ts-004-nuzhna-li-dt/)
@@ -150,5 +152,3 @@
 - [Импорт косметики: уполномоченное лицо, документы, таможня](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-import-kosmetiki/)
 - [Импорт оборудования под давлением: документы EN и ТР ТС 032/2013](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-032-import-i-dokumentaciya-en/)
 - [Импорт пива в Россию из ЕАЭС и третьих стран](https://redico.ru/enciklopediya-sertifikacii-produkcii/import-piva-markirovka-eaes-treti-strany/)
-- [Импорт по странам](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-import-po-stranam/)
-- [Импорт под ключ через ВЭД-агента: какой договор заключить и на кого оформлять сертификаты](https://redico.ru/enciklopediya-sertifikacii-produkcii/import-pod-klyuch-cherez-ved-agenta/)

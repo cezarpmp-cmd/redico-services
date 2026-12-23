@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Экструдер-гранулятор — сертификация и оформление](https://redico.ru/produkciya/equip/ekstruder-granulyator/)
 - [Экструдер одношнековый — сертификация и испытания](https://redico.ru/produkciya/equip/ekstruder-odnoshnekovyy/)
 - [Экструдеры — сертификация и испытания](https://redico.ru/produkciya/equip/ekstrudery/)
 - [Экструзионные головки — сертификация и испытания](https://redico.ru/produkciya/equip/ekstruzionnye-golovki/)
@@ -151,4 +152,3 @@
 - [Крышный промышленный вентилятор — декларация и оформление](https://redico.ru/produkciya/equip/kryshnyy-promyshlennyy-ventilyator/)
 - [Куттер промышленный — декларация и оформление](https://redico.ru/produkciya/equip/kutter-promyshlennyy/)
 - [Куттеры — декларация и оформление](https://redico.ru/produkciya/equip/kuttery/)
-- [Кузнечно-прессовое оборудование — декларация ТР ТС 010/2011](https://redico.ru/produkciya/equip/kuznechno-pressovoe/)

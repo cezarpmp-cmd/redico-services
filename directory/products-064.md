@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Неуправляемый абонентский коммутатор Ethernet — сертификация и оформление](https://redico.ru/produkciya/svyaz/neupravlyaemyy-abonentskiy-kommutator-ethernet/)
 - [Ноутбук с беспроводным адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/noutbuk-s-besprovodnym-adapterom/)
 - [Оборудование управления сетью электросвязи: сертификат связи](https://redico.ru/produkciya/svyaz/oborudovanie-avtomatizirovannoy-sistemy-upravleniya-setyu-elektrosvyazi/)
 - [Оборудование центра обработки вызовов экстренных служб — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-centra-obrabotki-vyzovov-ekstrennyh-sluzhb/)
@@ -151,4 +152,3 @@
 - [Алмазный отрезной диск — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-otreznoy-disk/)
 - [Анемометр — сертификация и оформление](https://redico.ru/produkciya/tools/anemometr/)
 - [Аппарат аргонодуговой сварки — сертификация](https://redico.ru/produkciya/tools/apparaty-argonnoy-svarki/)
-- [Бензопила — сертификация, испытания и сроки](https://redico.ru/produkciya/tools/benzopila/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Спальные мешки — сертификат или декларация](https://redico.ru/produkciya/light/spalnye-meshki/)
 - [О продукции](https://redico.ru/produkciya/light/specodezhda/)
 - [Сертификация спортивной обуви](https://redico.ru/produkciya/light/sportivnaya-obuv/)
 - [Спортивная шапка — декларация и оформление](https://redico.ru/produkciya/light/sportivnaya-shapka/)
@@ -151,4 +152,3 @@
 - [Антисептик кожный — СГР на кожный антисептик по назначению](https://redico.ru/produkciya/med/antiseptik-kozhnyy/)
 - [Аппарат дарсонвализации — сертификация и оформление](https://redico.ru/produkciya/med/apparat-darsonvalizacii/)
 - [Аппарат для электрофореза — сертификация и оформление](https://redico.ru/produkciya/med/apparat-dlya-elektroforeza/)
-- [Регистрация аппарата ИВЛ: модели, функции и сертификация](https://redico.ru/produkciya/med/apparat-ivl/)

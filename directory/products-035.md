@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Дюбель для газобетона — сертификация и оформление](https://redico.ru/produkciya/gostr/dyubel-dlya-gazobetona/)
 - [Дюбель фасадный тарельчатый — сертификация и оформление](https://redico.ru/produkciya/gostr/dyubel-fasadnyy-tarelchatyy/)
 - [Дюбель-гвоздь — сертификация и оформление](https://redico.ru/produkciya/gostr/dyubel-gvozd/)
 - [Дюбель распорный — сертификация и оформление](https://redico.ru/produkciya/gostr/dyubel-raspornyy/)
@@ -151,4 +152,3 @@
 - [Талреп — сертификация и оформление](https://redico.ru/produkciya/gostr/talrep/)
 - [Тарелка фарфоровая: декларация ГОСТ Р (ПП РФ 2425) и сроки оформления](https://redico.ru/produkciya/gostr/tarelka-farforovaya/)
 - [Тарелка стеклянная — требования и декларация ГОСТ Р (ПП РФ 2425)](https://redico.ru/produkciya/gostr/tarelka-steklyannaya/)
-- [Таз пластмассовый — декларация и оформление](https://redico.ru/produkciya/gostr/taz-plastmassovyy/)

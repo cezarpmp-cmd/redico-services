@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Умные напольные весы — сертификация при ввозе](https://redico.ru/produkciya/notif/umnye-napolnye-vesy/)
 - [Умный домофон с распознаванием лиц — сертификация и оформление](https://redico.ru/produkciya/notif/umnyy-domofon-s-raspoznavaniem-lic/)
 - [Умный дверной замок — сертификация при ввозе](https://redico.ru/produkciya/notif/umnyy-dvernoy-zamok/)
 - [Умный счётчик воды — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/umnyy-schetchik-vody/)
@@ -151,4 +152,3 @@
 - [Декларация на круглый пластиковый контейнер](https://redico.ru/produkciya/pack/kruglyy-plastikovyy-konteyner/)
 - [Крышка для бумажного стакана](https://redico.ru/produkciya/pack/kryshka-dlya-bumazhnogo-stakana/)
 - [Крышка для ПЭТ-бутылки](https://redico.ru/produkciya/pack/kryshka-dlya-pet-butylki/)
-- [Крышка для пластикового стакана](https://redico.ru/produkciya/pack/kryshka-dlya-plastikovogo-stakana/)

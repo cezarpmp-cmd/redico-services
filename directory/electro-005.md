@@ -2,6 +2,9 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Солнечные панели и фотоэлектрические модули — сертификация при ввозе и продажи](https://redico.ru/produkciya/elec/solnechnye-fotoelektricheskie-moduli/)
+- [Спидометры, их датчики и комбинации приборов](https://redico.ru/produkciya/auto/spidometry-i-datchiki-skorosti/)
+- [Средства защиты лица: когда щитки декларируют, когда сертифицируют и что проверяют](https://redico.ru/enciklopediya-sertifikacii-produkcii/siz-zashchita-lica/)
 - [Средства защиты слуха: наушники, вкладыши, сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sredstv-zashchity-sluha/)
 - [Стабилизаторы напряжения](https://redico.ru/produkciya/elec/stabilizatory-napryazheniya/)
 - [Станки для гибки и резки арматуры: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/stanki-dlya-gibki-i-rezki-armatury-dokumenty/)
@@ -149,6 +152,3 @@
 - [Электрические узлы и оборудование](https://redico.ru/produkciya/equip/nizkovoltnoe-oborudovanie-i-ems/)
 - [Электрические чайники](https://redico.ru/produkciya/elec/elektricheskie-chayniki-karty/)
 - [Электрические щиты — сертификация](https://redico.ru/produkciya/elec/elektricheskie-schity/)
-- [Электрический автомат для надевания бахил. Что проверить перед ввозом?](https://redico.ru/produkciya/equip/elektricheskiy-avtomat-dlya-nadevaniya-bahil/)
-- [Электрический измельчитель продуктов](https://redico.ru/produkciya/elec/elektricheskiy-izmelchitel-produktov/)
-- [Электрический камин — сертификация и оформление](https://redico.ru/produkciya/build/elektricheskiy-kamin/)

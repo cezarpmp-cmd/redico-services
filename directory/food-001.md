@@ -26,6 +26,7 @@
 - [«Модуль SFP»](https://redico.ru/produkciya/elec/modul-sfp/)
 - [«Онлайн-касса»](https://redico.ru/produkciya/elec/onlayn-kassa/)
 - [«Портативный монитор»](https://redico.ru/produkciya/elec/portativnyy-monitor/)
+- [«Ряженка классическая»](https://redico.ru/produkciya/food/ryazhenka-klassicheskaya/)
 - [«Соль морская пищевая»](https://redico.ru/produkciya/food/sol-morskaya-pischevaya/)
 - [«Соль пищевая гималайская»](https://redico.ru/produkciya/food/sol-pischevaya-gimalayskaya/)
 - [«Соль пищевая экстра»](https://redico.ru/produkciya/food/sol-pischevaya-ekstra/)
@@ -151,4 +152,3 @@
 - [Вспененный лоток для пищевых продуктов](https://redico.ru/produkciya/pack/vspenennyy-lotok-dlya-pischevyh-produktov/)
 - [Встраиваемая кухонная вытяжка](https://redico.ru/produkciya/elec/vstraivaemaya-kuhonnaya-vytyazhka/)
 - [Вызывная панель видеодомофона — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/vyzyvnaya-panel-videodomofona/)
-- [Выпрямитель для волос](https://redico.ru/produkciya/elec/vypryamitel-dlya-volos/)

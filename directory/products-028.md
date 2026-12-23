@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Сертификация вакуумных печей](https://redico.ru/produkciya/equip/vakuumnye-pechi/)
 - [Вакуумный массажёр — сертификация и оформление](https://redico.ru/produkciya/equip/vakuumnyy-massazher/)
 - [Вакуумный тестер герметичности гибкой упаковки. Что проверить перед поставкой?](https://redico.ru/produkciya/equip/vakuumnyy-tester-germetichnosti-upakovki/)
 - [Вальцы четырёхвалковые — декларация и испытания](https://redico.ru/produkciya/equip/valcy-chetyrehvalkovye/)
@@ -151,4 +152,3 @@
 - [Маяк проблесковый пожарный — сертификат и оформление](https://redico.ru/produkciya/fire/mayak-probleskovyy-pozharnyy/)
 - [Микрофонная консоль системы оповещения — сертификат и оформление](https://redico.ru/produkciya/fire/mikrofonnaya-konsol-sistemy-opovescheniya/)
 - [Модуль газового пожаротушения — сертификация и испытания](https://redico.ru/produkciya/fire/modul-gazovogo-pozharotusheniya/)
-- [Импульсный модуль порошкового пожаротушения — сертификация и испытания](https://redico.ru/produkciya/fire/modul-poroshkovogo-pozharotusheniya-impulsnyy/)

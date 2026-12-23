@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Бензопила — сертификация, испытания и сроки](https://redico.ru/produkciya/tools/benzopila/)
 - [Безынерционный молоток — сертификация и требования](https://redico.ru/produkciya/tools/bezynercionnyy-molotok/)
 - [Бокорезы — сертификация и требования](https://redico.ru/produkciya/tools/bokorezy/)
 - [Бур для перфоратора — сертификация и требования](https://redico.ru/produkciya/tools/bur-dlya-perforatora/)
@@ -151,4 +152,3 @@
 - [Набор щупов измерительных — сертификация и требования](https://redico.ru/produkciya/tools/nabor-schupov-izmeritelnyh/)
 - [Набор щупов — сертификация и требования](https://redico.ru/produkciya/tools/nabor-schupov/)
 - [Набор съёмников — сертификация и требования](https://redico.ru/produkciya/tools/nabor-semnikov/)
-- [Набор шестигранных ключей — сертификация и требования](https://redico.ru/produkciya/tools/nabor-shestigrannyh-klyuchey/)

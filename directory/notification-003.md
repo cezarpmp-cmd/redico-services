@@ -2,6 +2,10 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [Стиральная машина с Wi-Fi — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/stiralnaya-mashina-s-wi-fi/)
+- [Судовое радиооборудование и морская связь: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-sudovoe-radiooborudovanie/)
+- [Считыватель СКУД — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-skud/)
+- [Считыватель банковских карт — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-bankovskih-kart/)
 - [Считыватель бесконтактных карт Mifare — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-beskontaktnyh-kart-mifare/)
 - [Считыватель смарт-карт — сертификация при ввозе](https://redico.ru/produkciya/notif/schityvatel-smart-kart/)
 - [ТВ-приставка Smart TV — сертификация при ввозе](https://redico.ru/produkciya/notif/tv-pristavka-smart-tv/)

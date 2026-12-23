@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Таз пластмассовый — декларация и оформление](https://redico.ru/produkciya/gostr/taz-plastmassovyy/)
 - [Тёрка кухонная — декларация и оформление](https://redico.ru/produkciya/gostr/terka-kuhonnaya/)
 - [Топливные брикеты — проверка требований по назначению и виду готового продукта](https://redico.ru/produkciya/gostr/toplivnye-brikety/)
 - [Топливные гранулы (пеллеты) — проверка требований по назначению и виду готового продукта](https://redico.ru/produkciya/gostr/toplivnye-granuly-pellety/)
@@ -151,4 +152,3 @@
 - [Фартуки кухонные — декларация и испытания](https://redico.ru/produkciya/home/fartuki-kuhonnye/)
 - [Фильтры аквариумные — сертификация, испытания и сроки](https://redico.ru/produkciya/home/filtry-akvariumnye/)
 - [Фильтры для воды](https://redico.ru/produkciya/home/filtry-dlya-vody/)
-- [Фонари на солнечных батареях — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/fonari-na-solnechnyh-batareyah/)

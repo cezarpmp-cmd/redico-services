@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Гандбольный мяч — требования к сертификации](https://redico.ru/produkciya/sport/gandbolnyy-myach/)
 - [Гантели гексагональные — сертификация и оформление](https://redico.ru/produkciya/sport/ganteli-geksagonalnye/)
 - [Гантели хромированные — сертификация и оформление](https://redico.ru/produkciya/sport/ganteli-hromirovannye/)
 - [Гантели и грифы — сертификация](https://redico.ru/produkciya/sport/ganteli-i-grify/)
@@ -151,4 +152,3 @@
 - [Налокотники защитные — сертификация спортивной защитной экипировки](https://redico.ru/produkciya/sport/nalokotniki-zaschitnye/)
 - [Напольная боксёрская груша — сертификация и оформление](https://redico.ru/produkciya/sport/napolnaya-bokserskaya-grusha/)
 - [Нарды — сертификация](https://redico.ru/produkciya/sport/nardy/)
-- [Насос для SUP-доски — сертификация и оформление](https://redico.ru/produkciya/sport/nasos-dlya-sup-doski/)

@@ -2,6 +2,9 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Электрический автомат для надевания бахил. Что проверить перед ввозом?](https://redico.ru/produkciya/equip/elektricheskiy-avtomat-dlya-nadevaniya-bahil/)
+- [Электрический измельчитель продуктов](https://redico.ru/produkciya/elec/elektricheskiy-izmelchitel-produktov/)
+- [Электрический камин — сертификация и оформление](https://redico.ru/produkciya/build/elektricheskiy-kamin/)
 - [Электрический конвектор](https://redico.ru/produkciya/elec/elektricheskiy-konvektor/)
 - [Электрический котёл — сертификация и оформление](https://redico.ru/produkciya/equip/elektricheskiy-kotel/)
 - [Электрический лифт — сертификат и декларация после монтажа](https://redico.ru/produkciya/lift/lift-elektricheskiy/)
@@ -23,6 +26,7 @@
 - [Электрокар, надувной электроскутер и электроскейтборд: транспортное средство или бытовое устройство](https://redico.ru/enciklopediya-sertifikacii-produkcii/elektrotransport-elektrokary-elektroskutery-skejtbordy/)
 - [Электрокарнизы и приводы для штор: какие документы нужны на моторизованные шторы](https://redico.ru/enciklopediya-sertifikacii-produkcii/elektrokarnizy-i-privody-dlya-shtor-dokumenty/)
 - [Электроловушки для насекомых и электрические отпугиватели грызунов: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-elektroprilovushki-i-otpugivateli-nasekomyh-i-gryzunov/)
+- [Электромобиль и сменные компоненты](https://redico.ru/produkciya/auto/elektromobili-i-komponenty/)
 - [Электромузыкальные инструменты: ТР ТС 020/2011 (ЭМС)](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-020-p5-elektromuzykalnye/)
 - [Электронагревательный инструмент](https://redico.ru/produkciya/tools/elektronagrevatelnyy-instrument/)
 - [Электронасосы бытового назначения: сертификация по ТР ТС 004/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-91-15-elektronasosy/)

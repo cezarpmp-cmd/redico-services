@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Кофеварки](https://redico.ru/produkciya/elec/kofevarki/)
 - [Колонный кондиционер — сертификация](https://redico.ru/produkciya/elec/kolonnyy-kondicioner/)
 - [Комбинированный водонагреватель — сертификация по типу нагрева и назначению](https://redico.ru/produkciya/elec/kombinirovannyy-vodonagrevatel/)
 - [О продукции](https://redico.ru/produkciya/elec/kommutatory/)
@@ -151,4 +152,3 @@
 - [Отпариватели](https://redico.ru/produkciya/elec/otparivateli/)
 - [Панель управления охранной сигнализацией — сертификация, условия и оформление](https://redico.ru/produkciya/elec/panel-upravleniya-ohrannoy-signalizaciey/)
 - [Панорамная IP-камера — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/panoramnaya-ip-kamera/)
-- [О продукции](https://redico.ru/produkciya/elec/parovarka/)

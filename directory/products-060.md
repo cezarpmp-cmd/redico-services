@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Светофоры](https://redico.ru/produkciya/spec/svetofory/)
 - [Световозвращатель дорожный — сертификация и сроки](https://redico.ru/produkciya/spec/svetovozvraschatel-dorozhnyy/)
 - [Табло переменной информации дорожное — сертификат ТР ТС 014/2011 и проверка образцов](https://redico.ru/produkciya/spec/tablo-peremennoy-informacii-dorozhnoe/)
 - [Тележка вагонная — сертификат и оформление](https://redico.ru/produkciya/spec/telezhka-vagonnaya/)
@@ -151,4 +152,3 @@
 - [Футбольные щитки — сертификация и оформление](https://redico.ru/produkciya/sport/futbolnye-schitki/)
 - [Футбольный мяч — требования к сертификации](https://redico.ru/produkciya/sport/futbolnyy-myach/)
 - [Футы (защита стопы) — сертификация спортивной защитной экипировки](https://redico.ru/produkciya/sport/futy-zaschita-stopy/)
-- [Гандбольный мяч — требования к сертификации](https://redico.ru/produkciya/sport/gandbolnyy-myach/)

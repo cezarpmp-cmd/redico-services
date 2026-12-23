@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Насос для SUP-доски — сертификация и оформление](https://redico.ru/produkciya/sport/nasos-dlya-sup-doski/)
 - [Настенная боксёрская груша — сертификация и оформление](https://redico.ru/produkciya/sport/nastennaya-bokserskaya-grusha/)
 - [Настольные игры](https://redico.ru/produkciya/sport/nastolnye-igry/)
 - [Инвентарь для настольного тенниса — сертификация](https://redico.ru/produkciya/sport/nastolnyy-tennis/)
@@ -151,4 +152,3 @@
 - [Тренажёр жима ногами — сертификация и оформление](https://redico.ru/produkciya/sport/trenazher-zhima-nogami/)
 - [Тренажёры и спортивные комплексы](https://redico.ru/produkciya/sport/trenazhery-i-shvedskie-stenki/)
 - [Тренажёры](https://redico.ru/produkciya/sport/trenazhery-karty/)
-- [Тренажёры и требования к ним](https://redico.ru/produkciya/sport/trenazhery/)

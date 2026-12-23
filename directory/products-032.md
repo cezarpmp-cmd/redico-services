@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Мёд натуральный цветочный — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/med-naturalnyy-cvetochnyy/)
 - [Мёд натуральный гречишный — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/med-naturalnyy-grechishnyy/)
 - [Мёд натуральный каштановый — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/med-naturalnyy-kashtanovyy/)
 - [Мёд натуральный липовый — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/med-naturalnyy-lipovyy/)
@@ -151,4 +152,3 @@
 - [Пряники шоколадные — какао в тесте и покрытии](https://redico.ru/produkciya/food/pryaniki-shokoladnye/)
 - [Пряники сувенирные — наборы, декор и съедобные элементы](https://redico.ru/produkciya/food/pryaniki-suvenirnye/)
 - [Пряники тульские — начинка, маркировка и место изготовления](https://redico.ru/produkciya/food/pryaniki-tulskie/)
-- [Пряники заварные — заварка теста и влажность](https://redico.ru/produkciya/food/pryaniki-zavarnye/)

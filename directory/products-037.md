@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Фонари на солнечных батареях — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/fonari-na-solnechnyh-batareyah/)
 - [Формы для хлеба — сертификация и испытания](https://redico.ru/produkciya/home/formy-dlya-hleba/)
 - [Формы для кексов — сертификация и испытания](https://redico.ru/produkciya/home/formy-dlya-keksov/)
 - [Формы для выпечки разъёмные — сертификация и испытания](https://redico.ru/produkciya/home/formy-dlya-vypechki-razemnye/)
@@ -151,4 +152,3 @@
 - [Декларация на кухонные столы по ТР ТС 025/2012](https://redico.ru/produkciya/home/kuhonnye-stoly/)
 - [Кухонные таймеры — сертификация, испытания и сроки](https://redico.ru/produkciya/home/kuhonnye-taymery/)
 - [Кухонные вытяжки](https://redico.ru/produkciya/home/kuhonnye-vytyazhki/)
-- [Кулеры для воды](https://redico.ru/produkciya/home/kulery-dlya-vody/)

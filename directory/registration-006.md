@@ -2,6 +2,8 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [Семена пшеницы — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-pshenicy/)
+- [Семена райграса — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-raygrasa/)
 - [Семена рапса — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-rapsa/)
 - [Семена ржи — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-rzhi/)
 - [Семена свёклы — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-svekly/)
@@ -43,12 +45,12 @@
 - [Сертификация пищевых добавок и ароматизаторов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-pishchevyh-dobavok/)
 - [Сертификация полимерных труб](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-trub-pnd/)
 - [Сертификация полотенец и домашнего текстиля](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-polotenets/)
-- [Сертификация продукции и услуг](https://redico.ru/)
 - [Сертификация рыбы и рыбной продукции по ТР ЕАЭС 040](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ryby/)
 - [Сертификация семян и посадочного материала](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-semyan/)
 - [Сертификация спецодежды: СИЗ по ТР ТС 019, рабочая одежда по ТР ТС 017 и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-specodezhdy/)
 - [Сертификация спортивного питания: СГР или декларация, состав, испытания и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sportivnogo-pitaniya/)
 - [Сертификация тары и поддонов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tary-i-poddonov/)
+- [Сертификация товаров для маркетплейсов: сертификаты, декларации и другие документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-marketpleysov/)
 - [Сертификация трикотажных изделий](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-trikotazha/)
 - [Сертификация фильтров для воды, воздуха, масла и топлива](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-filtrov-obshchiy-poryadok/)
 - [Сертификация функционального питания: категории продуктов, СГР и заявления](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-funkcionalnogo-pitaniya/)
@@ -150,5 +152,3 @@
 - [ТР ЕАЭС 051/2021 «О безопасности мяса птицы и продукции его переработки»: область применения, экспертиза, декларация и госрегистрация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-051-obzor/)
 - [ТР ТС 007/2011 «О безопасности продукции, предназначенной для детей и подростков»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obzor/)
 - [ТР ТС 009/2011: подтверждение соответствия парфюмерно-косметической продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-parfyumerno-kosmeticheskaya-produkciya/)
-- [ТР ТС 025/2012: виды взрослой, детской и специальной мебели — документы и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-025-ukazatel-po-vidam-mebeli/)
-- [ТР ТС 034/2013 «О безопасности мяса и мясной продукции»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-034-obzor/)

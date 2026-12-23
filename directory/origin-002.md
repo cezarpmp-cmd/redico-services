@@ -2,6 +2,8 @@
 
 [Все страницы раздела](origin.md) · [Навигатор](README.md)
 
+- [Система капельного полива — проверка и отказное письмо](https://redico.ru/produkciya/agro/sistemy-kapelnogo-poliva/)
+- [Сметана деревенская — декларация, пробы и протокол](https://redico.ru/produkciya/food/smetana-derevenskaya/)
 - [Состав жировой фазы молока по ГОСТ Р 70238-2022](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-r-70238-2022-sostav-zhirovoy-fazy-moloka/)
 - [Соус на аквафабе. Документы и наименование](https://redico.ru/enciklopediya-sertifikacii-produkcii/sousy-na-akvafabe-dokumenty-i-nazvanie/)
 - [Специальные документы: гигиенический, ветеринарный, фитосанитарный, СТ-1](https://redico.ru/enciklopediya-sertifikacii-produkcii/specialnye-dokumenty-ceny-i-naznachenie/)

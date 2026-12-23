@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Настольная игра-стратегия — сертификат и оформление](https://redico.ru/produkciya/kids/nastolnaya-igra-strategiya/)
 - [Настольная игра-викторина — оформление и испытания](https://redico.ru/produkciya/kids/nastolnaya-igra-viktorina/)
 - [Настольные игры — сертификат и оформление](https://redico.ru/produkciya/kids/nastolnye-igry/)
 - [Ниблер — сертификация по назначению](https://redico.ru/produkciya/kids/nibler/)
@@ -151,4 +152,3 @@
 - [Декларация на школьно-письменные принадлежности](https://redico.ru/produkciya/kids/shkolnye-prinadlezhnosti/)
 - [Шлем защитный детский — сертификация и оформление](https://redico.ru/produkciya/kids/shlem-zaschitnyy-detskiy/)
 - [Шведская стенка детская — сертификат и оформление](https://redico.ru/produkciya/kids/shvedskaya-stenka-detskaya/)
-- [Сиденье для купания детское — сертификация, испытания и сроки](https://redico.ru/produkciya/kids/sidene-dlya-kupaniya-detskoe/)

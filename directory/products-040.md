@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Сучкорезы — требования к сертификации](https://redico.ru/produkciya/home/suchkorezy/)
 - [Мебельный сундук для хранения](https://redico.ru/produkciya/home/sunduki-mebelnye/)
 - [Сушилки для белья балконные — сертификация и испытания](https://redico.ru/produkciya/home/sushilki-dlya-belya-balkonnye/)
 - [Сушилки для белья электрические](https://redico.ru/produkciya/home/sushilki-dlya-belya-elektricheskie/)
@@ -151,4 +152,3 @@
 - [Сертификация детских чешек](https://redico.ru/produkciya/kids/cheshki-detskie/)
 - [Декларация на школьные циркули по ТР ТС 007/2011](https://redico.ru/produkciya/kids/cirkuli-shkolnye/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на детские товары](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-004-2011-020-2011/)
-- [Декларация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-007-2011/)

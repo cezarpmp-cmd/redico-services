@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Смарт-камера — требования к питанию, передаче и импорту](https://redico.ru/produkciya/elec/smart-kamera/)
 - [Смарт-плёнка PDLC с контроллером. Что проверить перед ввозом?](https://redico.ru/produkciya/elec/smart-plenka-pdlc-s-kontrollerom/)
 - [Смартфон с ёмким аккумулятором — сертификация, условия и оформление](https://redico.ru/produkciya/elec/smartfon-s-emkim-akkumulyatorom/)
 - [Смартфон с NFC](https://redico.ru/produkciya/elec/smartfon-s-nfc/)
@@ -151,4 +152,3 @@
 - [Видеодомофон с датчиком движения — сертификация и оформление](https://redico.ru/produkciya/elec/videodomofon-s-datchikom-dvizheniya/)
 - [Видеодомофон с записью — сертификация и оформление](https://redico.ru/produkciya/elec/videodomofon-s-zapisyu/)
 - [О продукции](https://redico.ru/produkciya/elec/videodomofony/)
-- [Видеоглазки — сертификация, условия и оформление](https://redico.ru/produkciya/elec/videoglazki/)

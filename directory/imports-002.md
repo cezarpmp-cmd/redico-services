@@ -2,6 +2,8 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Вакуумные эмульгаторы для косметики: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnye-emulgatory-kosmetiki/)
+- [Валютный контроль во внешней торговле](https://redico.ru/enciklopediya-sertifikacii-produkcii/valyutnyy-kontrol-ved/)
 - [Ввоз Wi‑Fi 6E и Wi‑Fi 7 с диапазоном 6 ГГц в ЕАЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-wi-fi-6e-i-wi-fi-7-6-ghz-res/)
 - [Ввоз ВЧУ по таблице частот и мощности ЕЭК](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-vchu-tablica-chastot-i-moshchnosti/)
 - [Ввоз ОРВ и ГФУ](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-ozonorazrushayushchih-i-gfu/)
@@ -150,5 +152,3 @@
 - [Два инвойса от китайского поставщика: риски для импортёра](https://redico.ru/enciklopediya-sertifikacii-produkcii/dva-invoysa-ot-kitayskogo-postavshchika-riski-dlya-importera/)
 - [Деактиватор противокражных меток — сертификация, условия и оформление](https://redico.ru/produkciya/elec/deaktivator-protivokrazhnyh-metok/)
 - [Декларация ГОСТ Р (ПП РФ 2425) на продукцию из перечней ПП РФ № 2425](https://redico.ru/produkciya/gostr/deklaraciya-gost-r-pp-rf-2425/)
-- [Декларация и СГР на антисептики и кожные антисептические средства](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-antiseptikov/)
-- [Декларация на взрослые галстуки, галстуки-бабочки и платки в наборе](https://redico.ru/enciklopediya-sertifikacii-produkcii/galstuki-babochki-i-platki-v-nabore/)

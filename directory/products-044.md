@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Сиденье для купания детское — сертификация, испытания и сроки](https://redico.ru/produkciya/kids/sidene-dlya-kupaniya-detskoe/)
 - [Скакалка детская — сертификация, цена и сроки](https://redico.ru/produkciya/kids/skakalka-detskaya/)
 - [Слайм](https://redico.ru/produkciya/kids/slaym/)
 - [Слаймы и кинетический песок](https://redico.ru/produkciya/kids/slaymy-i-kineticheskiy-pesok/)
@@ -151,4 +152,3 @@
 - [Надувная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-naduvnaya/)
 - [Открытая водная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-vodnaya-otkrytogo-tipa/)
 - [Закрытая водная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-vodnaya-zakrytogo-tipa/)
-- [Водная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-vodnaya/)

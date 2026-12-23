@@ -149,6 +149,6 @@
 - [Кофемашина рожковая](https://redico.ru/produkciya/elec/kofemashina-rozhkovaya/)
 - [Кофемашина встраиваемая](https://redico.ru/produkciya/elec/kofemashina-vstraivaemaya/)
 - [Сертификат на бытовую кофемашину](https://redico.ru/produkciya/elec/kofemashiny/)
+- [Виды кофемолок](https://redico.ru/produkciya/elec/kofemolki/)
 - [Кофеварка гейзерная — сертификация и оформление](https://redico.ru/produkciya/elec/kofevarka-geyzernaya/)
 - [Кофеварка капельная](https://redico.ru/produkciya/elec/kofevarka-kapelnaya/)
-- [Кофеварки](https://redico.ru/produkciya/elec/kofevarki/)

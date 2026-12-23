@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Импульсный модуль порошкового пожаротушения — сертификация и испытания](https://redico.ru/produkciya/fire/modul-poroshkovogo-pozharotusheniya-impulsnyy/)
 - [Модуль пожаротушения тонкораспылённой водой — сертификация и испытания](https://redico.ru/produkciya/fire/modul-pozharotusheniya-tonkoraspylennoy-vodoy/)
 - [Модуль расширения шлейфов пожарной сигнализации — сертификация и испытания](https://redico.ru/produkciya/fire/modul-rasshireniya-shleyfov-pozharnoy-signalizacii/)
 - [Декларация на пожарную мотопомпу](https://redico.ru/produkciya/fire/motopompa-pozharnaya/)
@@ -151,4 +152,3 @@
 - [Багет — варьирование размеров и стадии выпечки](https://redico.ru/produkciya/food/baget/)
 - [Декларация на алкогольный бальзам](https://redico.ru/produkciya/food/balzam-alkogolnyy/)
 - [Бананы свежие — декларация и требования к ввозу](https://redico.ru/produkciya/food/banany-svezhie/)
-- [Баранки с маком — посыпка и сырьевые декларация](https://redico.ru/produkciya/food/baranki-s-makom/)

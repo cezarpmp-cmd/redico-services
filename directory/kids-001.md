@@ -97,7 +97,6 @@
 - [Гель для детской стирки — СГР, декларация и сертификация бытовой химии](https://redico.ru/produkciya/cosm/geli-dlya-detskoy-stirki/)
 - [Гель для стирки детского белья — СГР и требования к продаже](https://redico.ru/produkciya/home/geli-dlya-stirki-detskie/)
 - [Гетры, легинсы, кюлоты и подследники: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-getr-leginsov-i-podslednikov/)
-- [Гибкость детской обуви. Что проверить в методе и образце](https://redico.ru/enciklopediya-sertifikacii-produkcii/gibkost-detskoy-obuvi-metod-obrazec/)
 - [Гигиенический сертификат: что это и чем он заменён](https://redico.ru/enciklopediya-sertifikacii-produkcii/gigienicheskiy-sertifikat/)
 - [Гидрокостюм детский — сертификат и оформление](https://redico.ru/produkciya/sport/gidrokostyum-detskiy/)
 - [Гипоаллергенная детская смесь — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/gipoallergennaya-detskaya-smes/)
@@ -152,3 +151,4 @@
 - [Декларация на мебельные стеллажи: напольные, модульные, деревянные и металлические](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-bytovye-stellazhi-tr-ts-025/)
 - [Декларация на мебельные сундуки: крышки, хранение и требования ТР ТС 025/2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-sunduki-mebelnye-tr-ts-025/)
 - [Декларация на мебельные ширмы: устойчивость, назначение и ТР ТС 025/2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-mebelnye-shirmy-tr-ts-025/)
+- [Декларация на печатные детские журналы](https://redico.ru/produkciya/kids/zhurnaly-detskie-pechatnye/)

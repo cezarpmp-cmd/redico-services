@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Колготки матовые — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-matovye/)
 - [Колготки с рисунком — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-s-risunkom/)
 - [Колготки с шортиками — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-s-shortikami/)
 - [Колготки шерстяные — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-sherstyanye/)
@@ -151,4 +152,3 @@
 - [Парео — декларация, испытания и сроки](https://redico.ru/produkciya/light/pareo/)
 - [Парикмахерский фартук — декларация и оформление](https://redico.ru/produkciya/light/parikmaherskiy-fartuk/)
 - [Пеньюары для стрижки взрослых — декларация по ТР ТС 017/2011](https://redico.ru/produkciya/light/penyuary-dlya-strizhki-vzroslyh/)
-- [Перчатки для сенсорных экранов — декларация и оформление](https://redico.ru/produkciya/light/perchatki-dlya-sensornyh-ekranov/)

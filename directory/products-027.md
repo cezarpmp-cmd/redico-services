@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Смеситель для приготовления восстановленного молока](https://redico.ru/produkciya/equip/smesitel-dlya-vosstanovleniya-moloka/)
 - [Солнечная сушилка для сельскохозяйственной продукции](https://redico.ru/produkciya/equip/solnechnaya-sushilka-dlya-selhozprodukcii/)
 - [Окрасочное сопло — сертификация и испытания](https://redico.ru/produkciya/equip/soplo-okrasochnoe/)
 - [Спиральный холодильный компрессор — декларация и подготовка к оформлению](https://redico.ru/produkciya/equip/spiralnyy-holodilnyy-kompressor/)
@@ -151,4 +152,3 @@
 - [Утверждение типа СИ на оборудование](https://redico.ru/produkciya/equip/utverzhdenie-tipa-si/)
 - [«Узкопроходный штабелёр»](https://redico.ru/produkciya/equip/uzkoprohodnyy-shtabeler/)
 - [Вакуумные насосы — декларация ТР ТС 010/2011](https://redico.ru/produkciya/equip/vakuumnye-nasosy/)
-- [Сертификация вакуумных печей](https://redico.ru/produkciya/equip/vakuumnye-pechi/)

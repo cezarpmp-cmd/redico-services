@@ -2,6 +2,9 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Станок обжима кромки бумажных стаканчиков. Что сверить до закупки?](https://redico.ru/produkciya/equip/obzhim-kromki-bumazhnyh-stakanchikov/)
+- [Станок по лизингу или в аренду: нужны ли документы ТР ТС 010 при ввозе и передаче](https://redico.ru/enciklopediya-sertifikacii-produkcii/oborudovanie-v-lizing-arendu-ili-na-vystavku-tr-ts-010/)
+- [Станок токарный настольный — декларация и испытания](https://redico.ru/produkciya/equip/stanok-tokarnyy-nastolnyy/)
 - [Станок токарный с ЧПУ](https://redico.ru/produkciya/equip/stanok-tokarnyy-s-chpu/)
 - [Станок фиксации свиней — сертификация и оформление](https://redico.ru/produkciya/agro/stanok-fiksacii-sviney/)
 - [Станок фрезерный копировальный — декларация и испытания](https://redico.ru/produkciya/equip/stanok-frezernyy-kopirovalnyy/)
@@ -134,6 +137,7 @@
 - [Электрические испытания: безопасность, изоляция, электромагнитная совместимость](https://redico.ru/enciklopediya-sertifikacii-produkcii/elektricheskie-ispytaniya/)
 - [Электрические свойства изоляционных жидкостей по ГОСТ 6581-75](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-6581-75-elektricheskie-svoystva-izolyacionnyh-zhidkostey/)
 - [Электрические узлы и оборудование](https://redico.ru/produkciya/equip/nizkovoltnoe-oborudovanie-i-ems/)
+- [Электрический конвектор](https://redico.ru/produkciya/elec/elektricheskiy-konvektor/)
 - [Электроизоляционные материалы: документы и классы нагревостойкости](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektroizolyacionnyh-materialov/)
 - [Электромеханический замок — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/elektromehanicheskiy-zamok/)
 - [Электрооборудование для ванных и влажных помещений](https://redico.ru/enciklopediya-sertifikacii-produkcii/elektrooborudovanie-dlya-vlazhnyh-zon/)

@@ -2,6 +2,9 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Контакт с пищей: как выбрать режим для упаковки, посуды и оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-kontaktiruyushchaya-s-pishchey/)
+- [Контроллер СКУД — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/kontroller-skud/)
+- [Контрольно-измерительные приборы: документы и утверждение типа](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kip/)
 - [Кормодробилки, запарники, смесители и раздатчики: документы на оборудование кормоцеха](https://redico.ru/enciklopediya-sertifikacii-produkcii/oborudovanie-kormocecha-dokumenty/)
 - [Короткофокусный проектор — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/korotkofokusnyy-proektor/)
 - [Корпус для компьютера — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/korpus-dlya-kompyutera/)
@@ -149,6 +152,3 @@
 - [Оборудование противодымной вентиляции](https://redico.ru/produkciya/fire/oborudovanie-protivodymnoy-ventilyacii/)
 - [Оборудование радиовещания — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-radioveschaniya/)
 - [Оборудование радиорелейной связи — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-radioreleynoy-svyazi/)
-- [Оборудование резинового производства: вальцы, смесители, вулканизаторы и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-rezinovoe-i-shinnoe/)
-- [Оборудование с асинхронным режимом переноса ATM — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-s-asinhronnym-rezhimom-perenosa-atm/)
-- [Оборудование сети связи специального назначения — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-seti-svyazi-specialnogo-naznacheniya/)

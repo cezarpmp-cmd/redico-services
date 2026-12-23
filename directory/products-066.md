@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Набор шестигранных ключей — сертификация и требования](https://redico.ru/produkciya/tools/nabor-shestigrannyh-klyuchey/)
 - [Набор шпателей — сертификация и требования](https://redico.ru/produkciya/tools/nabor-shpateley/)
 - [Набор штангенциркулей — сертификация и требования](https://redico.ru/produkciya/tools/nabor-shtangencirkuley/)
 - [Набор свёрл — сертификация и требования](https://redico.ru/produkciya/tools/nabor-sverl/)
@@ -151,4 +152,3 @@
 - [Скребок для снега — сертификация и оформление](https://redico.ru/produkciya/tools/skrebok-dlya-snega/)
 - [Скребок строительный — сертификация и оформление](https://redico.ru/produkciya/tools/skrebok-stroitelnyy/)
 - [Слесарный инструмент и оснастка](https://redico.ru/produkciya/tools/slesarnyy-instrument/)
-- [Снегоуборщик — сертификация, испытания и сроки](https://redico.ru/produkciya/tools/snegouborschik/)

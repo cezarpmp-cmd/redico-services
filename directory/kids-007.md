@@ -2,6 +2,8 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Сертификат на игрушечные музыкальные устройства](https://redico.ru/produkciya/kids/igrushechnye-muzykalnye-ustroystva/)
+- [Сертификат на кинетический песок и материалы для детской лепки по ТР ТС 008/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/kineticheskiy-pesok-i-materialy-dlya-lepki/)
 - [Сертификат на массу для лепки и самозатвердевающую массу](https://redico.ru/produkciya/kids/massa-dlya-lepki/)
 - [Сертификат на напольные детские качели для дома](https://redico.ru/produkciya/kids/napolnye-detskie-kacheli-dlya-doma/)
 - [Сертификат на органайзеры для хранения: какие документы нужны продавцу](https://redico.ru/enciklopediya-sertifikacii-produkcii/organayzery-i-vakuumnye-pakety-dlya-hraneniya-dokumenty/)
@@ -134,6 +136,7 @@
 - [Стельки ортопедические детские — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-detskie/)
 - [Стерилизатор детских бутылочек: порядок оформления и сертификат ТР ТС 004/2011, 020/2011](https://redico.ru/produkciya/kids/sterilizator-detskih-butylochek/)
 - [Стиральные порошки детские — СГР и требования к продаже](https://redico.ru/produkciya/home/stiralnye-poroshki-detskie/)
+- [Стойкость окраски кожи детской обуви к поту и трению](https://redico.ru/enciklopediya-sertifikacii-produkcii/ustoichivost-okraski-detskoy-obuvi-pot-trenie/)
 - [Стол для рисования с подсветкой — сертификат на мебель и световую часть](https://redico.ru/produkciya/kids/stol-dlya-risovaniya-s-podsvetkoy/)
 - [Ступенька-подставка детская — сертификация по назначению](https://redico.ru/produkciya/kids/stupenka-podstavka-detskaya/)
 - [Судоку детское — сертификат и оформление](https://redico.ru/produkciya/kids/sudoku-detskoe/)
@@ -149,6 +152,3 @@
 - [ТН ВЭД группа 96: прочие готовые изделия (зубные щётки, зажигалки, ручки) — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-96-chto-sertificiruetsya/)
 - [ТН ВЭД группы 02–04: мясо, рыба, молочная продукция — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-02-04-chto-sertificiruetsya/)
 - [ТР ЕАЭС 040/2016 «О безопасности рыбы и рыбной продукции»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-040-obzor/)
-- [ТР ЕАЭС 042/2017 об оборудовании детских игровых площадок](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-042-obzor/)
-- [ТР ЕАЭС 042: оборудование детских игровых площадок](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-042-detskie-igrovye-ploshchadki/)
-- [ТР ЕАЭС 044/2017: упакованная питьевая вода и природная минеральная вода](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-044-pitevaya-voda/)

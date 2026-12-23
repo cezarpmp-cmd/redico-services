@@ -2,6 +2,11 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Сведения из реестра РЭС и ВЧУ, разрешённых для ввоза: как получить и использовать](https://redico.ru/enciklopediya-sertifikacii-produkcii/svedeniya-iz-reestra-res-vchu/)
+- [Световой будильник с имитацией рассвета — сертификация для продажи и ввоза](https://redico.ru/produkciya/elec/svetovoy-budilnik/)
+- [Свеча зажигания никелевая — сертификация и оформление](https://redico.ru/produkciya/auto/svecha-zazhiganiya-nikelevaya/)
+- [Свеча зажигания платиновая — сертификация и оформление](https://redico.ru/produkciya/auto/svecha-zazhiganiya-platinovaya/)
+- [Свечи зажигания для мототехники — сертификация и оформление](https://redico.ru/produkciya/auto/svechi-zazhiganiya-dlya-mototehniki/)
 - [Свитшот на молнии — декларация и оформление](https://redico.ru/produkciya/light/svitshot-na-molnii/)
 - [Свитшот оверсайз — декларация и оформление](https://redico.ru/produkciya/light/svitshot-oversayz/)
 - [Свитшот с принтом — декларация и оформление](https://redico.ru/produkciya/light/svitshot-s-printom/)
@@ -90,7 +95,6 @@
 - [Сертификация полиэтиленовых газовых труб по ПП 2425: ГОСТ Р 58121.2-2018](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-truby-pe-gaz/)
 - [Сертификация посуды](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-posudy/)
 - [Сертификация принадлежностей для игрушечной электрической железной дороги](https://redico.ru/produkciya/kids/prinadlezhnosti-igrushechnoy-elektricheskoy-zheleznoy-dorogi/)
-- [Сертификация продукции и услуг](https://redico.ru/)
 - [Сертификация производства: что это и чем отличается от сертификации продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-proizvodstva/)
 - [Сертификация пултрузионных композитных профилей по ПП 2425: ГОСТ 33344-2015](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-profili-pultruzionnye/)
 - [Сертификация роутеров и сетевого оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-routerov/)
@@ -148,7 +152,3 @@
 - [Солнечные панели и фотоэлектрические модули — сертификация при ввозе и продажи](https://redico.ru/produkciya/elec/solnechnye-fotoelektricheskie-moduli/)
 - [Солод и солодовые экстракты: какие документы нужны пивоварам, пекарям и импортёрам](https://redico.ru/enciklopediya-sertifikacii-produkcii/solod-i-solodovye-ekstrakty-dokumenty/)
 - [Сортировщики и счётчики монет — подтверждение соответствия ЕАЭС](https://redico.ru/produkciya/elec/sortirovshchiki-monet/)
-- [Список ФТС по ТР ТС 010/2011: указатель по позициям с формами подтверждения](https://redico.ru/enciklopediya-sertifikacii-produkcii/spisok-fts-tr-ts-010-ukazatel-po-poziciyam/)
-- [Спортивная футболка — сертификат или декларация](https://redico.ru/produkciya/sport/sportivnaya-futbolka/)
-- [Спортивная шапка — декларация и оформление](https://redico.ru/produkciya/light/sportivnaya-shapka/)
-- [Спортивное бельё — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/sportivnoe-bele/)

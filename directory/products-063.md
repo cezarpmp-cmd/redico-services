@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Тренажёры и требования к ним](https://redico.ru/produkciya/sport/trenazhery/)
 - [Тренировочная форма — декларация и оформление](https://redico.ru/produkciya/sport/trenirovochnaya-forma/)
 - [Тренировочные боксёрские перчатки — сертификация и оформление](https://redico.ru/produkciya/sport/trenirovochnye-bokserskie-perchatki/)
 - [Тренировочные петли TRX — сертификация и оформление](https://redico.ru/produkciya/sport/trenirovochnye-petli-trx/)
@@ -151,4 +152,3 @@
 - [Морская абонентская радиостанция — сертификация и оформление](https://redico.ru/produkciya/svyaz/morskaya-abonentskaya-radiostanciya/)
 - [Мультиварка с сетевым модулем — сертификация, условия и оформление](https://redico.ru/produkciya/svyaz/multivarka-s-setevym-modulem/)
 - [Наушники с активным шумоподавлением — сертификация прибора и проверка радиофункций](https://redico.ru/produkciya/svyaz/naushniki-s-aktivnym-shumopodavleniem/)
-- [Неуправляемый абонентский коммутатор Ethernet — сертификация и оформление](https://redico.ru/produkciya/svyaz/neupravlyaemyy-abonentskiy-kommutator-ethernet/)

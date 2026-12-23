@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [«Планшайба токарная»](https://redico.ru/produkciya/equip/planshayba-tokarnaya/)
 - [Платформенные весы — сертификация и требования](https://redico.ru/produkciya/equip/platformennye-vesy/)
 - [Плазморезы — требования к аппарату и установке](https://redico.ru/produkciya/equip/plazmorezy/)
 - [Пневмоинструмент — сертификат и оформление](https://redico.ru/produkciya/equip/pnevmoinstrument/)
@@ -151,4 +152,3 @@
 - [Сертификация слайсеров для бекона](https://redico.ru/produkciya/equip/slayser-dlya-bekona/)
 - [Слайсеры — декларация и оформление](https://redico.ru/produkciya/equip/slaysery/)
 - [Сменные патроны осушителя воздуха — как определить требования к поставке](https://redico.ru/produkciya/equip/smennye-patrony-osushitelya-vozduha/)
-- [Смеситель для приготовления восстановленного молока](https://redico.ru/produkciya/equip/smesitel-dlya-vosstanovleniya-moloka/)

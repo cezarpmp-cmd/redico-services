@@ -2,6 +2,8 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [ТР ТС 025/2012: виды взрослой, детской и специальной мебели — документы и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-025-ukazatel-po-vidam-mebeli/)
+- [ТР ТС 034/2013 «О безопасности мяса и мясной продукции»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-034-obzor/)
 - [Таблетированная соль для умягчителей воды — документы, СГР и ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/tabletirovannaya-sol-dlya-umyagchiteley-sgr-i-tn-ved/)
 - [Таблетки для чистки кофемашин — СГР и проверка требований](https://redico.ru/produkciya/home/tabletki-dlya-chistki-kofemashin/)
 - [Таможня требует СГР, а товар не из перечня: как доказать, что регистрация не нужна](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-tamozhnya-trebuet-na-tovar-ne-iz-perechnya/)
@@ -57,7 +59,9 @@
 - [Чернитель резины — сертификация по назначению](https://redico.ru/produkciya/chem/chernitel-reziny/)
 - [Четыре формы оценки по ТР ТС 021: что применяется к чему](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-021-formy-ocenki/)
 - [Чистящее средство от жировых загрязнений — СГР, декларация и испытания](https://redico.ru/produkciya/chem/chistyaschee-sredstvo-ot-zhirovyh-zagryazneniy/)
+- [Чистящие средства](https://redico.ru/produkciya/home/chistyaschie-sredstva/)
 - [Чистящие средства для поверхностей и санитарно-технического оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-chistyashchie-sredstva/)
+- [Что делать, если Wildberries, Ozon или Маркет требует сертификат, которого нет](https://redico.ru/enciklopediya-sertifikacii-produkcii/marketpleys-trebuet-sertifikat-a-ego-net/)
 - [Что оформить на детские товары для ухода, прогулки, кормления и школы](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-tovary-uhod-posuda-transport-shkola-po-007/)
 - [Что такое СГР на продукцию и когда нужно свидетельство](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-chto-eto/)
 - [Шампунь «без слёз»: какие доказательства нужны для СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskiy-shampun-bez-slez-dokazatelstva/)

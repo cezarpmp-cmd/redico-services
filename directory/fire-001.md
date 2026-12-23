@@ -136,7 +136,6 @@
 - [Оповещатель пожарный световой — сертификация и испытания](https://redico.ru/produkciya/fire/opoveschatel-pozharnyy-svetovoy/)
 - [Основные документы на продукцию и их назначение](https://redico.ru/enciklopediya-sertifikacii-produkcii/vidy-razreshitelnoy-dokumentacii/)
 - [Остеклённая противопожарная дверь — сертификация и испытания](https://redico.ru/produkciya/fire/protivopozharnaya-dver-osteklennaya/)
-- [Отказное письмо и отрицательное решение: в чём юридическая разница](https://redico.ru/enciklopediya-sertifikacii-produkcii/otkaznoe-pismo-i-otricatelnoe-reshenie/)
 - [Отрицательное решение по 123-ФЗ: когда нужно и сколько стоит](https://redico.ru/enciklopediya-sertifikacii-produkcii/otricatelnoe-reshenie-po-pozharnoy-bezopasnosti/)
 - [Оформить документы на кабель и провод: комплект и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-kabel/)
 - [Оформить документы на краски и лаки: перечень и требования](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-lkm/)
@@ -152,3 +151,4 @@
 - [Подшлемник пожарного — сертификация и испытания](https://redico.ru/produkciya/fire/podshlemnik-pozharnogo/)
 - [Пожарная автоцистерна — декларация и испытания](https://redico.ru/produkciya/fire/avtocisterna-pozharnaya/)
 - [Пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pozharnaya-bezopasnost/)
+- [Пожарная безопасность](https://redico.ru/produkciya/fire/)

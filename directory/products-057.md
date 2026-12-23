@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Декларация на стеклянные бутыли](https://redico.ru/produkciya/pack/steklyannaya-butyl/)
 - [Стеклянная бутылка для напитков](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-napitkov/)
 - [Стеклянная бутылка для пива](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-piva/)
 - [Стеклянная бутылка для растительного масла](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-rastitelnogo-masla/)
@@ -151,4 +152,3 @@
 - [Кислородная вода — сертификация и испытания](https://redico.ru/produkciya/sgr/kislorodnaya-voda/)
 - [Клей для наращивания ресниц — декларация и оформление](https://redico.ru/produkciya/sgr/kley-dlya-naraschivaniya-resnic/)
 - [Коагулянты и флокулянты для питьевой воды — сертификация и испытания](https://redico.ru/produkciya/sgr/koagulyanty-i-flokulyanty-dlya-pitevoy-vody/)
-- [Коэнзим Q10 — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/koenzim-q10/)

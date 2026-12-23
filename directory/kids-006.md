@@ -2,6 +2,8 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Пирамидка — оформление и испытания](https://redico.ru/produkciya/kids/piramidka/)
+- [Питьевая вода](https://redico.ru/produkciya/sgr/pityevaya-voda/)
 - [Питьевая вода 19 л в оборотной таре — декларация, документы на бутыль и приёмка](https://redico.ru/enciklopediya-sertifikacii-produkcii/pitevaya-voda-19-l-oborotnaya-tara-deklaraciya/)
 - [Пластиковые игрушки](https://redico.ru/produkciya/kids/plastikovye-igrushki/)
 - [Пластилин детский — сертификат и оформление](https://redico.ru/produkciya/kids/plastilin-detskiy/)
@@ -150,5 +152,3 @@
 - [Сертификат на детскую обувь по ТР ТС 007/2011: какие образцы проверяют](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obuv-detskaya/)
 - [Сертификат на заводные игрушки с пружинным механизмом](https://redico.ru/produkciya/kids/zavodnye-igrushki-s-pruzhinnym-mehanizmom/)
 - [Сертификат на игральные карты и карты таро: документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-igralnyh-kart/)
-- [Сертификат на игрушечные музыкальные устройства](https://redico.ru/produkciya/kids/igrushechnye-muzykalnye-ustroystva/)
-- [Сертификат на кинетический песок и материалы для детской лепки по ТР ТС 008/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/kineticheskiy-pesok-i-materialy-dlya-lepki/)

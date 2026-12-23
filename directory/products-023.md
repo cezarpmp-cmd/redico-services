@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Видеоглазки — сертификация, условия и оформление](https://redico.ru/produkciya/elec/videoglazki/)
 - [О продукции](https://redico.ru/produkciya/elec/videokamery/)
 - [Видеокарта — сертификация, условия и оформление](https://redico.ru/produkciya/elec/videokarta/)
 - [Видеорегистратор для IP-камер (NVR) — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/videoregistrator-dlya-ip-kamer-nvr/)
@@ -151,4 +152,3 @@
 - [Экструдер для плёнки — сертификация и оформление](https://redico.ru/produkciya/equip/ekstruder-dlya-plenki/)
 - [Экструдер для профиля — сертификация и оформление](https://redico.ru/produkciya/equip/ekstruder-dlya-profilya/)
 - [Экструдер для труб — сертификация и оформление](https://redico.ru/produkciya/equip/ekstruder-dlya-trub/)
-- [Экструдер-гранулятор — сертификация и оформление](https://redico.ru/produkciya/equip/ekstruder-granulyator/)

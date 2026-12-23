@@ -2,6 +2,7 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Выпрямитель для волос](https://redico.ru/produkciya/elec/vypryamitel-dlya-volos/)
 - [Вышивальная машина — сертификат и декларация](https://redico.ru/produkciya/elec/vyshivalnaya-mashina/)
 - [Гаджеты и цифровые устройства](https://redico.ru/produkciya/elec/gadzhety-i-cifrovye-ustroystva/)
 - [Газовое оборудование для общественного питания: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-016-oborudovanie-obshchepita/)
@@ -151,4 +152,3 @@
 - [Документы на фены, стайлеры и приборы для укладки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-fenov-i-stayerov/)
 - [Документы на чай, кофе и напитки на их основе](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-chaya-i-kofe/)
 - [Документы, стоимость и сроки](https://redico.ru/produkciya/equip/dokumenty-i-ceny/)
-- [Документы, стоимость и сроки](https://redico.ru/produkciya/food/dokumenty-i-ceny/)

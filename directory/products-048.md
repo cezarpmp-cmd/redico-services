@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Перчатки для сенсорных экранов — декларация и оформление](https://redico.ru/produkciya/light/perchatki-dlya-sensornyh-ekranov/)
 - [Перчатки и варежки — декларация и оформление](https://redico.ru/produkciya/light/perchatki-i-varezhki/)
 - [Перчатки с защитой от порезов — декларация по ТР ТС 019/2011](https://redico.ru/produkciya/light/perchatki-s-zaschitoy-ot-porezov/)
 - [«Пиджак двубортный»](https://redico.ru/produkciya/light/pidzhak-dvubortnyy/)
@@ -151,4 +152,3 @@
 - [Слитный купальный костюм — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/slitnyy-kupalnyy-kostyum/)
 - [Снуд — декларация и оформление](https://redico.ru/produkciya/light/snud/)
 - [Солнцезащитные очки — когда нужна сертификация для заявленного применения](https://redico.ru/produkciya/light/solncezaschitnye-ochki/)
-- [Спальные мешки — сертификат или декларация](https://redico.ru/produkciya/light/spalnye-meshki/)

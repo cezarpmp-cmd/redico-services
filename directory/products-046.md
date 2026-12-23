@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Декларация ТР ТС 017/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-017-2011/)
 - [Декларация на деловые костюмы для взрослых](https://redico.ru/produkciya/light/delovye-kostyumy/)
 - [Демисезонная куртка — декларация и оформление](https://redico.ru/produkciya/light/demisezonnaya-kurtka/)
 - [Декларация на взрослую демисезонную обувь](https://redico.ru/produkciya/light/demisezonnaya-obuv/)
@@ -151,4 +152,3 @@
 - [Колготки и чулки — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-i-chulki/)
 - [Колготки капроновые — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-kapronovye/)
 - [Компрессионные колготки: сертификат или регистрация медизделия](https://redico.ru/produkciya/light/kolgotki-kompressionnye/)
-- [Колготки матовые — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-matovye/)

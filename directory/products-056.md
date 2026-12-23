@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Крышка для пластикового стакана](https://redico.ru/produkciya/pack/kryshka-dlya-plastikovogo-stakana/)
 - [Крышка с контролем первого вскрытия](https://redico.ru/produkciya/pack/kryshka-s-kontrolem-pervogo-vskrytiya/)
 - [Крышка твист-офф](https://redico.ru/produkciya/pack/kryshka-tvist-off/)
 - [Крышки и укупорочные средства](https://redico.ru/produkciya/pack/kryshki-i-ukuporka/)
@@ -151,4 +152,3 @@
 - [Стеклянная банка с бугельной крышкой](https://redico.ru/produkciya/pack/steklyannaya-banka-s-bugelnoy-kryshkoy/)
 - [Стеклянная банка твист-офф](https://redico.ru/produkciya/pack/steklyannaya-banka-tvist-off/)
 - [Стеклянная банка](https://redico.ru/produkciya/pack/steklyannaya-banka/)
-- [Декларация на стеклянные бутыли](https://redico.ru/produkciya/pack/steklyannaya-butyl/)

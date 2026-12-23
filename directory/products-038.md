@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Кулеры для воды](https://redico.ru/produkciya/home/kulery-dlya-vody/)
 - [Культиваторы ручные — требования к сертификации](https://redico.ru/produkciya/home/kultivatory-ruchnye/)
 - [Лабораторные столы](https://redico.ru/produkciya/home/laboratornye-stoly/)
 - [Ланч-боксы — сертификация и испытания](https://redico.ru/produkciya/home/lanch-boksy/)
@@ -151,4 +152,3 @@
 - [Сертификация полотенец и текстиля для ванной](https://redico.ru/produkciya/home/polotenca-i-tekstil-dlya-vannoy/)
 - [Полотенца кухонные — декларация и испытания](https://redico.ru/produkciya/home/polotenca-kuhonnye/)
 - [Половники](https://redico.ru/produkciya/home/polovniki/)
-- [Поролоновые губки — сертификация и испытания](https://redico.ru/produkciya/home/porolonovye-gubki/)

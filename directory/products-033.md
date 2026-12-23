@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Пряники заварные — заварка теста и влажность](https://redico.ru/produkciya/food/pryaniki-zavarnye/)
 - [Декларация соответствия на пряники](https://redico.ru/produkciya/food/pryaniki/)
 - [Декларация на пуаре](https://redico.ru/produkciya/food/puare/)
 - [Пюре фруктовое для детского питания — СГР, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/pyure-fruktovoe-dlya-detskogo-pitaniya/)
@@ -151,4 +152,3 @@
 - [Сыр рикотта — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-rikotta/)
 - [Сыр сулугуни — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-suluguni/)
 - [Сыр творожный для чизкейка — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-tvorozhnyy-dlya-chizkeyka/)
-- [Сыр творожный классический — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-tvorozhnyy-klassicheskiy/)

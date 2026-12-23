@@ -2,6 +2,7 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Кисели, желе, пудинги и сухие десертные смеси: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/kiseli-zhele-pudingi-i-suhie-desertnye-smesi-dokumenty/)
 - [Кисломолочная детская смесь — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/kislomolochnaya-detskaya-smes/)
 - [Кисломолочная продукция, сыры и масло: требования ТР ТС 033](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-033-kislomolochnye-i-syry/)
 - [Кислотное моющее средство для пищевых производств — сертификация по назначению](https://redico.ru/produkciya/chem/kislotnoe-moyuschee-sredstvo-dlya-pischevyh-proizvodstv/)
@@ -52,6 +53,7 @@
 - [Красители в мясных продуктах по ГОСТ ISO 13496-2024](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-iso-13496-2024-krasiteli-v-myasnyh-produktah/)
 - [Креатин, L-карнитин, аминокислоты, жиросжигатели и предтренировочные комплексы: БАД или питание для спортсменов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sportivnoe-pitanie-aminokisloty-kreatin-karnitin/)
 - [Крем на сметане — декларация, пробы и протокол](https://redico.ru/produkciya/food/krem-na-smetane/)
+- [Криптомаршрутизатор](https://redico.ru/produkciya/notif/kriptomarshrutizator/)
 - [Крышка для ПЭТ-бутылки](https://redico.ru/produkciya/pack/kryshka-dlya-pet-butylki/)
 - [Крышка для бумажного стакана](https://redico.ru/produkciya/pack/kryshka-dlya-bumazhnogo-stakana/)
 - [Кухонные таймеры — сертификация, испытания и сроки](https://redico.ru/produkciya/home/kuhonnye-taymery/)
@@ -124,6 +126,7 @@
 - [Молочный жир в шоколаде по ГОСТ 31722-2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-31722-2012-molochnyy-zhir-v-shokolade/)
 - [Монитор видеодомофона — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/monitor-videodomofona/)
 - [Моноблок розлива и укупорки: декларация, документы и испытания пищевой линии](https://redico.ru/enciklopediya-sertifikacii-produkcii/monoblok-rozliva-i-ukuporki-deklaraciya-ispytaniya/)
+- [Мороженица](https://redico.ru/produkciya/elec/morozhenica/)
 - [Мороженое молочное — декларация, пробы и протокол](https://redico.ru/produkciya/food/morozhenoe-molochnoe/)
 - [Мороженое сливочное — декларация, пробы и протокол](https://redico.ru/produkciya/food/morozhenoe-slivochnoe/)
 - [Мороженое эскимо — декларация, пробы и протокол](https://redico.ru/produkciya/food/morozhenoe-eskimo/)
@@ -149,6 +152,3 @@
 - [Наручные часы — как проверить сертификация по модели и комплекту](https://redico.ru/produkciya/light/chasy-naruchnye/)
 - [Настенные часы — сертификация по механизму и питанию](https://redico.ru/produkciya/home/nastennye-chasy/)
 - [Настольные лампы — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/nastolnye-lampy/)
-- [Настольные часы — сертификация, испытания и сроки](https://redico.ru/produkciya/home/nastolnye-chasy/)
-- [Наушники и гарнитуры — как проверить сертификация по модели и комплекту](https://redico.ru/produkciya/elec/naushniki-i-garnitury/)
-- [Неоновые вывески — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/neonovye-vyveski/)

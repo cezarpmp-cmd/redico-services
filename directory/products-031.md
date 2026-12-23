@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Кимчи — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/kimchi/)
 - [Киноа и булгур — декларация, образцы и маркировка](https://redico.ru/produkciya/food/kinoa-i-bulgur/)
 - [Декларация на ароматизированный кофе](https://redico.ru/produkciya/food/kofe-aromatizirovannyy/)
 - [Кофе без кофеина — подтверждение содержания кофеина](https://redico.ru/produkciya/food/kofe-bez-kofeina/)
@@ -151,4 +152,3 @@
 - [Майонезы и соусы майонезные — ТР ТС 024/2011, декларация и испытания](https://redico.ru/produkciya/food/mayonezy-i-sousy-mayoneznye/)
 - [Мёд и продукты пчеловодства — ветсанэкспертиза, декларация или СГР](https://redico.ru/produkciya/food/med-i-produkty-pchelovodstva/)
 - [Мёд натуральный акациевый — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/med-naturalnyy-akacievyy/)
-- [Мёд натуральный цветочный — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/med-naturalnyy-cvetochnyy/)

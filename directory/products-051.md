@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Кетгут хирургический — сертификация и оформление](https://redico.ru/produkciya/med/ketgut-hirurgicheskiy/)
 - [Концентраторы кислорода — регистрация и сертификация](https://redico.ru/produkciya/med/kislorodnye-koncentratory/)
 - [Клетки-стационары ветеринарные — сертификация и оформление](https://redico.ru/produkciya/med/kletki-stacionary-veterinarnye/)
 - [Регистрация коагулометра для диагностики in vitro](https://redico.ru/produkciya/med/koagulometr/)
@@ -151,4 +152,3 @@
 - [Регистрация хирургических ножниц](https://redico.ru/produkciya/med/nozhnicy-hirurgicheskie/)
 - [Облучатель бактерицидный экранированный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-ekranirovannyy/)
 - [Облучатель бактерицидный мобильный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-mobilnyy/)
-- [Облучатель бактерицидный настенный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-nastennyy/)
