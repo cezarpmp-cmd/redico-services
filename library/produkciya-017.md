@@ -2,6 +2,10 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Сушилки для белья электрические](https://redico.ru/produkciya/home/sushilki-dlya-belya-elektricheskie/)
+
+Сушилки для белья электрические. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
+
 ## [Сертификация сушилок для белья](https://redico.ru/produkciya/home/sushilki-dlya-belya/)
 
 
@@ -152,7 +156,7 @@
 
 ## [«Детская логическая настольная игра»](https://redico.ru/produkciya/kids/detskaya-logicheskaya-nastolnaya-igra/)
 
-
+Детская логическая настольная игра. Передайте пример хода и раскладку поля.
 
 ## [Детская мебель и предметы для детской комнаты](https://redico.ru/produkciya/kids/detskaya-mebel-i-predmety-detskoy-komnaty/)
 
@@ -196,7 +200,7 @@
 
 ## [Детские кроватки](https://redico.ru/produkciya/kids/detskie-krovatki/)
 
-
+Детские кроватки. Детская мебель из области ТР ТС 025/2012 подлежит обязательной сертификации по пункту 2 статьи 6.
 
 ## [Детские матрасы](https://redico.ru/produkciya/kids/detskie-matrasy/)
 
@@ -212,7 +216,7 @@
 
 ## [Детский письменный и растущий стол](https://redico.ru/produkciya/kids/detskie-stoly/)
 
-
+Как оформить сертификат на детский стол для дома. Что указать о росте ребёнка, диапазоне высоты, наклоне столешницы и фиксаторах растущего стола.
 
 ## [Детский табурет для сидения](https://redico.ru/produkciya/kids/detskie-taburety/)
 
@@ -224,7 +228,7 @@
 
 ## [Детские автокресла, автолюльки и бустеры](https://redico.ru/produkciya/kids/detskie-uderzhivayuschie-ustroystva/)
 
-
+Как проверить сертификат на детское удерживающее устройство и почему для треугольника, лямки и фиксатора ремня важно установить назначение изделия.
 
 ## [Детские ванночки](https://redico.ru/produkciya/kids/detskie-vannochki/)
 
@@ -276,7 +280,7 @@
 
 ## [Цветные карандаши](https://redico.ru/produkciya/kids/karandashi-cvetnye/)
 
-
+Карандаши цветные. Сравните назначение на коробке и во вкладыше.
 
 ## [«Детские книжки-картонки»](https://redico.ru/produkciya/kids/knizhki-kartonki-detskie/)
 
@@ -380,7 +384,7 @@
 
 ## [Металлический конструктор](https://redico.ru/produkciya/kids/metallicheskiy-konstruktor/)
 
-
+Металлический конструктор. Покажите края пластин, концы винтов и инструменты из комплекта.
 
 ## [Мягкие игрушки](https://redico.ru/produkciya/kids/myagkie-igrushki/)
 
@@ -397,7 +401,3 @@
 ## [«Набор для рисования детский»](https://redico.ru/produkciya/kids/nabor-dlya-risovaniya-detskiy/)
 
 Набор для рисования детский: сертификат ТР ТС 008/2011. Срок — 30 рабочих дней, стоимость от 189 000 ₽. Состав заявки и расчёт по описанию товара.
-
-## [Игрушечная посуда](https://redico.ru/produkciya/kids/nabor-igrushechnoy-posudy/)
-
-Сертификация наборов игрушечной посуды. Как определить форму сертификации, подготовить образцы и пройти испытания. от 105 000 ₽. 30 рабочих дней.

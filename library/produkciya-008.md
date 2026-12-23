@@ -100,7 +100,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/cosm/stiralnye-poroshki/)
 
-
+Стиральный порошок. СГР для бытовой химии из перечня № 299 и проверка декларации РФ. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [Стойкая краска для волос](https://redico.ru/produkciya/cosm/stoykaya-kraska-dlya-volos/)
 

@@ -48,7 +48,7 @@
 
 ## [Парфюмерная вода](https://redico.ru/produkciya/cosm/parfyumernaya-voda/)
 
-
+Парфюмерная вода. При продаже одного аромата как Eau de Parfum и Eau de Toilette сравните рецептуры. Укажите доли композиции и спирта для каждого варианта.
 
 ## [Пробники парфюмерии](https://redico.ru/produkciya/cosm/parfyumernye-probniki/)
 
@@ -172,7 +172,7 @@ pH-нейтральный гель для душа. Декларация по Т
 
 ## [О продукции](https://redico.ru/produkciya/cosm/podguzniki-dlya-vzroslyh/)
 
-
+Подгузники для взрослых — требования, распространяющиеся на санитарно-гигиенические изделия. Для проверки укажите группу пользователей, назначение, контактный материал и медицинские заявления.
 
 ## [Подкручивающая тушь для ресниц](https://redico.ru/produkciya/cosm/podkruchivayuschaya-tush-dlya-resnic/)
 

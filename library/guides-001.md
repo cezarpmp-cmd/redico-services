@@ -2,11 +2,11 @@
 
 [Все разделы](README.md) · [Список страниц](guides.md)
 
-## [Сертификация продукции и услуг](https://redico.ru/)
+## [Какие документы нужны на ваш товар?](https://redico.ru/)
 
 Сертификаты, декларации и СГР для производителей и импортёров. Проверим требования к товару, подберём испытания и рассчитаем стоимость и сроки.
 
-## [Задать вопрос](https://redico.ru/ai-assistent/)
+## [Задать вопрос AI-ассистенту →](https://redico.ru/ai-assistent/)
 
 
 
@@ -26,7 +26,7 @@
 
 
 
-## [Игорь Богословов Оборудование и электротехника](https://redico.ru/istoriya/)
+## [История REDICO](https://redico.ru/istoriya/)
 
 
 
@@ -34,7 +34,7 @@
 
 
 
-## [Смотреть кейс](https://redico.ru/klimaticheskaya-kamera-kitay-rossiya-dubay/)
+## [Читать кейс](https://redico.ru/klimaticheskaya-kamera-kitay-rossiya-dubay/)
 
 
 
@@ -166,7 +166,7 @@
 
 
 
-## [Сертификация средств связи Порядок оформления](https://redico.ru/sertifikaciya-sss/sertifikat-minsvyazi/)
+## [Сертификация средств связи](https://redico.ru/sertifikaciya-sss/sertifikat-minsvyazi/)
 
 
 
@@ -226,11 +226,11 @@
 
 Анализ пожарных требований и организация оценки продукции по применимым процедурам.
 
-## [Вакансия в REDICO Условия и отклик](https://redico.ru/vakansii/)
+## [Вакансия в REDICO](https://redico.ru/vakansii/)
 
 
 
-## [Текст фильма](https://redico.ru/video-sertifikaciya-iznutri/)
+## [Текст фильма о REDICO](https://redico.ru/video-sertifikaciya-iznutri/)
 
 
 

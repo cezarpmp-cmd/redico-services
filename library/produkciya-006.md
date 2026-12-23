@@ -340,7 +340,7 @@
 
 ## [Обезжириватель для ногтей](https://redico.ru/produkciya/cosm/obezzhirivatel-dlya-nogtey/)
 
-
+Обезжириватель для ногтей. Проверьте, предназначен ли раствор для натуральной ногтевой пластины, удаления липкого слоя покрытия или очистки инструментов.
 
 ## [Очищающая маска для лица](https://redico.ru/produkciya/cosm/ochischayuschaya-maska-dlya-lica/)
 

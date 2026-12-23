@@ -96,7 +96,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/elec/avtomaticheskie-vyklyuchateli/)
 
-
+Для подбора сертификата на автоматический выключатель укажите номинальный ток, число полюсов, тип расцепителя и отключающую способность.
 
 ## [Беспроводной утюг](https://redico.ru/produkciya/elec/besprovodnoy-utyug/)
 
@@ -120,7 +120,7 @@
 
 ## [Блендер стационарный](https://redico.ru/produkciya/elec/blender-stacionarnyy/)
 
-
+Блендер стационарный. Что входит в проверку прибора со сменными насадками? Приведите мощность, частоту вращения и максимальную продолжительность работы.
 
 ## [Блендер-суповарка](https://redico.ru/produkciya/elec/blender-supovarka/)
 
@@ -144,7 +144,7 @@
 
 ## [Бутербродница](https://redico.ru/produkciya/elec/buterbrodnica/)
 
-
+Сертификат на сетевые бутербродницы и сэндвичницы. Как оценить петлю, защёлку, пластины и нагрев, подготовить образцы и получить расчёт.
 
 ## [Бытовая электрическая мясорубка](https://redico.ru/produkciya/elec/bytovaya-elektricheskaya-myasorubka/)
 
@@ -156,7 +156,7 @@
 
 ## [Бытовой оверлок](https://redico.ru/produkciya/elec/bytovoy-overlok/)
 
-
+Бытовой оверлок. Имеет ли значение тип привода швейной машины? Укажите тип двигателя, частоту стежков и устройство ножной педали.
 
 ## [Бытовой тестомес](https://redico.ru/produkciya/elec/bytovoy-testomes/)
 
@@ -200,7 +200,7 @@
 
 ## [Дифавтомат](https://redico.ru/produkciya/elec/differencialnyy-avtomaticheskiy-vyklyuchatel/)
 
-
+Дифференциальный автоматический выключатель. Выбор разрешительного подтверждения соответствия, требования к маркировке, состав заявки, стоимость и сроки оформления.
 
 ## [Документы, сроки и стоимость](https://redico.ru/produkciya/elec/dokumenty-i-ceny/)
 
@@ -216,7 +216,7 @@
 
 ## [Дрель](https://redico.ru/produkciya/elec/dreli/)
 
-
+Дрели. Нужен ли ТР ТС 004/2011 для сетевой дрели? Нужны вид привода, способ удержания, мощность и рабочая оснастка.
 
 ## [Духовой шкаф электрический](https://redico.ru/produkciya/elec/duhovoy-shkaf-elektricheskiy/)
 
@@ -248,7 +248,7 @@
 
 ## [Электрическая овощерезка](https://redico.ru/produkciya/elec/elektricheskaya-ovoscherezka/)
 
-
+Электрическая овощерезка. Что входит в проверку прибора со сменными насадками? Приведите мощность, частоту вращения и максимальную продолжительность работы.
 
 ## [Электрическая тёрка](https://redico.ru/produkciya/elec/elektricheskaya-terka/)
 
@@ -268,7 +268,7 @@
 
 ## [Электрический конвектор](https://redico.ru/produkciya/elec/elektricheskiy-konvektor/)
 
-
+Электрический конвектор. Когда обогреватель относится к пассивному оборудованию? Уточните способ нагрева, тип регулятора, защиту от перегрева и опрокидывания.
 
 ## [Электроблинница](https://redico.ru/produkciya/elec/elektroblinnica/)
 
@@ -276,7 +276,7 @@
 
 ## [Электробритва](https://redico.ru/produkciya/elec/elektrobritva/)
 
-
+Электробритва. Когда бытовой прибор для ухода подлежит сертификации? Укажите место использования по инструкции и допустимую работу рядом с водой.
 
 ## [Электрочайник для HoReCa](https://redico.ru/produkciya/elec/elektrochaynik-dlya-horeca/)
 
@@ -328,11 +328,11 @@
 
 ## [Гибкий кабель КГ](https://redico.ru/produkciya/elec/gibkiy-kabel-kg/)
 
-
+Гибкий кабель КГ. Сертификат ТР ТС 004/2011 для кабеля в области регламента. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [Гладильная система с парогенератором](https://redico.ru/produkciya/elec/gladilnaya-sistema-s-parogeneratorom/)
 
-
+Гладильная система с парогенератором. Как проверить комплект с паровой станцией? Приложите сведения о мощности нагревателей, способе подачи пара и автоматическом отключении.
 
 ## [Хлебопечки](https://redico.ru/produkciya/elec/hlebopechki/)
 
@@ -340,7 +340,7 @@
 
 ## [Холодильник двухкамерный](https://redico.ru/produkciya/elec/holodilnik-dvuhkamernyy/)
 
-
+Холодильник двухкамерный. Как проверить, охватывает ли сертификат другую модель холодильника? Сравните тип и массу хладагента, модель компрессора, число контуров и систему оттайки.
 
 ## [Холодильник мини-бар](https://redico.ru/produkciya/elec/holodilnik-mini-bar/)
 

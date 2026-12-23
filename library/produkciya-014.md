@@ -2,6 +2,10 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Ржаной и ржано-пшеничный хлеб](https://redico.ru/produkciya/food/hleb-rzhanoy-i-rzhano-pshenichnyy/)
+
+Хлеб ржаной и ржано-пшеничный. Соотношение сырья и варианты смешанного помола. Что подать для оформления, какие испытания проводят и как проверить материалы для заявки.
+
 ## [Хлеб ржаной](https://redico.ru/produkciya/food/hleb-rzhanoy/)
 
 Декларация на ржаной хлеб по ТР ТС 021/2011. Определим программу испытаний по рецептуре, упаковке и ассортименту.
@@ -92,7 +96,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/food/krupa-risovaya/)
 
-
+Рисовая крупа: декларация по ТР ТС 021, шлифованный и пропаренный рис, происхождение, способ обработки, испытания, маркировка.
 
 ## [Декларация на крупы быстрого приготовления](https://redico.ru/produkciya/food/krupy-bystrogo-prigotovleniya/)
 
@@ -148,7 +152,7 @@
 
 ## [Замороженные хлебобулочные полуфабрикаты](https://redico.ru/produkciya/food/polufabrikaty-hlebobulochnye-zamorozhennye/)
 
-
+Полуфабрикаты хлебобулочные замороженные. Стадия готовности и холодовая цепь. Что подать для оформления, какие испытания проводят и как проверить материалы для заявки.
 
 ## [О продукции](https://redico.ru/produkciya/food/polufabrikaty-i-gotovye-blyuda/)
 
@@ -164,7 +168,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/food/produkty-kislomolochnye/)
 
-
+Декларация на кисломолочные продукты по ТР ТС 033/2013. Подберём испытания по ассортименту, рецептурам и технологии.
 
 ## [Документы на продукты и напитки](https://redico.ru/produkciya/food/produkty-pitaniya-i-napitki/)
 
@@ -176,7 +180,7 @@
 
 ## [«Ряженка классическая»](https://redico.ru/produkciya/food/ryazhenka-klassicheskaya/)
 
-
+Ряженка: декларирование молочного продукта, технология топления, закваска, состав, испытания, срок годности и маркировка.
 
 ## [«Ряженка обезжиренная»](https://redico.ru/produkciya/food/ryazhenka-obezzhirennaya/)
 
@@ -204,7 +208,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/food/sok-vinogradnyy/)
 
-
+Виноградный сок: декларация по ТР ТС 023, происхождение сырья, обработка, идентификационные показатели, лабораторные испытания и маркировка.
 
 ## [О продукции](https://redico.ru/produkciya/food/soki-i-bezalkogolnye-napitki/)
 
@@ -212,7 +216,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/food/soki-i-nektary-fruktovye/)
 
-
+Фруктовые соки и нектары: декларирование по ТР ТС 023, состав, доля фруктового сырья, образцы, маркировка и цена.
 
 ## [«Соль морская пищевая»](https://redico.ru/produkciya/food/sol-morskaya-pischevaya/)
 
@@ -228,7 +232,7 @@
 
 ## [Декларация соответствия на пищевую соль](https://redico.ru/produkciya/food/sol-pischevaya/)
 
-
+Проверка материалов для заявки для выпуска пищевой соли. Чем отличаются обычная, йодированная и пряная соль при выборе образцов и подготовке маркировки.
 
 ## [О продукции](https://redico.ru/produkciya/food/sousy-i-ketchupy/)
 
@@ -264,7 +268,7 @@
 
 ## [Творог зернёный](https://redico.ru/produkciya/food/tvorog-zernenyy/)
 
-
+Зернёный творог: декларация на молочную продукцию, состав, технология изготовления, фасовка, условия хранения и испытания.
 
 ## [Декларация на творожные десерты](https://redico.ru/produkciya/food/tvorozhnye-deserty/)
 
@@ -280,7 +284,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/food/vino-igristoe/)
 
-
+Углекислота, давление и укупорка. Декларация на игристое вино по ТР ЕАЭС 047/2018 с 1 июля 2027 года. Схемы и образцы.
 
 ## [О продукции](https://redico.ru/produkciya/food/viski/)
 
@@ -356,7 +360,7 @@
 
 ## [Комплектная трансформаторная подстанция](https://redico.ru/produkciya/gostr/komplektnaya-transformatornaya-podstanciya/)
 
-
+Что входит в поставку КТП? Укажите мощность и напряжение трансформатора, приложите схему с перечнем установленных аппаратов.
 
 ## [Комплектное распределительное устройство](https://redico.ru/produkciya/gostr/komplektnye-raspredelitelnye-ustroystva-kru/)
 
@@ -376,7 +380,7 @@
 
 ## [Полиэтиленовый отвод](https://redico.ru/produkciya/gostr/polietilenovyy-otvod/)
 
-
+Укажите угол отвода, марку полиэтилена и присоединительный диаметр. Для подбора документов опишите назначение сети.
 
 ## [никель-кадмиевых батарей](https://redico.ru/produkciya/gostr/schelochnoy-nikel-kadmievyy-akkumulyator/)
 
@@ -397,7 +401,3 @@
 ## [О продукции](https://redico.ru/produkciya/gostr/transformator-toka/)
 
 Уточните назначение обмоток, класс точности и коэффициент трансформации. Обозначение трансформатора тока сверим с паспортом и маркировкой.
-
-## [Товары для дома](https://redico.ru/produkciya/home/)
-
-Для посуды укажите возраст и условия контакта с пищей. Для мебели уточните назначение помещения и пользователя.

@@ -236,7 +236,7 @@
 
 ## [Пожарные требования к материалам](https://redico.ru/produkciya/build/pozharnaya-bezopasnost/)
 
-
+Пожарная сертификация продукции. Как определить требования, подготовить описание, выбрать методы, согласовать стоимость и срок.
 
 ## [Пожарная сертификация отделочных материалов](https://redico.ru/produkciya/build/pozharnye-dokumenty-na-otdelochnye-materialy/)
 
@@ -252,7 +252,7 @@
 
 ## [«Щебень отсев»](https://redico.ru/produkciya/build/scheben-otsev/)
 
-
+Нужна ли сертификация для щебёночного отсева. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.
 
 ## [Щебёночно-мастичная асфальтобетонная смесь (ЩМА)](https://redico.ru/produkciya/build/schebenochno-mastichnaya-asfaltobetonnaya-smes-schma/)
 
@@ -324,11 +324,11 @@
 
 ## [Жидкая резина](https://redico.ru/produkciya/build/zhidkaya-rezina/)
 
-
+Жидкая резина. Жидкий состав и готовая гидроизоляционная плёнка. Как определить форму сертификации, подготовить образцы и получить расчёт стоимости оформления.
 
 ## [О продукции](https://redico.ru/produkciya/build/zvukoizolyaciya/)
 
-
+Звукоизоляция. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним назначение и норматив на изделие.
 
 ## [Химическая продукция](https://redico.ru/produkciya/chem/)
 
