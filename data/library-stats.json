@@ -1,14 +1,14 @@
 {
-  "total": 8472,
-  "summaries": 8082,
-  "missing_summaries": 390,
-  "coverage_percent": 95.4,
+  "total": 8473,
+  "summaries": 8262,
+  "missing_summaries": 211,
+  "coverage_percent": 97.51,
   "sections": {
     "blog": 14,
     "enciklopediya-sertifikacii-produkcii": 6182,
     "forms": 9,
     "guides": 61,
-    "produkciya": 2176,
+    "produkciya": 2177,
     "regions": 14,
     "resources": 10,
     "tests": 5,
@@ -40,10 +40,10 @@
       "coverage_percent": 73.77
     },
     "produkciya": {
-      "total": 2176,
-      "summaries": 1892,
-      "missing_summaries": 284,
-      "coverage_percent": 86.95
+      "total": 2177,
+      "summaries": 2072,
+      "missing_summaries": 105,
+      "coverage_percent": 95.18
     },
     "regions": {
       "total": 14,
@@ -71,9 +71,9 @@
     }
   },
   "summary_sources": {
-    "page_excerpt": 27,
-    "page_metadata": 979,
-    "page_schema": 82,
+    "page_excerpt": 31,
+    "page_metadata": 1147,
+    "page_schema": 90,
     "previous": 3262,
     "product_snapshot": 763,
     "public_feed": 2969

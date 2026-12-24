@@ -20,7 +20,7 @@
 
 ## [Оттеночная краска для волос](https://redico.ru/produkciya/cosm/ottenochnaya-kraska-dlya-volos/)
 
-
+Оттеночная краска для волос. Уточните, как закрепляется цвет и нужен ли проявитель. Сопоставьте номера оттенков с перечнями красителей в каждой рецептуре.
 
 ## [Оттеночный шампунь](https://redico.ru/produkciya/cosm/ottenochnyy-shampun/)
 

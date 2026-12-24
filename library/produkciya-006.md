@@ -392,7 +392,7 @@
 
 ## [Отбеливающий ополаскиватель для полости рта](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-otbelivayuschiy/)
 
-
+Отбеливающий ополаскиватель для полости рта. Выясните механизм осветления эмали.
 
 ## [Ополаскиватель для полости рта с фтором](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-s-ftorom/)
 

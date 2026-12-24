@@ -56,7 +56,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/cosm/sredstvo-dlya-avtozagara/)
 
-
+Средство для автозагара. СГР и испытания по ТР ТС 009/2011. Запросите описание реакции, за счёт которой появляется оттенок без солнца.
 
 ## [Детское средство для интимной гигиены](https://redico.ru/produkciya/cosm/sredstvo-dlya-intimnoy-gigieny-detskoe/)
 
@@ -184,7 +184,7 @@
 
 ## [Тингл-крем для солярия](https://redico.ru/produkciya/cosm/tingl-krem-dlya-solyariya/)
 
-
+Тингл-крем для солярия. Уточните, какие компоненты вызывают ощущение тепла или покалывания.
 
 ## [Тинт для бровей](https://redico.ru/produkciya/cosm/tint-dlya-brovey/)
 
@@ -200,7 +200,7 @@
 
 ## [Тональное средство](https://redico.ru/produkciya/cosm/tonalnoe-sredstvo/)
 
-
+Тональное средство. Декларация на косметику по ТР ТС 009/2011. Как проверить надпись «покрытие можно наслаивать» на тональном средстве?
 
 ## [Тональные кремы](https://redico.ru/produkciya/cosm/tonalnye-kremy/)
 
@@ -340,7 +340,7 @@
 
 ## [Декларация на увлажняющий крем для лица](https://redico.ru/produkciya/cosm/uvlazhnyayuschiy-krem-dlya-lica/)
 
-
+Увлажняющий крем для лица. Декларация и испытания по ТР ТС 009/2011. Проверьте, для какого типа кожи и при какой частоте нанесения подтверждено увлажнение.
 
 ## [Увлажняющий крем для рук](https://redico.ru/produkciya/cosm/uvlazhnyayuschiy-krem-dlya-ruk/)
 

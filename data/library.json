@@ -43719,8 +43719,10 @@
   {
     "title": "Комбикорма для рыб",
     "url": "https://redico.ru/produkciya/agro/kombikorma-dlya-ryb/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Комбикорм для рыб аквакультуры, отнесённый к позиции 56.23 ПП РФ № 2425, декларируют в России. Применимость проверяют по виду рыбы, назначению корма, стандарту и коду.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/agro/kombikorma-dlya-ryb/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Кормовая добавка-подкислитель",
@@ -44057,8 +44059,10 @@
   {
     "title": "Боковые габаритные огни автомобилей и прицепов",
     "url": "https://redico.ru/produkciya/auto/bokovye-gabaritnye-ogni/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить маркировку бокового фонаря со встроенным катафотом и описать в заявке комплект из шести огней с жгутом проводов.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/bokovye-gabaritnye-ogni/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Цепь ГРМ — декларация или сертификат",
@@ -44153,8 +44157,10 @@
   {
     "title": "Документы, стоимость и сроки",
     "url": "https://redico.ru/produkciya/auto/dokumenty-i-ceny/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Оформление материалов для заявки на автозапчасти и комплектующие. Проверка ТР ТС 018/2011 для шин, дисков, колодок, стёкол, фар и аксессуаров.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/dokumenty-i-ceny/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Домкраты — декларация или сертификат",
@@ -44192,8 +44198,10 @@
   {
     "title": "Фароочистители и моторедукторы очистителей фар",
     "url": "https://redico.ru/produkciya/auto/faroochistiteli-i-motoreduktory/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Что проверить при ввозе омывателя фар и привода щёточного очистителя. Как сверить артикулы узлов и какие данные об изоляции двигателя нужны по ТР ТС 018.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/faroochistiteli-i-motoreduktory/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Фары ближнего и дальнего света для мопедов",
@@ -44204,8 +44212,10 @@
   {
     "title": "Фары мопедов с галогенной лампой HS2",
     "url": "https://redico.ru/produkciya/auto/fary-mopedov-hs2/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Достаточно ли протокола на галогенную лампу HS2 для ввоза фары в сборе? Что проверить на сменной оптике и как описать комплект с ремонтными деталями.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/fary-mopedov-hs2/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Передние фары мопедов",
@@ -44224,8 +44234,10 @@
   {
     "title": "Мотоциклетные фары головного света",
     "url": "https://redico.ru/produkciya/auto/fary-motociklov/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как отличить переднюю фару от вспомогательного света, сверить исполнение оптического блока и проверить, охватывает ли сертификат обновлённую модель.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/fary-motociklov/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Фонари освещения заднего регистрационного знака",
@@ -44236,20 +44248,26 @@
   {
     "title": "Фонари заднего хода для автомобилей и прицепов",
     "url": "https://redico.ru/produkciya/auto/fonari-zadnego-hoda/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить светодиодный модуль в задней оптике по ТР ТС 018. Что выделить в спецификации, когда в комплект с фонарём входит камера заднего вида.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/fonari-zadnego-hoda/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Габаритные и контурные огни, стоп-сигналы",
     "url": "https://redico.ru/produkciya/auto/gabaritnye-ogni-i-stop-signaly/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Что приложить к заявке на дополнительный стоп-сигнал в спойлере. Как описать контурные огни грузовика и габаритные фонари прицепа.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/gabaritnye-ogni-i-stop-signaly/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Галогенные лампы-фары HSB",
     "url": "https://redico.ru/produkciya/auto/galogennye-lampy-fary-hsb/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Что означает надпись sealed beam и как распознать герметичную лампу-фару HSB. Где сверить номер блока, режимы света и состав комплекта перед ввозом.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/galogennye-lampy-fary-hsb/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Гаражное оборудование",
@@ -44340,8 +44358,10 @@
   {
     "title": "Компрессоры пневматической тормозной системы",
     "url": "https://redico.ru/produkciya/auto/kompressory-pnevmotormozov/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как по схеме подключения распознать компрессор пневмотормозов грузовика или автобуса. Какие данные о подаче воздуха и утечках искать в протоколе.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/kompressory-pnevmotormozov/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Светоотражающая лента для контурной маркировки транспорта",
@@ -44379,8 +44399,10 @@
   {
     "title": "Лёгкие квадрициклы L6",
     "url": "https://redico.ru/produkciya/auto/legkiy-kvadricikl-l6/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Относится ли к L6 модель массой ровно 350 кг? Как учесть тяговые батареи электроквадрицикла и сверить мощность, объём двигателя и скорость по ТР ТС 018.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/legkiy-kvadricikl-l6/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Легковые автомобили и минивэны M1",
@@ -44523,8 +44545,10 @@
   {
     "title": "Материалы отделки салона и сидений автобусов M3 классов II и III",
     "url": "https://redico.ru/produkciya/auto/otdelka-salona-i-sideniy-avtobusov-m3/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить класс автобуса и сопоставить обивку сидений, облицовку и напольное покрытие с образцами из протокола испытаний для классов II и III.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/otdelka-salona-i-sideniy-avtobusov-m3/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Отказное письмо на автотовары",
@@ -44537,20 +44561,26 @@
   {
     "title": "Воздушно-жидкостные отопители и охладители салона",
     "url": "https://redico.ru/produkciya/auto/otopiteli-i-ohladiteli-salona/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить по ТР ТС 018 воздушно-жидкостный отопитель и совмещённый блок с охладителем. Что уточнить о нагреве, если в описании указано только 24 В.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/otopiteli-i-ohladiteli-salona/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Парктроники",
     "url": "https://redico.ru/produkciya/auto/parktroniki-karty/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Комплект парктроника идентифицируют по функции и способу установки. По приложению № 10 ТР ТС 018/2011 проверяют, подпадает ли готовое устройство или компонент под поименованную позицию.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/parktroniki-karty/",
+    "summary_source_kind": "page_excerpt"
   },
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/auto/pereklyuchatel-avtomobilnyy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить переключатель по схеме электропроводки. Какие цепи он замыкает и входит ли контактная группа в подрулевой блок.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/pereklyuchatel-avtomobilnyy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Подголовники автомобильных сидений",
@@ -44702,8 +44732,10 @@
   {
     "title": "Ручки, петли и наружные кнопки дверей автомобиля",
     "url": "https://redico.ru/produkciya/auto/ruchki-petli-i-knopki-dverey/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как указать место установки и крепление внутренней или наружной дверной ручки. Что проверить у кнопки багажника и декоративной накладки на ручку.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/ruchki-petli-i-knopki-dverey/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Рулевые рейки — сертификация по ТР ТС 018",
@@ -44855,8 +44887,10 @@
   {
     "title": "Стояночные огни автомобиля",
     "url": "https://redico.ru/produkciya/auto/stoyanochnye-ogni/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить совмещённый фонарь по ТР ТС 018 и определить, что именно поставляют под названием «лампа стояночного огня». Отличия правой и левой версий.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/stoyanochnye-ogni/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Ступичные подшипники — декларация или сертификат",
@@ -44893,8 +44927,10 @@
   {
     "title": "Автомобильные тахографы",
     "url": "https://redico.ru/produkciya/auto/tahografy-dlya-transporta/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить модель цифрового тахографа перед ввозом. Какие данные о записи скорости, пути и времени поездки понадобятся для оценки прибора.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/tahografy-dlya-transporta/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "ТНВД, дизельные форсунки и распылители",
@@ -44991,8 +45027,10 @@
   {
     "title": "Тормозные механизмы в сборе",
     "url": "https://redico.ru/produkciya/auto/tormoznye-mehanizmy-v-sbore/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Подойдёт ли сертификат на колодки для поставки тормоза в сборе? Как отличить механизм от ремкомплекта и проверить артикулы для правой и левой сторон.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/tormoznye-mehanizmy-v-sbore/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
@@ -45046,8 +45084,10 @@
   {
     "title": "Указатели и повторители поворота",
     "url": "https://redico.ru/produkciya/auto/ukazateli-povorota/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить боковой повторитель и передний фонарь с дневным ходовым огнём. Какие обозначения на оптике сопоставить с чертежом и описанием типа.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/ukazateli-povorota/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Устройства вызова экстренных оперативных служб (УВЭОС)",
@@ -45126,14 +45166,18 @@
   {
     "title": "Запчасти с разборки и восстановленные детали",
     "url": "https://redico.ru/produkciya/auto/zapchasti-bu-i-vosstanovlennye/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить б/у и восстановленные запчасти по пункту 81 ТР ТС 018. Что указать для ввоза и продажи и почему шины с наваркой проверяют отдельно.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/zapchasti-bu-i-vosstanovlennye/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Перегородки для защиты пассажиров от смещения багажа",
     "url": "https://redico.ru/produkciya/auto/zashchitnye-peregorodki-bagazhnika/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить решётку или сетку для защиты пассажиров от смещения груза. На что обратить внимание при ввозе сменного полотна без рамы и креплений.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/zashchitnye-peregorodki-bagazhnika/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Жгуты автомобильной проводки",
@@ -45284,14 +45328,18 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/build/dobavki-v-beton/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Нужна ли сертификация для добавок для бетона. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/build/dobavki-v-beton/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Документы, стоимость и сроки",
     "url": "https://redico.ru/produkciya/build/dokumenty-i-ceny/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Сертификаты и декларации на стройматериалы. Проверка ПП РФ № 2425 и пожарных требований для смесей, утеплителей, окон, ЛКМ и герметиков.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/build/dokumenty-i-ceny/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
@@ -45642,8 +45690,10 @@
   {
     "title": "Плитка керамическая для пола",
     "url": "https://redico.ru/produkciya/build/plitka-keramicheskaya-dlya-pola/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Нужна ли сертификация для керамической плитки для пола. Требования к образцам, программа испытаний, стоимость оформления и сроки в REDICO.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/build/plitka-keramicheskaya-dlya-pola/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Плитка клинкерная",
@@ -45728,8 +45778,10 @@
   {
     "title": "Сертификат ГОСТ Р (ПП РФ 2425) на строительные материалы",
     "url": "https://redico.ru/produkciya/build/sertifikat-gost-r-pp-rf-2425/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить требования к виду строительной продукции и подготовить паспорт марки, сведения о производстве и данные о партии для сертификации.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/build/sertifikat-gost-r-pp-rf-2425/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сертификат ТР ТС 004/2011 и 020/2011 на строительные материалы",
@@ -45742,14 +45794,18 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/build/shpaklevki/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Шпаклёвка. Что подготовить для оформления поставки и что влияет на оформление. Для расчёта уточним назначение и норматив на изделие.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/build/shpaklevki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "«Скотч монтажный»",
     "url": "https://redico.ru/produkciya/build/skotch-montazhnyy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Скотч монтажный. Основа ленты и клеевой слой. Как определить форму сертификации, подготовить образцы и получить расчёт стоимости оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/build/skotch-montazhnyy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Строительное сырьё",
@@ -45943,8 +45999,10 @@
   {
     "title": "Химическая продукция и ТР ЕАЭС 041/2017: подбор документов",
     "url": "https://redico.ru/produkciya/chem/deklaraciya-tr-eaes-041-2017/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Химическая продукция и ТР ЕАЭС 041/2017. Как определить форму сертификации, какие сведения и образцы передать, от чего зависят испытания и стоимость. Статус ТР ЕАЭС 041/2017.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/chem/deklaraciya-tr-eaes-041-2017/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Нефть: испытания и паспорт по ТР ЕАЭС 045/2017",
@@ -45971,8 +46029,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/chem/dezinficiruyuschee-sredstvo/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Дезинфицирующее средство. Госрегистрация дезинфицирующего средства. Условия, материалы для заявки и сведения для расчёта.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/chem/dezinficiruyuschee-sredstvo/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Добровольный сертификат на химическую продукцию",
@@ -46025,8 +46085,10 @@
   {
     "title": "Госрегистрация пестицидов и агрохимикатов на химическую продукцию",
     "url": "https://redico.ru/produkciya/chem/gosregistraciya-pesticidov-i-agrohimikatov/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Химические пестициды и агрохимикаты — госрегистрация. Для расчёта нужны паспорт безопасности, состав, концентрации, назначение, этикетка и формат поставки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/chem/gosregistraciya-pesticidov-i-agrohimikatov/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
@@ -46133,8 +46195,10 @@
   {
     "title": "Минеральные удобрения",
     "url": "https://redico.ru/produkciya/chem/mineralnye-udobreniya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Минеральное удобрение, выпускаемое в России как агрохимикат, проверяют на государственную регистрацию по Федеральному закону № 109-ФЗ и приказу Минсельхоза № 327.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/chem/mineralnye-udobreniya/",
+    "summary_source_kind": "page_excerpt"
   },
   {
     "title": "Отказное письмо на химическую продукцию",
@@ -46147,14 +46211,18 @@
   {
     "title": "Пестициды и агрохимикаты",
     "url": "https://redico.ru/produkciya/chem/pesticidy-i-agrohimikaty/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Пестицид или агрохимикат, подпадающий под Федеральный закон № 109-ФЗ, подлежит государственной регистрации по российскому порядку.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/chem/pesticidy-i-agrohimikaty/",
+    "summary_source_kind": "page_excerpt"
   },
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/chem/pigment/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Пигмент. Как определить форму сертификации, какие сведения и образцы передать, от чего зависят испытания и стоимость. Идентификация технической химической продукции.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/chem/pigment/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
@@ -46199,14 +46267,18 @@
   {
     "title": "Проверка требований к щелочному моющему концентрату",
     "url": "https://redico.ru/produkciya/chem/schelochnoy-moyuschiy-koncentrat/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Какие данные о рецептуре, разведении и применении собрать для проверки моющего концентрата и необходимости государственной регистрации.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/chem/schelochnoy-moyuschiy-koncentrat/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сертификат ТР ЕАЭС 043/2017 на химическую продукцию",
     "url": "https://redico.ru/produkciya/chem/sertifikat-tr-eaes-043-2017/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Пожарный сертификат на огнетушащие составы. Для расчёта нужны паспорт безопасности, состав, концентрации, назначение, этикетка и формат поставки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/chem/sertifikat-tr-eaes-043-2017/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сертификат ТР ТС 006/2011 на химическую продукцию",
@@ -46257,8 +46329,10 @@
   {
     "title": "Сульфат калия (калий сернокислый)",
     "url": "https://redico.ru/produkciya/chem/sulfat-kaliya-kaliy-sernokislyy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Сульфат калия (калий сернокислый). Требования к сертификации для продажи в России и ЕАЭС, отбор образцов, испытания, стоимость и сроки оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/chem/sulfat-kaliya-kaliy-sernokislyy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сжиженный углеводородный газ для коммунально-бытового потребления",
@@ -46660,8 +46734,10 @@
   {
     "title": "Бытовая химия",
     "url": "https://redico.ru/produkciya/cosm/bytovaya-himiya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Для сертификации бытовой химии проверьте состав и назначение. Уточните, нужны ли СГР и другие требования, распространяющиеся на моющие и чистящие средства.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/cosm/bytovaya-himiya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "CC-крем",
@@ -46998,8 +47074,10 @@
   {
     "title": "Эфирное масло для бани",
     "url": "https://redico.ru/produkciya/cosm/efirnoe-maslo-dlya-bani/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Эфирное масло для бани. Как выбрать между декларацией и СГР, сверить этикетку и состав перед испытаниями.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/cosm/efirnoe-maslo-dlya-bani/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Эфирные масла",
@@ -47227,8 +47305,10 @@
   {
     "title": "Гоммаж для лица",
     "url": "https://redico.ru/produkciya/cosm/gommazh-dlya-lica/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Гоммаж для лица. Опишите механизм отшелушивания. Укажите, удаляются ли частицы при скатывании средства или действие дополнительно обеспечивают кислоты и ферменты.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/cosm/gommazh-dlya-lica/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Хайлайтеры и румяна",
@@ -47259,8 +47339,10 @@
   {
     "title": "Ингибитор роста волос",
     "url": "https://redico.ru/produkciya/cosm/ingibitor-rosta-volos/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Ингибитор роста волос. Как выбрать между декларацией и СГР, сверить этикетку и состав перед испытаниями.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/cosm/ingibitor-rosta-volos/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Камуфлирующая база для ногтей",
@@ -47380,8 +47462,10 @@
   {
     "title": "Косметика для аппаратных процедур",
     "url": "https://redico.ru/produkciya/cosm/kosmetika-dlya-apparatnyh-procedur/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Косметика для аппаратных процедур. Приложите описание процедуры с указанием аппарата и способа воздействия на кожу.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/cosm/kosmetika-dlya-apparatnyh-procedur/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Косметика для тела",
@@ -48553,8 +48637,10 @@
   {
     "title": "Отбеливающий ополаскиватель для полости рта",
     "url": "https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-otbelivayuschiy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Отбеливающий ополаскиватель для полости рта. Выясните механизм осветления эмали.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-otbelivayuschiy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Ополаскиватель для полости рта с фтором",
@@ -48610,8 +48696,10 @@
   {
     "title": "Оттеночная краска для волос",
     "url": "https://redico.ru/produkciya/cosm/ottenochnaya-kraska-dlya-volos/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Оттеночная краска для волос. Уточните, как закрепляется цвет и нужен ли проявитель. Сопоставьте номера оттенков с перечнями красителей в каждой рецептуре.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/cosm/ottenochnaya-kraska-dlya-volos/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Оттеночный шампунь",
@@ -49551,8 +49639,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/cosm/sredstvo-dlya-avtozagara/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Средство для автозагара. СГР и испытания по ТР ТС 009/2011. Запросите описание реакции, за счёт которой появляется оттенок без солнца.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/cosm/sredstvo-dlya-avtozagara/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Детское средство для интимной гигиены",
@@ -49830,8 +49920,10 @@
   {
     "title": "Тингл-крем для солярия",
     "url": "https://redico.ru/produkciya/cosm/tingl-krem-dlya-solyariya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Тингл-крем для солярия. Уточните, какие компоненты вызывают ощущение тепла или покалывания.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/cosm/tingl-krem-dlya-solyariya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Тинт для бровей",
@@ -49863,8 +49955,10 @@
   {
     "title": "Тональное средство",
     "url": "https://redico.ru/produkciya/cosm/tonalnoe-sredstvo/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Тональное средство. Декларация на косметику по ТР ТС 009/2011. Как проверить надпись «покрытие можно наслаивать» на тональном средстве?",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/cosm/tonalnoe-sredstvo/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Тональные кремы",
@@ -50170,8 +50264,10 @@
   {
     "title": "Декларация на увлажняющий крем для лица",
     "url": "https://redico.ru/produkciya/cosm/uvlazhnyayuschiy-krem-dlya-lica/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Увлажняющий крем для лица. Декларация и испытания по ТР ТС 009/2011. Проверьте, для какого типа кожи и при какой частоте нанесения подтверждено увлажнение.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/cosm/uvlazhnyayuschiy-krem-dlya-lica/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Увлажняющий крем для рук",
@@ -50512,8 +50608,10 @@
   {
     "title": "Беспроводная зарядка",
     "url": "https://redico.ru/produkciya/elec/besprovodnye-zaryadnye-ustroystva/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Подтверждение соответствия беспроводных зарядных устройств. Для проверки нужны характеристики зарядной площадки, параметры питания и сведения об адаптере.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/besprovodnye-zaryadnye-ustroystva/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Биометрические считыватели для компьютера — документы на поставку",
@@ -50709,8 +50807,10 @@
   {
     "title": "Документы, сроки и стоимость",
     "url": "https://redico.ru/produkciya/elec/dokumenty-i-ceny/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Электроника — декларация, сертификат и требования. Для расчёта нужны паспорт, назначение, питание, радиомодули, артикулы и перечень комплектующих.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/dokumenty-i-ceny/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Дорожный фен для волос",
@@ -50934,8 +51034,10 @@
   {
     "title": "Сертификация фото- и видеотехники",
     "url": "https://redico.ru/produkciya/elec/foto-i-videotehnika/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Сертификация фото- и видеотехники. Когда для аудио- или видеотехники требуется сертификат? Укажите способ записи или воспроизведения, типы входов и встроенные приёмники.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/foto-i-videotehnika/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Гаджеты и цифровые устройства",
@@ -50980,8 +51082,10 @@
   {
     "title": "Холодильник мини-бар",
     "url": "https://redico.ru/produkciya/elec/holodilnik-mini-bar/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Холодильник мини-бар. Как проверить, охватывает ли сертификат другую модель холодильника? Сравните тип и массу хладагента, модель компрессора, число контуров и систему оттайки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/holodilnik-mini-bar/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Холодильник многодверный",
@@ -51040,8 +51144,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/elec/igrovye-konsoli/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Для ввоза игровой приставки подготовьте описание функций, схему питания и список аксессуаров. Разберём, как проверить документы на комплект.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/igrovye-konsoli/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сертификация настольных индукционных плиток",
@@ -51070,8 +51176,10 @@
   {
     "title": "ИБП и стабилизаторы напряжения",
     "url": "https://redico.ru/produkciya/elec/istochniki-bespereboynogo-pitaniya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Сертификат или декларация на ИБП. Определяем форму оценки для компьютерных и промышленных моделей по назначению, питанию, мощности и комплектации.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/istochniki-bespereboynogo-pitaniya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Кабель для погружного и скважинного насоса",
@@ -51166,8 +51274,10 @@
   {
     "title": "Кофемашина капсульная",
     "url": "https://redico.ru/produkciya/elec/kofemashina-kapsulnaya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Сертификат на бытовую капсульную кофемашину. Уточним применимые требования, состав испытаний и образцы по модели, нагревателю и комплекту.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/kofemashina-kapsulnaya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Кофемашина рожковая",
@@ -51188,8 +51298,10 @@
   {
     "title": "Виды кофемолок",
     "url": "https://redico.ru/produkciya/elec/kofemolki/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Выберите ножевую, жерновую, ручную или профессиональную кофемолку. Проверьте требования к своей модели и откройте расчёт оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/kofemolki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Кофеварка капельная",
@@ -51287,8 +51399,10 @@
   {
     "title": "Кухонный комбайн",
     "url": "https://redico.ru/produkciya/elec/kuhonnyy-kombayn/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Оформление сертификата на кухонный комбайн. Для подбора материалов для заявки укажите назначение прибора, мощность и материалы чаш и насадок.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/kuhonnyy-kombayn/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Купольная кухонная вытяжка",
@@ -51401,8 +51515,10 @@
   {
     "title": "Мини-швейная машина",
     "url": "https://redico.ru/produkciya/elec/mini-shveynaya-mashina/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Мини-швейная машина. Имеет ли значение тип привода швейной машины? Укажите тип двигателя, частоту стежков и устройство ножной педали.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/mini-shveynaya-mashina/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Мобильный кондиционер",
@@ -51437,8 +51553,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/elec/monitory/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Мониторы. Имеет ли значение подключение дисплея к компьютеру? Приложите фото маркировки и описание видеовходов.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/monitory/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Мороженица",
@@ -51559,8 +51677,10 @@
   {
     "title": "Накопительный водонагреватель",
     "url": "https://redico.ru/produkciya/elec/nakopitelnyy-vodonagrevatel/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Накопительный водонагреватель. Как различить электрический водонагреватель и бак косвенного нагрева? Укажите объём бака, рабочее давление, мощность ТЭНа и источник тепла.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/nakopitelnyy-vodonagrevatel/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Напольный отпариватель для одежды",
@@ -51581,8 +51701,10 @@
   {
     "title": "Наушники",
     "url": "https://redico.ru/produkciya/elec/naushniki/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Наушники. Какие наушники исключены из проверки по ЭМС? Приложите схему подключения, описание обработки сигнала и параметры зарядного футляра.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/naushniki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "НКУ, электрощиты и шкафы управления",
@@ -51595,8 +51717,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/elec/noutbuki/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Проверим требования к ноутбуку и комплектному адаптеру. Подготовим состав заявки, программу испытаний и расчёт сертификации для ваших моделей.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/noutbuki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Ножевая кофемолка",
@@ -51649,8 +51773,10 @@
   {
     "title": "Островная кухонная вытяжка",
     "url": "https://redico.ru/produkciya/elec/ostrovnaya-kuhonnaya-vytyazhka/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Чертёж потолочного крепления, массу, габариты, тип подвеса, конструкцию воздуховода и электроподключение. Сертификация бытовой сетевой вытяжки по 004/020, отдельно 037.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/ostrovnaya-kuhonnaya-vytyazhka/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Осушитель воздуха",
@@ -51711,8 +51837,10 @@
   {
     "title": "Пиццамейкер",
     "url": "https://redico.ru/produkciya/elec/piccameyker/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Пиццамейкер. Нужна ли сертификация по ЭМС при наличии только нагревателя? Укажите тип нагревателя, установленную мощность и способ поддержания температуры.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/piccameyker/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Питчер для молока",
@@ -51749,8 +51877,10 @@
   {
     "title": "Плита электрическая индукционная",
     "url": "https://redico.ru/produkciya/elec/plita-elektricheskaya-indukcionnaya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Плита электрическая индукционная. Как выбрать материалы для заявки для встроенной кухни? Укажите вид энергии, схему питания, мощность по зонам и условия встраивания.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/plita-elektricheskaya-indukcionnaya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Плита электрическая настольная",
@@ -51763,8 +51893,10 @@
   {
     "title": "Плита электрическая с духовым шкафом",
     "url": "https://redico.ru/produkciya/elec/plita-elektricheskaya-s-duhovym-shkafom/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Плита электрическая с духовым шкафом. Как выбрать материалы для заявки для встроенной кухни? Укажите вид энергии, схему питания, мощность по зонам и условия встраивания.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/plita-elektricheskaya-s-duhovym-shkafom/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Плита электрическая стеклокерамическая",
@@ -51810,8 +51942,10 @@
   {
     "title": "Посудомоечная машина компактная",
     "url": "https://redico.ru/produkciya/elec/posudomoechnaya-mashina-kompaktnaya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Посудомоечная машина компактная. Какие различия между моделями влияют на испытания? Укажите мощность нагревателя, способ сушки и подключение к воде.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/posudomoechnaya-mashina-kompaktnaya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Посудомоечная машина отдельностоящая",
@@ -51832,8 +51966,10 @@
   {
     "title": "Посудомоечная машина встраиваемая",
     "url": "https://redico.ru/produkciya/elec/posudomoechnaya-mashina-vstraivaemaya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Посудомоечная машина встраиваемая. Какие различия между моделями влияют на испытания? Укажите мощность нагревателя, способ сушки и подключение к воде.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/posudomoechnaya-mashina-vstraivaemaya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Потолочный светильник",
@@ -51869,8 +52005,10 @@
   {
     "title": "Пылесос с мешком для сбора пыли",
     "url": "https://redico.ru/produkciya/elec/pylesos-s-meshkom-dlya-sbora-pyli/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Пылесос с мешком для сбора пыли. Как оформить аккумуляторную модель с зарядной базой? Перечислите режимы всасывания, влажной уборки и сушки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/pylesos-s-meshkom-dlya-sbora-pyli/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "резервные аккумуляторы сигнализации",
@@ -51883,8 +52021,10 @@
   {
     "title": "Рисоварка",
     "url": "https://redico.ru/produkciya/elec/risovarka/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Рисоварка. Для чего указывают режимы приготовления? Представьте таблицу температур и максимальную длительность программ.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/risovarka/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Робот-пылесос",
@@ -51999,8 +52139,10 @@
   {
     "title": "Силовой удлинитель",
     "url": "https://redico.ru/produkciya/elec/silovoy-udlinitel/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Силовой удлинитель. Нужна ли сертификация для удлинителя с USB? Покажите вилку, защитный контакт, сечение шнура и максимальную суммарную нагрузку.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/silovoy-udlinitel/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Силовой кабель",
@@ -52035,8 +52177,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/elec/smartfony/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Смартфоны разных модификаций. Сравните аппаратные индексы, состав радиомодулей и поддерживаемые способы зарядки. Укажите модель адаптера, если он входит в набор.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/smartfony/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Соединительный провод ПВС",
@@ -52073,8 +52217,10 @@
   {
     "title": "Стационарные аккумуляторные батареи",
     "url": "https://redico.ru/produkciya/elec/stacionarnye-akkumulyatornye-batarei/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Проверка требований к стационарным батареям и батарейным шкафам. Как учесть тип аккумуляторов, условия установки и состав поставки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/stacionarnye-akkumulyatornye-batarei/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Стайлер для волос",
@@ -52165,8 +52311,10 @@
   {
     "title": "Светотехника и источники света",
     "url": "https://redico.ru/produkciya/elec/svetilniki-i-led-lampy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Определим, нужен ли сертификат на светильник или LED-лампу. Для расчёта испытаний укажите назначение, номинальное напряжение и параметры драйвера.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/svetilniki-i-led-lampy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
@@ -52179,8 +52327,10 @@
   {
     "title": "Техника для дома →",
     "url": "https://redico.ru/produkciya/elec/tehnika-dlya-doma/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Техника для дома. С чего начать подбор материалов для заявки на серию бытовой техники? Составьте таблицу моделей с мощностью, типом управления и комплектностью.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/tehnika-dlya-doma/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Техника для ванной и постирочной",
@@ -52201,8 +52351,10 @@
   {
     "title": "Телевизор LED",
     "url": "https://redico.ru/produkciya/elec/televizor-led/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Телевизор LED. Когда для аудио- или видеотехники требуется сертификат? Укажите способ записи или воспроизведения, типы входов и встроенные приёмники.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/televizor-led/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
@@ -52223,8 +52375,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/elec/tochki-dostupa/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Сетевые точки доступа. Покажите на схеме, какие функции выполняет контроллер и продолжает ли точка обслуживать клиентов при потере связи с ним.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/tochki-dostupa/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Торговая электроника и терминалы",
@@ -52307,8 +52461,10 @@
   {
     "title": "Умная бытовая техника",
     "url": "https://redico.ru/produkciya/elec/umnaya-bytovaya-tehnika/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Умная бытовая техника. С чего начать подбор материалов для заявки на серию бытовой техники? Составьте таблицу моделей с мощностью, типом управления и комплектностью.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/umnaya-bytovaya-tehnika/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Умная розетка",
@@ -52429,14 +52585,18 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/elec/videokamery/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Видеокамеры. Когда для аудио- или видеотехники требуется сертификат? Укажите способ записи или воспроизведения, типы входов и встроенные приёмники.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/videokamery/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/elec/videoregistratory-videonablyudeniya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Видеорегистраторы видеонаблюдения. Подтверждение соответствия ЕАЭС по назначению, питанию и виду оборудования. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/videoregistratory-videonablyudeniya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Водонагреватель-бойлер из нержавеющей стали",
@@ -52530,8 +52690,10 @@
   {
     "title": "Жерновая кофемолка",
     "url": "https://redico.ru/produkciya/elec/zhernovaya-kofemolka/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Жерновая кофемолка. Что учесть при сертификации кофемашины с капучинатором? Перечислите нагреватели, насосы, кофемолку и режимы подачи пара.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/zhernovaya-kofemolka/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Промышленное оборудование",
@@ -52656,8 +52818,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/equip/centrobezhnye-nasosy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация для промышленных центробежных насосов. Какие данные о модели, приводе, рабочей среде и составе агрегата нужны для расчёта.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/centrobezhnye-nasosy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Цепной конвейер",
@@ -52976,14 +53140,18 @@
   {
     "title": "Компрессор винтовой",
     "url": "https://redico.ru/produkciya/equip/kompressor-vintovoy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация на винтовой компрессор общего назначения. Для расчёта уточним модель блока, привод и наличие осушителя, ресивера и шкафа управления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/kompressor-vintovoy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/equip/kompressory-i-nasosy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларирование насосов и компрессоров общего назначения. Проверим, требуется ли отдельное подтверждение соответствия ресивера и других частей установки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/kompressory-i-nasosy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Компрессоры и ресиверы →",
@@ -53434,8 +53602,10 @@
   {
     "title": "Промышленные линии и автоматизация",
     "url": "https://redico.ru/produkciya/equip/promyshlennye-linii-i-avtomatizaciya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Форма оценки производственной линии по назначению и комплектации. Как определить, какие секции входят в линию и какие машины оцениваются отдельно.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/promyshlennye-linii-i-avtomatizaciya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Промышленные манометры →",
@@ -53530,8 +53700,10 @@
   {
     "title": "Робот-манипулятор",
     "url": "https://redico.ru/produkciya/equip/robot-manipulyator/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Робот-манипулятор. На что оформляют материалы для заявки в роботизированной ячейке? Покажите границы движения, грузоподъёмность с учётом захвата и зоны доступа людей.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/robot-manipulyator/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Оценка роботизированных производственных линий",
@@ -53613,8 +53785,10 @@
   {
     "title": "Шлифовальные станки ↗ Обрабатываемый материал, способ подачи и наличие ЧПУ.",
     "url": "https://redico.ru/produkciya/equip/shlifovalnye-stanki/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Шлифовальные станки. Сопоставьте предельную частоту вращения круга с диапазоном шпинделя для допустимого диаметра оснастки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/shlifovalnye-stanki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "«Штабелёр с телескопической мачтой»",
@@ -53643,8 +53817,10 @@
   {
     "title": "Спиральный конвейер",
     "url": "https://redico.ru/produkciya/equip/spiralnyy-konveyer/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Спиральный конвейер. На что оформляют декларацию при поставке конвейера секциями? Отметьте приводные и неприводные участки, натяжную станцию и места аварийной остановки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/spiralnyy-konveyer/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Станки",
@@ -53763,8 +53939,10 @@
   {
     "title": "Упаковочные машины",
     "url": "https://redico.ru/produkciya/equip/upakovochnye-mashiny/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Упаковочные машины. Сравните исполнение дозатора, подачу продукта, контактирующие поверхности и защиту зоны запайки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/upakovochnye-mashiny/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Утверждение типа СИ на оборудование",
@@ -53809,8 +53987,10 @@
   {
     "title": "Винтовой конвейер",
     "url": "https://redico.ru/produkciya/equip/vintovoy-konveyer/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Винтовой конвейер. На что оформляют декларацию при поставке конвейера секциями? Отметьте приводные и неприводные участки, натяжную станцию и места аварийной остановки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/vintovoy-konveyer/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Водоподготовка и фильтрация",
@@ -53915,8 +54095,10 @@
   {
     "title": "Оборудование противодымной вентиляции",
     "url": "https://redico.ru/produkciya/fire/oborudovanie-protivodymnoy-ventilyacii/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проходит сертификация оборудования противодымной вентиляции. Требования к образцам, применимые испытания, стоимость и срок оформления в REDICO.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/fire/oborudovanie-protivodymnoy-ventilyacii/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Пожарные документы на порошковый огнетушитель",
@@ -54111,8 +54293,10 @@
   {
     "title": "Декларация ТР ТС 021/2011, 022/2011 и 034/2013 на пищевую продукцию",
     "url": "https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-034-2013/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Мясо и мясная продукция — ТР ТС 034/2013. Для расчёта нужны рецептура, технология, способ обработки, вид упаковки, срок годности и маркировка.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-034-2013/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Декларация по ТР ТС 021/2011 и 022/2011",
@@ -54191,8 +54375,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/food/hleb-chiabatta/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация на чиабатту по ТР ТС 021/2011. Подберём испытания по составу, степени готовности, упаковке и маркировке.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/food/hleb-chiabatta/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Хлеб и выпечка",
@@ -54385,8 +54571,10 @@
   {
     "title": "Оценка соответствия крем-мёда с добавками и без них",
     "url": "https://redico.ru/produkciya/food/krem-med/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Когда для крем-мёда проверяют декларацию и ветеринарные требования. Как учесть взбивание, состав наполнителя, хранение и название продукта.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/food/krem-med/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "«Крупа гречневая»",
@@ -54424,14 +54612,18 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/food/maslo-olivkovoe/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Пищевое оливковое масло: декларация, категория и способ получения, состав, спецификация изготовителя, показатели безопасности и этикетка.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/food/maslo-olivkovoe/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/food/maslo-slivochnoe/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Сливочное масло: декларация по ТР ТС 033, идентификация молочного жира, испытания, проверка рецептуры и маркировки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/food/maslo-slivochnoe/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
@@ -54825,8 +55017,10 @@
   {
     "title": "Стартерный аккумулятор — как определить требования",
     "url": "https://redico.ru/produkciya/gostr/akkumulyator-svincovo-kislotnyy-starternyy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как отличить аккумулятор для запуска двигателя от резервного источника той же ёмкости. Что уточнить о технике и назначении батареи до ввоза.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/gostr/akkumulyator-svincovo-kislotnyy-starternyy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Анкерный болт",
@@ -54840,8 +55034,10 @@
   {
     "title": "Автотрансформатор силовой",
     "url": "https://redico.ru/produkciya/gostr/avtotransformator-silovoy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Подготовьте схему обмоток, фото таблички и паспорт силового автотрансформатора. В заявке уточните класс напряжения и состав поставки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/gostr/avtotransformator-silovoy/",
+    "summary_source_kind": "page_schema"
   },
   {
     "title": "Банка для сыпучих продуктов",
@@ -54930,8 +55126,10 @@
   {
     "title": "Комплектное распределительное устройство",
     "url": "https://redico.ru/produkciya/gostr/komplektnye-raspredelitelnye-ustroystva-kru/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Для комплектного распределительного устройства 6–35 кВ, поставляемого в металлической оболочке, форму оценки в России проверяют по национальным перечням ПП РФ № 2425.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/gostr/komplektnye-raspredelitelnye-ustroystva-kru/",
+    "summary_source_kind": "page_excerpt"
   },
   {
     "title": "Контейнер пищевой пластиковый",
@@ -54993,8 +55191,10 @@
   {
     "title": "Сухой силовой трансформатор",
     "url": "https://redico.ru/produkciya/gostr/transformator-silovoy-suhoy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Укажите мощность, класс напряжения и тип изоляции обмоток. Если в поставке несколько исполнений, приложите таблицу с обозначением каждой модели.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/gostr/transformator-silovoy-suhoy/",
+    "summary_source_kind": "page_schema"
   },
   {
     "title": "О продукции",
@@ -55102,8 +55302,10 @@
   {
     "title": "Декларация соответствия на барные стулья",
     "url": "https://redico.ru/produkciya/home/barnye-stulya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как оформить декларацию на барные стулья для кухни или кафе. Какие модели включить в заявку и от чего зависит стоимость испытаний.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/barnye-stulya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
@@ -55143,8 +55345,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/home/bokaly-dlya-shampanskogo/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проходит сертификация бокалов для шампанского. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/bokaly-dlya-shampanskogo/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Бокалы для вина",
@@ -55254,8 +55458,10 @@
   {
     "title": "Декларация ГОСТ Р (ПП РФ 2425) на товары для дома",
     "url": "https://redico.ru/produkciya/home/deklaraciya-gost-r-pp-rf-2425/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Проверка по назначению, материалу и условиям применения. Как отличить бытовое изделие от упаковки и отдельно учесть товары для детей.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/deklaraciya-gost-r-pp-rf-2425/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Декларация ТР ТС 017/2011 на товары для дома",
@@ -55360,8 +55566,10 @@
   {
     "title": "Фильтры для воды",
     "url": "https://redico.ru/produkciya/home/filtry-dlya-vody/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Фильтры для воды. Выбор подтверждения соответствия по типу фильтра. Как определить форму сертификации, подготовить образцы и получить расчёт стоимости.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/filtry-dlya-vody/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Формы для хлеба",
@@ -55427,14 +55635,18 @@
   {
     "title": "Геймерские кресла",
     "url": "https://redico.ru/produkciya/home/geymerskie-kresla/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация для геймерских кресел. Как оформить декларацию, какие образцы, способы испытаний, цена и сроки. от 17 100 ₽.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/geymerskie-kresla/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сертификация гладильных досок",
     "url": "https://redico.ru/produkciya/home/gladilnye-doski/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить напольную и встраиваемую гладильную доску. Что запросить для модели с удлинителем, подогревом или вентилятором.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/gladilnye-doski/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Графины",
@@ -55568,8 +55780,10 @@
   {
     "title": "Комоды пеленальные",
     "url": "https://redico.ru/produkciya/home/komody-pelenalnye/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Комоды пеленальные. Укажите маркировку возраста, материалы корпуса и пеленальной насадки, предел нагрузки и крепление к стене.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/komody-pelenalnye/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Комоды",
@@ -55582,8 +55796,10 @@
   {
     "title": "Комплекты плетёной мебели",
     "url": "https://redico.ru/produkciya/home/komplekty-pletenoy-mebeli/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация для комплектов плетёной мебели. Как оформить декларацию, какие образцы, способы испытаний, цена и сроки. от 17 100 ₽.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/komplekty-pletenoy-mebeli/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Концентраты для мытья посуды",
@@ -55901,6 +56117,14 @@
     "section": "produkciya"
   },
   {
+    "title": "Декларация на меламиновую посуду, испытания и ограничения",
+    "url": "https://redico.ru/produkciya/home/melaminovaya-posuda/",
+    "summary": "Декларация на посуду из меламина по ПП 2425: ГОСТ, испытания на формальдегид, материалы для заявки для импорта и маркетплейсов. Требования к детской посуде.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/melaminovaya-posuda/",
+    "summary_source_kind": "page_metadata"
+  },
+  {
     "title": "Мерные кувшины из полипропилена",
     "url": "https://redico.ru/produkciya/home/mernye-kuvshiny-iz-polipropilena/",
     "summary": "Декларация на мерные кувшины из полипропилена по п. 11.1 ПП № 2425. Код из 3924, ГОСТ Р 50962-96, шкала, крышка и расчёт.",
@@ -56041,8 +56265,10 @@
   {
     "title": "Сертификация настенных и настольных часов",
     "url": "https://redico.ru/produkciya/home/nastennye-i-nastolnye-chasy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить часы с механическим или кварцевым механизмом, электронным дисплеем и проектором. Что указать по питанию и комплектации.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/nastennye-i-nastolnye-chasy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Навесные шкафы",
@@ -56167,14 +56393,18 @@
   {
     "title": "Сертификация полотенец и текстиля для ванной",
     "url": "https://redico.ru/produkciya/home/polotenca-i-tekstil-dlya-vannoy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить взрослые и детские полотенца, банные комплекты и текстильные шторки. Что указать по возрасту, волокнам и уходу.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/polotenca-i-tekstil-dlya-vannoy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Половники",
     "url": "https://redico.ru/produkciya/home/polovniki/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Половники. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/polovniki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Посуда и кухонные принадлежности",
@@ -56193,8 +56423,10 @@
   {
     "title": "Как проверить соответствие предметов интерьера и декора",
     "url": "https://redico.ru/produkciya/home/predmety-interera-i-dekor/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как разделить декоративные изделия, предметы сервировки и световой декор. Какие фотографии и сведения о материалах нужны для проверки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/predmety-interera-i-dekor/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Противни",
@@ -56215,14 +56447,18 @@
   {
     "title": "Прямые диваны",
     "url": "https://redico.ru/produkciya/home/pryamye-divany/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларирование прямых диванов. Чем отличаются программы для фиксированного сиденья и трансформируемого спального места. Срок и образцы.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/pryamye-divany/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Раскладные столы",
     "url": "https://redico.ru/produkciya/home/raskladnye-stoly/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация на раскладные столы. Проверка вставок, опор и фиксаторов. Как подбирают методы и образец под рабочие состояния.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/raskladnye-stoly/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Распашные шкафы",
@@ -56243,8 +56479,10 @@
   {
     "title": "Роботы-пылесосы с лидаром",
     "url": "https://redico.ru/produkciya/home/roboty-pylesosy-s-lidarom/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Роботы-пылесосы с лидаром. Как оформить аккумуляторную модель с зарядной базой? Перечислите режимы всасывания, влажной уборки и сушки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/roboty-pylesosy-s-lidarom/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Роботы-пылесосы с влажной уборкой",
@@ -56343,8 +56581,10 @@
   {
     "title": "Шкафы",
     "url": "https://redico.ru/produkciya/home/shkafy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация на бытовые и офисные шкафы по ТР ТС 025/2012. Образцы, испытания и маркировка встроенных, навесных и модульных моделей.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/shkafy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
@@ -56397,8 +56637,10 @@
   {
     "title": "Сковороды с титановым покрытием",
     "url": "https://redico.ru/produkciya/home/skovorody-s-titanovym-pokrytiem/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проходит сертификация сковород с титановым покрытием. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/skovorody-s-titanovym-pokrytiem/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сковороды садж",
@@ -56433,8 +56675,10 @@
   {
     "title": "Сотейники",
     "url": "https://redico.ru/produkciya/home/soteyniki/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проходит сертификация сотейников. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/soteyniki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Средства для мытья посуды",
@@ -56461,8 +56705,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/home/sredstva-uhoda-za-obuvyu/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Средства ухода за обувью. СГР для бытовой химии из перечня № 299 и проверка декларации РФ. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/sredstva-uhoda-za-obuvyu/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Стаканы для виски",
@@ -56497,8 +56743,10 @@
   {
     "title": "Стеклянные фруктовницы",
     "url": "https://redico.ru/produkciya/home/steklyannye-fruktovnicy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация на стеклянные фруктовницы по п. 44.1 ПП № 2425. Код из 7013, ГОСТ 30407-2019, фруктовницы на ножке и многоярусные наборы.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/steklyannye-fruktovnicy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Стеклянные лимонадницы с краном",
@@ -56511,8 +56759,10 @@
   {
     "title": "Стеллажи деревянные",
     "url": "https://redico.ru/produkciya/home/stellazhi-derevyannye/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация для деревянных стеллажей. Как оформить декларацию, какие образцы, способы испытаний, цена и сроки. от 17 100 ₽.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/stellazhi-derevyannye/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "«Стеллажи для книг»",
@@ -56697,8 +56947,10 @@
   {
     "title": "Термосы для еды",
     "url": "https://redico.ru/produkciya/home/termosy-dlya-edy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проходит сертификация термосов для еды. Требования к заявке и образцам, применимые испытания, стоимость и сроки оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/termosy-dlya-edy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Термосы для напитков",
@@ -56735,20 +56987,26 @@
   {
     "title": "Торговые витрины и прилавки без охлаждения",
     "url": "https://redico.ru/produkciya/home/torgovye-vitriny-i-prilavki/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация на стеклянные витрины и прилавки без охлаждения. Какие сведения о корпусе, стекле, нагрузке на полки и креплении нужны для испытаний.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/torgovye-vitriny-i-prilavki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Трельяж с поворотными зеркалами",
     "url": "https://redico.ru/produkciya/home/trelyazhi/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как оформить декларацию на трельяж по ТР ТС 025/2012. Какие данные о боковых зеркалах, петлях и креплениях нужны для подбора образца и расчёта стоимости.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/trelyazhi/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Трюмо с зеркалом",
     "url": "https://redico.ru/produkciya/home/tryumo/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Оформление декларации на трюмо для спальни. Как учесть крепление зеркальной надстройки и отдельную упаковку, какие образцы подготовить для испытаний.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/tryumo/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Угловые диваны",
@@ -56783,8 +57041,10 @@
   {
     "title": "Проверка кресла 0+ в комплекте с базой",
     "url": "https://redico.ru/produkciya/kids/avtokreslo-detskoe-gruppy-0/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Одна переноска поставляется с основанием и без него. Как сопоставить номера кресла и базы ISOFIX и сверить допустимые способы установки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/avtokreslo-detskoe-gruppy-0/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "«Автокресло детское каркасное»",
@@ -56813,8 +57073,10 @@
   {
     "title": "Как определить назначение люльки",
     "url": "https://redico.ru/produkciya/kids/avtolyulka-perenoska/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Чем отличаются carry-cot, infant carrier и люлька для коляски. Какие схемы крепления запросить у фабрики для проверки автомобильной переноски.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/avtolyulka-perenoska/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "«Детская бижутерия из недрагоценного металла»",
@@ -56871,8 +57133,10 @@
   {
     "title": "Декларация ТР ТС 004/2011 и 020/2011 на детские товары",
     "url": "https://redico.ru/produkciya/kids/deklaraciya-tr-ts-004-2011-020-2011/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Детские электрические товары — проверка ТР ТС 004/2011 и 020/2011. Устройство для ребёнка всегда является игрушкой?",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/deklaraciya-tr-ts-004-2011-020-2011/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Декларация по ТР ТС 007/2011",
@@ -56927,8 +57191,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/kids/detskaya-mebel/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Рассчитаем сертификацию детской мебели. Для определения программы испытаний укажите назначение, возраст, конструкцию, материалы и модельный ряд.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/detskaya-mebel/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Детская обувь — выбор документа по типу модели",
@@ -56962,8 +57228,10 @@
   {
     "title": "Детские горшки",
     "url": "https://redico.ru/produkciya/kids/detskie-gorshki/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Детские горшки. Сертификат ТР ТС 007/2011 для изделия для ухода из применимой группы. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/detskie-gorshki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Детские игрушки",
@@ -57017,8 +57285,10 @@
   {
     "title": "Детская скамья для раздевалки",
     "url": "https://redico.ru/produkciya/kids/detskie-skami/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Сертификат на детские скамьи по ТР ТС 025/2012. Какие чертежи и образцы нужны для отдельной скамейки и модели со шкафчиками.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/detskie-skami/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Детский письменный и растущий стол",
@@ -57031,8 +57301,10 @@
   {
     "title": "Детский табурет для сидения",
     "url": "https://redico.ru/produkciya/kids/detskie-taburety/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как получить сертификат на детский табурет для сидения. Какие размеры, возрастную группу и конструкцию опор указать в заявке, как отличить табурет от ступеньки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/detskie-taburety/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Детская прикроватная или подкатная тумба",
@@ -57175,8 +57447,10 @@
   {
     "title": "Прогулочные коляски",
     "url": "https://redico.ru/produkciya/kids/kolyaska-progulochnaya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Коляска прогулочная. Сертификат по ТР ТС 007/2011. Для проверки укажите возраст, нагрузку, шасси, перечень блоков, фиксаторы и руководство.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/kolyaska-progulochnaya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Коляски и детские автокресла",
@@ -57289,8 +57563,10 @@
   {
     "title": "Кукла интерактивная",
     "url": "https://redico.ru/produkciya/kids/kukla-interaktivnaya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Кукла интерактивная. Перечислите функции куклы и укажите, где расположен динамик.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/kukla-interaktivnaya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Кукла классическая",
@@ -57444,8 +57720,10 @@
   {
     "title": "Одежда для новорождённых",
     "url": "https://redico.ru/produkciya/kids/odezhda-dlya-novorozhdennyh/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Сверьте возраст в описании одежды с этикеткой. Для моделей для новорождённых укажите состав основы, наполнителя и отделки, которая касается кожи.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/odezhda-dlya-novorozhdennyh/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Отказное письмо на детские товары",
@@ -57686,8 +57964,10 @@
   {
     "title": "Сертификат ТР ТС 007/2011 на детские товары",
     "url": "https://redico.ru/produkciya/kids/sertifikat-tr-ts-007-2011/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Сгруппируйте детскую одежду по слоям. Отдельно укажите обувь, материал её верха, подкладки и подошвы, размер и сезон.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/sertifikat-tr-ts-007-2011/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сертификат ТР ТС 008/2011 на детские товары",
@@ -57732,8 +58012,10 @@
   {
     "title": "Школьная мебель",
     "url": "https://redico.ru/produkciya/kids/shkolnaya-mebel/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Оформление сертификата на школьные парты, ученические столы и стулья по ТР ТС 025/2012. Ростовые группы, испытания и материалы для заявки для поставки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/shkolnaya-mebel/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "«Школьные принадлежности»",
@@ -57873,8 +58155,10 @@
   {
     "title": "«Жилет светоотражающий детский»",
     "url": "https://redico.ru/produkciya/kids/zhilet-svetootrazhayuschiy-detskiy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Жилет светоотражающий детский: сертификат ТР ТС 019/2011. Срок — 30 рабочих дней, стоимость от 378 000 ₽. Состав заявки и расчёт по описанию товара.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/zhilet-svetootrazhayuschiy-detskiy/",
+    "summary_source_kind": "page_schema"
   },
   {
     "title": "Подъёмное оборудование",
@@ -58031,8 +58315,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/light/chulochno-nosochnye-izdeliya/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Чулочно-носочные изделия. Разделите модели по способу ношения на босую ногу или поверх другого изделия. От этого зависит, как описать слой одежды и условия носки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/light/chulochno-nosochnye-izdeliya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Декларация ТР ТС 007/2011 на продукцию лёгкой промышленности",
@@ -58062,8 +58348,10 @@
   {
     "title": "Детский плед",
     "url": "https://redico.ru/produkciya/light/detskiy-pled/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как оформить требования, распространяющиеся на детский плед по ТР ТС 007/2011. Плед как готовое текстильное изделие, отличие от конверта и белья. Порядок испытаний, образцы, тарифы и сроки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/light/detskiy-pled/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Документы, стоимость и сроки",
@@ -58162,8 +58450,10 @@
   {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/light/golovnye-ubory-i-aksessuary/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как оформить декларацию соответствия на головные уборы для взрослых. Чем различаются требования к шапкам, кепкам и панамам, что подготовить для испытаний.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/light/golovnye-ubory-i-aksessuary/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сертификация горнолыжных костюмов",
@@ -58382,14 +58672,18 @@
   {
     "title": "Сертификация швейной фурнитуры",
     "url": "https://redico.ru/produkciya/light/shveynaya-furnitura/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить требования к пуговицам, лентам и застёжкам с учётом материала, назначения и способа продажи.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/light/shveynaya-furnitura/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Скатерть-клеёнка",
     "url": "https://redico.ru/produkciya/light/skatert-kleenka/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Скатерть-клеёнка. Подтверждение соответствия по материалу и назначению изделия. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/light/skatert-kleenka/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
@@ -58441,8 +58735,10 @@
   {
     "title": "Трикотажные джемперы",
     "url": "https://redico.ru/produkciya/light/trikotazhnye-dzhempery/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Трикотажные джемперы. Запросите у фабрики контрольные мерки трикотажного джемпера по спинке и низу рукава.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/light/trikotazhnye-dzhempery/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Туфли лодочки",
@@ -58455,8 +58751,10 @@
   {
     "title": "Туристическая одежда, костюмы и текстиль",
     "url": "https://redico.ru/produkciya/light/turisticheskaya-odezhda-kostyumy-i-tekstil/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Туристическая одежда, костюмы и текстиль. Разделите носимые вещи и походный текстиль.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/light/turisticheskaya-odezhda-kostyumy-i-tekstil/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сертификация валенок",
@@ -58593,8 +58891,10 @@
   {
     "title": "Регистрационное удостоверение Росздравнадзора (класс 1) на медицинские изделия",
     "url": "https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-1/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Регистрация медицинского изделия класса риска 1 в России. Для расчёта нужны назначение изготовителя, принцип действия, состав изделия, расходные материалы и маркировка.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/med/registracionnoe-udostoverenie-roszdravnadzora-klass-1/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Регистрационное удостоверение Росздравнадзора (класс 2а) на медицинские изделия",
@@ -58670,8 +58970,10 @@
   {
     "title": "Декларация ССС на радиооборудование",
     "url": "https://redico.ru/produkciya/notif/deklaraciya-sss/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация ССС на радиооборудование — когда требуется. Для расчёта нужны модель, техническое описание, радиомодули, используемые функции и состав партии.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/notif/deklaraciya-sss/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Документы, стоимость и сроки",
@@ -58708,8 +59010,10 @@
   {
     "title": "Криптошлюз",
     "url": "https://redico.ru/produkciya/notif/kriptoshlyuz/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как цель ввоза криптошлюза влияет на порядок проверки. Сверка изготовителя, модели и функций шифрования с описанием товара и записью в реестре.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/notif/kriptoshlyuz/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Лицензия ФСБ на радиооборудование",
@@ -58742,8 +59046,10 @@
   {
     "title": "Промышленный маршрутизатор",
     "url": "https://redico.ru/produkciya/notif/promyshlennyy-marshrutizator/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как проверить функции VPN, региональную версию модема и запись в реестре нотификаций для ввоза промышленного маршрутизатора.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/notif/promyshlennyy-marshrutizator/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Радиочастотный чип для маркировки животных",
@@ -58880,14 +59186,18 @@
   {
     "title": "Армированный скотч",
     "url": "https://redico.ru/produkciya/pack/armirovannyy-skotch/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Армированный скотч: отказное письмо. Срок — 1–2 рабочих дня, стоимость 5 500 ₽. Состав заявки и расчёт по описанию товара.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/armirovannyy-skotch/",
+    "summary_source_kind": "page_schema"
   },
   {
     "title": "Асептические мешки для бочек",
     "url": "https://redico.ru/produkciya/pack/asepticheskie-meshki-dlya-bochek/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация по ТР ТС 005/2011 для пищевого асептического вкладыша. Группировка по плёнке и горловине, образцы, материалы для заявки и подбор кода ТН ВЭД.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/asepticheskie-meshki-dlya-bochek/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Баночка для косметики",
@@ -59256,8 +59566,10 @@
   {
     "title": "Курьерский пакет",
     "url": "https://redico.ru/produkciya/pack/kurerskiy-paket/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Состав заявки на полимерный курьерский пакет и проверки сварных швов, клеевого клапана и готовой упаковки при перевозке посылок.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/kurerskiy-paket/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Лотки из полистирола",
@@ -59310,8 +59622,10 @@
   {
     "title": "Мешок с полиэтиленовым вкладышем",
     "url": "https://redico.ru/produkciya/pack/meshok-s-polietilenovym-vkladyshem/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Укажите, закреплён ли вкладыш в мешке, поставляется ли он отдельно и какой слой соприкасается с содержимым. Декларация 3д с протоколом — 22 500 ₽.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/meshok-s-polietilenovym-vkladyshem/",
+    "summary_source_kind": "page_schema"
   },
   {
     "title": "Металлическая канистра",
@@ -59430,8 +59744,10 @@
   {
     "title": "ПЭТ-бутылки и преформы",
     "url": "https://redico.ru/produkciya/pack/pet-butylki-i-preformy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Какие испытания проходят пищевые ПЭТ-бутылки, как отбирают образцы по ГОСТ 32686-2022 и что меняется, если поставляется преформа.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/pet-butylki-i-preformy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Пипетка для косметики",
@@ -59510,8 +59826,10 @@
   {
     "title": "Пластиковый контейнер под запайку",
     "url": "https://redico.ru/produkciya/pack/plastikovyy-konteyner-pod-zapayku/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Для контейнера под фасовку укажите содержимое, состав плёнки и материал кромки, на которую её приваривают. Для упаковки по ТР ТС 005, схема 3д — 22 500 ₽.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/plastikovyy-konteyner-pod-zapayku/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Пластиковый контейнер с крышкой",
@@ -59578,14 +59896,18 @@
   {
     "title": "Полипропиленовый мешок",
     "url": "https://redico.ru/produkciya/pack/polipropilenovyy-meshok/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Укажите назначение мешка, плотность полипропиленовой ткани, способ обработки швов и наличие ламинации. Декларация 3д с протоколом — 22 500 ₽.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/polipropilenovyy-meshok/",
+    "summary_source_kind": "page_schema"
   },
   {
     "title": "Преформа для ПЭТ-бутылки",
     "url": "https://redico.ru/produkciya/pack/preforma-dlya-pet-butylki/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Преформа для ПЭТ-бутылки: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/preforma-dlya-pet-butylki/",
+    "summary_source_kind": "page_schema"
   },
   {
     "title": "Реторт-пакеты для готовых блюд",
@@ -59646,8 +59968,10 @@
   {
     "title": "Стеклянная тара",
     "url": "https://redico.ru/produkciya/pack/steklotara/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Что проверяют у стеклянных банок и бутылок. Термостойкость, гидростатическое давление, ГОСТы и данные для отбора образцов.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/steklotara/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Стеклянная банка для консервирования",
@@ -59666,8 +59990,10 @@
   {
     "title": "Стеклянная банка для соусов",
     "url": "https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-sousov/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация на стеклянные банки для соусов и кетчупа. Как проверяют пищевой контакт, уплотнение крышки и пригодность к горячему розливу.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-sousov/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Стеклянная банка для специй",
@@ -59728,8 +60054,10 @@
   {
     "title": "Стеклянная бутылка для вина",
     "url": "https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-vina/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация на бутылки для тихих и игристых вин. Как проверяют горловину, герметичность закрытия и стойкость к давлению.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-vina/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Стеклянная бутылка",
@@ -59802,8 +60130,10 @@
   {
     "title": "Термоусадочная пищевая плёнка",
     "url": "https://redico.ru/produkciya/pack/termousadochnaya-pischevaya-plenka/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Проверьте, предназначена ли плёнка для продажи в розницу по приложению 5. Укажите температуру и длительность усадки, а… Для упаковки по ТР ТС 005, схема 3д — 22 500 ₽.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/termousadochnaya-pischevaya-plenka/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Термоусадочные контрольные колпачки",
@@ -59832,8 +60162,10 @@
   {
     "title": "Сертификация упаковки для доставки еды",
     "url": "https://redico.ru/produkciya/pack/upakovka-dlya-dostavki-edy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как подобрать материалы для заявки и испытания для упаковки доставки еды. Контакт с пищей, удержание крышки и целостность при перевозке.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/upakovka-dlya-dostavki-edy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Упаковочная бумага",
@@ -59902,14 +60234,18 @@
   {
     "title": "Жестяная банка для напитков",
     "url": "https://redico.ru/produkciya/pack/zhestyanaya-banka-dlya-napitkov/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Декларация на жестяную банку для напитков. Идентификация стали и покрытия, проверка шва, герметичности и пригодности для заявленного напитка.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/zhestyanaya-banka-dlya-napitkov/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Жестяная банка с крышкой Easy Open",
     "url": "https://redico.ru/produkciya/pack/zhestyanaya-banka-s-kryshkoy-easy-open/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как декларируют жестяную банку с крышкой easy-open. Проверка закаточного шва и герметичности, крепления кольца и процесса вскрытия.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/pack/zhestyanaya-banka-s-kryshkoy-easy-open/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Жестяная банка",
@@ -59969,8 +60305,10 @@
   {
     "title": "СГР Роспотребнадзора на продукцию, подлежащую госрегистрации",
     "url": "https://redico.ru/produkciya/sgr/sgr-rospotrebnadzora/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Узнайте, нужна ли госрегистрация вашей продукции в России. REDICO проверит состав и этикетку, уточнит документы для Роспотребнадзора, стоимость и сроки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/sgr/sgr-rospotrebnadzora/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "СГР ТР ЕАЭС 044/2017 на продукцию, подлежащую госрегистрации",
@@ -60118,8 +60456,10 @@
   {
     "title": "Автолесовозы и сортиментовозы",
     "url": "https://redico.ru/produkciya/spec/avtolesovozy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как различить назначение лесовозных платформ. Какие чертежи коников, ограждения кабины и опор запросить у завода для машины с манипулятором.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/spec/avtolesovozy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Машины для обслуживания нефтяных и газовых скважин",
@@ -60132,8 +60472,10 @@
   {
     "title": "Автомобили для инкассации и перевозки ценных грузов",
     "url": "https://redico.ru/produkciya/spec/avtomobili-inkassatsii/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Какие сведения о массе, защитных материалах и размещении экипажа нужны при оценке машины для инкассации. Что можно узнать по паспорту бронестекла.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/spec/avtomobili-inkassatsii/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Грузовые автомобили с краном-манипулятором",
@@ -60184,8 +60526,10 @@
   {
     "title": "Автоцементовозы с пневматической разгрузкой",
     "url": "https://redico.ru/produkciya/spec/avtotsementovozy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Где сверить рабочее давление в цистерне цементовоза. Какие чертежи и сведения о загрузочном люке потребуются, если его заменили до отгрузки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/spec/avtotsementovozy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Автоцистерны для СУГ на давление до 1,8 МПа",
@@ -60212,8 +60556,10 @@
   {
     "title": "Бензовозы и автотопливозаправщики",
     "url": "https://redico.ru/produkciya/spec/benzovozy-i-toplivozapravshchiki/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как отличить цистерну для перевозки нефтепродуктов от машины для заправки техники. Что запросить у завода о системе выдачи топлива и учёте объёма.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/spec/benzovozy-i-toplivozapravshchiki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Декларация ТР ТС 010/2011 на транспорт и спецтехнику",
@@ -60279,8 +60625,10 @@
   {
     "title": "Грузовые автомобили и фургоны N1",
     "url": "https://redico.ru/produkciya/spec/gruzovoy-furgon-n1/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Какая категория у пикапа или фургона с двумя рядами сидений? Как сравнить массу пассажиров и груза и учесть место водителя при расчёте по ТР ТС 018.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/spec/gruzovoy-furgon-n1/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Коммунальные машины и автомобили для содержания дорог",
@@ -60348,8 +60696,10 @@
   {
     "title": "Передвижные медицинские комплексы на шасси",
     "url": "https://redico.ru/produkciya/spec/peredvizhnye-meditsinskie-kompleksy/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Какие требования к внешнему оформлению и сигналам проверить для медицинского кабинета в автобусе, на грузовом шасси или в прицепе.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/spec/peredvizhnye-meditsinskie-kompleksy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Навесной плуг",
@@ -60370,8 +60720,10 @@
   {
     "title": "Пожарные автомобили на колёсном шасси",
     "url": "https://redico.ru/produkciya/spec/pozharnye-avtomobili-na-shassi/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как при оценке пожарной машины учитывают устойчивость, обзор водителя и защиту экипажа. Что проверить при размещении оборудования на крыше.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/spec/pozharnye-avtomobili-na-shassi/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Лёгкие прицепы O1 до 750 кг",
@@ -60408,8 +60760,10 @@
   {
     "title": "Сертификат ТР ТС 003/2011 на транспорт и спецтехнику",
     "url": "https://redico.ru/produkciya/spec/sertifikat-tr-ts-003-2011/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Сертификат на железнодорожную инфраструктуру — ТР ТС 003/2011. Для расчёта нужны модель, назначение, технические параметры, тип машины и связь с базовым агрегатом.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/spec/sertifikat-tr-ts-003-2011/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сертификат ТР ТС 014/2011 на транспорт и спецтехнику",
@@ -60444,8 +60798,10 @@
   {
     "title": "Служебные автомобили для перевозки лиц под стражей",
     "url": "https://redico.ru/produkciya/spec/sluzhebnye-avtomobili-perevozka-pod-strazhey/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Как определить категорию спецавтомобиля и проверить планировку рабочего салона. Что уточнить о вместимости отсеков и аварийных выходах.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/spec/sluzhebnye-avtomobili-perevozka-pod-strazhey/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "О продукции",
@@ -60579,14 +60935,18 @@
   {
     "title": "Профессиональная беговая дорожка",
     "url": "https://redico.ru/produkciya/sport/professionalnaya-begovaya-dorozhka/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Профессиональная беговая дорожка. Тренажёр проверяют по функции, техническому назначению и типу привода.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/sport/professionalnaya-begovaya-dorozhka/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Санки-коляска",
     "url": "https://redico.ru/produkciya/sport/sanki-kolyaska/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Санки-коляска: сертификат ТР ТС 007/2011. Срок — 30 рабочих дней, стоимость от 107 100 ₽. Состав заявки и расчёт по описанию товара.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/sport/sanki-kolyaska/",
+    "summary_source_kind": "page_schema"
   },
   {
     "title": "Сертификат ТР ТС 008/2011 на спортивные товары",
@@ -60639,8 +60999,10 @@
   {
     "title": "Тренажёры и требования к ним",
     "url": "https://redico.ru/produkciya/sport/trenazhery/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Тренажёры. Форма оценки по приводу, питанию и назначению тренажёра. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/sport/trenazhery/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сертификация трубки для дайвинга",
@@ -60697,8 +61059,10 @@
   {
     "title": "Декларация ССС на средства связи",
     "url": "https://redico.ru/produkciya/svyaz/deklaraciya-sss/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Проверим применимость декларации на средства связи. Пришлите паспорт, назначение, интерфейсы и конфигурацию оборудования для расчёта оформления.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/svyaz/deklaraciya-sss/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Документы, стоимость и сроки",
@@ -61020,8 +61384,10 @@
   {
     "title": "Сертификация резака для керамогранита",
     "url": "https://redico.ru/produkciya/tools/rezak-dlya-keramogranita/",
-    "summary": "",
-    "section": "produkciya"
+    "summary": "Чем различаются ручной роликовый плиткорез, электрический резак и станок с подачей воды при проверке материалов для заявки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/tools/rezak-dlya-keramogranita/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "«Рубанок ручной»",

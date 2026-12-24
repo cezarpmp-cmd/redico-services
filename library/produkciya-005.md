@@ -84,7 +84,7 @@
 
 ## [Эфирное масло для бани](https://redico.ru/produkciya/cosm/efirnoe-maslo-dlya-bani/)
 
-
+Эфирное масло для бани. Как выбрать между декларацией и СГР, сверить этикетку и состав перед испытаниями.
 
 ## [Эфирные масла](https://redico.ru/produkciya/cosm/efirnye-masla/)
 
@@ -188,7 +188,7 @@
 
 ## [Гоммаж для лица](https://redico.ru/produkciya/cosm/gommazh-dlya-lica/)
 
-
+Гоммаж для лица. Опишите механизм отшелушивания. Укажите, удаляются ли частицы при скатывании средства или действие дополнительно обеспечивают кислоты и ферменты.
 
 ## [Хайлайтеры и румяна](https://redico.ru/produkciya/cosm/haylaytery-i-rumyana/)
 
@@ -204,7 +204,7 @@
 
 ## [Ингибитор роста волос](https://redico.ru/produkciya/cosm/ingibitor-rosta-volos/)
 
-
+Ингибитор роста волос. Как выбрать между декларацией и СГР, сверить этикетку и состав перед испытаниями.
 
 ## [Камуфлирующая база для ногтей](https://redico.ru/produkciya/cosm/kamufliruyuschaya-baza-dlya-nogtey/)
 
@@ -260,7 +260,7 @@
 
 ## [Косметика для аппаратных процедур](https://redico.ru/produkciya/cosm/kosmetika-dlya-apparatnyh-procedur/)
 
-
+Косметика для аппаратных процедур. Приложите описание процедуры с указанием аппарата и способа воздействия на кожу.
 
 ## [Косметика для тела](https://redico.ru/produkciya/cosm/kosmetika-dlya-tela/)
 

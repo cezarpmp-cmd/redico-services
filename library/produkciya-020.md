@@ -2,6 +2,10 @@
 
 [Все разделы](README.md) · [Список страниц](produkciya.md)
 
+## [Бумажный стакан для холодных напитков](https://redico.ru/produkciya/pack/bumazhnyy-stakan-dlya-holodnyh-napitkov/)
+
+Бумажный стакан для холодных напитков: схемы 3д и 6д для серии, 4д для партии. Какие сведения нужны для оценки пищевой упаковки.
+
 ## [Четырёхклапанный гофрокороб](https://redico.ru/produkciya/pack/chetyrehklapannyy-gofrokorob/)
 
 Как оформляют декларацию на четырёхклапанный гофрокороб. Образцы, сжатие собранного ящика, проверка клапанов и бокового шва.
@@ -152,7 +156,7 @@
 
 ## [Курьерский пакет](https://redico.ru/produkciya/pack/kurerskiy-paket/)
 
-
+Состав заявки на полимерный курьерский пакет и проверки сварных швов, клеевого клапана и готовой упаковки при перевозке посылок.
 
 ## [Лотки из полистирола](https://redico.ru/produkciya/pack/lotki-iz-polistirola/)
 
@@ -180,7 +184,7 @@
 
 ## [Мешок с полиэтиленовым вкладышем](https://redico.ru/produkciya/pack/meshok-s-polietilenovym-vkladyshem/)
 
-
+Укажите, закреплён ли вкладыш в мешке, поставляется ли он отдельно и какой слой соприкасается с содержимым. Декларация 3д с протоколом — 22 500 ₽.
 
 ## [Металлическая канистра](https://redico.ru/produkciya/pack/metallicheskaya-kanistra/)
 
@@ -244,7 +248,7 @@
 
 ## [ПЭТ-бутылки и преформы](https://redico.ru/produkciya/pack/pet-butylki-i-preformy/)
 
-
+Какие испытания проходят пищевые ПЭТ-бутылки, как отбирают образцы по ГОСТ 32686-2022 и что меняется, если поставляется преформа.
 
 ## [Пипетка для косметики](https://redico.ru/produkciya/pack/pipetka-dlya-kosmeticheskoy-produkcii/)
 
@@ -288,7 +292,7 @@
 
 ## [Пластиковый контейнер под запайку](https://redico.ru/produkciya/pack/plastikovyy-konteyner-pod-zapayku/)
 
-
+Для контейнера под фасовку укажите содержимое, состав плёнки и материал кромки, на которую её приваривают. Для упаковки по ТР ТС 005, схема 3д — 22 500 ₽.
 
 ## [Пластиковый контейнер с крышкой](https://redico.ru/produkciya/pack/plastikovyy-konteyner-s-kryshkoy/)
 
@@ -324,11 +328,11 @@
 
 ## [Полипропиленовый мешок](https://redico.ru/produkciya/pack/polipropilenovyy-meshok/)
 
-
+Укажите назначение мешка, плотность полипропиленовой ткани, способ обработки швов и наличие ламинации. Декларация 3д с протоколом — 22 500 ₽.
 
 ## [Преформа для ПЭТ-бутылки](https://redico.ru/produkciya/pack/preforma-dlya-pet-butylki/)
 
-
+Преформа для ПЭТ-бутылки: декларация ТР ТС 005/2011. Срок — 10 рабочих дней, стоимость от 10 000 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Реторт-пакеты для готовых блюд](https://redico.ru/produkciya/pack/retort-pakety-dlya-gotovyh-blyud/)
 
@@ -360,7 +364,7 @@
 
 ## [Стеклянная тара](https://redico.ru/produkciya/pack/steklotara/)
 
-
+Что проверяют у стеклянных банок и бутылок. Термостойкость, гидростатическое давление, ГОСТы и данные для отбора образцов.
 
 ## [Стеклянная банка для консервирования](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-konservirovaniya/)
 
@@ -372,7 +376,7 @@
 
 ## [Стеклянная банка для соусов](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-sousov/)
 
-
+Декларация на стеклянные банки для соусов и кетчупа. Как проверяют пищевой контакт, уплотнение крышки и пригодность к горячему розливу.
 
 ## [Стеклянная банка для специй](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-speciy/)
 
@@ -397,7 +401,3 @@
 ## [Стеклянная бутылка для пива](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-piva/)
 
 Как оформляют декларацию на пивные бутылки. Нужна ли декларация и как проверяют внутреннее давление, кроненпробку и тепловой удар.
-
-## [Стеклянная бутылка для растительного масла](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-rastitelnogo-masla/)
-
-Какие материалы для заявки и образцы нужны для декларации на бутылки для растительного масла. Как проверяют дозатор, закрытие и пищевой контакт.

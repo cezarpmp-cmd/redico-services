@@ -88,7 +88,7 @@
 
 ## [Оценка соответствия крем-мёда с добавками и без них](https://redico.ru/produkciya/food/krem-med/)
 
-
+Когда для крем-мёда проверяют декларацию и ветеринарные требования. Как учесть взбивание, состав наполнителя, хранение и название продукта.
 
 ## [«Крупа гречневая»](https://redico.ru/produkciya/food/krupa-grechnevaya/)
 
@@ -108,11 +108,11 @@
 
 ## [О продукции](https://redico.ru/produkciya/food/maslo-olivkovoe/)
 
-
+Пищевое оливковое масло: декларация, категория и способ получения, состав, спецификация изготовителя, показатели безопасности и этикетка.
 
 ## [О продукции](https://redico.ru/produkciya/food/maslo-slivochnoe/)
 
-
+Сливочное масло: декларация по ТР ТС 033, идентификация молочного жира, испытания, проверка рецептуры и маркировки.
 
 ## [О продукции](https://redico.ru/produkciya/food/molochnaya-produkciya/)
 
@@ -312,7 +312,7 @@
 
 ## [Стартерный аккумулятор — как определить требования](https://redico.ru/produkciya/gostr/akkumulyator-svincovo-kislotnyy-starternyy/)
 
-
+Как отличить аккумулятор для запуска двигателя от резервного источника той же ёмкости. Что уточнить о технике и назначении батареи до ввоза.
 
 ## [Анкерный болт](https://redico.ru/produkciya/gostr/ankernyy-bolt/)
 
@@ -320,7 +320,7 @@
 
 ## [Автотрансформатор силовой](https://redico.ru/produkciya/gostr/avtotransformator-silovoy/)
 
-
+Подготовьте схему обмоток, фото таблички и паспорт силового автотрансформатора. В заявке уточните класс напряжения и состав поставки.
 
 ## [Банка для сыпучих продуктов](https://redico.ru/produkciya/gostr/banka-dlya-sypuchih-produktov/)
 
@@ -364,7 +364,7 @@
 
 ## [Комплектное распределительное устройство](https://redico.ru/produkciya/gostr/komplektnye-raspredelitelnye-ustroystva-kru/)
 
-
+Для комплектного распределительного устройства 6–35 кВ, поставляемого в металлической оболочке, форму оценки в России проверяют по национальным перечням ПП РФ № 2425.
 
 ## [Контейнер пищевой пластиковый](https://redico.ru/produkciya/gostr/konteyner-pischevoy-plastikovyy/)
 
@@ -396,7 +396,7 @@
 
 ## [Сухой силовой трансформатор](https://redico.ru/produkciya/gostr/transformator-silovoy-suhoy/)
 
-
+Укажите мощность, класс напряжения и тип изоляции обмоток. Если в поставке несколько исполнений, приложите таблицу с обозначением каждой модели.
 
 ## [О продукции](https://redico.ru/produkciya/gostr/transformator-toka/)
 
