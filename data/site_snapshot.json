@@ -5,7 +5,7 @@
     "https://redico.ru/": {
       "title": "Сертификация продукции, испытания и лицензии | REDICO",
       "h1": "Какие документы нужны на ваш товар?",
-      "sha256": "16bc546e8245c436e374472cb0c435756d96715c19cc6755f19a63d8f3faa1d9"
+      "sha256": "f882c97bd606680cd30b6f0314b3dc0704031b148cec15b668f5b1bc8b7b6012"
     },
     "https://redico.ru/deklaraciya/": {
       "title": "Декларация о соответствии ЕАЭС — оформление, цена и сроки в Москве",
@@ -95,7 +95,7 @@
     "https://redico.ru/licenziya-res-vchu/": {
       "title": "Ввоз РЭС и ВЧУ — нужна ли лицензия Минпромторга | REDICO",
       "h1": "Лицензия Минпромторга на ввоз РЭС и ВЧУ",
-      "sha256": "6af6337b5a5f7bb4afe2b163f4631ed6729755b1bb0d21534326d2f4e43ca6f5"
+      "sha256": "c0e2eb8d027be33db6c644e5304260f799dbab4fa0abb7008a4e6ac247170a86"
     },
     "https://redico.ru/markirovka-pishchevoy-produkcii/": {
       "title": "Маркировка пищевой продукции — проверка этикетки | REDICO",
@@ -193,7 +193,7 @@
       "sha256": "90ca57bf94d5a693ec238869effe3c8368c68305296d52ead35d1bb50d4f0cd2"
     },
     "https://redico.ru/produkciya/cosm/": {
-      "title": "Декларация и СГР на косметику по ТР ТС 009/2011 | REDICO",
+      "title": "Сертификация косметики и парфюмерии — декларация и СГР | REDICO",
       "h1": "Декларация и СГР на косметику и парфюмерию",
       "sha256": "f4736e324dd80c7a40d89b3f52cbf828ef13bb4afc8cc26fb23edcfb27774af1"
     },
@@ -343,9 +343,9 @@
       "sha256": "ead3f1cb5ba89be14a54f8271028c92082ad73d892f2ab7323b05525185fefb4"
     },
     "https://redico.ru/produkciya/kids/": {
-      "title": "Сертификация детских товаров — сертификат, декларация и СГР",
-      "h1": "Сертификация детских товаров — сертификат, декларация и СГР",
-      "sha256": "26b460535681ce37d5b9211a4216940e5df1d53c264583fa8aaee9be7eba53f7"
+      "title": "Сертификация детских товаров — сертификат, декларация и СГР | REDICO",
+      "h1": "Сертификация детских товаров и игрушек",
+      "sha256": "0280aaa7407379245def1c3f615907eebd0b129b944549ea6956c8e4172960fb"
     },
     "https://redico.ru/produkciya/kids/detskaya-obuv/": {
       "title": "Сертификат на детскую обувь по ТР ТС 007/2011 | REDICO",
@@ -580,7 +580,7 @@
     "https://redico.ru/zaklyuchenie-fstek/": {
       "title": "Идентификационное заключение ФСТЭК — стоимость и сроки | REDICO",
       "h1": "Идентификационное заключение ФСТЭК",
-      "sha256": "114fd7094c3ee46c2d5704df19839742bd8fba2faf9294405acb8861ab3204c0"
+      "sha256": "4314e12f1f68a2f2a0d7602ca6fe3333c37140ec9650657569eb6cbf5a84b1cc"
     },
     "https://redico.ru/zaklyuchenie-fsvts/": {
       "title": "Заключение ФСВТС о неотнесении товара к ПВН | REDICO",
@@ -590,7 +590,7 @@
     "https://redico.ru/zaklyuchenie-tpp-bu/": {
       "title": "Акт экспертизы ТПП на б/у оборудование | REDICO",
       "h1": "Акт экспертизы ТПП на подержанное оборудование",
-      "sha256": "c2d86df68ffd41fbf78bd3cb327d046e8cefe11e17ad29409f876e3fa1b1ec97"
+      "sha256": "668c14a801d90c26c001f532f7cc7365c43119032798915bee3494ba829d68a1"
     }
   },
   "review_queue": [
@@ -667,7 +667,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/licenziya-res-vchu/",
-      "first_observed_on": "2026-12-23"
+      "first_observed_on": "2026-12-24"
     },
     {
       "kind": "page_content_changed",
@@ -892,7 +892,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/kids/",
-      "first_observed_on": "2026-12-23"
+      "first_observed_on": "2026-12-24"
     },
     {
       "kind": "page_content_changed",
@@ -1102,7 +1102,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/zaklyuchenie-fstek/",
-      "first_observed_on": "2026-12-23"
+      "first_observed_on": "2026-12-24"
     },
     {
       "kind": "page_content_changed",
@@ -1112,7 +1112,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/zaklyuchenie-tpp-bu/",
-      "first_observed_on": "2026-12-23"
+      "first_observed_on": "2026-12-24"
     },
     {
       "kind": "tariff_scope_changed",
