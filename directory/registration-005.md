@@ -2,6 +2,11 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [Реагент для бассейнов — сертификация по назначению](https://redico.ru/produkciya/chem/reagent-dlya-basseynov/)
+- [Реагенты для водоподготовки](https://redico.ru/produkciya/chem/reagenty-dlya-vodopodgotovki-karty/)
+- [Регистрация гербицидов: реестр, регламент применения и ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/registraciya-gerbicidov/)
+- [Регулятор pH для бассейна — сертификация по назначению](https://redico.ru/produkciya/chem/regulyator-ph-dlya-basseyna/)
+- [Реестр СГР Проверка свидетельства по номеру](https://redico.ru/reestr-sgr/)
 - [Репеллент от насекомых — государственная регистрация по действию и области применения](https://redico.ru/produkciya/chem/repellent-ot-nasekomyh/)
 - [Репеллентное средство — проверка санитарного маршрута по назначению](https://redico.ru/produkciya/cosm/repellenty/)
 - [Решение Комиссии Таможенного союза № 299: санитарные меры](https://redico.ru/enciklopediya-sertifikacii-produkcii/npa-reshenie-299-sanitarnye-mery/)
@@ -147,8 +152,3 @@
 - [Семена люцерны — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-lyucerny/)
 - [Семена моркови — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-morkovi/)
 - [Семена овощных культур — сертификация для поставки](https://redico.ru/produkciya/agro/semena-ovoschnyh-kultur/)
-- [Семена овса — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-ovsa/)
-- [Семена овсяницы — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-ovsyanicy/)
-- [Семена огурцов — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-ogurcov/)
-- [Семена перца — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-perca/)
-- [Семена проса — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-prosa/)

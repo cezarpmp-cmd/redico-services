@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Аппарат аргонодуговой сварки — сертификация](https://redico.ru/produkciya/tools/apparaty-argonnoy-svarki/)
 - [Бензопила — сертификация, испытания и сроки](https://redico.ru/produkciya/tools/benzopila/)
 - [Безынерционный молоток — сертификация и требования](https://redico.ru/produkciya/tools/bezynercionnyy-molotok/)
 - [Бокорезы — сертификация и требования](https://redico.ru/produkciya/tools/bokorezy/)
@@ -151,4 +152,3 @@
 - [Набор пассатижей — сертификация и требования](https://redico.ru/produkciya/tools/nabor-passatizhey/)
 - [Набор щупов измерительных — сертификация и требования](https://redico.ru/produkciya/tools/nabor-schupov-izmeritelnyh/)
 - [Набор щупов — сертификация и требования](https://redico.ru/produkciya/tools/nabor-schupov/)
-- [Набор съёмников — сертификация и требования](https://redico.ru/produkciya/tools/nabor-semnikov/)

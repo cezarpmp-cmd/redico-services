@@ -2,6 +2,9 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Документы на чай, кофе и напитки на их основе](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-chaya-i-kofe/)
+- [Документы, сроки и стоимость](https://redico.ru/produkciya/elec/dokumenty-i-ceny/)
+- [Документы, стоимость и сроки](https://redico.ru/produkciya/equip/dokumenty-i-ceny/)
 - [Документы, стоимость и сроки](https://redico.ru/produkciya/food/dokumenty-i-ceny/)
 - [Документы, стоимость и сроки](https://redico.ru/produkciya/sport/dokumenty-i-ceny/)
 - [Домашний аппарат для попкорна — сертификат на попкорницу](https://redico.ru/produkciya/elec/domashniy-apparat-dlya-popkorna/)
@@ -31,6 +34,7 @@
 - [Защита избыточным давлением «p»: продувка и наддув оболочки](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-012-izbytochnoe-davlenie-p/)
 - [Заявления о свойствах пищевой продукции: условия использования и подтверждение](https://redico.ru/enciklopediya-sertifikacii-produkcii/zayavleniya-o-svoystvah-pishchevoy-produkcii/)
 - [Зеркала с подсветкой — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/zerkala-s-podsvetkoy/)
+- [ИБП и стабилизаторы напряжения](https://redico.ru/produkciya/elec/istochniki-bespereboynogo-pitaniya/)
 - [Игровое, спортивное и тренажёрное оборудование: сертификация по ТР ТС 004/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-91-09-igrovoe-i-trenazhernoe/)
 - [Игровой роутер — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/igrovoy-router/)
 - [Игровые приставки и аксессуары: документы на ввоз и продажу](https://redico.ru/enciklopediya-sertifikacii-produkcii/igrovye-pristavki-i-aksessuary/)
@@ -148,7 +152,3 @@
 - [Категории мясной продукции и мясосодержащие продукты](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-034-kategorii-i-myasosoderzhashchie/)
 - [Каша безмолочная быстрого приготовления — молочный аллерген и назначение](https://redico.ru/produkciya/food/kasha-bezmolochnaya-bystrogo-prigotovleniya/)
 - [Каша рисовая быстрого приготовления — рисовая база и молочный компонент](https://redico.ru/produkciya/food/kasha-risovaya-bystrogo-prigotovleniya/)
-- [Каши быстрого приготовления и овсяные хлопья: декларация и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/kashi-bystrogo-prigotovleniya-ovsyanye-hlopya/)
-- [Каши молочные для детского питания — СГР, образцы и маркировка](https://redico.ru/produkciya/food/kashi-molochnye-dlya-detskogo-pitaniya/)
-- [Керамическая тара: бутылки, банки, бочки и бочонки](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-005-keramicheskaya-upakovka/)
-- [Кефир детский — СГР, образцы и маркировка](https://redico.ru/produkciya/food/kefir-detskiy/)

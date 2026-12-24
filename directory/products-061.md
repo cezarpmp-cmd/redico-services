@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Футы (защита стопы) — сертификация спортивной защитной экипировки](https://redico.ru/produkciya/sport/futy-zaschita-stopy/)
 - [Гандбольный мяч — требования к сертификации](https://redico.ru/produkciya/sport/gandbolnyy-myach/)
 - [Гантели гексагональные — сертификация и оформление](https://redico.ru/produkciya/sport/ganteli-geksagonalnye/)
 - [Гантели хромированные — сертификация и оформление](https://redico.ru/produkciya/sport/ganteli-hromirovannye/)
@@ -151,4 +152,3 @@
 - [Налобный фонарь — сертификация](https://redico.ru/produkciya/sport/nalobnyy-fonar/)
 - [Налокотники защитные — сертификация спортивной защитной экипировки](https://redico.ru/produkciya/sport/nalokotniki-zaschitnye/)
 - [Напольная боксёрская груша — сертификация и оформление](https://redico.ru/produkciya/sport/napolnaya-bokserskaya-grusha/)
-- [Нарды — сертификация](https://redico.ru/produkciya/sport/nardy/)

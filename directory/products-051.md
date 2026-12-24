@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Катетеры и зонды — как проверить маршрут регистрации медизделия](https://redico.ru/produkciya/med/katetery-i-zondy/)
 - [Кетгут хирургический — сертификация и оформление](https://redico.ru/produkciya/med/ketgut-hirurgicheskiy/)
 - [Концентраторы кислорода — регистрация и сертификация](https://redico.ru/produkciya/med/kislorodnye-koncentratory/)
 - [Клетки-стационары ветеринарные — сертификация и оформление](https://redico.ru/produkciya/med/kletki-stacionary-veterinarnye/)
@@ -151,4 +152,3 @@
 - [Носилки медицинские — сертификация и оформление](https://redico.ru/produkciya/med/nosilki-medicinskie/)
 - [Регистрация хирургических ножниц](https://redico.ru/produkciya/med/nozhnicy-hirurgicheskie/)
 - [Облучатель бактерицидный экранированный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-ekranirovannyy/)
-- [Облучатель бактерицидный мобильный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-mobilnyy/)

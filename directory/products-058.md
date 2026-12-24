@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Коагулянты и флокулянты для питьевой воды — сертификация и испытания](https://redico.ru/produkciya/sgr/koagulyanty-i-flokulyanty-dlya-pitevoy-vody/)
 - [Коэнзим Q10 — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/koenzim-q10/)
 - [Кофеин в таблетках — сертификация по назначению и статусу готового продукта](https://redico.ru/produkciya/sgr/kofein-v-tabletkah/)
 - [Коллаген для суставов и связок — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/kollagen-dlya-sustavov-i-svyazok/)
@@ -151,4 +152,3 @@
 - [Автомобили скорой медицинской помощи и реанимобили](https://redico.ru/produkciya/spec/avtomobili-skoroy-pomoshchi/)
 - [Автомобили аварийно-спасательных служб и полиции](https://redico.ru/produkciya/spec/avtomobili-spasateley-i-politsii/)
 - [Автомобильные шасси для последующей достройки](https://redico.ru/produkciya/spec/avtomobilnoe-shassi/)
-- [Автопоезда с прицепом-роспуском](https://redico.ru/produkciya/spec/avtopoezda-s-pritsepom-rospuskom/)

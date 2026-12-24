@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Комплект детский пижамный — сертификат и оформление](https://redico.ru/produkciya/kids/komplekt-detskiy-pizhamnyy/)
 - [Комплект детский праздничный — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/komplekt-detskiy-prazdnichnyy/)
 - [Комплект детский школьный — сертификат и оформление](https://redico.ru/produkciya/kids/komplekt-detskiy-shkolnyy/)
 - [Комплект детский спортивный — декларация, испытания и сроки](https://redico.ru/produkciya/kids/komplekt-detskiy-sportivnyy/)
@@ -151,4 +152,3 @@
 - [Сертификат на напольные детские качели для дома](https://redico.ru/produkciya/kids/napolnye-detskie-kacheli-dlya-doma/)
 - [Настольная игра-головоломка — сертификат и оформление](https://redico.ru/produkciya/kids/nastolnaya-igra-golovolomka/)
 - [Настольная игра-ходилка — сертификат и оформление](https://redico.ru/produkciya/kids/nastolnaya-igra-hodilka/)
-- [Настольная игра мемори — оформление и испытания](https://redico.ru/produkciya/kids/nastolnaya-igra-memori/)

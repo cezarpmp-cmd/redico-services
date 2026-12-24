@@ -103,6 +103,7 @@
 - [Детские угги. Как описать овчину, искусственный мех и вкладную стельку](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-uggi-materialy/)
 - [Детские шкафы и шкафчики](https://redico.ru/produkciya/kids/detskie-shkafy/)
 - [Детский дождевик. Какие швы и детали капюшона описать](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskii-dozhdevik-shvy-kapyushon/)
+- [Детский плед](https://redico.ru/produkciya/light/detskiy-pled/)
 - [Детский спортивный костюм — сертификация](https://redico.ru/produkciya/sport/detskiy-sportivnyy-kostyum/)
 - [Детское кимоно — сертификация](https://redico.ru/produkciya/sport/detskoe-kimono/)
 - [Детское постельное бельё и постельные принадлежности: подтверждение соответствия по ТР ТС 007/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-postelnye-prinadlezhnosti-detskie/)
@@ -151,4 +152,3 @@
 - [Испытания детских грубошерстных валенок по ТР ТС 007/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-grubosherstnyh-valenok/)
 - [Испытания детских изделий из натурального меха по ТР ТС 007/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-izdeliy-iz-naturalnogo-meha/)
 - [Испытания детских носовых платков и купальных простыней](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-nosovyh-platkov-i-kupalnyh-prostyney/)
-- [Испытания детских слюнявчиков — комбинация текстиля и полимера](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-slyunyavchikov/)

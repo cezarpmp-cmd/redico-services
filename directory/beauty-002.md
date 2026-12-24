@@ -104,6 +104,7 @@
 - [Термальная вода в спрее: косметика или нет и какой документ оформлять](https://redico.ru/enciklopediya-sertifikacii-produkcii/termalnaya-voda-sprey-dokumenty/)
 - [Тестеры и пробники косметики: нужны ли документы и какая маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/testery-i-probniki-kosmetiki-dokumenty/)
 - [Тканевые и альгинатные маски для лица: какие документы нужны на косметику](https://redico.ru/enciklopediya-sertifikacii-produkcii/tkanevye-i-alginatnye-maski-dlya-lica-dokumenty/)
+- [Тональное средство](https://redico.ru/produkciya/cosm/tonalnoe-sredstvo/)
 - [Тональные средства и косметика для макияжа](https://redico.ru/produkciya/cosm/tonalnye-sredstva-i-sredstva-dlya-makiyazha/)
 - [Тоники для лица](https://redico.ru/produkciya/cosm/toniki-dlya-lica/)
 - [Туалетное и жидкое мыло](https://redico.ru/produkciya/cosm/tualetnoe-i-zhidkoe-mylo/)

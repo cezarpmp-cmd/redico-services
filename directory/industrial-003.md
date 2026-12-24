@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Компрессорное оборудование по ТР ТС 010](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-kompressornoe-oborudovanie/)
 - [Контакт с пищей: как выбрать режим для упаковки, посуды и оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-kontaktiruyushchaya-s-pishchey/)
 - [Контроллер СКУД — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/kontroller-skud/)
 - [Контрольно-измерительные приборы: документы и утверждение типа](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kip/)
@@ -97,6 +98,7 @@
 - [О продукции](https://redico.ru/produkciya/elec/bytovye-elektronnye-vesy/)
 - [О продукции](https://redico.ru/produkciya/elec/kommutatory/)
 - [О продукции](https://redico.ru/produkciya/elec/svetodiodnye-lenty/)
+- [О продукции](https://redico.ru/produkciya/elec/videoregistratory-videonablyudeniya/)
 - [О продукции](https://redico.ru/produkciya/equip/gazovoe-oborudovanie/)
 - [О продукции](https://redico.ru/produkciya/equip/oborudovanie-pod-davleniem/)
 - [О продукции](https://redico.ru/produkciya/equip/tokarnye-stanki/)
@@ -150,5 +152,3 @@
 - [Оборудование под избыточным давлением](https://redico.ru/sertifikaciya-oborudovaniya-pod-davleniem/)
 - [Оборудование производства электроники](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-proizvodstva-elektroniki/)
 - [Оборудование противодымной вентиляции](https://redico.ru/produkciya/fire/oborudovanie-protivodymnoy-ventilyacii/)
-- [Оборудование радиовещания — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-radioveschaniya/)
-- [Оборудование радиорелейной связи — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-radioreleynoy-svyazi/)

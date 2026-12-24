@@ -2,6 +2,9 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Руководство по эксплуатации и паспорт изделия: что должно быть внутри](https://redico.ru/enciklopediya-sertifikacii-produkcii/rukovodstvo-po-ekspluatacii-i-pasport/)
+- [Руководство по эксплуатации оборудования: состав, язык и носитель](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-rukovodstvo-po-ekspluatacii/)
+- [Ручное управление и оборудование автомобиля для инвалидов: что оформлять](https://redico.ru/enciklopediya-sertifikacii-produkcii/ruchnoe-upravlenie-i-oborudovanie-ts-dlya-invalidov/)
 - [СГР на гидроаккумуляторы и сменные мембраны для питьевой воды](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-gidroakkumulyatory-pitevoy-vody/)
 - [СГР на продукцию для водоподготовки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-materialy-dlya-vodopodgotovki/)
 - [СГР на ультрафиолетовые установки для питьевой воды](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-uv-ustanovki-dlya-pitevoy-vody/)
@@ -95,6 +98,7 @@
 - [Сертификация подъёмно-транспортного оборудования по ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-12-oborudovanie-podemnoe/)
 - [Сертификация подъёмного оборудования: краны, тали, стропы и устройства безопасности](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-podemnogo-oborudovaniya/)
 - [Сертификация предохранительных клапанов и мембран по ТР ТС 032/2013](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-032-predohranitelnye-ustroystva/)
+- [Сертификация резака для керамогранита](https://redico.ru/produkciya/tools/rezak-dlya-keramogranita/)
 - [Сертификация роутеров и сетевого оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-routerov/)
 - [Сертификация садовой техники и навесного оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sadovoy-tehniki/)
 - [Сертификация сварочного оборудования и материалов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-svarochnogo-oborudovaniya/)
@@ -148,7 +152,3 @@
 - [Станок для бритья — сертификация и оформление](https://redico.ru/produkciya/cosm/stanok-dlya-britya/)
 - [Станок для заточки коньков — сертификация и оформление](https://redico.ru/produkciya/sport/stanok-dlya-zatochki-konkov/)
 - [Станок для опороса — сертификация и оформление](https://redico.ru/produkciya/agro/stanok-dlya-oporosa/)
-- [Станок для фиксации животных — сертификация и оформление](https://redico.ru/produkciya/agro/stanok-dlya-fiksacii-zhivotnyh/)
-- [Станок лазерной резки — сертификация и испытания](https://redico.ru/produkciya/equip/stanok-lazernoy-rezki/)
-- [Станок нанесения клеевой полосы на пакеты. Как описать комплект для оценки?](https://redico.ru/produkciya/equip/stanok-naneseniya-kleevoi-polosy-na-pakety/)
-- [Станок нарезки картонных уголков. Как определить требования к поставке?](https://redico.ru/produkciya/equip/stanok-narezki-kartonnyh-ugolkov/)

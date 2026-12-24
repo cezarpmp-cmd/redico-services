@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Тренажёры](https://redico.ru/produkciya/sport/trenazhery-karty/)
 - [Тренажёры и требования к ним](https://redico.ru/produkciya/sport/trenazhery/)
 - [Тренировочная форма — декларация и оформление](https://redico.ru/produkciya/sport/trenirovochnaya-forma/)
 - [Тренировочные боксёрские перчатки — сертификация и оформление](https://redico.ru/produkciya/sport/trenirovochnye-bokserskie-perchatki/)
@@ -151,4 +152,3 @@
 - [Моноблок с беспроводным адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/monoblok-s-besprovodnym-adapterom/)
 - [Морская абонентская радиостанция — сертификация и оформление](https://redico.ru/produkciya/svyaz/morskaya-abonentskaya-radiostanciya/)
 - [Мультиварка с сетевым модулем — сертификация, условия и оформление](https://redico.ru/produkciya/svyaz/multivarka-s-setevym-modulem/)
-- [Наушники с активным шумоподавлением — сертификация прибора и проверка радиофункций](https://redico.ru/produkciya/svyaz/naushniki-s-aktivnym-shumopodavleniem/)

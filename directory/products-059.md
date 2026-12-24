@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Автопоезда с прицепом-роспуском](https://redico.ru/produkciya/spec/avtopoezda-s-pritsepom-rospuskom/)
 - [Автосцепка железнодорожная — сертификат и оформление](https://redico.ru/produkciya/spec/avtoscepka-zheleznodorozhnaya/)
 - [Автоцементовозы с пневматической разгрузкой](https://redico.ru/produkciya/spec/avtotsementovozy/)
 - [Автоцистерны для СУГ на давление до 1,8 МПа](https://redico.ru/produkciya/spec/avtotsisterny-sug/)
@@ -151,4 +152,3 @@
 - [Стойка дорожного знака — сертификат ТР ТС 014/2011 и проверка образцов](https://redico.ru/produkciya/spec/stoyka-dorozhnogo-znaka/)
 - [Стык рельсовый изолирующий — оценка соответствия ТР ТС 003/2011 и испытания](https://redico.ru/produkciya/spec/styk-relsovyy-izoliruyuschiy/)
 - [Светофор дорожный транспортный — сертификат ТР ТС 014/2011 и проверка образцов](https://redico.ru/produkciya/spec/svetofor-dorozhnyy-transportnyy/)
-- [Светофор пешеходный — сертификат ТР ТС 014/2011 и проверка образцов](https://redico.ru/produkciya/spec/svetofor-peshehodnyy/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Наушники с активным шумоподавлением — сертификация прибора и проверка радиофункций](https://redico.ru/produkciya/svyaz/naushniki-s-aktivnym-shumopodavleniem/)
 - [Неуправляемый абонентский коммутатор Ethernet — сертификация и оформление](https://redico.ru/produkciya/svyaz/neupravlyaemyy-abonentskiy-kommutator-ethernet/)
 - [Ноутбук с беспроводным адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/noutbuk-s-besprovodnym-adapterom/)
 - [Оборудование управления сетью электросвязи: сертификат связи](https://redico.ru/produkciya/svyaz/oborudovanie-avtomatizirovannoy-sistemy-upravleniya-setyu-elektrosvyazi/)
@@ -151,4 +152,3 @@
 - [Алмазный диск турбо — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-disk-turbo/)
 - [Алмазный отрезной диск — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-otreznoy-disk/)
 - [Анемометр — сертификация и оформление](https://redico.ru/produkciya/tools/anemometr/)
-- [Аппарат аргонодуговой сварки — сертификация](https://redico.ru/produkciya/tools/apparaty-argonnoy-svarki/)

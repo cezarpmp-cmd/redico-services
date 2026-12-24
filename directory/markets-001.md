@@ -29,6 +29,7 @@
 - [Гидравлические тележки (рохли) и ручные штабелёры: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/telezhki-gidravlicheskie-i-ruchnye-shtabelery-dokumenty/)
 - [Декларация из Казахстана и других стран ЕАЭС для маркетплейса: ссылка и проверка карточки](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokument-eaes-v-kartochke-marketpleysa/)
 - [Декларация на джинсы, брюки и шорты для маркетплейса](https://redico.ru/enciklopediya-sertifikacii-produkcii/dzhinsy-bryuki-i-shorty-dokumenty/)
+- [Декларация на меламиновую посуду, испытания и ограничения](https://redico.ru/produkciya/home/melaminovaya-posuda/)
 - [Декларация оформлена на поставщика, а не на вас: можно ли по ней продавать и ввозить товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-oformlena-na-postavshchika/)
 - [Добровольный или обязательный сертификат: что принимает таможня и маркетплейс](https://redico.ru/enciklopediya-sertifikacii-produkcii/dobrovolnyy-ili-obyazatelnyy-sertifikat-chto-prinimaet-tamozhnya/)
 - [Документы для Ozon перед публикацией карточки](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-ozon/)

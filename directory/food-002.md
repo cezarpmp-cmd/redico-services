@@ -2,6 +2,8 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Встраиваемая кухонная вытяжка](https://redico.ru/produkciya/elec/vstraivaemaya-kuhonnaya-vytyazhka/)
+- [Вызывная панель видеодомофона — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/vyzyvnaya-panel-videodomofona/)
 - [Выпрямитель для волос](https://redico.ru/produkciya/elec/vypryamitel-dlya-volos/)
 - [Вышивальная машина — сертификат и декларация](https://redico.ru/produkciya/elec/vyshivalnaya-mashina/)
 - [Гаджеты и цифровые устройства](https://redico.ru/produkciya/elec/gadzhety-i-cifrovye-ustroystva/)
@@ -150,5 +152,3 @@
 - [Документы на тонизирующие напитки: декларация, кофеин и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-toniziruyushchie-napitki/)
 - [Документы на умные часы и комплект поставки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-umnyh-chasov/)
 - [Документы на фены, стайлеры и приборы для укладки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-fenov-i-stayerov/)
-- [Документы на чай, кофе и напитки на их основе](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-chaya-i-kofe/)
-- [Документы, стоимость и сроки](https://redico.ru/produkciya/equip/dokumenty-i-ceny/)

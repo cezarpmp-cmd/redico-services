@@ -75,6 +75,7 @@
 - [Бутылка для воды детская — сертификация, испытания и сроки](https://redico.ru/produkciya/kids/butylka-dlya-vody-detskaya/)
 - [Бутылочки для кормления](https://redico.ru/produkciya/kids/butylochki-dlya-kormleniya-karty/)
 - [Бутылочки для кормления и соски: СГР, возрастная граница и требования к материалам](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-butylochek-dlya-kormleniya/)
+- [Бытовая химия](https://redico.ru/produkciya/cosm/bytovaya-himiya/)
 - [Ввоз из Бразилии и Аргентины: мясо, зерно, фрукты и другие товары](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-iz-brazilii-i-argentiny/)
 - [Ввоз из Египта в Россию: фрукты, овощи, текстиль и другие товары — документы и контроль](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-iz-egipta/)
 - [Ввоз из Индонезии: товары, документы и подтверждение соответствия](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-iz-indonezii/)
@@ -151,4 +152,3 @@
 - [Государственная регистрация БАД к пище](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-bad-k-pishche/)
 - [Государственная регистрация БАД: требования к продукту](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-bad/)
 - [Государственная регистрация дезинсекционных средств](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-dezinsekcionnye-sredstva/)
-- [Государственная регистрация дезинфицирующих средств](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-dezinficiruyushchie-sredstva/)

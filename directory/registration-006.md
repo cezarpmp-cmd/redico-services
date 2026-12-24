@@ -2,6 +2,11 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [Семена овса — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-ovsa/)
+- [Семена овсяницы — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-ovsyanicy/)
+- [Семена огурцов — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-ogurcov/)
+- [Семена перца — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-perca/)
+- [Семена проса — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-prosa/)
 - [Семена пшеницы — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-pshenicy/)
 - [Семена райграса — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-raygrasa/)
 - [Семена рапса — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-rapsa/)
@@ -147,8 +152,3 @@
 - [Сывороточный протеин — СГР и оформление](https://redico.ru/produkciya/sgr/syvorotochnyy-protein/)
 - [Сырое и питьевое молоко: требования и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-033-syroe-moloko-i-pitevoe/)
 - [ТН ВЭД группа 39: пластмассы и изделия из них — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-39-chto-sertificiruetsya/)
-- [ТН ВЭД группа 40: резина и резиновые изделия — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-40-chto-sertificiruetsya/)
-- [ТН ВЭД группы 19–21: кондитерские и переработанные продукты — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-19-21-chto-sertificiruetsya/)
-- [ТР ЕАЭС 051/2021 «О безопасности мяса птицы и продукции его переработки»: область применения, экспертиза, декларация и госрегистрация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-051-obzor/)
-- [ТР ТС 007/2011 «О безопасности продукции, предназначенной для детей и подростков»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obzor/)
-- [ТР ТС 009/2011: подтверждение соответствия парфюмерно-косметической продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-parfyumerno-kosmeticheskaya-produkciya/)

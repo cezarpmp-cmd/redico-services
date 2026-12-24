@@ -2,6 +2,8 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Пижама детская — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/light/pizhama-detskaya/)
+- [Пинетки](https://redico.ru/produkciya/kids/pinetki-detskie/)
 - [Пирамидка — оформление и испытания](https://redico.ru/produkciya/kids/piramidka/)
 - [Питьевая вода](https://redico.ru/produkciya/sgr/pityevaya-voda/)
 - [Питьевая вода 19 л в оборотной таре — декларация, документы на бутыль и приёмка](https://redico.ru/enciklopediya-sertifikacii-produkcii/pitevaya-voda-19-l-oborotnaya-tara-deklaraciya/)
@@ -150,5 +152,3 @@
 - [Сертификат на детское постельное бельё по ТР ТС 007/2011](https://redico.ru/produkciya/light/detskoe-postelnoe-bele/)
 - [Сертификат на детскую карточную настольную игру](https://redico.ru/produkciya/kids/kartochnaya-nastolnaya-igra/)
 - [Сертификат на детскую обувь по ТР ТС 007/2011: какие образцы проверяют](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obuv-detskaya/)
-- [Сертификат на заводные игрушки с пружинным механизмом](https://redico.ru/produkciya/kids/zavodnye-igrushki-s-pruzhinnym-mehanizmom/)
-- [Сертификат на игральные карты и карты таро: документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-igralnyh-kart/)

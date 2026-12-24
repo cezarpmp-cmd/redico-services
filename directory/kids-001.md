@@ -151,4 +151,4 @@
 - [Декларация на мебельные стеллажи: напольные, модульные, деревянные и металлические](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-bytovye-stellazhi-tr-ts-025/)
 - [Декларация на мебельные сундуки: крышки, хранение и требования ТР ТС 025/2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-sunduki-mebelnye-tr-ts-025/)
 - [Декларация на мебельные ширмы: устойчивость, назначение и ТР ТС 025/2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-mebelnye-shirmy-tr-ts-025/)
-- [Декларация на печатные детские журналы](https://redico.ru/produkciya/kids/zhurnaly-detskie-pechatnye/)
+- [Декларация на меламиновую посуду, испытания и ограничения](https://redico.ru/produkciya/home/melaminovaya-posuda/)

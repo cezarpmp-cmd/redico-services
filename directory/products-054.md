@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Кнопочный телефон с Bluetooth — сертификация при ввозе](https://redico.ru/produkciya/notif/knopochnyy-telefon-s-bluetooth/)
 - [Кондиционер с Wi-Fi модулем — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/kondicioner-s-wi-fi-modulem/)
 - [Контроллер беспроводной сети — сертификация при ввозе](https://redico.ru/produkciya/notif/kontroller-besprovodnoy-seti/)
 - [Контроллер полива с Wi-Fi — сертификация и оформление](https://redico.ru/produkciya/notif/kontroller-poliva-s-wi-fi/)
@@ -151,4 +152,3 @@
 - [Умная лампа Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-lampa-wi-fi/)
 - [Документы на умную розетку с Wi‑Fi](https://redico.ru/produkciya/notif/umnaya-rozetka-wi-fi/)
 - [Умное кольцо — сертификация при ввозе](https://redico.ru/produkciya/notif/umnoe-kolco/)
-- [Умные часы — сертификация при ввозе](https://redico.ru/produkciya/notif/umnye-chasy/)

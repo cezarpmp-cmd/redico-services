@@ -2,6 +2,7 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [Можно ли использовать нотификацию другого импортёра](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-drugogo-importera/)
 - [Моноблок с беспроводным адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/monoblok-s-besprovodnym-adapterom/)
 - [Моноблок — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/monoblok/)
 - [Морская УКВ-радиостанция — требования к радиоэлектронному устройству](https://redico.ru/produkciya/notif/morskaya-ukv-radiostanciya/)
@@ -83,6 +84,7 @@
 - [Программное обеспечение с функцией шифрования — сертификация и оформление](https://redico.ru/produkciya/notif/programmnoe-obespechenie-s-funkciey-shifrovaniya/)
 - [Проектор с Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/proektor-s-wi-fi/)
 - [Промышленный контроллер с Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/promyshlennyy-kontroller-s-wi-fi/)
+- [Промышленный маршрутизатор](https://redico.ru/produkciya/notif/promyshlennyy-marshrutizator/)
 - [Промышленный сканер штрихкодов с Bluetooth — сертификация при ввозе](https://redico.ru/produkciya/notif/promyshlennyy-skaner-shtrihkodov-s-bluetooth/)
 - [Противоугонный GPS-маяк — сертификация при ввозе](https://redico.ru/produkciya/notif/protivougonnyy-gps-mayak/)
 - [Протокол испытаний автоматических выключателей по полюсам — расшифровка таблицы](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-avtomaticheskih-vyklyuchateley-po-polyusam/)
@@ -150,5 +152,3 @@
 - [Средство защиты информации от несанкционированного доступа — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/sredstvo-zaschity-informacii-ot-nesankcionirovannogo-dostupa/)
 - [Средство криптографической защиты информации — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/sredstvo-kriptograficheskoy-zaschity-informacii/)
 - [Срок действия декларации о соответствии средств связи](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-deystviya-deklaracii-sredstv-svyazi/)
-- [Срок нотификации заканчивается до ввоза: что проверить перед отгрузкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-notifikacii-zakanchivaetsya-do-vvoza/)
-- [Срок оформления сертификата средств связи от заявки до выдачи](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-oformleniya-sertifikata-sredstv-svyazi/)

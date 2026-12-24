@@ -2,6 +2,10 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Каши быстрого приготовления и овсяные хлопья: декларация и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/kashi-bystrogo-prigotovleniya-ovsyanye-hlopya/)
+- [Каши молочные для детского питания — СГР, образцы и маркировка](https://redico.ru/produkciya/food/kashi-molochnye-dlya-detskogo-pitaniya/)
+- [Керамическая тара: бутылки, банки, бочки и бочонки](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-005-keramicheskaya-upakovka/)
+- [Кефир детский — СГР, образцы и маркировка](https://redico.ru/produkciya/food/kefir-detskiy/)
 - [Кисели, желе, пудинги и сухие десертные смеси: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/kiseli-zhele-pudingi-i-suhie-desertnye-smesi-dokumenty/)
 - [Кисломолочная детская смесь — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/kislomolochnaya-detskaya-smes/)
 - [Кисломолочная продукция, сыры и масло: требования ТР ТС 033](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-033-kislomolochnye-i-syry/)
@@ -148,7 +152,3 @@
 - [Напитки на растительной основе — овёс, соя и другие растительные основы](https://redico.ru/produkciya/food/napitki-na-rastitelnom-syre/)
 - [Напитки функциональные — обогащение, заявления и назначение](https://redico.ru/produkciya/food/napitki-funkcionalnye/)
 - [Напиток с гуараной — декларация или СГР и проверка требований](https://redico.ru/produkciya/sgr/napitok-s-guaranoy/)
-- [Напиток с таурином — декларация или СГР и проверка требований](https://redico.ru/produkciya/sgr/napitok-s-taurinom/)
-- [Наручные часы — как проверить сертификация по модели и комплекту](https://redico.ru/produkciya/light/chasy-naruchnye/)
-- [Настенные часы — сертификация по механизму и питанию](https://redico.ru/produkciya/home/nastennye-chasy/)
-- [Настольные лампы — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/nastolnye-lampy/)

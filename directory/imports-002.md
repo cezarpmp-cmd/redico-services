@@ -2,6 +2,8 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Вакуумные печи диффузионной сварки: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnye-pechi-diffuzionnoy-svarki/)
+- [Вакуумные подъёмники мешков: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnye-podemniki-meshkov/)
 - [Вакуумные эмульгаторы для косметики: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnye-emulgatory-kosmetiki/)
 - [Валютный контроль во внешней торговле](https://redico.ru/enciklopediya-sertifikacii-produkcii/valyutnyy-kontrol-ved/)
 - [Ввоз Wi‑Fi 6E и Wi‑Fi 7 с диапазоном 6 ГГц в ЕАЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-wi-fi-6e-i-wi-fi-7-6-ghz-res/)
@@ -113,6 +115,7 @@
 - [ГЛОНАСС-трекер для транспорта — сертификация при ввозе](https://redico.ru/produkciya/notif/glonass-treker-dlya-transporta/)
 - [Газовые картриджи и портативные плитки: сертификация и ограничения ввоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/gazovye-kartridzhi-i-portativnye-plitki-dokumenty/)
 - [Газовый счётчик с радиомодулем — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/gazovyy-schetchik-s-radiomodulem/)
+- [Галогенные лампы-фары HSB](https://redico.ru/produkciya/auto/galogennye-lampy-fary-hsb/)
 - [Гамаки, подвесные кресла и садовые качели: какие документы нужны на ввоз и продажу](https://redico.ru/enciklopediya-sertifikacii-produkcii/gamaki-podvesnye-kresla-i-kacheli-dokumenty/)
 - [Гарантийная замена блока: что проверить перед ввозом](https://redico.ru/enciklopediya-sertifikacii-produkcii/garantiynyy-blok-vzamen-defektnogo/)
 - [Гастрономическая холодильная витрина — декларация и оформление](https://redico.ru/produkciya/equip/gastronomicheskaya-holodilnaya-vitrina/)
@@ -149,6 +152,3 @@
 - [Груз встал на таможне с киргизским сертификатом: что делать](https://redico.ru/enciklopediya-sertifikacii-produkcii/gruz-vstal-na-tamozhne-kirgizskiy-sertifikat/)
 - [Груз пришёл без маркировки на русском языке: можно ли выпустить и продавать](https://redico.ru/enciklopediya-sertifikacii-produkcii/gruz-prishel-bez-markirovki-na-russkom-yazyke/)
 - [Грузовые шины и двойной индекс нагрузки](https://redico.ru/produkciya/auto/gruzovye-shiny/)
-- [Два инвойса от китайского поставщика: риски для импортёра](https://redico.ru/enciklopediya-sertifikacii-produkcii/dva-invoysa-ot-kitayskogo-postavshchika-riski-dlya-importera/)
-- [Деактиватор противокражных меток — сертификация, условия и оформление](https://redico.ru/produkciya/elec/deaktivator-protivokrazhnyh-metok/)
-- [Декларация ГОСТ Р (ПП РФ 2425) на продукцию из перечней ПП РФ № 2425](https://redico.ru/produkciya/gostr/deklaraciya-gost-r-pp-rf-2425/)

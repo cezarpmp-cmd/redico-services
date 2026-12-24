@@ -2,6 +2,12 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Криптошлюз](https://redico.ru/produkciya/notif/kriptoshlyuz/)
+- [Кросс-бордер на маркетплейсах: нужны ли сертификаты с 2026](https://redico.ru/enciklopediya-sertifikacii-produkcii/kross-border-na-marketpleysah-dokumenty/)
+- [Кружевное бельё — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/kruzhevnoe-bele/)
+- [Крышный промышленный вентилятор — декларация и оформление](https://redico.ru/produkciya/equip/kryshnyy-promyshlennyy-ventilyator/)
+- [Кто выдает сертификаты соответствия и регистрирует декларации: Росаккредитация, органы по сертификации, лаборатории, ФГИС](https://redico.ru/enciklopediya-sertifikacii-produkcii/kto-vydaet-sertifikaty-v-rossii/)
+- [Кто отвечает за несоответствие товара: изготовитель, импортёр или продавец](https://redico.ru/enciklopediya-sertifikacii-produkcii/raspredelenie-otvetstvennosti-izgotovitel-importer-prodavec/)
 - [Кулачковые переключатели — сертификат и код ТН ВЭД](https://redico.ru/produkciya/elec/kulachkovye-pereklyuchateli/)
 - [Купальник бикини — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/kupalnik-bikini/)
 - [Купальник монокини — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/kupalnik-monokini/)
@@ -146,9 +152,3 @@
 - [Нотификация по 12-й категории: четыре критерия для общедоступных товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-12-kategoriya/)
 - [Нотификация при ввозе б/у серверов и сетевого оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-bu-servery-i-setevoe-oborudovanie/)
 - [Нотификация при временном ввозе образца. Что подготовить для демонстрации и испытаний](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-vremennyy-vvoz-demoobrazca/)
-- [Нотификация при помещении техники на таможенный склад](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-tamozhennyy-sklad-2-19/)
-- [Ноутбук с SIM-картой — сертификат и проверка требований](https://redico.ru/produkciya/elec/noutbuk-s-sim-kartoy/)
-- [Ноутбук с аппаратным шифрованием диска — сертификация при ввозе](https://redico.ru/produkciya/notif/noutbuk-s-apparatnym-shifrovaniem-diska/)
-- [Ноутбук — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/noutbuk/)
-- [Нужна ли декларация на упаковку, если товар ввозится в упаковке](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhna-li-deklaraciya-na-upakovku-importnogo-tovara/)
-- [Нужна ли нотификация ФСБ при ввозе техники для личного пользования](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-dlya-lichnogo-polzovaniya/)

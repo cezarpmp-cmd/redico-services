@@ -47,6 +47,7 @@
 - [Документы на линолеум: какие пожарные показатели проверяют](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-linoleuma/)
 - [Документы на напольные покрытия: ламинат, линолеум, SPC и LVT](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-napolnyh-pokrytiy/)
 - [Документы на осевые, радиальные и крышные промышленные вентиляторы](https://redico.ru/enciklopediya-sertifikacii-produkcii/osevye-radialnye-kryshnye-promyshlennye-ventilyatory-dokumenty/)
+- [Документы, стоимость и сроки](https://redico.ru/produkciya/build/dokumenty-i-ceny/)
 - [Документы, стоимость и сроки](https://redico.ru/produkciya/fire/dokumenty-i-ceny/)
 - [Дымовой извещатель](https://redico.ru/produkciya/fire/izveschatel-pozharnyy-dymovoy-avtonomnyy/)
 - [Дымовой противопожарный клапан — сертификат на изделие](https://redico.ru/produkciya/fire/klapan-protivopozharnyy-dymovoy/)
@@ -151,4 +152,3 @@
 - [Подшлемник пожарного — сертификация и испытания](https://redico.ru/produkciya/fire/podshlemnik-pozharnogo/)
 - [Пожарная автоцистерна — декларация и испытания](https://redico.ru/produkciya/fire/avtocisterna-pozharnaya/)
 - [Пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pozharnaya-bezopasnost/)
-- [Пожарная безопасность](https://redico.ru/produkciya/fire/)

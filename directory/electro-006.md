@@ -2,6 +2,13 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Электрические свойства изоляционных жидкостей по ГОСТ 6581-75](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-6581-75-elektricheskie-svoystva-izolyacionnyh-zhidkostey/)
+- [Электрические складские тележки — сертификация и испытания](https://redico.ru/produkciya/equip/elektricheskie-skladskie-telezhki/)
+- [Электрические сушилки для обуви и перчаток: документы по ТР ТС 004 и 020](https://redico.ru/enciklopediya-sertifikacii-produkcii/sushilki-dlya-obuvi-i-perchatok-elektricheskie-dokumenty/)
+- [Электрические тали — сертификация и испытания](https://redico.ru/produkciya/equip/elektricheskie-tali/)
+- [Электрические узлы и оборудование](https://redico.ru/produkciya/equip/nizkovoltnoe-oborudovanie-i-ems/)
+- [Электрические чайники](https://redico.ru/produkciya/elec/elektricheskie-chayniki-karty/)
+- [Электрические щиты — сертификация](https://redico.ru/produkciya/elec/elektricheskie-schity/)
 - [Электрический автомат для надевания бахил. Что проверить перед ввозом?](https://redico.ru/produkciya/equip/elektricheskiy-avtomat-dlya-nadevaniya-bahil/)
 - [Электрический измельчитель продуктов](https://redico.ru/produkciya/elec/elektricheskiy-izmelchitel-produktov/)
 - [Электрический камин — сертификация и оформление](https://redico.ru/produkciya/build/elektricheskiy-kamin/)

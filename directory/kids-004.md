@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Испытания игрушек на мелкие детали — учёт отделившихся элементов](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushek-na-melkie-detali/)
 - [Испытания игрушечных каталок — шнур и ручка](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushechnyh-katalok/)
 - [Испытания игрушечных колясок — устойчивость и складная рама](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushechnyh-kolyasok/)
 - [Испытания кожаных ремешков для детских часов](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kozhanyh-remeshkov-dlya-detskih-chasov/)
@@ -151,4 +152,3 @@
 - [Ланчбокс школьный — сертификация, испытания и сроки](https://redico.ru/produkciya/kids/lanchboks-shkolnyy/)
 - [Ласты детские](https://redico.ru/produkciya/sport/lasty-detskie/)
 - [Ледянка детская — сертификат и оформление](https://redico.ru/produkciya/kids/ledyanka-detskaya/)
-- [Лечебная минеральная вода: какие сведения о скважине и составе нужны для СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-mineralnaya-voda-lechebnaya/)

@@ -29,6 +29,7 @@
 - [Матрасы](https://redico.ru/produkciya/home/matrasy/)
 - [Мебель: диваны, кровати, шкафы и столы](https://redico.ru/produkciya/home/mebel-divany-krovati-shkafy-i-stoly/)
 - [Сертификация и декларирование мебели](https://redico.ru/produkciya/home/mebel/)
+- [Декларация на меламиновую посуду, испытания и ограничения](https://redico.ru/produkciya/home/melaminovaya-posuda/)
 - [Меламиновые губки — сертификация и испытания](https://redico.ru/produkciya/home/melaminovye-gubki/)
 - [Мерные кувшины из полипропилена — декларация и подготовка к оформлению](https://redico.ru/produkciya/home/mernye-kuvshiny-iz-polipropilena/)
 - [Мешки для мусора 120 л — сертификация, испытания и сроки](https://redico.ru/produkciya/home/meshki-dlya-musora-120-l/)
@@ -151,4 +152,3 @@
 - [Декларация на угловые полки для ванной](https://redico.ru/produkciya/home/polki-uglovye-dlya-vannoy/)
 - [Сертификация полотенец и текстиля для ванной](https://redico.ru/produkciya/home/polotenca-i-tekstil-dlya-vannoy/)
 - [Полотенца кухонные — декларация и испытания](https://redico.ru/produkciya/home/polotenca-kuhonnye/)
-- [Половники](https://redico.ru/produkciya/home/polovniki/)

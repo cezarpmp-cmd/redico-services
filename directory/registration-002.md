@@ -2,6 +2,7 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [Государственная регистрация дезинфицирующих средств](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-dezinficiruyushchie-sredstva/)
 - [Государственная регистрация детских молочных смесей](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-detskih-smesey/)
 - [Государственная регистрация детского питания](https://redico.ru/produkciya/food/detskoe-pitanie/)
 - [Государственная регистрация при импорте продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-import-i-tamozhnya/)
@@ -121,6 +122,7 @@
 - [Изотоник в порошке — СГР и оформление](https://redico.ru/produkciya/sgr/izotonik-v-poroshke/)
 - [Импорт косметики: уполномоченное лицо, документы, таможня](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-import-kosmetiki/)
 - [Ингибитор накипи для водоподготовки — сертификация по назначению](https://redico.ru/produkciya/chem/ingibitor-nakipi-dlya-vodopodgotovki/)
+- [Ингибитор роста волос](https://redico.ru/produkciya/cosm/ingibitor-rosta-volos/)
 - [Инозитол — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/inozitol/)
 - [Иностранные протоколы испытаний в комплекте для СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/inostrannye-protokoly-ispytaniy-dlya-sgr/)
 - [Инсектицидная приманка — государственная регистрация по действию и области применения](https://redico.ru/produkciya/chem/insekticidnaya-primanka/)
@@ -150,5 +152,3 @@
 - [Как подать заявление на СГР через Госуслуги](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-podacha-zayavleniya-cherez-gosuslugi/)
 - [Как подготовить образцы для государственной регистрации](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-otbor-obrazcov/)
 - [Как привязать несколько сертификатов, деклараций и СГР к одной карточке товара](https://redico.ru/enciklopediya-sertifikacii-produkcii/neskolko-dokumentov-na-odin-tovar-marketpleys/)
-- [Как проверить СГР на комплект из разных товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-komplekty-iz-raznyh-tovarov/)
-- [Как проверить СГР на пилинг при изменении pH или рецептуры](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-piling-pri-izmenenii-ph-i-sostava/)

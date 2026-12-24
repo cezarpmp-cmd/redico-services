@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Половники](https://redico.ru/produkciya/home/polovniki/)
 - [Поролоновые губки — сертификация и испытания](https://redico.ru/produkciya/home/porolonovye-gubki/)
 - [Постеры в раме — требования к сертификации](https://redico.ru/produkciya/home/postery-v-rame/)
 - [Посуда и кухонные принадлежности](https://redico.ru/produkciya/home/posuda-i-kuhonnye-prinadlezhnosti/)
@@ -151,4 +152,3 @@
 - [«Столы»](https://redico.ru/produkciya/home/stoly/)
 - [Стопки](https://redico.ru/produkciya/home/stopki/)
 - [Стулья и модели мебели](https://redico.ru/produkciya/home/stulya-karty/)
-- [О продукции](https://redico.ru/produkciya/home/stulya/)

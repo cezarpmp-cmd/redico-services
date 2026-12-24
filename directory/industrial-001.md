@@ -142,6 +142,7 @@
 - [Двухпоршневой автомобильный компрессор — сертификация, программа испытаний и сроки](https://redico.ru/produkciya/auto/dvuhporshnevoy-avtomobilnyy-kompressor/)
 - [Дезинфицирующее средство для пищевого оборудования — условия государственной регистрации](https://redico.ru/produkciya/chem/dezinficiruyuschee-sredstvo-dlya-pischevogo-oborudovaniya/)
 - [Декларация ССС на радиооборудование](https://redico.ru/produkciya/notif/deklaraciya-sss/)
+- [Декларация ССС на средства связи](https://redico.ru/produkciya/svyaz/deklaraciya-sss/)
 - [Декларация ТР ЕАЭС 038/2016 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-eaes-038-2016/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на оборудование](https://redico.ru/produkciya/equip/deklaraciya-tr-ts-004-2011-020-2011/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на подъёмное оборудование и аттракционы](https://redico.ru/produkciya/lift/deklaraciya-tr-ts-004-2011-020-2011/)
@@ -151,4 +152,3 @@
 - [Декларация ТР ТС 032/2013 на оборудование](https://redico.ru/produkciya/equip/deklaraciya-tr-ts-032-2013/)
 - [Декларация и сертификат ССС для средств связи: что подтверждается и как оформить](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-sss/)
 - [Декларация и сертификат на компрессорное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kompressornogo-oborudovaniya/)
-- [Декларация на кромкофрезерный станок](https://redico.ru/produkciya/equip/stanok-kromkofrezernyy/)

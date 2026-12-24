@@ -2,6 +2,8 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Классы защиты от поражения электрическим током: 0, I, II, III](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-klassy-zashchity-ot-porazheniya-tokom/)
+- [Клеевой пистолет электрический — сертификация и испытания](https://redico.ru/produkciya/tools/kleevoy-pistolet-elektricheskiy/)
 - [Клеевые пистолеты, краскопульты и гравёры: нагревательный инструмент или электроинструмент — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-kleevye-pistolety-i-elektricheskie-kraskopulty/)
 - [Клемма аккумуляторная — сертификация](https://redico.ru/produkciya/auto/klemma-akkumulyatornaya/)
 - [Клеммы и аксессуары для аккумулятора — сертификация и разрешительные требования и программа испытаний](https://redico.ru/produkciya/auto/klemmy-i-aksessuary-dlya-akkumulyatora/)
@@ -52,6 +54,7 @@
 - [Музыкальные инструменты: акустические, электронные, детские](https://redico.ru/enciklopediya-sertifikacii-produkcii/muzykalnye-instrumenty-dokumenty/)
 - [Мыльные пузыри: какие документы нужны на набор для игры, раствор и генератор пузырей](https://redico.ru/enciklopediya-sertifikacii-produkcii/mylnye-puzyri-dokumenty/)
 - [Наборы для маникюра и педикюра](https://redico.ru/produkciya/cosm/nabory-dlya-manikyura-i-pedikyura/)
+- [Накопительный водонагреватель](https://redico.ru/produkciya/elec/nakopitelnyy-vodonagrevatel/)
 - [Наручные часы — как проверить сертификация по модели и комплекту](https://redico.ru/produkciya/light/chasy-naruchnye/)
 - [Насосная станция с гидроаккумулятором — декларация и условия оценки](https://redico.ru/produkciya/equip/nasosnaya-stanciya-s-gidroakkumulyatorom/)
 - [Настольные сверлильные, токарные и фрезерные станки: документы для магазинов и мастерских](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-nastolnyh-sverlilnyh-i-tokarnyh-stankov/)
@@ -149,6 +152,3 @@
 - [Промышленные приборы и дозаторы: утверждение типа СИ, поверка и документы по техническим регламентам](https://redico.ru/enciklopediya-sertifikacii-produkcii/promyshlennye-pribory-dozatory-utverzhdenie-tipa/)
 - [Профессиональная печь для кур гриль — проверка перед ввозом](https://redico.ru/produkciya/equip/pech-dlya-kur-gril/)
 - [Пуско-зарядное устройство — проверка требований к сертификации и испытания](https://redico.ru/produkciya/auto/pusko-zaryadnoe-ustroystvo/)
-- [Пуско-зарядные устройства — проверка требований к сертификации и испытания](https://redico.ru/produkciya/auto/pusko-zaryadnye-ustroystva/)
-- [Радионавигационное оборудование: ГЛОНАСС, GPS, документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-radionavigacionnoe-oborudovanie/)
-- [Радиостанции и радиоэлектронные средства](https://redico.ru/produkciya/notif/radiostancii-i-radioelektronnye-sredstva/)

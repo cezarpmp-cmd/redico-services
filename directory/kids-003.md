@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Детский планшет — сертификация](https://redico.ru/produkciya/elec/detskiy-planshet/)
 - [Детский плед](https://redico.ru/produkciya/light/detskiy-pled/)
 - [Детский спортивный инвентарь — как отличить игрушку от игрового оборудования](https://redico.ru/produkciya/kids/detskiy-sportinventar/)
 - [Детский спортивный костюм — сертификация](https://redico.ru/produkciya/sport/detskiy-sportivnyy-kostyum/)
@@ -151,4 +152,3 @@
 - [Испытания игрушек для ванны — прочность вставок](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushek-dlya-vanny/)
 - [Испытания игрушек на батарейках — доступ к батарейному отсеку](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushek-na-batareykah/)
 - [Испытания игрушек на воспламеняемость по ТР ТС 008/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushek-na-vosplamenyaemost/)
-- [Испытания игрушек на мелкие детали — учёт отделившихся элементов](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushek-na-melkie-detali/)

@@ -2,6 +2,9 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Одежда дошкольная — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/odezhda-doshkolnaya/)
+- [Одежда и защита рук от термических рисков электрической дуги: что требуется для оформления](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-019-odezhda-i-perchatki-ot-elektricheskoy-dugi/)
+- [Одежда и обувь с электроподогревом: ТР ТС 017, 004 и 020 в одном изделии](https://redico.ru/enciklopediya-sertifikacii-produkcii/odezhda-i-obuv-s-elektropodogrevom-dokumenty/)
 - [Одежда от воды и растворов нетоксичных веществ: декларирование по ТР ТС 019](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-019-odezhda-ot-vody-i-netoksichnyh-rastvorov/)
 - [Одежда с термонаклейкой. Какие сведения нужны для испытаний](https://redico.ru/enciklopediya-sertifikacii-produkcii/odezhda-s-termonakleikoi-programma-ispytanii/)
 - [Одежда унисекс для взрослых. Как вести размерный ряд](https://redico.ru/enciklopediya-sertifikacii-produkcii/odezhda-uniseks-razmernyi-ryad-vzroslye/)
@@ -88,6 +91,7 @@
 - [Светоотражатели и фликеры для пешеходов и детей: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/svetootrazhateli-flikery-dlya-peshehodov-i-detey/)
 - [Светоотражающий жилет](https://redico.ru/produkciya/sport/svetootrazhayuschiy-zhilet/)
 - [Свободный формальдегид в детской одежде. Как читать протокол](https://redico.ru/enciklopediya-sertifikacii-produkcii/svobodnyi-formaldegid-detskaya-odezhda-protokol/)
+- [Сертификат ТР ТС 007/2011 на детские товары](https://redico.ru/produkciya/kids/sertifikat-tr-ts-007-2011/)
 - [Сертификат ТР ТС 017/2011 на спортивные товары](https://redico.ru/produkciya/sport/sertifikat-tr-ts-017-2011/)
 - [Сертификат ТР ТС 019/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/sertifikat-tr-ts-019-2011/)
 - [Сертификат на детские аквашузы и обувь для бассейна](https://redico.ru/produkciya/kids/akvashuzy-i-obuv-dlya-basseyna-detskie/)
@@ -148,7 +152,3 @@
 - [Сертификация школьной формы: пиджаки, брюки, сорочки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shkolnoy-formy/)
 - [Сертификация шторных тканей и текстиля для интерьера](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shtor-i-tkaney/)
 - [Сетка для кроссовок. Когда протокол на текстиль подходит для взрослой обуви](https://redico.ru/enciklopediya-sertifikacii-produkcii/setka-podkladka-krossovok-protokol/)
-- [Сигнальная одежда повышенной видимости: классы, площади материалов и сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/siz-signalnaya-odezhda/)
-- [Сигнальные жилеты и одежда повышенной видимости](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-signalnyh-zhiletov/)
-- [Сколько документов нужно на одежду: форма по статье 11 ТР ТС 017, группы и протоколы](https://redico.ru/enciklopediya-sertifikacii-produkcii/skolko-dokumentov-na-tekstil-017/)
-- [Сколько стоят документы для запуска на маркетплейсе: бюджет по категориям и как не платить за лишнее](https://redico.ru/enciklopediya-sertifikacii-produkcii/skolko-stoyat-dokumenty-dlya-zapuska-na-marketpleyse/)

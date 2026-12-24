@@ -2,6 +2,9 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [ТН ВЭД группа 96: прочие готовые изделия (зубные щётки, зажигалки, ручки) — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-96-chto-sertificiruetsya/)
+- [ТН ВЭД группы 02–04: мясо, рыба, молочная продукция — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-02-04-chto-sertificiruetsya/)
+- [ТР ЕАЭС 040/2016 «О безопасности рыбы и рыбной продукции»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-040-obzor/)
 - [ТР ЕАЭС 042/2017 об оборудовании детских игровых площадок](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-042-obzor/)
 - [ТР ЕАЭС 042: оборудование детских игровых площадок](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-042-detskie-igrovye-ploshchadki/)
 - [ТР ЕАЭС 044/2017: упакованная питьевая вода и природная минеральная вода](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-044-pitevaya-voda/)

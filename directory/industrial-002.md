@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Декларация на кромкофрезерный станок](https://redico.ru/produkciya/equip/stanok-kromkofrezernyy/)
 - [Декларация на мебельные настенные полки: крепление, нагрузка и ТР ТС 025/2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-nastennye-polki-tr-ts-025/)
 - [Декларация на термопластавтомат по ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/termoplastavtomaty-deklaraciya-tr-ts-010/)
 - [Декларация на токарно-винторезный станок](https://redico.ru/produkciya/equip/stanok-tokarno-vintoreznyy/)
@@ -151,4 +152,3 @@
 - [Коммунальные машины: текущие документы и изменения 2028 года](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-mashiny-kommunalnogo-hozyaystva/)
 - [Комплектная производственная линия: границы оценки и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-komplektnye-linii/)
 - [Компрессорная станция магистрального газопровода — оценка объекта магистрального трубопровода и сертификация](https://redico.ru/produkciya/chem/kompressornaya-stanciya-magistralnogo-gazoprovoda/)
-- [Компрессорное оборудование по ТР ТС 010](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-kompressornoe-oborudovanie/)

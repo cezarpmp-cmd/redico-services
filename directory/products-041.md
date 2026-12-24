@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Декларация ТР ТС 004/2011 и 020/2011 на детские товары](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-004-2011-020-2011/)
 - [Декларация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-007-2011/)
 - [Деревянная игрушка-каталка — сертификат и оформление](https://redico.ru/produkciya/kids/derevyannaya-igrushka-katalka/)
 - [Деревянная шнуровка — оформление и испытания](https://redico.ru/produkciya/kids/derevyannaya-shnurovka/)
@@ -151,4 +152,3 @@
 - [Комод-пеленальник детский — сертификация и испытания](https://redico.ru/produkciya/kids/komod-pelenalnik-detskiy/)
 - [Комод с пеленальником — сертификация и испытания](https://redico.ru/produkciya/kids/komod-s-pelenalnikom/)
 - [Комплект детский дошкольный — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/komplekt-detskiy-doshkolnyy/)
-- [Комплект детский пижамный — сертификат и оформление](https://redico.ru/produkciya/kids/komplekt-detskiy-pizhamnyy/)

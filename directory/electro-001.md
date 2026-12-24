@@ -150,5 +150,5 @@
 - [Дачные биотуалеты, умывальники, мини-душ, садовые бочки и компостеры: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/dacha-biotualety-umyvalniki-dush-bochki/)
 - [Двухканальный видеорегистратор — сертификация электроники и испытания](https://redico.ru/produkciya/auto/dvuhkanalnyy-videoregistrator/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на автоэлектронику: что оформлять сейчас](https://redico.ru/produkciya/auto/deklaraciya-tr-ts-004-2011-020-2011/)
+- [Декларация ТР ТС 004/2011 и 020/2011 на детские товары](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-004-2011-020-2011/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на инструмент](https://redico.ru/produkciya/tools/deklaraciya-tr-ts-004-2011-020-2011/)
-- [Декларация ТР ТС 004/2011 и 020/2011 на медицинские изделия](https://redico.ru/produkciya/med/deklaraciya-tr-ts-004-2011-020-2011/)

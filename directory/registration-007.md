@@ -2,6 +2,11 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [ТН ВЭД группа 40: резина и резиновые изделия — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-40-chto-sertificiruetsya/)
+- [ТН ВЭД группы 19–21: кондитерские и переработанные продукты — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-19-21-chto-sertificiruetsya/)
+- [ТР ЕАЭС 051/2021 «О безопасности мяса птицы и продукции его переработки»: область применения, экспертиза, декларация и госрегистрация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-051-obzor/)
+- [ТР ТС 007/2011 «О безопасности продукции, предназначенной для детей и подростков»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obzor/)
+- [ТР ТС 009/2011: подтверждение соответствия парфюмерно-косметической продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-parfyumerno-kosmeticheskaya-produkciya/)
 - [ТР ТС 025/2012: виды взрослой, детской и специальной мебели — документы и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-025-ukazatel-po-vidam-mebeli/)
 - [ТР ТС 034/2013 «О безопасности мяса и мясной продукции»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-034-obzor/)
 - [Таблетированная соль для умягчителей воды — документы, СГР и ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/tabletirovannaya-sol-dlya-umyagchiteley-sgr-i-tn-ved/)
@@ -95,6 +100,7 @@
 - [Энзимный пилинг](https://redico.ru/produkciya/cosm/piling-enzimnyy/)
 - [Энтеральное питание — госрегистрация, сертификация и испытания](https://redico.ru/produkciya/sgr/enteralnoe-pitanie/)
 - [Эпоксидная смола для творчества и ремонта: какие документы нужны продавцу](https://redico.ru/enciklopediya-sertifikacii-produkcii/epoksidnaya-smola-dokumenty/)
+- [Эфирное масло для бани](https://redico.ru/produkciya/cosm/efirnoe-maslo-dlya-bani/)
 - [Эфирные масла: СГР, декларация на косметику или документы на ароматизатор — как определить по коду, сырью и этикетке](https://redico.ru/enciklopediya-sertifikacii-produkcii/efirnye-masla-dokumenty/)
 - [Яндекс Маркет и СберМегаМаркет: один комплект документов на две площадки](https://redico.ru/enciklopediya-sertifikacii-produkcii/yandex-market-i-sbermegamarket-dokumenty/)
 - [Яндекс Маркет и отказное письмо: что делать, если товар не подлежит сертификации](https://redico.ru/enciklopediya-sertifikacii-produkcii/yandex-market-otkaznoe-pismo/)

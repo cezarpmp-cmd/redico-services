@@ -2,6 +2,11 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
+- [Контрольный отпечаток этикетки: заказать сверку с макетом и документами](https://redico.ru/enciklopediya-sertifikacii-produkcii/sverka-maketa-markirovki-s-sertifikatom/)
+- [Конфеты жевательные — желеобразователь и комплектация](https://redico.ru/produkciya/food/konfety-zhevatelnye/)
+- [Конфеты шоколадные](https://redico.ru/produkciya/food/konfety-shokoladnye/)
+- [Конфитюр — доля плодов, гелеобразование и хранение](https://redico.ru/produkciya/food/konfityur/)
+- [Коржи вафельные — отбор сухих коржей и состав](https://redico.ru/produkciya/food/korzhi-vafelnye/)
 - [Корма для домашних животных — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/korma-dlya-domashnih-zhivotnyh/)
 - [Косметика для укладки](https://redico.ru/produkciya/cosm/sredstva-dlya-ukladki/)
 - [Косметический парафин](https://redico.ru/produkciya/cosm/kosmeticheskiy-parafin/)
@@ -147,8 +152,3 @@
 - [Масло примулы вечерней в капсулах — госрегистрация, сертификация и испытания](https://redico.ru/produkciya/sgr/maslo-primuly-vecherney-v-kapsulah/)
 - [Масса нетто и масса продукта без заливки на пищевой этикетке](https://redico.ru/enciklopediya-sertifikacii-produkcii/massa-netto-i-massa-produkta-bez-zalivki/)
 - [Массажные ролики — сертификация](https://redico.ru/produkciya/sport/massazhnye-roly/)
-- [Массажёр для ног — сертификация массажёра по назначению и питанию](https://redico.ru/produkciya/med/massazher-dlya-nog/)
-- [Матрица артикулов для сертификации при разных обозначениях у завода и продавца](https://redico.ru/enciklopediya-sertifikacii-produkcii/tablitsa-sootvetstviya-artikulov-dlya-sertifikatsii/)
-- [Матча — декларация и маркировка чайного порошка](https://redico.ru/produkciya/food/matcha/)
-- [Мебель для детских садов: ТР ТС 025 к продукции и СП 2.4.2.4283-26 к организации](https://redico.ru/enciklopediya-sertifikacii-produkcii/mebel-dlya-detskih-sadov-tr-ts-025-i-sanpin/)
-- [Мебель из Китая и Беларуси: заявитель, протоколы, группировка моделей и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/mebel-iz-kitaya-i-belarusi-dokumenty/)

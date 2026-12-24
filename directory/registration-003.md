@@ -2,6 +2,8 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [Как проверить СГР на комплект из разных товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-komplekty-iz-raznyh-tovarov/)
+- [Как проверить СГР на пилинг при изменении pH или рецептуры](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-piling-pri-izmenenii-ph-i-sostava/)
 - [Как проверить СГР при изменении упаковки продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-pri-smene-upakovki/)
 - [Как проверить СГР, оформленное другим импортёром](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispolzovanie-sgr-drugim-importerom/)
 - [Как проверить документы на сок, консервы и упаковку при приёмке](https://redico.ru/enciklopediya-sertifikacii-produkcii/priemka-soka-konservov-i-upakovki-proverka-deklaracii/)
@@ -150,5 +152,3 @@
 - [Напитки функциональные — обогащение, заявления и назначение](https://redico.ru/produkciya/food/napitki-funkcionalnye/)
 - [Напиток с гуараной — декларация или СГР и проверка требований](https://redico.ru/produkciya/sgr/napitok-s-guaranoy/)
 - [Напиток с кофеином тонизирующий — декларация или СГР и проверка требований](https://redico.ru/produkciya/sgr/napitok-s-kofeinom-toniziruyuschiy/)
-- [Напиток с таурином — декларация или СГР и проверка требований](https://redico.ru/produkciya/sgr/napitok-s-taurinom/)
-- [Напыляемый пенополиуретан и монтажная пена: сертификат, декларация или СГР — что действительно нужно](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-penopoliuretan-i-montazhnaya-pena/)

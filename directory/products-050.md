@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Аппарат для электрофореза — сертификация и оформление](https://redico.ru/produkciya/med/apparat-dlya-elektroforeza/)
 - [Регистрация аппарата ИВЛ: модели, функции и сертификация](https://redico.ru/produkciya/med/apparat-ivl/)
 - [Аппарат КВЧ-терапии — сертификация и оформление](https://redico.ru/produkciya/med/apparat-kvch-terapii/)
 - [Аппарат лазерной терапии — сертификация и оформление](https://redico.ru/produkciya/med/apparat-lazernoy-terapii/)
@@ -151,4 +152,3 @@
 - [Регистрация мочевых катетеров](https://redico.ru/produkciya/med/kateter-mochevoy/)
 - [Катетер назальный кислородный — сертификация и оформление](https://redico.ru/produkciya/med/kateter-nazalnyy-kislorodnyy/)
 - [Регистрация периферического внутривенного катетера](https://redico.ru/produkciya/med/kateter-vnutrivennyy-perifericheskiy/)
-- [Катетеры и зонды — как проверить маршрут регистрации медизделия](https://redico.ru/produkciya/med/katetery-i-zondy/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Стельки ортопедические каркасные — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-karkasnye/)
 - [Стельки ортопедические силиконовые — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-silikonovye/)
 - [Стельки ортопедические спортивные — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-sportivnye/)
 - [Стельки ортопедические зимние — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-zimnie/)
@@ -151,4 +152,3 @@
 - [IP-камера видеонаблюдения: когда нужна нотификация](https://redico.ru/produkciya/notif/ip-kamera-videonablyudeniya/)
 - [IP-телефон — сертификация при ввозе](https://redico.ru/produkciya/notif/ip-telefon/)
 - [Кассовый аппарат с фискальным накопителем — сертификация и оформление](https://redico.ru/produkciya/notif/kassovyy-apparat-s-fiskalnym-nakopitelem/)
-- [Кнопочный телефон с Bluetooth — сертификация при ввозе](https://redico.ru/produkciya/notif/knopochnyy-telefon-s-bluetooth/)

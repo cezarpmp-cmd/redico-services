@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Закрытая водная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-vodnaya-zakrytogo-tipa/)
 - [Водная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-vodnaya/)
 - [Гребёнка эскалатора — сертификация и испытания](https://redico.ru/produkciya/lift/grebenka-eskalatora/)
 - [Кабина лифта: требования к отдельной поставке](https://redico.ru/produkciya/lift/kabina-lifta/)
@@ -151,4 +152,3 @@
 - [Чемоданы — декларация, испытания и сроки](https://redico.ru/produkciya/light/chemodany/)
 - [О продукции](https://redico.ru/produkciya/light/chulochno-nosochnye-izdeliya/)
 - [Циновки — требования к сертификации](https://redico.ru/produkciya/light/cinovki/)
-- [Декларация ТР ТС 007/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-007-2011/)

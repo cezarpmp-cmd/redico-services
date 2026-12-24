@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Лечебная минеральная вода: какие сведения о скважине и составе нужны для СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-mineralnaya-voda-lechebnaya/)
 - [Литые металлические мини-модели. Когда подходит код 9503 00 850 0 и нужен сертификат на игрушку](https://redico.ru/enciklopediya-sertifikacii-produkcii/litye-mini-modeli-igrushki-ili-kollekciya/)
 - [Ложки и вилки детские — сертификация по возрасту](https://redico.ru/produkciya/kids/lozhki-i-vilki-detskie/)
 - [Лопатка детская — сертификация](https://redico.ru/produkciya/tools/lopatka-detskaya/)
@@ -108,6 +109,7 @@
 - [Нужна ли СГР на учебники и школьные товары](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-uchebnye-izdaniya-i-shkolnye-tovary/)
 - [О продукции](https://redico.ru/produkciya/cosm/detskoe-mylo/)
 - [О продукции](https://redico.ru/produkciya/home/stulya/)
+- [О продукции](https://redico.ru/produkciya/kids/detskaya-mebel/)
 - [О продукции](https://redico.ru/produkciya/kids/detskie-velosipedy-i-samokaty/)
 - [О продукции](https://redico.ru/produkciya/kids/velosiped-detskiy-dvuhkolesnyy/)
 - [Область применения ТР ТС 007: что входит и что исключено](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-oblast-primeneniya-i-isklyucheniya/)
@@ -150,5 +152,3 @@
 - [Песочница для детской игровой площадки — декларация ТР ЕАЭС 042/2017](https://redico.ru/produkciya/lift/pesochnica-detskoy-igrovoy-ploschadki/)
 - [Песочницы, формочки и игрушки для песка: документы и требования к пластику](https://redico.ru/enciklopediya-sertifikacii-produkcii/pesochnicy-formochki-i-igrushki-dlya-peska-dokumenty/)
 - [Печенье для детского питания](https://redico.ru/produkciya/food/pechene-dlya-detskogo-pitaniya/)
-- [Пижама детская — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/light/pizhama-detskaya/)
-- [Пинетки](https://redico.ru/produkciya/kids/pinetki-detskie/)

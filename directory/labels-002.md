@@ -2,6 +2,9 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
+- [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 051/2021 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-051-2021/)
+- [Декларация ТР ТС 035/2014 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-035-2014/)
+- [Декларация и СГР на антисептики и кожные антисептические средства](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-antiseptikov/)
 - [Декларация и требования на вязаную шапку](https://redico.ru/produkciya/light/vyazanaya-shapka/)
 - [Декларация на апельсиновый сок](https://redico.ru/produkciya/food/sok-apelsinovyy/)
 - [Декларация на ароматизированную воду](https://redico.ru/produkciya/food/voda-pitevaya-aromatizirovannaya/)
@@ -149,6 +152,3 @@
 - [Игровая приставка с сетевым модулем — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/igrovaya-pristavka-s-setevym-modulem/)
 - [Игрушечное оружие — сертификация по ТР ТС 008/2011](https://redico.ru/produkciya/kids/igrushechnoe-oruzhie/)
 - [Идентификация образца при испытаниях: как доказать, что испытан ваш товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/identifikaciya-obrazca-pri-ispytaniyah/)
-- [Идентификация продукции для подтверждения соответствия](https://redico.ru/enciklopediya-sertifikacii-produkcii/identifikaciya-produkcii/)
-- [Идентификация транспортного средства: VIN и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-018-identifikaciya-i-vin/)
-- [Изготовитель, импортёр и организация для претензий на этикетке: кого указывать](https://redico.ru/enciklopediya-sertifikacii-produkcii/izgotovitel-importer-i-organizaciya-dlya-pretenziy-na-etiketke/)

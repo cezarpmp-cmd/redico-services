@@ -110,6 +110,7 @@
 - [Номер CAS: что это, как узнать и зачем он нужен в документах](https://redico.ru/enciklopediya-sertifikacii-produkcii/nomer-cas-chto-eto/)
 - [О продукции](https://redico.ru/produkciya/build/lakokrasochnye-materialy/)
 - [О продукции](https://redico.ru/produkciya/chem/kalcinirovannaya-soda/)
+- [О продукции](https://redico.ru/produkciya/chem/pigment/)
 - [О продукции](https://redico.ru/produkciya/chem/promyshlennaya-himiya/)
 - [О продукции](https://redico.ru/produkciya/chem/rastvoriteli/)
 - [Область применения ТР ЕАЭС 041: что входит и что исключено](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-oblast-primeneniya/)
@@ -151,4 +152,3 @@
 - [Растворитель 647 — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-647/)
 - [Растворитель нефтяной для резиновой промышленности — сертификация и испытания](https://redico.ru/produkciya/gostr/rastvoritel-neftyanoy-dlya-rezinovoy-promyshlennosti/)
 - [Растворитель технический — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-tehnicheskiy/)
-- [Растворитель чистый для анализа — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-chistyy-dlya-analiza/)

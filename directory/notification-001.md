@@ -136,6 +136,7 @@
 - [Кондиционер с Wi-Fi модулем — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/kondicioner-s-wi-fi-modulem/)
 - [Контроллер беспроводной сети — сертификация при ввозе](https://redico.ru/produkciya/notif/kontroller-besprovodnoy-seti/)
 - [Корпоративный маршрутизатор — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/korporativnyy-marshrutizator/)
+- [Криптошлюз](https://redico.ru/produkciya/notif/kriptoshlyuz/)
 - [Кто может подать декларацию о соответствии средств связи](https://redico.ru/enciklopediya-sertifikacii-produkcii/zayavitel-deklaracii-sredstv-svyazi/)
 - [Купольная IP-камера — сертификация при ввозе](https://redico.ru/produkciya/notif/kupolnaya-ip-kamera/)
 - [Лицензия ФСБ на радиооборудование](https://redico.ru/produkciya/notif/licenziya-fsb/)
@@ -151,4 +152,3 @@
 - [Мини-ПК — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/mini-pk/)
 - [Мобильный роутер с аккумулятором — сертификация при ввозе](https://redico.ru/produkciya/notif/mobilnyy-router-s-akkumulyatorom/)
 - [Модуль доверенной загрузки — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/modul-doverennoy-zagruzki/)
-- [Можно ли использовать нотификацию другого импортёра](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-drugogo-importera/)

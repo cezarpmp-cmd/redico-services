@@ -2,6 +2,8 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Сертификат на заводные игрушки с пружинным механизмом](https://redico.ru/produkciya/kids/zavodnye-igrushki-s-pruzhinnym-mehanizmom/)
+- [Сертификат на игральные карты и карты таро: документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-igralnyh-kart/)
 - [Сертификат на игрушечные музыкальные устройства](https://redico.ru/produkciya/kids/igrushechnye-muzykalnye-ustroystva/)
 - [Сертификат на кинетический песок и материалы для детской лепки по ТР ТС 008/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/kineticheskiy-pesok-i-materialy-dlya-lepki/)
 - [Сертификат на массу для лепки и самозатвердевающую массу](https://redico.ru/produkciya/kids/massa-dlya-lepki/)
@@ -86,6 +88,7 @@
 - [Сертификация подушек, одеял и постельных принадлежностей](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-podushek-i-odeyal/)
 - [Сертификация полимерной глины для детской лепки](https://redico.ru/produkciya/kids/polimernaya-glina-dlya-detskoy-lepki/)
 - [Сертификация полотенец и домашнего текстиля](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-polotenets/)
+- [Сертификация полотенец и текстиля для ванной](https://redico.ru/produkciya/home/polotenca-i-tekstil-dlya-vannoy/)
 - [Сертификация праздничной атрибутики и товаров для праздников](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-prazdnichnoy-atributiki/)
 - [Сертификация принадлежностей для игрушечной электрической железной дороги](https://redico.ru/produkciya/kids/prinadlezhnosti-igrushechnoy-elektricheskoy-zheleznoy-dorogi/)
 - [Сертификация противошумных наушников для детей](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-protivoshumnye-naushniki/)
@@ -149,6 +152,3 @@
 - [ТН ВЭД группа 63: готовые текстильные изделия — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-63-tekstilnye-izdeliya/)
 - [ТН ВЭД группа 64: обувь — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-64-chto-sertificiruetsya/)
 - [ТН ВЭД группа 95: игрушки, игры и спортивный инвентарь — что подлежит сертификации](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-95-igrushki-i-sport/)
-- [ТН ВЭД группа 96: прочие готовые изделия (зубные щётки, зажигалки, ручки) — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-96-chto-sertificiruetsya/)
-- [ТН ВЭД группы 02–04: мясо, рыба, молочная продукция — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-02-04-chto-sertificiruetsya/)
-- [ТР ЕАЭС 040/2016 «О безопасности рыбы и рыбной продукции»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-040-obzor/)

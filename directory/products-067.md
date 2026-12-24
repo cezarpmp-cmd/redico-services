@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Слесарный инструмент и оснастка](https://redico.ru/produkciya/tools/slesarnyy-instrument/)
 - [Снегоуборщик — сертификация, испытания и сроки](https://redico.ru/produkciya/tools/snegouborschik/)
 - [Сопло сварочной горелки — сертификация и требования](https://redico.ru/produkciya/tools/soplo-svarochnoy-gorelki/)
 - [Сертификация и декларирование СИЗ](https://redico.ru/produkciya/tools/sredstva-individualnoy-zashchity/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](fire.md) · [Навигатор](README.md)
 
+- [Пожарная безопасность](https://redico.ru/produkciya/fire/)
 - [Пожарная безопасность объекта: указатель по требованиям и документам](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-bezopasnost-ukazatel/)
 - [Пожарная и удельная пожарная нагрузка: определение, единицы и расчёт по СП 12.13130](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-nagruzka-udelnaya-opredelenie/)
 - [Пожарная колонка — декларация и испытания](https://redico.ru/produkciya/fire/kolonka-pozharnaya/)
@@ -70,6 +71,7 @@
 - [Сайдинг и фасадные панели: нужен ли сертификат и как подтвердить пожарные показатели](https://redico.ru/enciklopediya-sertifikacii-produkcii/sayding-fasadnye-paneli-dokumenty/)
 - [Сертификат Ex на пожарную радиостанцию](https://redico.ru/produkciya/fire/radiostanciya-pozharnogo-vzryvozaschischennaya/)
 - [Сертификат ТР ЕАЭС 043/2017 на продукцию пожарной безопасности](https://redico.ru/produkciya/fire/sertifikat-tr-eaes-043-2017/)
+- [Сертификат ТР ЕАЭС 043/2017 на химическую продукцию](https://redico.ru/produkciya/chem/sertifikat-tr-eaes-043-2017/)
 - [Сертификат на вентиляционные решётки: подбор документов](https://redico.ru/enciklopediya-sertifikacii-produkcii/ventilyacionnye-reshetki-dokumenty/)
 - [Сертификат на латексированный напорный пожарный рукав](https://redico.ru/produkciya/fire/rukav-pozharnyy-napornyy-s-lateksnym-pokrytiem/)
 - [Сертификат на лафетный пожарный ствол](https://redico.ru/produkciya/fire/stvol-pozharnyy-lafetnyy/)

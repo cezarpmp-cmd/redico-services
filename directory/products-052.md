@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Облучатель бактерицидный мобильный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-mobilnyy/)
 - [Облучатель бактерицидный настенный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-nastennyy/)
 - [Облучатель бактерицидный открытого типа — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-otkrytogo-tipa/)
 - [Облучатель бактерицидный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy/)
@@ -151,4 +152,3 @@
 - [Предметные стёкла: назначение, свойства и сертификация](https://redico.ru/produkciya/med/stekla-predmetnye/)
 - [Стельки ортопедические детские — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-detskie/)
 - [Стельки ортопедические для плоскостопия — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-dlya-ploskostopiya/)
-- [Стельки ортопедические каркасные — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-karkasnye/)

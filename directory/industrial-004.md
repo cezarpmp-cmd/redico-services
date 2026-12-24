@@ -2,6 +2,8 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Оборудование радиовещания — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-radioveschaniya/)
+- [Оборудование радиорелейной связи — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-radioreleynoy-svyazi/)
 - [Оборудование резинового производства: вальцы, смесители, вулканизаторы и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-rezinovoe-i-shinnoe/)
 - [Оборудование с асинхронным режимом переноса ATM — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-s-asinhronnym-rezhimom-perenosa-atm/)
 - [Оборудование сети связи специального назначения — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-seti-svyazi-specialnogo-naznacheniya/)
@@ -89,6 +91,7 @@
 - [Подъёмное оборудование](https://redico.ru/produkciya/lift/)
 - [Подъёмные платформы для инвалидов](https://redico.ru/produkciya/lift/podemnye-platformy-dlya-invalidov/)
 - [Пожарные автомобили и мотопомпы: сертификация по ТР ЕАЭС 043](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-043-pozharnye-avtomobili/)
+- [Пожарные автомобили на колёсном шасси](https://redico.ru/produkciya/spec/pozharnye-avtomobili-na-shassi/)
 - [Пожарный сертификат по ТР ЕАЭС 043/2017: на какую продукцию нужен, испытания, порядок получения](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnyy-sertifikat/)
 - [Пожарный шкаф навесной — сертификация и испытания](https://redico.ru/produkciya/fire/pozharnyy-shkaf-navesnoy/)
 - [Покрасочные камеры — декларация, вентиляция и границы ТР ТС 012](https://redico.ru/enciklopediya-sertifikacii-produkcii/pokrasochnye-kamery-deklaraciya-i-ex-dokumenty/)
@@ -149,6 +152,3 @@
 - [Роутер Wi-Fi 6](https://redico.ru/produkciya/elec/router-wi-fi-6/)
 - [Роутеры — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/routery/)
 - [Рукава высокого давления и гидравлика: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-rukavov-vysokogo-davleniya/)
-- [Руководство по эксплуатации и паспорт изделия: что должно быть внутри](https://redico.ru/enciklopediya-sertifikacii-produkcii/rukovodstvo-po-ekspluatacii-i-pasport/)
-- [Руководство по эксплуатации оборудования: состав, язык и носитель](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-rukovodstvo-po-ekspluatacii/)
-- [Ручное управление и оборудование автомобиля для инвалидов: что оформлять](https://redico.ru/enciklopediya-sertifikacii-produkcii/ruchnoe-upravlenie-i-oborudovanie-ts-dlya-invalidov/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Испытания детских слюнявчиков — комбинация текстиля и полимера](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-slyunyavchikov/)
 - [Испытания детской обуви по ГОСТ 26165-2021](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskoy-obuvi-gost-26165-2021/)
 - [Испытания женского трикотажного белья по ГОСТ 31405-2009](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-zhenskogo-trikotazhnogo-belya-gost-31405-2009/)
 - [Испытания защитных подносков обуви — остаточный зазор](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-zashchitnyh-podnoskov-obuvi/)
@@ -133,6 +134,8 @@
 - [Нужен ли сертификат на одежду, обувь и аксессуары](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-odezhdu-i-aksessuary/)
 - [Нужна ли декларация на одежду больших размеров при пошиве под заказ](https://redico.ru/enciklopediya-sertifikacii-produkcii/odezhda-bolshih-razmerov-individualnyy-poshiv/)
 - [О продукции](https://redico.ru/produkciya/home/kondicionery-dlya-belya/)
+- [О продукции](https://redico.ru/produkciya/home/sredstva-uhoda-za-obuvyu/)
+- [О продукции](https://redico.ru/produkciya/light/chulochno-nosochnye-izdeliya/)
 - [О продукции](https://redico.ru/produkciya/light/obuv-povsednevnaya/)
 - [О продукции](https://redico.ru/produkciya/light/specodezhda/)
 - [Область применения ТР ТС 007: что входит и что исключено](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-oblast-primeneniya-i-isklyucheniya/)
@@ -149,6 +152,3 @@
 - [Одежда для взрослых](https://redico.ru/produkciya/light/odezhda-dlya-vzroslyh/)
 - [Одежда для домашних животных — требования к сертификации](https://redico.ru/produkciya/home/odezhda-dlya-domashnih-zhivotnyh/)
 - [Одежда для новорождённых](https://redico.ru/produkciya/kids/odezhda-dlya-novorozhdennyh/)
-- [Одежда дошкольная — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/odezhda-doshkolnaya/)
-- [Одежда и защита рук от термических рисков электрической дуги: что требуется для оформления](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-019-odezhda-i-perchatki-ot-elektricheskoy-dugi/)
-- [Одежда и обувь с электроподогревом: ТР ТС 017, 004 и 020 в одном изделии](https://redico.ru/enciklopediya-sertifikacii-produkcii/odezhda-i-obuv-s-elektropodogrevom-dokumenty/)

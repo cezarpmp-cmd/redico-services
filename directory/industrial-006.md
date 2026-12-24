@@ -2,6 +2,10 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Станок для фиксации животных — сертификация и оформление](https://redico.ru/produkciya/agro/stanok-dlya-fiksacii-zhivotnyh/)
+- [Станок лазерной резки — сертификация и испытания](https://redico.ru/produkciya/equip/stanok-lazernoy-rezki/)
+- [Станок нанесения клеевой полосы на пакеты. Как описать комплект для оценки?](https://redico.ru/produkciya/equip/stanok-naneseniya-kleevoi-polosy-na-pakety/)
+- [Станок нарезки картонных уголков. Как определить требования к поставке?](https://redico.ru/produkciya/equip/stanok-narezki-kartonnyh-ugolkov/)
 - [Станок обжима кромки бумажных стаканчиков. Что сверить до закупки?](https://redico.ru/produkciya/equip/obzhim-kromki-bumazhnyh-stakanchikov/)
 - [Станок по лизингу или в аренду: нужны ли документы ТР ТС 010 при ввозе и передаче](https://redico.ru/enciklopediya-sertifikacii-produkcii/oborudovanie-v-lizing-arendu-ili-na-vystavku-tr-ts-010/)
 - [Станок токарный настольный — декларация и испытания](https://redico.ru/produkciya/equip/stanok-tokarnyy-nastolnyy/)
@@ -148,5 +152,3 @@
 - [Электросчётчик с пультом — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/elektroschetchik-s-pultom/)
 - [Электрочайник для HoReCa](https://redico.ru/produkciya/elec/elektrochaynik-dlya-horeca/)
 - [Элементы и комплектующие оборудования под давлением](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-032-elementy-i-komplektuyushchie/)
-- [Эскалаторы, пассажирские конвейеры и подъёмные платформы: не лифты и не ТР ТС 011](https://redico.ru/enciklopediya-sertifikacii-produkcii/eskalatory-konveyery-i-podyemnye-platformy/)
-- [Ячейки роботизированного bin picking: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-bin-picking-robotizirovannye-yacheyki/)

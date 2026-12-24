@@ -2,6 +2,7 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Декларация ТР ТС 004/2011 и 020/2011 на медицинские изделия](https://redico.ru/produkciya/med/deklaraciya-tr-ts-004-2011-020-2011/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на спортивные товары](https://redico.ru/produkciya/sport/deklaraciya-tr-ts-004-2011-020-2011/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на электронику](https://redico.ru/produkciya/elec/deklaraciya-tr-ts-004-2011-020-2011/)
 - [Декларация на бытовые столы по ТР ТС 025/2012: столешницы, опоры и трансформация](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-stoly-tr-ts-025/)
@@ -65,6 +66,7 @@
 - [Документы на товары для ухода за одеждой и обувью: механика, электроприборы, химия](https://redico.ru/enciklopediya-sertifikacii-produkcii/tovary-dlya-uhoda-za-odezhdoy/)
 - [Документы на фены, стайлеры и приборы для укладки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-fenov-i-stayerov/)
 - [Документы на электрокамины и тепловые пушки: электрические, газовые и дизельные модели](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektrokaminov-i-teplovyh-pushek/)
+- [Документы, сроки и стоимость](https://redico.ru/produkciya/elec/dokumenty-i-ceny/)
 - [Домашнее спа: документы на солярий, парогенератор для бани и ИК-кровать](https://redico.ru/enciklopediya-sertifikacii-produkcii/domashnee-spa-solyarii-parogeneratory-dokumenty/)
 - [Домашние косметологические аппараты: бытовой прибор или медизделие и какие нужны документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/domashnie-kosmetologicheskie-pribory/)
 - [Доступ подрядчика к ФГИС Росаккредитации: как организовать работу и отзыв полномочий](https://redico.ru/enciklopediya-sertifikacii-produkcii/dostup-podryadchika-k-fgis-rosakkreditatsii/)
@@ -150,5 +152,3 @@
 - [Картриджи и тонер для принтеров: документы для маркетплейса](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-kartridzhi-i-toner-dlya-printerov-dlya-marketpleysa/)
 - [Каски, защитные очки и щитки по ТР ТС 019: требования и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-019-siz-golovy-i-glaz/)
 - [Кисти, спонжи и аксессуары для макияжа: нужен ли сертификат или декларация](https://redico.ru/enciklopediya-sertifikacii-produkcii/kisti-spongi-i-aksessuary-dlya-makiyazha-dokumenty/)
-- [Классы защиты от поражения электрическим током: 0, I, II, III](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-klassy-zashchity-ot-porazheniya-tokom/)
-- [Клеевой пистолет электрический — сертификация и испытания](https://redico.ru/produkciya/tools/kleevoy-pistolet-elektricheskiy/)
