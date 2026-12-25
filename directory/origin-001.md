@@ -60,6 +60,7 @@
 - [Запрос документов таможней: как отвечать](https://redico.ru/enciklopediya-sertifikacii-produkcii/zapros-dokumentov-tamozhney/)
 - [Заявку на тендер отклонили из-за сертификата: почему так происходит и что делать](https://redico.ru/enciklopediya-sertifikacii-produkcii/zayavku-na-tender-otklonili-iz-za-sertifikata/)
 - [Икра осетровая зернистая — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/ikra-osetrovaya-zernistaya/)
+- [Импорт по странам](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-import-po-stranam/)
 - [Ингредиенты для кондитеров и пекарей: документы на дрожжи, желатин, начинки и пасты](https://redico.ru/enciklopediya-sertifikacii-produkcii/ingredienty-dlya-konditerov-drozhzhi-zhelatin-nachinki/)
 - [Инжир сушёный — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/inzhir-sushenyy/)
 - [Испытания вакуумных пакетов для продуктов — прочность сварного шва](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vakuumnyh-paketov-dlya-produktov/)
@@ -151,4 +152,3 @@
 - [Сертификация сырья для БАД: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-syrya-dlya-bad/)
 - [Сертификация теплоизоляции трубопроводов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-teploizolyacii-truboprovodov/)
 - [Сертификация товаров из Турции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tovarov-iz-turcii/)
-- [Сертификация услуг и систем менеджмента](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-uslug/)

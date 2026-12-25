@@ -117,7 +117,7 @@
 - [Буферный раствор лабораторный — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/bufernyy-rastvor-laboratornyy/)
 - [Бутан топливный сжиженный — условия оформления подтверждения соответствия](https://redico.ru/produkciya/chem/butan-toplivnyy-szhizhennyy/)
 - [О продукции](https://redico.ru/produkciya/chem/butilovyy-germetik/)
-- [Моющие средства](https://redico.ru/produkciya/chem/bytovaya-himiya-i-moyuschie-sredstva/)
+- [Бытовая химия и моющие средства](https://redico.ru/produkciya/chem/bytovaya-himiya-i-moyuschie-sredstva/)
 - [Чернила и тонеры — сертификация и испытания](https://redico.ru/produkciya/chem/chernila-i-tonery/)
 - [Чернитель резины — сертификация по назначению](https://redico.ru/produkciya/chem/chernitel-reziny/)
 - [Чистящее средство от жировых загрязнений — СГР, декларация и испытания](https://redico.ru/produkciya/chem/chistyaschee-sredstvo-ot-zhirovyh-zagryazneniy/)

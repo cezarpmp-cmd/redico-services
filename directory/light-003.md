@@ -2,6 +2,8 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Одежда для домашних животных — требования к сертификации](https://redico.ru/produkciya/home/odezhda-dlya-domashnih-zhivotnyh/)
+- [Одежда для новорождённых](https://redico.ru/produkciya/kids/odezhda-dlya-novorozhdennyh/)
 - [Одежда дошкольная — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/odezhda-doshkolnaya/)
 - [Одежда и защита рук от термических рисков электрической дуги: что требуется для оформления](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-019-odezhda-i-perchatki-ot-elektricheskoy-dugi/)
 - [Одежда и обувь с электроподогревом: ТР ТС 017, 004 и 020 в одном изделии](https://redico.ru/enciklopediya-sertifikacii-produkcii/odezhda-i-obuv-s-elektropodogrevom-dokumenty/)
@@ -150,5 +152,3 @@
 - [Сертификация товаров для йоги и фитнеса](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tovarov-dlya-yogi-i-fitnesa/)
 - [Сертификация флисовой одежды](https://redico.ru/produkciya/light/flisovaya-odezhda/)
 - [Сертификация школьной формы: пиджаки, брюки, сорочки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shkolnoy-formy/)
-- [Сертификация шторных тканей и текстиля для интерьера](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shtor-i-tkaney/)
-- [Сетка для кроссовок. Когда протокол на текстиль подходит для взрослой обуви](https://redico.ru/enciklopediya-sertifikacii-produkcii/setka-podkladka-krossovok-protokol/)

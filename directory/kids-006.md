@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Печенье для детского питания](https://redico.ru/produkciya/food/pechene-dlya-detskogo-pitaniya/)
 - [Пижама детская — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/light/pizhama-detskaya/)
 - [Пинетки](https://redico.ru/produkciya/kids/pinetki-detskie/)
 - [Пирамидка — оформление и испытания](https://redico.ru/produkciya/kids/piramidka/)
@@ -151,4 +152,3 @@
 - [Сертификат на детское автокресло группы 0+/1](https://redico.ru/produkciya/kids/avtokreslo-detskoe-gruppy-0-1/)
 - [Сертификат на детское постельное бельё по ТР ТС 007/2011](https://redico.ru/produkciya/light/detskoe-postelnoe-bele/)
 - [Сертификат на детскую карточную настольную игру](https://redico.ru/produkciya/kids/kartochnaya-nastolnaya-igra/)
-- [Сертификат на детскую обувь по ТР ТС 007/2011: какие образцы проверяют](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obuv-detskaya/)

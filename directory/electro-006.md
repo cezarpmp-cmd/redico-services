@@ -2,6 +2,13 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Электрические ножи, ломтерезки, шинковки, ножеточки и мороженицы: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-nozhi-lomterezki-nozhetochki-morozhenicy/)
+- [Электрические ножницы по металлу с ручным управлением](https://redico.ru/produkciya/tools/elektronozhnicy-po-metallu/)
+- [Электрические обогреватели: какие защитные устройства проверяют при испытаниях](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-obogrevateley/)
+- [Электрические параметры источника света по ГОСТ 17616-2025](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-17616-2025-elektricheskie-parametry-istochnika-sveta/)
+- [Электрические пароварки: какие документы нужны по ТР ТС 004 и ТР ТС 020](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-parovarki-elektricheskie/)
+- [Электрические полотенцесушители и сушилки для белья: когда ТР ТС 020 не применяется, а когда обязателен](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-elektricheskie-polotencesushiteli-i-sushilki-dlya-belya/)
+- [Электрические полотенцесушители и сушилки для белья: сертификат по ТР ТС 004](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-elektrosushilki-dlya-polotenec-i-odezhdy/)
 - [Электрические свойства изоляционных жидкостей по ГОСТ 6581-75](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-6581-75-elektricheskie-svoystva-izolyacionnyh-zhidkostey/)
 - [Электрические складские тележки — сертификация и испытания](https://redico.ru/produkciya/equip/elektricheskie-skladskie-telezhki/)
 - [Электрические сушилки для обуви и перчаток: документы по ТР ТС 004 и 020](https://redico.ru/enciklopediya-sertifikacii-produkcii/sushilki-dlya-obuvi-i-perchatok-elektricheskie-dokumenty/)
@@ -75,5 +82,6 @@
 - [Эллиптический тренажёр магнитный — проверка требований к тренажёру](https://redico.ru/produkciya/sport/ellipticheskiy-trenazher-magnitnyy/)
 - [Эпиляторы и фотоэпиляторы: какие документы нужны на роликовые, IPL и лазерные приборы для дома](https://redico.ru/enciklopediya-sertifikacii-produkcii/epilyatory-i-fotoepilyatory-dokumenty/)
 - [Эхолоты, подводные камеры и электронные сигнализаторы клёва: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/rybalka-ehholoty-podvodnye-kamery-elektronika/)
+- [никель-кадмиевых батарей](https://redico.ru/produkciya/gostr/schelochnoy-nikel-kadmievyy-akkumulyator/)
 - [резервные аккумуляторы сигнализации](https://redico.ru/produkciya/elec/rezervnyy-akkumulyator-dlya-ohrannoy-signalizacii/)
 - [своя карточка](https://redico.ru/produkciya/auto/motoakkumulyatory/)

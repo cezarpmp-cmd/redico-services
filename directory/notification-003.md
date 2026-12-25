@@ -2,6 +2,7 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [Срок действия декларации о соответствии средств связи](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-deystviya-deklaracii-sredstv-svyazi/)
 - [Срок нотификации заканчивается до ввоза: что проверить перед отгрузкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-notifikacii-zakanchivaetsya-do-vvoza/)
 - [Срок оформления сертификата средств связи от заявки до выдачи](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-oformleniya-sertifikata-sredstv-svyazi/)
 - [Стиральная машина с Wi-Fi — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/stiralnaya-mashina-s-wi-fi/)

@@ -2,6 +2,8 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Сертификация шторных тканей и текстиля для интерьера](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shtor-i-tkaney/)
+- [Сетка для кроссовок. Когда протокол на текстиль подходит для взрослой обуви](https://redico.ru/enciklopediya-sertifikacii-produkcii/setka-podkladka-krossovok-protokol/)
 - [Сигнальная одежда повышенной видимости: классы, площади материалов и сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/siz-signalnaya-odezhda/)
 - [Сигнальные жилеты и одежда повышенной видимости](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-signalnyh-zhiletov/)
 - [Сколько документов нужно на одежду: форма по статье 11 ТР ТС 017, группы и протоколы](https://redico.ru/enciklopediya-sertifikacii-produkcii/skolko-dokumentov-na-tekstil-017/)
@@ -18,6 +20,7 @@
 - [Спецодежда: ТР ТС 017 или регламент о средствах защиты](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-specodezhda-i-razgranichenie-s-siz/)
 - [Спортивная одежда](https://redico.ru/produkciya/sport/sportivnaya-odezhda/)
 - [Спортивное бельё — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/sportivnoe-bele/)
+- [Средства защиты и охрана труда](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-sredstva-zaschity-i-ohrana-truda/)
 - [Средства индивидуальной защиты пожарных и самоспасатели по ТР ЕАЭС 043: испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-043-siz-pozharnyh-i-samospasateli/)
 - [Средства по уходу за обувью, кожей и мебелью: нужен ли СГР, или иной документ](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-sredstva-uhoda-za-obuvyu-i-kozhey/)
 - [Стельки и уход за обувью — сертификат или декларация](https://redico.ru/produkciya/light/stelki-i-uhod-za-obuvyu/)
@@ -58,6 +61,7 @@
 - [Термотрансферная лента для маркировки текстиля — сертификация и оформление](https://redico.ru/produkciya/pack/termotransfernaya-lenta-dlya-markirovki-tekstilya/)
 - [Ткани, трикотажные полотна и нетканые материалы: подтверждение соответствия по ТР ТС 017/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-tkani-i-netkanye-materialy/)
 - [Ткань, кожа или готовое изделие. Как разделить поставку материалов для пошива и интерьера](https://redico.ru/enciklopediya-sertifikacii-produkcii/materialy-dlya-poshiva-obivki-i-interera-017/)
+- [Товары для дома и быта](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tovary-dlya-doma-i-byta/)
 - [Товары для плавания — как разделить требования к товарам для плавания](https://redico.ru/produkciya/sport/tovary-dlya-plavaniya/)
 - [Трикотажные изделия: сертификация и декларирование по ТР ТС 017/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-trikotazhnye-izdeliya/)
 - [Туристическая одежда — сертификат или декларация](https://redico.ru/produkciya/light/turisticheskaya-odezhda/)
@@ -88,6 +92,7 @@
 - [Чехлы на мебель, наматрасники и накидки: документы по ТР ТС 017](https://redico.ru/enciklopediya-sertifikacii-produkcii/chehly-na-mebel-namatrasniki-i-nakidki-dokumenty/)
 - [Чехол на сиденье текстильный — сертификация и испытания](https://redico.ru/produkciya/auto/chehol-na-sidene-tekstilnyy/)
 - [Что измеряет лаборатория при испытаниях изделий лёгкой промышленности](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytanie-legkoy-promyshlennosti/)
+- [Что проверить при продаже ледобуров, ледоступов и спасательных шипов](https://redico.ru/enciklopediya-sertifikacii-produkcii/zimnyaya-rybalka-ledobury-ledostupy-shipy/)
 - [Шапка для бани — декларация и испытания текстильного изделия](https://redico.ru/produkciya/cosm/shapka-dlya-bani/)
 - [Школьная сменка. Как проверить заявление о следах на полу](https://redico.ru/enciklopediya-sertifikacii-produkcii/smennaya-shkolnaya-obuv-neostavlyaet-sledov/)
 - [Школьная форма: как разделить комплект на изделия и выбрать образцы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-shkolnaya-forma/)

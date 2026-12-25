@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Тренажёры и спортивные комплексы](https://redico.ru/produkciya/sport/trenazhery-i-shvedskie-stenki/)
 - [Тренажёры](https://redico.ru/produkciya/sport/trenazhery-karty/)
 - [Тренажёры и требования к ним](https://redico.ru/produkciya/sport/trenazhery/)
 - [Тренировочная форма — декларация и оформление](https://redico.ru/produkciya/sport/trenirovochnaya-forma/)
@@ -151,4 +152,3 @@
 - [Декларация связи на мобильный Wi-Fi-роутер](https://redico.ru/produkciya/svyaz/mobilnyy-wi-fi-router/)
 - [Моноблок с беспроводным адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/monoblok-s-besprovodnym-adapterom/)
 - [Морская абонентская радиостанция — сертификация и оформление](https://redico.ru/produkciya/svyaz/morskaya-abonentskaya-radiostanciya/)
-- [Мультиварка с сетевым модулем — сертификация, условия и оформление](https://redico.ru/produkciya/svyaz/multivarka-s-setevym-modulem/)

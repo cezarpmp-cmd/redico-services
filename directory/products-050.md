@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Аппарат дарсонвализации — сертификация и оформление](https://redico.ru/produkciya/med/apparat-darsonvalizacii/)
 - [Аппарат для электрофореза — сертификация и оформление](https://redico.ru/produkciya/med/apparat-dlya-elektroforeza/)
 - [Регистрация аппарата ИВЛ: модели, функции и сертификация](https://redico.ru/produkciya/med/apparat-ivl/)
 - [Аппарат КВЧ-терапии — сертификация и оформление](https://redico.ru/produkciya/med/apparat-kvch-terapii/)
@@ -151,4 +152,3 @@
 - [РУ на центральный венозный катетер](https://redico.ru/produkciya/med/kateter-centralnyy-venoznyy/)
 - [Регистрация мочевых катетеров](https://redico.ru/produkciya/med/kateter-mochevoy/)
 - [Катетер назальный кислородный — сертификация и оформление](https://redico.ru/produkciya/med/kateter-nazalnyy-kislorodnyy/)
-- [Регистрация периферического внутривенного катетера](https://redico.ru/produkciya/med/kateter-vnutrivennyy-perifericheskiy/)

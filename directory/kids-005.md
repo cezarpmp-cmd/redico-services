@@ -29,6 +29,7 @@
 - [Матрасы](https://redico.ru/produkciya/home/matrasy/)
 - [Матрасы и основания: мягкость, долговечность и безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-025-matrasy/)
 - [Машинка металлическая — оформление и испытания](https://redico.ru/produkciya/kids/mashinka-metallicheskaya/)
+- [Мебель](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-mebel/)
 - [Мебель для ванной: тумбы, пеналы и зеркальные шкафы — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/mebel-dlya-vannoy-dokumenty/)
 - [Мебель для гостиниц, ресторанов, баров и кафе: какой документ нужен](https://redico.ru/enciklopediya-sertifikacii-produkcii/mebel-dlya-gostinic-restoranov-i-barov/)
 - [Мебель для детских садов: ТР ТС 025 к продукции и СП 2.4.2.4283-26 к организации](https://redico.ru/enciklopediya-sertifikacii-produkcii/mebel-dlya-detskih-sadov-tr-ts-025-i-sanpin/)
@@ -151,4 +152,3 @@
 - [Перчатки и рукавицы. Когда нужна сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-perchatok/)
 - [Песочница для детской игровой площадки — декларация ТР ЕАЭС 042/2017](https://redico.ru/produkciya/lift/pesochnica-detskoy-igrovoy-ploschadki/)
 - [Песочницы, формочки и игрушки для песка: документы и требования к пластику](https://redico.ru/enciklopediya-sertifikacii-produkcii/pesochnicy-formochki-i-igrushki-dlya-peska-dokumenty/)
-- [Печенье для детского питания](https://redico.ru/produkciya/food/pechene-dlya-detskogo-pitaniya/)

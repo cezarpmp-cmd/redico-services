@@ -2,6 +2,8 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
+- [Декларация ТР ТС 021/2011, 022/2011 и 034/2013 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-022-2011-034-2013/)
+- [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 040/2016 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-040-2016/)
 - [Декларация ТР ТС 021/2011, 022/2011 и ТР ЕАЭС 051/2021 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-021-2011-tr-ts-022-2011-tr-eaes-051-2021/)
 - [Декларация ТР ТС 035/2014 на пищевую продукцию](https://redico.ru/produkciya/food/deklaraciya-tr-ts-035-2014/)
 - [Декларация и СГР на антисептики и кожные антисептические средства](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-antiseptikov/)
@@ -150,5 +152,3 @@
 - [Зубная паста от кариеса](https://redico.ru/produkciya/cosm/zubnaya-pasta-ot-kariesa/)
 - [Иван-чай — декларация и маркировка травяного чая](https://redico.ru/produkciya/food/ivan-chay/)
 - [Игровая приставка с сетевым модулем — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/igrovaya-pristavka-s-setevym-modulem/)
-- [Игрушечное оружие — сертификация по ТР ТС 008/2011](https://redico.ru/produkciya/kids/igrushechnoe-oruzhie/)
-- [Идентификация образца при испытаниях: как доказать, что испытан ваш товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/identifikaciya-obrazca-pri-ispytaniyah/)

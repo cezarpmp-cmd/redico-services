@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Кассовый аппарат с фискальным накопителем — сертификация и оформление](https://redico.ru/produkciya/notif/kassovyy-apparat-s-fiskalnym-nakopitelem/)
 - [Кнопочный телефон с Bluetooth — сертификация при ввозе](https://redico.ru/produkciya/notif/knopochnyy-telefon-s-bluetooth/)
 - [Кондиционер с Wi-Fi модулем — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/kondicioner-s-wi-fi-modulem/)
 - [Контроллер беспроводной сети — сертификация при ввозе](https://redico.ru/produkciya/notif/kontroller-besprovodnoy-seti/)
@@ -151,4 +152,3 @@
 - [Умная кормушка для животных — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-kormushka-dlya-zhivotnyh/)
 - [Умная лампа Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-lampa-wi-fi/)
 - [Документы на умную розетку с Wi‑Fi](https://redico.ru/produkciya/notif/umnaya-rozetka-wi-fi/)
-- [Умное кольцо — сертификация при ввозе](https://redico.ru/produkciya/notif/umnoe-kolco/)

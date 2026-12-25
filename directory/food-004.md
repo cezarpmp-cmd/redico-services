@@ -2,6 +2,8 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Каша безмолочная быстрого приготовления — молочный аллерген и назначение](https://redico.ru/produkciya/food/kasha-bezmolochnaya-bystrogo-prigotovleniya/)
+- [Каша рисовая быстрого приготовления — рисовая база и молочный компонент](https://redico.ru/produkciya/food/kasha-risovaya-bystrogo-prigotovleniya/)
 - [Каши быстрого приготовления и овсяные хлопья: декларация и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/kashi-bystrogo-prigotovleniya-ovsyanye-hlopya/)
 - [Каши молочные для детского питания — СГР, образцы и маркировка](https://redico.ru/produkciya/food/kashi-molochnye-dlya-detskogo-pitaniya/)
 - [Керамическая тара: бутылки, банки, бочки и бочонки](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-005-keramicheskaya-upakovka/)
@@ -150,5 +152,3 @@
 - [Налобный фонарь — сертификация](https://redico.ru/produkciya/sport/nalobnyy-fonar/)
 - [Наноматериал в пищевой продукции — СГР и оформление](https://redico.ru/produkciya/sgr/nanomaterial-v-pischevoy-produkcii/)
 - [Напитки на растительной основе — овёс, соя и другие растительные основы](https://redico.ru/produkciya/food/napitki-na-rastitelnom-syre/)
-- [Напитки функциональные — обогащение, заявления и назначение](https://redico.ru/produkciya/food/napitki-funkcionalnye/)
-- [Напиток с гуараной — декларация или СГР и проверка требований](https://redico.ru/produkciya/sgr/napitok-s-guaranoy/)

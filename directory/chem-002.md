@@ -2,6 +2,7 @@
 
 [Все страницы раздела](chem.md) · [Навигатор](README.md)
 
+- [Растворитель технический — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-tehnicheskiy/)
 - [Растворитель чистый для анализа — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-chistyy-dlya-analiza/)
 - [Реагент для бассейнов — сертификация по назначению](https://redico.ru/produkciya/chem/reagent-dlya-basseynov/)
 - [Реагенты для анализаторов — регистрация и сертификация](https://redico.ru/produkciya/med/reagenty-dlya-analizatorov/)
@@ -81,6 +82,7 @@
 - [Химический анкер для бетона — документы, ГОСТ и испытания перед монтажом](https://redico.ru/enciklopediya-sertifikacii-produkcii/himicheskiy-anker-dlya-betona-gost-dokumenty-ispytaniya/)
 - [Химический пилинг для домашнего применения](https://redico.ru/produkciya/cosm/piling-himicheskiy-dlya-domashnego-primeneniya/)
 - [Химическое и нефтегазоперерабатывающее оборудование](https://redico.ru/produkciya/equip/oborudovanie-himii-i-neftegazopererabotki/)
+- [Химия и опасные грузы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-himiya-i-opasnye-gruzy/)
 - [Центрифуги и сепараторы промышленные и лабораторные: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/centrifugi-i-separatory-dokumenty/)
 - [Чернила и тонеры — сертификация и испытания](https://redico.ru/produkciya/chem/chernila-i-tonery/)
 - [Что проверить в протоколе испытаний войлока и листового фетра](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vojloka-fetra/)

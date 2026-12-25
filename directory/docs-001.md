@@ -96,6 +96,7 @@
 - [Технические кислоты и щёлочи — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/tehnicheskie-kisloty-i-schelochi/)
 - [Технические условия на продукцию — когда нужны и как разработать](https://redico.ru/enciklopediya-sertifikacii-produkcii/tehnicheskie-usloviya-tu/)
 - [Технический аэрозоль — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/tehnicheskie-aerozoli/)
+- [Химия и опасные грузы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-himiya-i-opasnye-gruzy/)
 - [Хладагенты и фреоны (R32, R410A, R134a): паспорт безопасности, маркировка баллонов и документы продавца](https://redico.ru/enciklopediya-sertifikacii-produkcii/hladagenty-freony-dokumenty/)
 - [Хлор в таблетках для бассейна — государственная регистрация по действию и области применения](https://redico.ru/produkciya/chem/hlor-v-tabletkah-dlya-basseyna/)
 - [Щёлочь аналитической чистоты — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/scheloch-analiticheskoy-chistoty/)

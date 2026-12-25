@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Снуд — декларация и оформление](https://redico.ru/produkciya/light/snud/)
 - [Солнцезащитные очки — когда нужна сертификация для заявленного применения](https://redico.ru/produkciya/light/solncezaschitnye-ochki/)
 - [Спальные мешки — сертификат или декларация](https://redico.ru/produkciya/light/spalnye-meshki/)
 - [О продукции](https://redico.ru/produkciya/light/specodezhda/)
@@ -151,4 +152,3 @@
 - [Анализаторы крови — регистрация и сертификация](https://redico.ru/produkciya/med/analizatory-krovi/)
 - [Антисептик кожный спиртовой — СГР на кожный антисептик по назначению](https://redico.ru/produkciya/med/antiseptik-kozhnyy-spirtovoy/)
 - [Антисептик кожный — СГР на кожный антисептик по назначению](https://redico.ru/produkciya/med/antiseptik-kozhnyy/)
-- [Аппарат дарсонвализации — сертификация и оформление](https://redico.ru/produkciya/med/apparat-darsonvalizacii/)

@@ -17,6 +17,7 @@
 - [Биологические испытания: микробиология, токсикология, биосовместимость](https://redico.ru/enciklopediya-sertifikacii-produkcii/biologicheskie-ispytaniya/)
 - [Биоцид для водоподготовки — государственная регистрация реагента по назначению](https://redico.ru/produkciya/chem/biocid-dlya-vodopodgotovki/)
 - [Бытовая химия](https://redico.ru/produkciya/cosm/bytovaya-himiya/)
+- [Бытовая химия и моющие средства](https://redico.ru/produkciya/chem/bytovaya-himiya-i-moyuschie-sredstva/)
 - [Вакуумные эмульгаторы для косметики: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnye-emulgatory-kosmetiki/)
 - [Ввоз наркотических средств и прекурсоров](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-narkoticheskih-i-prekursorov/)
 - [Вещества и смеси: как разграничиваются и что из этого следует](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-veshchestva-i-smesi/)
@@ -151,4 +152,3 @@
 - [Растворитель 646 — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-646/)
 - [Растворитель 647 — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-647/)
 - [Растворитель нефтяной для резиновой промышленности — сертификация и испытания](https://redico.ru/produkciya/gostr/rastvoritel-neftyanoy-dlya-rezinovoy-promyshlennosti/)
-- [Растворитель технический — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-tehnicheskiy/)

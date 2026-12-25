@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Стеклянная банка твист-офф](https://redico.ru/produkciya/pack/steklyannaya-banka-tvist-off/)
 - [Стеклянная банка](https://redico.ru/produkciya/pack/steklyannaya-banka/)
 - [Декларация на стеклянные бутыли](https://redico.ru/produkciya/pack/steklyannaya-butyl/)
 - [Стеклянная бутылка для напитков](https://redico.ru/produkciya/pack/steklyannaya-butylka-dlya-napitkov/)
@@ -151,4 +152,3 @@
 - [Казеиновый протеин — СГР и оформление](https://redico.ru/produkciya/sgr/kazeinovyy-protein/)
 - [Кисломолочная детская смесь — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/kislomolochnaya-detskaya-smes/)
 - [Кислородная вода — сертификация и испытания](https://redico.ru/produkciya/sgr/kislorodnaya-voda/)
-- [Клей для наращивания ресниц — декларация и оформление](https://redico.ru/produkciya/sgr/kley-dlya-naraschivaniya-resnic/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Кисти, спонжи и аксессуары для макияжа: нужен ли сертификат или декларация](https://redico.ru/enciklopediya-sertifikacii-produkcii/kisti-spongi-i-aksessuary-dlya-makiyazha-dokumenty/)
 - [Классы защиты от поражения электрическим током: 0, I, II, III](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-klassy-zashchity-ot-porazheniya-tokom/)
 - [Клеевой пистолет электрический — сертификация и испытания](https://redico.ru/produkciya/tools/kleevoy-pistolet-elektricheskiy/)
 - [Клеевые пистолеты, краскопульты и гравёры: нагревательный инструмент или электроинструмент — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-kleevye-pistolety-i-elektricheskie-kraskopulty/)
@@ -31,6 +32,7 @@
 - [Литиевые аккумуляторные батареи — сертификация и испытания](https://redico.ru/produkciya/elec/litievye-akkumulyatornye-batarei/)
 - [Литиевые и никель-металлгидридные аккумуляторы: декларация по ПП 2425, п. 31.2](https://redico.ru/enciklopediya-sertifikacii-produkcii/litievye-akkumulyatory-i-batarei-dokumenty/)
 - [Любительская радиосвязь: ввоз трансиверов и разрешения](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-lyubitelskaya-radiosvyaz/)
+- [Малолитражный водонагреватель](https://redico.ru/produkciya/elec/malolitrazhnyy-vodonagrevatel/)
 - [Маркировка пива в кегах от приёмки до розлива](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-piva-v-kegah-priemka-rozliv/)
 - [Маркировка радиоэлектроники](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-radioelektroniki/)
 - [Массажёр электрический — сертификация массажёра по назначению и питанию](https://redico.ru/produkciya/med/massazher-elektricheskiy/)
@@ -60,6 +62,8 @@
 - [Настольные сверлильные, токарные и фрезерные станки: документы для магазинов и мастерских](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-nastolnyh-sverlilnyh-i-tokarnyh-stankov/)
 - [Натяжные потолки: какие документы нужны на плёнку, полотно и комплектующие](https://redico.ru/enciklopediya-sertifikacii-produkcii/natyazhnye-potolki-dokumenty/)
 - [Неэлектрическое взрывозащищённое оборудование: виды защиты c, b, k и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-012-neelektricheskoe-oborudovanie/)
+- [Нижний Новгород](https://redico.ru/geografiya-raboty/nizhniy-novgorod/)
+- [Новосибирск](https://redico.ru/geografiya-raboty/novosibirsk/)
 - [Носимая электроника — проверка соответствия и условий ввоза](https://redico.ru/produkciya/elec/nosimaya-elektronika/)
 - [Нотификация на наушники, умные часы и носимую электронику](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-nosimuyu-elektroniku/)
 - [Нотификация на принтеры, МФУ и сетевые накопители (NAS): когда нужна](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-printery-mfu-i-setevye-nakopiteli/)
@@ -148,7 +152,3 @@
 - [Проволочные бондеры микроэлектроники: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-provolochnye-bondery-mikroelektroniki/)
 - [Промышленные УФ-реакторы для воды: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-promyshlennye-uf-reaktory-vody/)
 - [Промышленные литиевые АКБ](https://redico.ru/produkciya/gostr/akkumulyator-litiy-ionnyy-promyshlennyy/)
-- [Промышленные манометры →](https://redico.ru/produkciya/equip/promyshlennye-manometry/)
-- [Промышленные приборы и дозаторы: утверждение типа СИ, поверка и документы по техническим регламентам](https://redico.ru/enciklopediya-sertifikacii-produkcii/promyshlennye-pribory-dozatory-utverzhdenie-tipa/)
-- [Профессиональная печь для кур гриль — проверка перед ввозом](https://redico.ru/produkciya/equip/pech-dlya-kur-gril/)
-- [Пуско-зарядное устройство — проверка требований к сертификации и испытания](https://redico.ru/produkciya/auto/pusko-zaryadnoe-ustroystvo/)

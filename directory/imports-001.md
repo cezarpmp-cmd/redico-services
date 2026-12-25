@@ -65,7 +65,6 @@
 - [Автомобильный пылесос 12 В — сертификация](https://redico.ru/produkciya/elec/avtomobilnyy-pylesos-12-v/)
 - [Автомобильный пылесос с влажной уборкой — сертификация](https://redico.ru/produkciya/elec/avtomobilnyy-pylesos-s-vlazhnoy-uborkoy/)
 - [Автосигнализации, противоугонные и охранные устройства: ТР ТС 018/2011 и вопрос нотификации](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-018-avtosignalizacii-i-protivougonnye-sistemy/)
-- [Аккумуляторная дрель](https://redico.ru/produkciya/tools/drel-akkumulyatornaya/)
 - [Аккумуляторный автомобильный пылесос — сертификация](https://redico.ru/produkciya/elec/akkumulyatornyy-avtomobilnyy-pylesos/)
 - [Аккумуляторы LiFePO4](https://redico.ru/produkciya/elec/akkumulyatory-lifepo4/)
 - [Активная GNSS-антенна с пассивной сотовой антенной — подтверждение соответствия ЕАЭС](https://redico.ru/produkciya/svyaz/aktivnaya-gnss-antenna-s-sotovoy-antennoy/)
@@ -152,3 +151,4 @@
 - [В запросе указали «СС ТР ТС». Какие документы просить у поставщика](https://redico.ru/enciklopediya-sertifikacii-produkcii/ss-tr-ts-v-zaprose-postavshchiku/)
 - [В паспорте станка только 50 Гц: какие данные нужны для проверки ВЧУ перед ввозом](https://redico.ru/enciklopediya-sertifikacii-produkcii/pasport-50-gc-chastota-generatora-vchu/)
 - [Вакуумные запайщики аккумуляторных пакетов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnye-zapayshchiki-akkumulyatornyh-paketov/)
+- [Вакуумные печи диффузионной сварки: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnye-pechi-diffuzionnoy-svarki/)

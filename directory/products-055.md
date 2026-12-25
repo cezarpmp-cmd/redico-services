@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Умное кольцо — сертификация при ввозе](https://redico.ru/produkciya/notif/umnoe-kolco/)
 - [Умные часы — сертификация при ввозе](https://redico.ru/produkciya/notif/umnye-chasy/)
 - [Умные напольные весы — сертификация при ввозе](https://redico.ru/produkciya/notif/umnye-napolnye-vesy/)
 - [Умный домофон с распознаванием лиц — сертификация и оформление](https://redico.ru/produkciya/notif/umnyy-domofon-s-raspoznavaniem-lic/)
@@ -151,4 +152,3 @@
 - [Крафт-мешок — декларация и оформление](https://redico.ru/produkciya/pack/kraft-meshok/)
 - [Крафтовый дой-пак](https://redico.ru/produkciya/pack/kraftovyy-doy-pak/)
 - [Декларация на круглый пластиковый контейнер](https://redico.ru/produkciya/pack/kruglyy-plastikovyy-konteyner/)
-- [Крышка для бумажного стакана](https://redico.ru/produkciya/pack/kryshka-dlya-bumazhnogo-stakana/)

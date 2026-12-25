@@ -106,6 +106,7 @@
 - [Стационарная пожарная станция](https://redico.ru/produkciya/equip/nasosnaya-stanciya-pozharnaya/)
 - [Стеновые панели ПВХ и МДФ: какие документы нужны и что с пожарными характеристиками](https://redico.ru/enciklopediya-sertifikacii-produkcii/stenovye-paneli-pvh-mdf-dokumenty/)
 - [Степень огнестойкости и классы конструктивной пожарной опасности К0–К3](https://redico.ru/enciklopediya-sertifikacii-produkcii/klassy-konstruktivnoy-pozharnoy-opasnosti/)
+- [Строительство и отделка](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-stroitelstvo-i-otdelka/)
 - [Сушильная камера для древесины: сертификат или декларация, документы на узлы и пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-sushilnye-kamery-dlya-drevesiny/)
 - [Сэндвич-панели: документы и пожарные характеристики](https://redico.ru/enciklopediya-sertifikacii-produkcii/sendvich-paneli-dokumenty/)
 - [ТР ЕАЭС 043 или 123-ФЗ: что применять к пожарной продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-043-ili-123-fz-chto-primenyat/)

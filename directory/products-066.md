@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Набор щупов — сертификация и требования](https://redico.ru/produkciya/tools/nabor-schupov/)
 - [Набор съёмников — сертификация и требования](https://redico.ru/produkciya/tools/nabor-semnikov/)
 - [Набор шестигранных ключей — сертификация и требования](https://redico.ru/produkciya/tools/nabor-shestigrannyh-klyuchey/)
 - [Набор шпателей — сертификация и требования](https://redico.ru/produkciya/tools/nabor-shpateley/)
@@ -151,4 +152,3 @@
 - [Система выравнивания плитки — сертификация и оформление](https://redico.ru/produkciya/tools/sistema-vyravnivaniya-plitki/)
 - [«Скобы для степлера»](https://redico.ru/produkciya/tools/skoby-dlya-steplera/)
 - [Скребок для снега — сертификация и оформление](https://redico.ru/produkciya/tools/skrebok-dlya-snega/)
-- [Скребок строительный — сертификация и оформление](https://redico.ru/produkciya/tools/skrebok-stroitelnyy/)

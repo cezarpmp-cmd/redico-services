@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Колготки капроновые — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-kapronovye/)
 - [Компрессионные колготки: сертификат или регистрация медизделия](https://redico.ru/produkciya/light/kolgotki-kompressionnye/)
 - [Колготки матовые — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-matovye/)
 - [Колготки с рисунком — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-s-risunkom/)
@@ -151,4 +152,3 @@
 - [Панама тактическая — декларация и оформление](https://redico.ru/produkciya/light/panama-takticheskaya/)
 - [Панама вязаная — декларация и оформление](https://redico.ru/produkciya/light/panama-vyazanaya/)
 - [Парео — декларация, испытания и сроки](https://redico.ru/produkciya/light/pareo/)
-- [Парикмахерский фартук — декларация и оформление](https://redico.ru/produkciya/light/parikmaherskiy-fartuk/)

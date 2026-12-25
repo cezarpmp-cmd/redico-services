@@ -2,6 +2,10 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Плита электрическая с духовым шкафом](https://redico.ru/produkciya/elec/plita-elektricheskaya-s-duhovym-shkafom/)
+- [Повербанки](https://redico.ru/produkciya/elec/poverbanki/)
+- [Поверенный электросчётчик — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/poverennyy-elektroschetchik/)
+- [Поворотная IP-камера (PTZ) — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/povorotnaya-ip-kamera-ptz/)
 - [Подогреватель бутылочек — сертификация по модели и типу питания](https://redico.ru/produkciya/kids/podogrevatel-butylochek/)
 - [Подсветка для кухни — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/podsvetka-dlya-kuhni/)
 - [Подсветка садовых дорожек — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/podsvetka-sadovyh-dorozhek/)
@@ -82,6 +86,7 @@
 - [Регистрация ларингоскопа: клинки, рукояти и видеосистема](https://redico.ru/produkciya/med/laringoskop/)
 - [Регистрация стоматологической фотополимерной лампы](https://redico.ru/produkciya/med/lampa-fotopolimernaya/)
 - [Регистрация шприцевых насосов и дозаторов](https://redico.ru/produkciya/med/nasos-shpricevoy/)
+- [Реестр БАД: как проверить государственную регистрацию по номеру СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/reestr-bad-proverka-sgr/)
 - [Резервированный источник питания пожарной автоматики — сертификация и испытания](https://redico.ru/produkciya/fire/istochnik-pitaniya-rezervirovannyy-dlya-pozharnoy-avtomatiki/)
 - [Рентгеновские инспекционные системы — сертификат или декларация](https://redico.ru/produkciya/equip/rentgen-inspekciya/)
 - [Риск удушья: мелкие детали, плёнки и упаковка игрушек](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-risk-udushya/)
@@ -147,8 +152,3 @@
 - [Сертификат на бытовой льдогенератор](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-bytovyh-ldogeneratorov/)
 - [Сертификат на утюг и проверка требований](https://redico.ru/produkciya/elec/utyugi/)
 - [Сертификация GPS-трекеров: какие документы нужны и как отличить трекер от СНПИ](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-gps-trekerov/)
-- [Сертификация ISO 22000 и ХАССП](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-iso-22000-haccp/)
-- [Сертификация OLED-телевизора — подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/televizor-oled/)
-- [Сертификация вакуумной упаковочной машины](https://redico.ru/produkciya/equip/upakovochnaya-mashina-vakuumnaya/)
-- [Сертификация вейпов и жидкостей для электронных сигарет](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vejpov-i-zhidkostey/)
-- [Сертификация вендинговых автоматов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vending-avtomatov/)

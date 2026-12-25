@@ -2,6 +2,7 @@
 
 [Все страницы раздела](notification.md) · [Навигатор](README.md)
 
+- [Модуль доверенной загрузки — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/modul-doverennoy-zagruzki/)
 - [Можно ли использовать нотификацию другого импортёра](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-drugogo-importera/)
 - [Моноблок с беспроводным адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/monoblok-s-besprovodnym-adapterom/)
 - [Моноблок — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/monoblok/)
@@ -151,4 +152,3 @@
 - [Средства связи](https://redico.ru/produkciya/svyaz/)
 - [Средство защиты информации от несанкционированного доступа — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/sredstvo-zaschity-informacii-ot-nesankcionirovannogo-dostupa/)
 - [Средство криптографической защиты информации — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/sredstvo-kriptograficheskoy-zaschity-informacii/)
-- [Срок действия декларации о соответствии средств связи](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-deystviya-deklaracii-sredstv-svyazi/)

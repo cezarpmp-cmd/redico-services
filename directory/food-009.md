@@ -2,6 +2,16 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Электрическая яйцеварка — сертификат, испытания и требования к ввозу](https://redico.ru/produkciya/elec/elektricheskaya-yaytsevarka/)
+- [Электрические грелки, одеяла и матрацы: сертификация по ТР ТС 004/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-91-07-obogrev-tela/)
+- [Электрические параметры источника света по ГОСТ 17616-2025](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-17616-2025-elektricheskie-parametry-istochnika-sveta/)
+- [Электрические узлы и оборудование](https://redico.ru/produkciya/equip/nizkovoltnoe-oborudovanie-i-ems/)
+- [Электрический автомат для надевания бахил. Что проверить перед ввозом?](https://redico.ru/produkciya/equip/elektricheskiy-avtomat-dlya-nadevaniya-bahil/)
+- [Электрический измельчитель продуктов](https://redico.ru/produkciya/elec/elektricheskiy-izmelchitel-produktov/)
+- [Электрический плуг](https://redico.ru/produkciya/tools/elektricheskiy-plug/)
+- [Электрический тёплый пол: нагревательные маты, кабели и терморегуляторы](https://redico.ru/enciklopediya-sertifikacii-produkcii/teplyy-pol-elektricheskiy-dokumenty/)
+- [Электробритвы и триммеры — сертификация](https://redico.ru/produkciya/elec/elektrobritvy-i-trimmery/)
+- [Электробритвы и триммеры: влагозащита, влажное бритьё и зарядка](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektrobritv-i-trimmerov/)
 - [Электроинструмент: сертификат по ТР ТС 020/2011 (ЭМС)](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-020-p4-elektroinstrument/)
 - [Электрокамины](https://redico.ru/produkciya/home/elektrokaminy/)
 - [Электрокарнизы и приводы для штор: какие документы нужны на моторизованные шторы](https://redico.ru/enciklopediya-sertifikacii-produkcii/elektrokarnizy-i-privody-dlya-shtor-dokumenty/)

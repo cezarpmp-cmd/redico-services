@@ -71,6 +71,7 @@
 - [Домашние косметологические аппараты: бытовой прибор или медизделие и какие нужны документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/domashnie-kosmetologicheskie-pribory/)
 - [Доступ подрядчика к ФГИС Росаккредитации: как организовать работу и отзыв полномочий](https://redico.ru/enciklopediya-sertifikacii-produkcii/dostup-podryadchika-k-fgis-rosakkreditatsii/)
 - [Дрели и шуруповёрты](https://redico.ru/produkciya/tools/dreli-shurupoverty/)
+- [Дрель аккумуляторная](https://redico.ru/produkciya/tools/drel-akkumulyatornaya/)
 - [Духовой шкаф с сетевым модулем — сертификация прибора и проверка радиофункций](https://redico.ru/produkciya/svyaz/duhovoy-shkaf-s-setevym-modulem/)
 - [Духовой шкаф электрический](https://redico.ru/produkciya/elec/duhovoy-shkaf-elektricheskiy/)
 - [Духовые шкафы](https://redico.ru/produkciya/elec/duhovye-shkafy/)
@@ -151,4 +152,3 @@
 - [Картины, фоторамки, постеры и холсты: нужны ли документы на ввоз и продажу](https://redico.ru/enciklopediya-sertifikacii-produkcii/kartiny-fotoramki-postery-i-holsty-dokumenty/)
 - [Картриджи и тонер для принтеров: документы для маркетплейса](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-kartridzhi-i-toner-dlya-printerov-dlya-marketpleysa/)
 - [Каски, защитные очки и щитки по ТР ТС 019: требования и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-019-siz-golovy-i-glaz/)
-- [Кисти, спонжи и аксессуары для макияжа: нужен ли сертификат или декларация](https://redico.ru/enciklopediya-sertifikacii-produkcii/kisti-spongi-i-aksessuary-dlya-makiyazha-dokumenty/)

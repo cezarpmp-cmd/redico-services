@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Светофор дорожный транспортный — сертификат ТР ТС 014/2011 и проверка образцов](https://redico.ru/produkciya/spec/svetofor-dorozhnyy-transportnyy/)
 - [Светофор пешеходный — сертификат ТР ТС 014/2011 и проверка образцов](https://redico.ru/produkciya/spec/svetofor-peshehodnyy/)
 - [Светофоры](https://redico.ru/produkciya/spec/svetofory/)
 - [Световозвращатель дорожный — сертификация и сроки](https://redico.ru/produkciya/spec/svetovozvraschatel-dorozhnyy/)
@@ -151,4 +152,3 @@
 - [Футбольная форма — декларация и оформление](https://redico.ru/produkciya/sport/futbolnaya-forma/)
 - [Футбольные бутсы — декларация и оформление](https://redico.ru/produkciya/sport/futbolnye-butsy/)
 - [Футбольные щитки — сертификация и оформление](https://redico.ru/produkciya/sport/futbolnye-schitki/)
-- [Футбольный мяч — требования к сертификации](https://redico.ru/produkciya/sport/futbolnyy-myach/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Парикмахерский фартук — декларация и оформление](https://redico.ru/produkciya/light/parikmaherskiy-fartuk/)
 - [Пеньюары для стрижки взрослых — декларация по ТР ТС 017/2011](https://redico.ru/produkciya/light/penyuary-dlya-strizhki-vzroslyh/)
 - [Перчатки для сенсорных экранов — декларация и оформление](https://redico.ru/produkciya/light/perchatki-dlya-sensornyh-ekranov/)
 - [Перчатки и варежки — декларация и оформление](https://redico.ru/produkciya/light/perchatki-i-varezhki/)
@@ -151,4 +152,3 @@
 - [Скатерть-раннер — декларация и оформление](https://redico.ru/produkciya/light/skatert-ranner/)
 - [Складной рюкзак — декларация, испытания и сроки](https://redico.ru/produkciya/light/skladnoy-ryukzak/)
 - [Слитный купальный костюм — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/slitnyy-kupalnyy-kostyum/)
-- [Снуд — декларация и оформление](https://redico.ru/produkciya/light/snud/)

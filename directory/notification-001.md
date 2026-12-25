@@ -69,6 +69,7 @@
 - [Видеорегистратор с SIM-картой: декларация связи и ввоз](https://redico.ru/produkciya/svyaz/videoregistrator-s-sim-kartoy/)
 - [Видеорегистратор с Wi-Fi и дальностью до 400 м. Нужна ли нотификация?](https://redico.ru/enciklopediya-sertifikacii-produkcii/videoregistrator-wi-fi-do-400-m-notifikaciya-na-modul/)
 - [Виды разрешительных документов: указатель с разграничением и порядком получения](https://redico.ru/enciklopediya-sertifikacii-produkcii/ukazatel-po-vidam-razreshitelnyh-dokumentov/)
+- [Владивосток](https://redico.ru/geografiya-raboty/vladivostok/)
 - [Внешний SSD с аппаратным шифрованием — сертификация при ввозе](https://redico.ru/produkciya/notif/vneshniy-ssd-s-apparatnym-shifrovaniem/)
 - [Входит ли оборудование в перечень средств связи (ПП № 113 и № 1387): как проверить по функции, коду ТН ВЭД и описанию](https://redico.ru/enciklopediya-sertifikacii-produkcii/vhodit-li-oborudovanie-v-perechen-pp-1387-kak-proverit/)
 - [ГЛОНАСС-трекер для транспорта — сертификация при ввозе](https://redico.ru/produkciya/notif/glonass-treker-dlya-transporta/)
@@ -151,4 +152,3 @@
 - [Мессенджер со сквозным шифрованием — сертификация и оформление](https://redico.ru/produkciya/notif/messendzher-so-skvoznym-shifrovaniem/)
 - [Мини-ПК — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/mini-pk/)
 - [Мобильный роутер с аккумулятором — сертификация при ввозе](https://redico.ru/produkciya/notif/mobilnyy-router-s-akkumulyatorom/)
-- [Модуль доверенной загрузки — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/modul-doverennoy-zagruzki/)

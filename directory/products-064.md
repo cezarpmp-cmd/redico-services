@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Мультиварка с сетевым модулем — сертификация, условия и оформление](https://redico.ru/produkciya/svyaz/multivarka-s-setevym-modulem/)
 - [Наушники с активным шумоподавлением — сертификация прибора и проверка радиофункций](https://redico.ru/produkciya/svyaz/naushniki-s-aktivnym-shumopodavleniem/)
 - [Неуправляемый абонентский коммутатор Ethernet — сертификация и оформление](https://redico.ru/produkciya/svyaz/neupravlyaemyy-abonentskiy-kommutator-ethernet/)
 - [Ноутбук с беспроводным адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/noutbuk-s-besprovodnym-adapterom/)
@@ -151,4 +152,3 @@
 - [Алмазный диск по керамограниту — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-disk-po-keramogranitu/)
 - [Алмазный диск турбо — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-disk-turbo/)
 - [Алмазный отрезной диск — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-otreznoy-disk/)
-- [Анемометр — сертификация и оформление](https://redico.ru/produkciya/tools/anemometr/)

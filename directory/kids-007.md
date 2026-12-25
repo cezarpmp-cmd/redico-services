@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Сертификат на детскую обувь по ТР ТС 007/2011: какие образцы проверяют](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obuv-detskaya/)
 - [Сертификат на заводные игрушки с пружинным механизмом](https://redico.ru/produkciya/kids/zavodnye-igrushki-s-pruzhinnym-mehanizmom/)
 - [Сертификат на игральные карты и карты таро: документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-igralnyh-kart/)
 - [Сертификат на игрушечные музыкальные устройства](https://redico.ru/produkciya/kids/igrushechnye-muzykalnye-ustroystva/)
@@ -104,6 +105,7 @@
 - [Сертификация товаров для водных видов спорта](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tovarov-dlya-vodnyh-vidov-sporta/)
 - [Сертификация товаров для зимних видов спорта](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tovarov-dlya-zimnih-vidov-sporta/)
 - [Сертификация толокаров, педальных машин и колясок для кукол](https://redico.ru/enciklopediya-sertifikacii-produkcii/tolokary-pedalnye-mashiny-i-kolyaski-dlya-kukol/)
+- [Сертификация флисовой одежды](https://redico.ru/produkciya/light/flisovaya-odezhda/)
 - [Сертификация фуражек, кепи, беретов, шляп и тюбетеек для детей и взрослых](https://redico.ru/enciklopediya-sertifikacii-produkcii/furazhki-kepi-berety-shlyapy-tyubeteyki/)
 - [Сертификация шлемов и защитной экипировки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shlemov-i-zashchity/)
 - [Сертификация шторных тканей и текстиля для интерьера](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shtor-i-tkaney/)
@@ -150,5 +152,3 @@
 - [ТН ВЭД группа 40: резина и резиновые изделия — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-40-chto-sertificiruetsya/)
 - [ТН ВЭД группа 48: бумага и картон — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-48-chto-sertificiruetsya/)
 - [ТН ВЭД группа 63: готовые текстильные изделия — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-63-tekstilnye-izdeliya/)
-- [ТН ВЭД группа 64: обувь — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-64-chto-sertificiruetsya/)
-- [ТН ВЭД группа 95: игрушки, игры и спортивный инвентарь — что подлежит сертификации](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-95-igrushki-i-sport/)
