@@ -360,7 +360,7 @@
 
 ## [Кухонные гарнитуры](https://redico.ru/produkciya/home/kuhonnye-garnitury/)
 
-
+Кухонные гарнитуры. Декларация ТР ТС 025/2012. Для расчёта укажите состав гарнитура, назначение и материалы.
 
 ## [Кухонные лопатки](https://redico.ru/produkciya/home/kuhonnye-lopatki/)
 

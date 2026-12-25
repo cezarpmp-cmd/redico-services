@@ -128,7 +128,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/chem/smazochno-ohlazhdayuschaya-zhidkost/)
 
-
+Смазочно-охлаждающая жидкость. Определяем подтверждение соответствия по назначению и составу. Что передать для оценки, какие образцы и данные нужны для расчёта.
 
 ## [Средства для водоподготовки](https://redico.ru/produkciya/chem/sredstva-dlya-vodopodgotovki/)
 
@@ -204,7 +204,7 @@
 
 ## [Антисептический гель для рук](https://redico.ru/produkciya/cosm/antisepticheskiy-gel-dlya-ruk/)
 
-
+Антисептический гель для рук. Антисептические средства исключены из ТР ТС 009/2011. Как определить применимые требования.
 
 ## [Антисептик для детей](https://redico.ru/produkciya/cosm/antiseptik-kosmeticheskiy-dlya-detey/)
 

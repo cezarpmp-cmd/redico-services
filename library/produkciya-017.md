@@ -12,11 +12,11 @@
 
 ## [Сертификация сушилок для белья](https://redico.ru/produkciya/home/sushilki-dlya-belya/)
 
-
+Какие данные нужны для проверки напольных, настенных и потолочных сушилок. Как учесть электропривод и подогрев перекладин.
 
 ## [О продукции](https://redico.ru/produkciya/home/sushilki-dlya-obuvi/)
 
-
+Подберём подтверждение соответствия на сушилки для обуви по назначению и параметрам электропитания. Пришлите шильдик, инструкцию и перечень моделей.
 
 ## [Таблетки для посудомоечных машин](https://redico.ru/produkciya/home/tabletki-dlya-posudomoechnyh-mashin/)
 
@@ -236,7 +236,7 @@
 
 ## [Детские ванночки](https://redico.ru/produkciya/kids/detskie-vannochki/)
 
-
+Детские ванночки. Сертификат ТР ТС 007/2011 для изделия для ухода из применимой группы. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.
 
 ## [О продукции](https://redico.ru/produkciya/kids/detskie-velosipedy-i-samokaty/)
 
@@ -360,7 +360,7 @@
 
 ## [Кукла шарнирная](https://redico.ru/produkciya/kids/kukla-sharnirnaya/)
 
-
+Кукла шарнирная. Покажите шарниры в согнутом и разогнутом положении.
 
 ## [Кукольный домик с мебелью](https://redico.ru/produkciya/kids/kukolnyy-domik-s-mebelyu/)
 

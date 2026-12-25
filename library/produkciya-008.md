@@ -92,7 +92,7 @@
 
 ## [Солнцезащитное средство для детей](https://redico.ru/produkciya/cosm/sredstvo-solncezaschitnoe-detskoe/)
 
-
+Солнцезащитное средство для детей. Сопоставьте инструкцию по нанесению средства на лицо и тело с типом дозатора. Что нужно для СГР в России.
 
 ## [Солнцезащитный стик](https://redico.ru/produkciya/cosm/stik-solncezaschitnyy/)
 
@@ -288,7 +288,7 @@
 
 ## [Тушь для волос](https://redico.ru/produkciya/cosm/tush-dlya-volos/)
 
-
+Тушь для волос. Уточните длительность окрашивания прядей и механизм закрепления пигмента. Покажите, указано ли на тубе применение именно для волос на голове.
 
 ## [Твёрдые духи](https://redico.ru/produkciya/cosm/tverdye-duhi/)
 
@@ -352,7 +352,7 @@
 
 ## [Детские влажные салфетки](https://redico.ru/produkciya/cosm/vlazhnye-salfetki-detskie/)
 
-
+Детские влажные салфетки. Передайте состав лосьона, материал полотна и возрастную отметку. Что нужно для СГР в России.
 
 ## [Влажные салфетки](https://redico.ru/produkciya/cosm/vlazhnye-salfetki/)
 

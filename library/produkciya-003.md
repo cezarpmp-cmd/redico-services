@@ -92,7 +92,7 @@
 
 ## [Гидроизоляция проникающая](https://redico.ru/produkciya/build/gidroizolyaciya-pronikayuschaya/)
 
-
+Гидроизоляция проникающая: декларация ГОСТ Р (ПП РФ 2425). Срок — 10 рабочих дней, стоимость от 23 900 ₽. Состав заявки и расчёт по описанию товара.
 
 ## [Гидроизоляция рулонная](https://redico.ru/produkciya/build/gidroizolyaciya-rulonnaya/)
 
@@ -284,7 +284,7 @@
 
 ## [Подоконники, роллеты и водостоки](https://redico.ru/produkciya/build/stroitelnye-izdeliya-podokonniki-rollety-vodostoki/)
 
-
+Требования к сертификации определяют после идентификации изделия и сопоставления с применимыми перечнями.
 
 ## [Сертификация строительных материалов](https://redico.ru/produkciya/build/stroitelnye-materialy-obschie-kartochki/)
 
@@ -362,7 +362,7 @@
 
 Бутиловый герметик. Как определить форму сертификации, какие сведения и образцы передать, от чего зависят испытания и стоимость. Строительные составы и покрытия.
 
-## [Моющие средства](https://redico.ru/produkciya/chem/bytovaya-himiya-i-moyuschie-sredstva/)
+## [Бытовая химия и моющие средства](https://redico.ru/produkciya/chem/bytovaya-himiya-i-moyuschie-sredstva/)
 
 СГР нужна при попадании товара в пункт 7 раздела II Единого перечня к Решению КТС № 299 и соответствующую товарную позицию.
 
@@ -388,7 +388,7 @@
 
 ## [Декларация ТР ТС 030/2012 на химическую продукцию](https://redico.ru/produkciya/chem/deklaraciya-tr-ts-030-2012/)
 
-
+Декларация на смазочные материалы и масла. Как определить форму сертификации, какие сведения и образцы передать, от чего зависят испытания и стоимость. ТР ТС 030/2012.
 
 ## [О продукции](https://redico.ru/produkciya/chem/dezinficiruyuschee-sredstvo/)
 

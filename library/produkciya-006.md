@@ -384,7 +384,7 @@
 
 ## [Концентрированный ополаскиватель для полости рта](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-koncentrirovannyy/)
 
-
+Концентрированный ополаскиватель для полости рта. Укажите пропорцию разведения и объём мерного колпачка. Что проверить для декларации по ТР ТС 009/2011.
 
 ## [Освежающий ополаскиватель для полости рта](https://redico.ru/produkciya/cosm/opolaskivatel-dlya-polosti-rta-osvezhayuschiy/)
 

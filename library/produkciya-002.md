@@ -36,7 +36,7 @@
 
 ## [Мотоциклы с боковой коляской L4](https://redico.ru/produkciya/auto/motocikl-s-kolyaskoy-l4/)
 
-
+Какие размеры на схеме колёс отличают L4 от L5. Как проверить по одобрению типа, что оно охватывает мотоцикл с боковым прицепом, а не только версию L3.
 
 ## [Бамперы и защитные дуги для мотоциклов](https://redico.ru/produkciya/auto/motocikletnye-bampery-i-dugi/)
 
@@ -244,7 +244,7 @@
 
 ## [Световые приборы мотоциклов и квадрициклов](https://redico.ru/produkciya/auto/svetotehnika-motociklov-kvadriciklov/)
 
-
+У заднего фонаря несколько функций. Как сверить маркировку указателя поворота, подсветки номера и других секций с описанием прибора по ТР ТС 018.
 
 ## [Автомобильные световозвращатели и катафоты прицепов](https://redico.ru/produkciya/auto/svetovozvraschateli-avtomobilnye/)
 
@@ -260,7 +260,7 @@
 
 ## [Топливные фильтры бензиновых двигателей](https://redico.ru/produkciya/auto/toplivnye-filtry-benzinovyh-dvigateley/)
 
-
+Подойдёт ли сертификат на фильтр тонкой очистки для ввоза модуля с насосом? Какие сведения запросить на сменную вставку и комплект для ремонта.
 
 ## [Топливные фильтры дизелей и сменные элементы](https://redico.ru/produkciya/auto/toplivnye-filtry-dizeley/)
 
@@ -308,7 +308,7 @@
 
 ## [Трёхколёсные мопеды L2](https://redico.ru/produkciya/auto/trehkolesnyy-moped-l2/)
 
-
+Когда модель с двумя передними колёсами относят к L2. Какие характеристики сверить для грузового электромопеда, бензиновой и дизельной версий.
 
 ## [Дорожные трициклы L5](https://redico.ru/produkciya/auto/tricikl-l5/)
 

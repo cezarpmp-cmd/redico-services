@@ -352,7 +352,7 @@
 
 ## [Крем-эксфолиант для ног](https://redico.ru/produkciya/cosm/krem-eksfoliant-dlya-nog/)
 
-
+Крем-эксфолиант для ног. Как выбрать между декларацией и СГР, сверить этикетку и состав перед испытаниями.
 
 ## [Крем-эмолент для чувствительной кожи](https://redico.ru/produkciya/cosm/krem-emolent-dlya-chuvstvitelnoy-kozhi/)
 

@@ -112,7 +112,7 @@
 
 ## [Станки](https://redico.ru/produkciya/equip/stanki/)
 
-
+Промышленные станки. Уточните, какую операцию выполняет рабочий орган и как меняется заготовка.
 
 ## [Станок токарный с ЧПУ](https://redico.ru/produkciya/equip/stanok-tokarnyy-s-chpu/)
 
@@ -132,7 +132,7 @@
 
 ## [Тали и лебёдки](https://redico.ru/produkciya/equip/tali-i-lebedki/)
 
-
+Декларация ТР ТС 010/2011 на электрические канатные и цепные тали. Для лебёдок проверим назначение, привод и применимую форму оценки.
 
 ## [Тепловой насос воздух-вода](https://redico.ru/produkciya/equip/teplovoy-nasos-vozduh-voda/)
 
@@ -144,7 +144,7 @@
 
 ## [«Токарный патрон самоцентрирующийся»](https://redico.ru/produkciya/equip/tokarnyy-patron-samocentriruyuschiysya/)
 
-
+Токарный патрон самоцентрирующийся. Как определить форму сертификации, какие сведения и образцы подготовить. Методы испытаний, стоимость по условиям проекта и срок оформления.
 
 ## [Торговые и игровые автоматы — документы на конкретную комплектацию](https://redico.ru/produkciya/equip/torgovye-i-igrovye-avtomaty/)
 
@@ -156,7 +156,7 @@
 
 ## [Трёхфазный генератор](https://redico.ru/produkciya/equip/trehfaznyy-generator/)
 
-
+Трёхфазный генератор. Проверьте, входят ли в заказ приводной двигатель, рама и пульт.
 
 ## [Трубопроводная арматура](https://redico.ru/produkciya/equip/truboprovodnaya-armatura/)
 
@@ -236,7 +236,7 @@
 
 ## [Гидрант пожарный подземный](https://redico.ru/produkciya/fire/gidrant-pozharnyy-podzemnyy/)
 
-
+Гидрант пожарный подземный. Подземная модель, колонка и соединение. Как определить форму сертификации, подготовить образцы и получить расчёт стоимости.
 
 ## [Испытание на огнестойкость строительной конструкции](https://redico.ru/produkciya/fire/ispytanie-na-ognestoykost-stroitelnoy-konstrukcii/)
 
@@ -324,7 +324,7 @@
 
 ## [Декларирование цикория и напитков на его основе](https://redico.ru/produkciya/food/cikoriy/)
 
-
+Материалы для заявки для выпуска цикория и напитков на его основе. Проверка экстракта, злаковых добавок, содержания инулина и заявлений на упаковке.
 
 ## [ТР ЕАЭС 047/2018 на алкогольную продукцию: что оформлять до 2027 года](https://redico.ru/produkciya/food/deklaraciya-tr-eaes-047-2018/)
 

@@ -2,6 +2,42 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Фиксаторы подъёмника СТО. Как проверить документы на удержание](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-fiksatorov-podemnika-sto/)
+
+Проверьте предусмотренные функции фиксаторов и их размыкания. В протоколе укажите конструкцию подъёмника, состояние и наблюдаемую работу устройств.
+
+## [Проверка форматов бумаги по ГОСТ 9327-60](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-formatov-bumagi-gost-9327-60/)
+
+Для проверки формата нужны оба размера после обрезки. По совпадению одной стороны или общей площади нельзя подтвердить геометрию листа.
+
+## [Проверка геометрической точности станка по ГОСТ Р ИСО 230-1-2010](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-geometricheskoy-tochnosti-stanka-gost-r-iso-230-1-2010/)
+
+Для геометрической проверки укажите ось, рабочий диапазон и базу измерений. Сравнение только предельных значений может скрыть локальное отклонение.
+
+## [Проверка герметичности упаковки по ГОСТ 34760-2021](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-germetichnosti-upakovki-gost-34760-2021/)
+
+При согласовании проверки различайте обнаружение утечки и оценку способности упаковки выдерживать давление. Укажите, какое из двух свойств заявлено.
+
+## [Проверка характеристик пылесоса по ГОСТ 10280-83](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-harakteristik-pylesosa-gost-10280-83/)
+
+Мощность, потребляемая от сети, сама по себе не характеризует качество уборки. Запрашивайте результаты с указанием насадки и покрытия.
+
+## [Как проверить идентификационное заключение ФСТЭК по номеру и подписи](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-identifikacionnogo-zaklyucheniya-fstek/)
+
+Проверьте три вещи. Установите составителя по исходному документу и реквизитам, проверьте подпись, затем сравните объём вывода с моделью и операцией. Если получить подтверждение происхождения не удаётся, запросите исходный экземпляр у составителя.
+
+## [Проверка качества швейных изделий по ГОСТ 4103-82](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-kachestva-shveynyh-izdeliy-gost-4103-82/)
+
+Укажите конкретный участок дефекта пошива и обозначьте линию измерения. Для асимметричной модели приложите согласованный рисунок.
+
+## [Крепление кнопок на детской одежде. Что указать в протоколе](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-krepleniya-knopok-detskaya-odezhda/)
+
+Для каждого варианта укажите место, материал кнопки, строение ткани и усиление. Метод и критерии выбирают по области требований и фактической конструкции.
+
+## [Проверка круговой траектории станка по ГОСТ 30544-97](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-krugovoy-traektorii-stanka-gost-30544-97/)
+
+Приложите исходную диаграмму для каждой плоскости. При сравнении круговых траекторий проверьте радиус, направление движения и заданную скорость.
+
 ## [Проверка макета маркировки перед печатью: заказать экспертизу этикетки](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-maketa-markirovki-pered-pechatyu/)
 
 Проверку макета маркировки заказывают до печати тиража, чтобы сопоставить сведения на этикетке с фактической продукцией, документацией и применимыми требованиями. Для расчёта передают макет в реальном размере, описание товара, варианты исполнения, данные участников и подтверждающие документы.…
@@ -244,11 +280,11 @@
 
 ## [Бытовая техника и электроника](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-bytovaya-tehnika-i-elektronika/)
 
-
+Бытовая техника и электроника. С чего начать подбор документов на серию бытовой техники?
 
 ## [Чистые и фармацевтические производства](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-chistye-i-farmacevticheskie-proizvodstva/)
 
-
+Раздел «Чистые и фармацевтические производства»: 10 пошаговых разборов — какие документы нужны, кто их оформляет, какие испытания и сроки, что проверяет таможня и Росаккредитация.
 
 ## [Детские товары](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-detskie-tovary/)
 
@@ -256,11 +292,11 @@
 
 ## [Документы и процедуры](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-dokumenty-i-procedury/)
 
-
+Как устроены сертификат, декларация, СГР, отказное письмо и отрицательное решение: схемы, сроки, реестры, приостановка и прекращение документов, роли заявителя и органа.
 
 ## [Экспорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-eksport/)
 
-
+Документы для экспорта из России: сертификаты происхождения, требования стран назначения, СТ-1, экспортный контроль, сертификация для зарубежных рынков.
 
 ## [Электроника и связь](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-elektronika-i-svyaz/)
 
@@ -268,7 +304,7 @@
 
 ## [Электротехника и энергетика](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-elektrotehnika-i-energetika/)
 
-
+Электротехника и энергетика. Какое напряжение сопоставлять с ТР ТС 004/2011? Выпишите для каждого изделия вход, выход и назначение.
 
 ## [ГОСТ Р и добровольная сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-gost-r-i-dobrovolnaya-sertifikaciya/)
 
@@ -276,7 +312,7 @@
 
 ## [Химия и опасные грузы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-himiya-i-opasnye-gruzy/)
 
-
+Документы на химическую продукцию: паспорт безопасности, СГР, ТР ЕАЭС 041, бытовая химия, лакокрасочные материалы, перевозка опасных грузов.
 
 ## [Импорт из Китая](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-import-iz-kitaya/)
 
@@ -284,19 +320,19 @@
 
 ## [Импорт по странам](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-import-po-stranam/)
 
-
+Ввоз товаров из Китая, стран ЕАЭС, Узбекистана, Вьетнама, Индии, Кореи и через ОАЭ: документы о соответствии, страна происхождения, преференции и таможня.
 
 ## [Испытания и лаборатории](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-ispytaniya-i-laboratorii/)
 
-
+Испытания для сертификации: протоколы, отбор образцов, аккредитованные лаборатории, программы испытаний, сроки и стоимость, проблемы с образцами.
 
 ## [Испытательное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-ispytatelnoe-oborudovanie/)
 
-
+Испытательное оборудование. Как назначение прибора влияет на перечень требований? Покажите паспорт, метод работы, диапазон режимов и тип выходного сигнала.
 
 ## [Косметика, санитария, медицина](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-kosmetika-sanitariya-medicina/)
 
-
+Как различить косметический уход, обеззараживание и медицинское применение. Сравнение на примере салфеток, гелей и средств для салонных процедур.
 
 ## [Лазерное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-lazernoe-oborudovanie/)
 
@@ -304,7 +340,7 @@
 
 ## [Лёгкая промышленность и текстиль](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-legkaya-promyshlennost-i-tekstil/)
 
-
+Документы на одежду, обувь, текстиль и кожгалантерею: ТР ТС 017, 019, слои изделий, сертификат и декларация, маркировка «Честный знак».
 
 ## [Маркетплейсы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-marketpleysy/)
 
@@ -312,15 +348,15 @@
 
 ## [Маркировка и этикетка](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-markirovka-i-etiketka/)
 
-
+Маркировка продукции: знак ЕАС, требования к этикетке по техрегламентам, русский язык, маркировка до ввоза, «Честный знак».
 
 ## [Машины и оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-mashiny-i-oborudovanie/)
 
-
+Машины и оборудование. Как выбрать сертификат или декларацию по приложению 3? Покажите компоновку, приводы, защитные устройства, режимы работы и границы поставки.
 
 ## [Мебель](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-mebel/)
 
-
+Документы на мебель: ТР ТС 025, детская мебель, офисная и мягкая мебель, испытания на выделение формальдегида, декларация и сертификат.
 
 ## [Металлы, сырьё, материалы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-metally-syre-materialy/)
 
@@ -332,15 +368,15 @@
 
 ## [Оборудование аккумуляторных производств](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-akkumulyatornyh-proizvodstv/)
 
-
+Оборудование аккумуляторных производств. Когда проверяют линию целиком, а когда отдельные машины?
 
 ## [Оборудование и промышленность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-i-promyshlennost/)
 
-
+Оборудование и промышленность. Как выбрать сертификат или декларацию по приложению 3?
 
 ## [Оборудование переработки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-pererabotki/)
 
-
+Оборудование переработки. Как определить позицию машины по выполняемой операции? Опишите сырьё и результат обработки, способ загрузки и выгрузки.
 
 ## [Оборудование пищевых производств](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-pischevyh-proizvodstv/)
 
@@ -348,7 +384,7 @@
 
 ## [Оборудование производства электроники](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-proizvodstva-elektroniki/)
 
-
+Оборудование производства электроники. Когда проверяют линию целиком, а когда отдельные машины?
 
 ## [Ответственность и проверки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-otvetstvennost-i-proverki/)
 
@@ -364,40 +400,4 @@
 
 ## [Пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pozharnaya-bezopasnost/)
 
-
-
-## [Решение проблем](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-reshenie-problem/)
-
-
-
-## [Роботы и автоматизация](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-roboty-i-avtomatizaciya/)
-
-
-
-## [Санитарные документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-sanitarnye-dokumenty/)
-
-
-
-## [Сельское хозяйство и корма](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-selskoe-hozyaystvo-i-korma/)
-
-
-
-## [Сертификация по видам продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-sertifikaciya-po-vidam-produkcii/)
-
-
-
-## [Шифровальные средства и экспортный контроль](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-shifrovalnye-sredstva-i-eksportnyy-kontrol/)
-
-
-
-## [Складское оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-skladskoe-oborudovanie/)
-
-
-
-## [Средства защиты и охрана труда](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-sredstva-zaschity-i-ohrana-truda/)
-
-
-
-## [Строительство и отделка](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-stroitelstvo-i-otdelka/)
-
-
+Сертификаты пожарной безопасности: ТР ЕАЭС 043, ФЗ 123, огнетушители, пожарная техника, кабели, отделочные материалы, испытания на горючесть.

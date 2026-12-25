@@ -140,7 +140,7 @@
 
 ## [Генераторы](https://redico.ru/produkciya/equip/generatory/)
 
-
+Как отличить электрический генератор от генераторной установки. Проверка привода, кода ТН ВЭД, состава поставки и формы подтверждения соответствия.
 
 ## [Декларация на гидравлические насосы по ТР ТС 010/2011](https://redico.ru/produkciya/equip/gidravlicheskie-nasosy/)
 
@@ -156,7 +156,7 @@
 
 ## [Хлебопекарное оборудование](https://redico.ru/produkciya/equip/hlebopekarnoe-oborudovanie/)
 
-
+Хлебопекарное оборудование. Как меняется оформление для пекарни и хлебозавода? Приложите данные о вместимости дежи или камеры, рабочей температуре и способе загрузки.
 
 ## [Холодильное оборудование](https://redico.ru/produkciya/equip/holodilnoe-oborudovanie/)
 
@@ -352,7 +352,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/equip/parogeneratory/)
 
-
+Парогенераторы. Нужна ли сертификация на всю машину, если сосуд уже оценён? Приложите чертёж с границами полостей и данными о средах.
 
 ## [Сертификация пароконвектоматов](https://redico.ru/produkciya/equip/parokonvektomaty/)
 
@@ -388,7 +388,7 @@
 
 ## [Промышленный ИБП](https://redico.ru/produkciya/equip/promyshlennye-ibp/)
 
-
+Подтверждение соответствия промышленных ИБП. Сопоставьте мощность и схему подключения ИБП с нагрузкой линии.
 
 ## [Промышленные измерительные приборы](https://redico.ru/produkciya/equip/promyshlennye-izmeritelnye-pribory/)
 

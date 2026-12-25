@@ -1,14 +1,14 @@
 {
-  "total": 8473,
-  "summaries": 8262,
-  "missing_summaries": 211,
-  "coverage_percent": 97.51,
+  "total": 8486,
+  "summaries": 8452,
+  "missing_summaries": 34,
+  "coverage_percent": 99.6,
   "sections": {
     "blog": 14,
-    "enciklopediya-sertifikacii-produkcii": 6182,
+    "enciklopediya-sertifikacii-produkcii": 6194,
     "forms": 9,
     "guides": 61,
-    "produkciya": 2177,
+    "produkciya": 2178,
     "regions": 14,
     "resources": 10,
     "tests": 5,
@@ -22,10 +22,10 @@
       "coverage_percent": 100.0
     },
     "enciklopediya-sertifikacii-produkcii": {
-      "total": 6182,
-      "summaries": 6111,
-      "missing_summaries": 71,
-      "coverage_percent": 98.85
+      "total": 6194,
+      "summaries": 6170,
+      "missing_summaries": 24,
+      "coverage_percent": 99.61
     },
     "forms": {
       "total": 9,
@@ -35,27 +35,27 @@
     },
     "guides": {
       "total": 61,
-      "summaries": 45,
-      "missing_summaries": 16,
-      "coverage_percent": 73.77
+      "summaries": 54,
+      "missing_summaries": 7,
+      "coverage_percent": 88.52
     },
     "produkciya": {
-      "total": 2177,
-      "summaries": 2072,
-      "missing_summaries": 105,
-      "coverage_percent": 95.18
+      "total": 2178,
+      "summaries": 2178,
+      "missing_summaries": 0,
+      "coverage_percent": 100.0
     },
     "regions": {
       "total": 14,
-      "summaries": 0,
-      "missing_summaries": 14,
-      "coverage_percent": 0.0
+      "summaries": 13,
+      "missing_summaries": 1,
+      "coverage_percent": 92.86
     },
     "resources": {
       "total": 10,
-      "summaries": 5,
-      "missing_summaries": 5,
-      "coverage_percent": 50.0
+      "summaries": 8,
+      "missing_summaries": 2,
+      "coverage_percent": 80.0
     },
     "tests": {
       "total": 5,
@@ -72,11 +72,11 @@
   },
   "summary_sources": {
     "page_excerpt": 31,
-    "page_metadata": 1147,
-    "page_schema": 90,
+    "page_metadata": 1321,
+    "page_schema": 94,
     "previous": 3262,
     "product_snapshot": 763,
-    "public_feed": 2969
+    "public_feed": 2981
   },
   "source": "https://redico.ru/llms-full.txt"
 }

@@ -124,7 +124,7 @@
 
 ## [Мука пшеничная](https://redico.ru/produkciya/food/muka-pshenichnaya/)
 
-
+Пшеничная мука: декларация по ТР ТС 021, отличие от зерна по ТР ТС 015, сорт, помол, сырьё, испытания и маркировка.
 
 ## [О продукции](https://redico.ru/produkciya/food/myasnaya-produkciya/)
 
@@ -148,7 +148,7 @@
 
 ## [Пищевые добавки и ароматизаторы](https://redico.ru/produkciya/food/pischevye-dobavki-i-aromatizatory/)
 
-
+Декларация или СГР на пищевые добавки и ароматизаторы по ТР ТС 029/2012. Определим форму оценки по составу, назначению и технологической функции.
 
 ## [Замороженные хлебобулочные полуфабрикаты](https://redico.ru/produkciya/food/polufabrikaty-hlebobulochnye-zamorozhennye/)
 
@@ -156,7 +156,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/food/polufabrikaty-i-gotovye-blyuda/)
 
-
+Полуфабрикаты и готовые блюда: как выбрать регламент для готового блюда. ТР ТС 021 и 022, профильные требования по составу. Оценка соответствия и маркировка.
 
 ## [Декларирование попкорна](https://redico.ru/produkciya/food/popkorn/)
 
@@ -240,7 +240,7 @@
 
 ## [О продукции](https://redico.ru/produkciya/food/specii-i-pischevye-dobavki/)
 
-
+Специи и пищевые добавки: разграничение обычной пищевой продукции и технологических ингредиентов, форма оценки и маркировка.
 
 ## [О продукции](https://redico.ru/produkciya/food/syr-gauda/)
 
@@ -354,7 +354,7 @@
 
 Френч-пресс: декларация ГОСТ Р (ПП РФ 2425). Срок — 10 рабочих дней, стоимость от 23 900 ₽. Состав заявки и расчёт по описанию товара.
 
-## [Посуда из нержавеющей стали](https://redico.ru/produkciya/gostr/kastryulya-iz-nerzhaveyuschey-stali/)
+## [Документы на посуду из нержавеющей стали](https://redico.ru/produkciya/gostr/kastryulya-iz-nerzhaveyuschey-stali/)
 
 Кастрюля из нержавеющей стали: декларация ГОСТ Р (ПП РФ 2425). Срок — 10 рабочих дней, стоимость 24 500 ₽. Состав заявки и расчёт по описанию товара.
 
@@ -384,7 +384,7 @@
 
 ## [никель-кадмиевых батарей](https://redico.ru/produkciya/gostr/schelochnoy-nikel-kadmievyy-akkumulyator/)
 
-
+Для проверки щелочного аккумулятора Ni-Cd пришлите фото маркировки и паспорт. Уточните, идёт ли речь об отдельном элементе или батарее.
 
 ## [Сертификат ГОСТ Р (ПП РФ 2425) на продукцию из перечней ПП РФ № 2425](https://redico.ru/produkciya/gostr/sertifikat-gost-r-pp-rf-2425/)
 
