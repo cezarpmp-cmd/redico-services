@@ -2,6 +2,7 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [ТН ВЭД группа 40: резина и резиновые изделия — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-40-chto-sertificiruetsya/)
 - [ТН ВЭД группы 02–04: мясо, рыба, молочная продукция — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-02-04-chto-sertificiruetsya/)
 - [ТН ВЭД группы 19–21: кондитерские и переработанные продукты — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-19-21-chto-sertificiruetsya/)
 - [ТР ЕАЭС 040/2016 «О безопасности рыбы и рыбной продукции»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-040-obzor/)
@@ -133,6 +134,7 @@
 - [Часы с проекцией — сертификация, испытания и сроки](https://redico.ru/produkciya/home/chasy-s-proekciey/)
 - [Чеквейеры — сертификат или декларация](https://redico.ru/produkciya/equip/chekveyery/)
 - [Чехлы для мангала — требования к текстильному изделию](https://redico.ru/produkciya/home/chehly-dlya-mangala/)
+- [Что потребуется для ввоза и продажи живой рыбы, раков, устриц и мидий](https://redico.ru/enciklopediya-sertifikacii-produkcii/zhivaya-ryba-raki-ustricy-vvoz/)
 - [Что проверить, если знак ЕАС есть только на блоке питания?](https://redico.ru/enciklopediya-sertifikacii-produkcii/eac-tolko-na-bloke-pitaniya/)
 - [Шарики тапиоки для бабл-ти — декларация и маркировка пищевой продукции](https://redico.ru/produkciya/food/shariki-tapioki-dlya-babl-ti/)
 - [Шланг пищевой для воды — СГР и оформление](https://redico.ru/produkciya/sgr/shlang-pischevoy-dlya-vody/)
@@ -150,5 +152,3 @@
 - [Электрическая картофелечистка — сертификат и подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-kartofelechistka/)
 - [Электрическая коптильня — сертификат на бытовую модель](https://redico.ru/produkciya/elec/elektricheskaya-koptilnya/)
 - [Электрическая орешница — сертификат на прибор для печенья](https://redico.ru/produkciya/elec/elektricheskaya-oreshnica/)
-- [Электрическая пельменница — сертификат на машинку для лепки пельменей](https://redico.ru/produkciya/elec/elektricheskaya-pelmennica/)
-- [Электрическая помпа для питьевой воды — сертификат и санитарные подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-pompa-dlya-vody/)

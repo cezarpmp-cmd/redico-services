@@ -2,6 +2,7 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Сертификация школьной формы: пиджаки, брюки, сорочки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shkolnoy-formy/)
 - [Сертификация шторных тканей и текстиля для интерьера](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shtor-i-tkaney/)
 - [Сетка для кроссовок. Когда протокол на текстиль подходит для взрослой обуви](https://redico.ru/enciklopediya-sertifikacii-produkcii/setka-podkladka-krossovok-protokol/)
 - [Сигнальная одежда повышенной видимости: классы, площади материалов и сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/siz-signalnaya-odezhda/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Срок службы оборудования по ТР ТС 010: кто устанавливает и как указать в документации](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-sluzhby-oborudovaniya-tr-ts-010/)
 - [Станки](https://redico.ru/produkciya/equip/stanki/)
 - [Станки для гибки и резки арматуры: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/stanki-dlya-gibki-i-rezki-armatury-dokumenty/)
 - [Станки лазерной резки — сертификация и испытания](https://redico.ru/produkciya/equip/stanki-lazernoy-rezki/)
@@ -151,4 +152,3 @@
 - [Электрическая безопасность оборудования по ТР ТС 004/2011: требования и испытания](https://redico.ru/blog/material/%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2/)
 - [Электрические испытания: безопасность, изоляция, электромагнитная совместимость](https://redico.ru/enciklopediya-sertifikacii-produkcii/elektricheskie-ispytaniya/)
 - [Электрические свойства изоляционных жидкостей по ГОСТ 6581-75](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-6581-75-elektricheskie-svoystva-izolyacionnyh-zhidkostey/)
-- [Электрические узлы и оборудование](https://redico.ru/produkciya/equip/nizkovoltnoe-oborudovanie-i-ems/)

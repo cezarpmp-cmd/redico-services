@@ -2,7 +2,6 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
-- [Сертификат на детскую обувь по ТР ТС 007/2011: какие образцы проверяют](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obuv-detskaya/)
 - [Сертификат на заводные игрушки с пружинным механизмом](https://redico.ru/produkciya/kids/zavodnye-igrushki-s-pruzhinnym-mehanizmom/)
 - [Сертификат на игральные карты и карты таро: документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-igralnyh-kart/)
 - [Сертификат на игрушечные музыкальные устройства](https://redico.ru/produkciya/kids/igrushechnye-muzykalnye-ustroystva/)
@@ -67,12 +66,14 @@
 - [Сертификация карманных электронных игр для детей](https://redico.ru/produkciya/kids/karmannye-elektronnye-igry-dlya-detey/)
 - [Сертификация карнавальных костюмов и масок](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-karnavalnye-kostyumy-i-maski/)
 - [Сертификация кожаной одежды](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kozhanoy-odezhdy/)
+- [Сертификация кремов и уходовой косметики](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kremov/)
 - [Сертификация кроссовок и кед для взрослых и детей](https://redico.ru/enciklopediya-sertifikacii-produkcii/krossovki-i-kedy-dokumenty/)
 - [Сертификация кукол и транспортных игрушек](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-kukly-i-transportnye-igrushki/)
 - [Сертификация купальных изделий по ТР ТС 017: купальники, плавки, пляжная одежда](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-kupalnye-izdeliya/)
 - [Сертификация литых металлических мини-моделей для детской игры](https://redico.ru/produkciya/kids/litye-metallicheskie-igrovye-mini-modeli/)
 - [Сертификация матрасов: бытовые и детские](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-matrasov/)
 - [Сертификация музыкальных игрушек и отличие от настоящих инструментов](https://redico.ru/enciklopediya-sertifikacii-produkcii/muzykalnye-igrushki-ili-instrumenty/)
+- [Сертификация мыла — декларация на туалетное мыло](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-myla/)
 - [Сертификация мягких игрушек](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-myagkih-igrushek/)
 - [Сертификация мягконабивных игрушек по ТР ТС 008](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-myagkonabivnye-igrushki/)
 - [Сертификация наборов для сборки масштабных моделей](https://redico.ru/produkciya/kids/nabory-dlya-sborki-masshtabnyh-modeley/)
@@ -151,4 +152,3 @@
 - [ТН ВЭД группа 39: пластмассы и изделия из них — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-39-chto-sertificiruetsya/)
 - [ТН ВЭД группа 40: резина и резиновые изделия — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-40-chto-sertificiruetsya/)
 - [ТН ВЭД группа 48: бумага и картон — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-48-chto-sertificiruetsya/)
-- [ТН ВЭД группа 63: готовые текстильные изделия — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-63-tekstilnye-izdeliya/)

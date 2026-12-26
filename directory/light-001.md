@@ -99,6 +99,7 @@
 - [Детские манежи: как проверить функцию сна, зазоры и складные фиксаторы](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-manezhi-dokumenty/)
 - [Детские пижамы от двух до пяти лет. Почему одной формы оценки недостаточно](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskaya-pizhama-ot-dvuh-do-pyati-let-dokumenty/)
 - [Детские текстильные кеды: носочная часть и окантовка](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-tekstilnye-kedy-nosok-i-kromka/)
+- [Детские товары](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-detskie-tovary/)
 - [Детские товары и игрушки](https://redico.ru/produkciya/kids/)
 - [Детские угги. Как описать овчину, искусственный мех и вкладную стельку](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-uggi-materialy/)
 - [Детские шкафы и шкафчики](https://redico.ru/produkciya/kids/detskie-shkafy/)
@@ -151,4 +152,3 @@
 - [Испытания детских аквашуз, пляжной обуви и обуви для бассейна](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-akvashuz-i-plyazhnoy-obuvi/)
 - [Испытания детских грубошерстных валенок по ТР ТС 007/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-grubosherstnyh-valenok/)
 - [Испытания детских изделий из натурального меха по ТР ТС 007/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-izdeliy-iz-naturalnogo-meha/)
-- [Испытания детских носовых платков и купальных простыней](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-nosovyh-platkov-i-kupalnyh-prostyney/)

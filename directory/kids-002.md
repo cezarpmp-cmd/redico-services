@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Декларация на меламиновую посуду, испытания и ограничения](https://redico.ru/produkciya/home/melaminovaya-posuda/)
 - [Декларация на печатные детские журналы](https://redico.ru/produkciya/kids/zhurnaly-detskie-pechatnye/)
 - [Декларация на печатные детские кроссворды и головоломки](https://redico.ru/produkciya/kids/krossvordy-i-golovolomki-pechatnye-detskie/)
 - [Декларация на печатные детские раскраски](https://redico.ru/produkciya/kids/raskraski-detskie-pechatnye/)
@@ -151,4 +152,3 @@
 - [Детский пазл-коврик — сертификат и оформление](https://redico.ru/produkciya/light/detskiy-pazl-kovrik/)
 - [Детский паровозик-аттракцион: форма подтверждения, класс риска и документы по ТР ЕАЭС 038](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-038-attrakcion-parovozik/)
 - [Детский письменный и растущий стол](https://redico.ru/produkciya/kids/detskie-stoly/)
-- [Детский планшет и обучающий гаджет: игрушка по ТР ТС 008 или электроника](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskiy-planshet-i-obuchayushchiy-gadzhet-igrushka-ili-elektronika/)

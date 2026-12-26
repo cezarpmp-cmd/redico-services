@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Детский планшет и обучающий гаджет: игрушка по ТР ТС 008 или электроника](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskiy-planshet-i-obuchayushchiy-gadzhet-igrushka-ili-elektronika/)
 - [Детский планшет — сертификация](https://redico.ru/produkciya/elec/detskiy-planshet/)
 - [Детский плед](https://redico.ru/produkciya/light/detskiy-pled/)
 - [Детский спортивный инвентарь — как отличить игрушку от игрового оборудования](https://redico.ru/produkciya/kids/detskiy-sportinventar/)
@@ -53,7 +54,6 @@
 - [Документы на зубные щётки: декларация, СГР и требования к электрическим моделям](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-zubnyh-shchetok/)
 - [Документы на игрушки для маркетплейсов: сертификат и проверки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-igrushek-dlya-marketpleysov/)
 - [Документы на когтеточки и игровые комплексы для кошек](https://redico.ru/enciklopediya-sertifikacii-produkcii/kogtetochki-i-igrovye-kompleksy-dlya-koshek-dokumenty/)
-- [Документы на кремы и уходовую косметику](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kremov/)
 - [Документы на мебель для банков, финансовых учреждений и почты по ТР ТС 025/2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-mebel-dlya-bankov-i-pochty/)
 - [Документы на мебель для маркетплейсов: что нужно продавцу](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-mebeli-dlya-marketpleysov/)
 - [Документы на мебель: бытовая, детская и учебная](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-mebeli/)
@@ -69,8 +69,9 @@
 - [Документы на соки, нектары и морсы по ТР ТС 023/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-soki/)
 - [Документы на солнцезащитные очки. Как проверить партию и светофильтры](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-solncezashchitnye-ochki/)
 - [Документы на спорттовары для маркетплейсов: тренажёры и инвентарь](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sportivnyh-tovarov-dlya-marketpleysov/)
+- [Документы на средства для волос по ТР ТС 009/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-sredstva-dlya-volos/)
 - [Документы на стерилизаторы бутылочек и подогреватели детского питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sterilizatorov-butylochek/)
-- [Документы на шампуни: что требуется для продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shampuney/)
+- [Документы на шампунь: декларация и СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shampuney/)
 - [Документы на школьный дневник и взрослый ежедневник: когда нужна декларация, а когда нет](https://redico.ru/enciklopediya-sertifikacii-produkcii/dnevniki-ezhednevniki-i-bloknoty-dokumenty/)
 - [Документы, стоимость и сроки оформления](https://redico.ru/produkciya/kids/dokumenty-i-ceny/)
 - [Домашний текстиль: постельное бельё, полотенца, скатерти](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tekstilya-dlya-doma/)
@@ -151,4 +152,3 @@
 - [Испытания заводных игрушек — доступность механизма](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-zavodnyh-igrushek/)
 - [Испытания игрушек для ванны — прочность вставок](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushek-dlya-vanny/)
 - [Испытания игрушек на батарейках — доступ к батарейному отсеку](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushek-na-batareykah/)
-- [Испытания игрушек на воспламеняемость по ТР ТС 008/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushek-na-vosplamenyaemost/)

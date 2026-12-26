@@ -2,6 +2,8 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Промышленные УФ-реакторы для воды: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-promyshlennye-uf-reaktory-vody/)
+- [Промышленные литиевые АКБ](https://redico.ru/produkciya/gostr/akkumulyator-litiy-ionnyy-promyshlennyy/)
 - [Промышленные манометры →](https://redico.ru/produkciya/equip/promyshlennye-manometry/)
 - [Промышленные приборы и дозаторы: утверждение типа СИ, поверка и документы по техническим регламентам](https://redico.ru/enciklopediya-sertifikacii-produkcii/promyshlennye-pribory-dozatory-utverzhdenie-tipa/)
 - [Проточный водонагреватель](https://redico.ru/produkciya/elec/protochnyy-vodonagrevatel/)
@@ -150,5 +152,3 @@
 - [Сертификация электрических чайников для дома →](https://redico.ru/produkciya/elec/elektricheskie-chayniki/)
 - [Сертификация электронагревательного инструмента по ТР ТС 004 и 020](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektronagrevatelnogo-instrumenta/)
 - [Сертификация электроники: как проверить питание, радиомодули и комплект](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektroniki/)
-- [Сертификация электротехники: набор регламентов, схемы, испытания и навигатор по видам оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektrotehniki/)
-- [Сертификация ярусных печей](https://redico.ru/produkciya/equip/yarusnaya-pech/)

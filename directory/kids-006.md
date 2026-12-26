@@ -24,7 +24,6 @@
 - [Подтверждение соответствия детской одежды и белья: формы по ТР ТС 007 и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-detskaya-odezhda/)
 - [Подтверждение соответствия мебели для сидения](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-025-mebel-dlya-sideniya/)
 - [Подтверждение соответствия средств для бритья](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-sredstva-dlya-britya/)
-- [Подтверждение соответствия средств для волос: шампуни, краски, укладка и завивка](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-sredstva-dlya-volos/)
 - [Подушка детская — декларация ТР ТС 007/2011 и испытания](https://redico.ru/produkciya/kids/podushka-detskaya/)
 - [Поильники](https://redico.ru/produkciya/kids/poilnik-detskiy/)
 - [Ползунки детские — сертификация и оформление](https://redico.ru/produkciya/kids/polzunki-detskie/)
@@ -152,3 +151,4 @@
 - [Сертификат на детское автокресло группы 0+/1](https://redico.ru/produkciya/kids/avtokreslo-detskoe-gruppy-0-1/)
 - [Сертификат на детское постельное бельё по ТР ТС 007/2011](https://redico.ru/produkciya/light/detskoe-postelnoe-bele/)
 - [Сертификат на детскую карточную настольную игру](https://redico.ru/produkciya/kids/kartochnaya-nastolnaya-igra/)
+- [Сертификат на детскую обувь по ТР ТС 007/2011: какие образцы проверяют](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-obuv-detskaya/)

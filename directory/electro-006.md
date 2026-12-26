@@ -2,6 +2,8 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Электрические котлы и обогреватели для животноводства](https://redico.ru/produkciya/equip/elektricheskie-kotly-i-obogrevateli-dlya-zhivotnovodstva/)
+- [Электрические мельницы для соли и перца — сертификат, декларация и испытания](https://redico.ru/produkciya/elec/elektricheskie-melnicy-dlya-soli-i-perca/)
 - [Электрические ножи, ломтерезки, шинковки, ножеточки и мороженицы: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-nozhi-lomterezki-nozhetochki-morozhenicy/)
 - [Электрические ножницы по металлу с ручным управлением](https://redico.ru/produkciya/tools/elektronozhnicy-po-metallu/)
 - [Электрические обогреватели: какие защитные устройства проверяют при испытаниях](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-obogrevateley/)

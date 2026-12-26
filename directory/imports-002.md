@@ -103,6 +103,7 @@
 - [Временный ввоз РЭС и ВЧУ](https://redico.ru/enciklopediya-sertifikacii-produkcii/vremennyy-vvoz-res-i-vchu/)
 - [Временный ввоз товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/vremennyy-vvoz-tovarov/)
 - [Все категории продукции](https://redico.ru/produkciya/)
+- [Все партнёры REDICO](https://redico.ru/partnyory/)
 - [Все услуги](https://redico.ru/uslugi/)
 - [Вулканизатор — сертификат и оформление](https://redico.ru/produkciya/equip/vulkanizator/)
 - [Вулканизаторы — сертификат и оформление](https://redico.ru/produkciya/equip/vulkanizatory/)
@@ -151,4 +152,3 @@
 - [Графический планшет с Bluetooth — сертификация при ввозе](https://redico.ru/produkciya/notif/graficheskiy-planshet-s-bluetooth/)
 - [Графический планшет — сертификация, условия и оформление](https://redico.ru/produkciya/elec/graficheskiy-planshet/)
 - [Гриндер для когтей собак и кошек — сертификация для продажи и ввоза](https://redico.ru/produkciya/elec/grinder-dlya-kogtey/)
-- [Громкоговоритель потолочный для СОУЭ — сертификат и оформление](https://redico.ru/produkciya/fire/gromkogovoritel-potolochnyy-dlya-soue/)

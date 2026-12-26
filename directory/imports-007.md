@@ -2,6 +2,10 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Платье вязаное — декларация и оформление](https://redico.ru/produkciya/light/plate-vyazanoe/)
+- [Платье коктейльное — декларация ТР ТС 017/2011](https://redico.ru/produkciya/light/plate-kokteylnoe/)
+- [Платье рубашечное — декларация и оформление](https://redico.ru/produkciya/light/plate-rubashechnoe/)
+- [Платье свадебное — декларация и оформление](https://redico.ru/produkciya/light/plate-svadebnoe/)
 - [Платье трикотажное — декларация и оформление](https://redico.ru/produkciya/light/plate-trikotazhnoe/)
 - [Платья, юбки и блузки: какая декларация нужна, как сгруппировать коллекцию и что указать на маркетплейсе](https://redico.ru/enciklopediya-sertifikacii-produkcii/platya-yubki-i-bluzki-dokumenty/)
 - [Плащи — декларация и оформление](https://redico.ru/produkciya/light/plaschi/)
@@ -132,6 +136,7 @@
 - [Ретро-консоль — сертификация, условия и оформление](https://redico.ru/produkciya/elec/retro-konsol/)
 - [Речевой информатор системы оповещения — сертификат и оформление](https://redico.ru/produkciya/fire/rechevoy-informator-sistemy-opovescheniya/)
 - [Решение Комиссии Таможенного союза № 299: санитарные меры](https://redico.ru/enciklopediya-sertifikacii-produkcii/npa-reshenie-299-sanitarnye-mery/)
+- [Решение проблем](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-reshenie-problem/)
 - [Реэкспорт и возврат товара: основания, возврат пошлин и комплект документов](https://redico.ru/enciklopediya-sertifikacii-produkcii/reeksport-i-vozvrat-tovara/)
 - [Ризограф — сертификация и оформление](https://redico.ru/produkciya/equip/rizograf/)
 - [Риски серого карго из Китая: конфискация, доначисления, товар без документов и ответственность покупателя](https://redico.ru/enciklopediya-sertifikacii-produkcii/riski-serogo-karg/)
@@ -147,8 +152,3 @@
 - [Рубашка джинсовая — декларация и оформление](https://redico.ru/produkciya/light/rubashka-dzhinsovaya/)
 - [Рубашка оксфорд — декларация ТР ТС 017/2011](https://redico.ru/produkciya/light/rubashka-oksford/)
 - [Рубашка с коротким рукавом — декларация и оформление](https://redico.ru/produkciya/light/rubashka-s-korotkim-rukavom/)
-- [Рубашка фланелевая — декларация и оформление](https://redico.ru/produkciya/light/rubashka-flanelevaya/)
-- [Рубашки и блузки — декларация и оформление](https://redico.ru/produkciya/light/rubashki-i-bluzki/)
-- [Рулевое колесо — сертификация и оформление](https://redico.ru/produkciya/auto/rulevoe-koleso/)
-- [Рулонный газон — посадочные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/gazon-rulonnyy/)
-- [Рыбная холодильная витрина — декларация и оформление](https://redico.ru/produkciya/equip/rybnaya-holodilnaya-vitrina/)

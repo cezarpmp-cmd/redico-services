@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Ледянка детская — сертификат и оформление](https://redico.ru/produkciya/kids/ledyanka-detskaya/)
 - [Лечебная минеральная вода: какие сведения о скважине и составе нужны для СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-mineralnaya-voda-lechebnaya/)
 - [Литые металлические мини-модели. Когда подходит код 9503 00 850 0 и нужен сертификат на игрушку](https://redico.ru/enciklopediya-sertifikacii-produkcii/litye-mini-modeli-igrushki-ili-kollekciya/)
 - [Ложки и вилки детские — сертификация по возрасту](https://redico.ru/produkciya/kids/lozhki-i-vilki-detskie/)
@@ -15,6 +16,7 @@
 - [Маркировка и оформление документов на детскую обувь](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-detskoy-obuvi/)
 - [Маркировка игрушек: обязательные сведения и предупреждения](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-igrushek/)
 - [Маркировка мебели по ТР ТС 025/2012: этикетка, упаковка и инструкция](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-mebeli-etiketka-instrukciya-tr-ts-025/)
+- [Маркировка остатков игрушек до 28 февраля 2027 года](https://redico.ru/blog/material/markirovka-ostatkov-igrushek-28-fevralya-2027/)
 - [Маска медицинская детская — сертификация и оформление](https://redico.ru/produkciya/med/maska-medicinskaya-detskaya/)
 - [Масло для детей](https://redico.ru/produkciya/cosm/maslo-detskoe/)
 - [Мастерская игровая детская — оформление и испытания](https://redico.ru/produkciya/kids/masterskaya-igrovaya-detskaya/)
@@ -103,7 +105,6 @@
 - [Нужен ли СГР игрушке или детскому изделию](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-nuzhen-li-na-igrushki/)
 - [Нужен ли сертификат на детские товары: разбор по позициям](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-detskie-tovary/)
 - [Нужен ли сертификат на игрушки, инструмент, зоотовары и праздник](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-igrushki-instrument-zootovary/)
-- [Нужен ли сертификат на косметику: декларация или СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-kosmetiku/)
 - [Нужен ли сертификат на мебель и домашний текстиль](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-mebel-i-tekstil/)
 - [Нужен ли сертификат на одежду, обувь и аксессуары](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-odezhdu-i-aksessuary/)
 - [Нужен ли сертификат на спортивные товары и инвентарь](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-sporttovary/)
@@ -143,7 +144,6 @@
 - [Пароварка-блендер для детского питания](https://redico.ru/produkciya/kids/parovarka-blender-dlya-prikorma/)
 - [Паровозик игрушечный — оформление и испытания](https://redico.ru/produkciya/kids/parovozik-igrushechnyy/)
 - [Парты и стулья детские — сертификат и оформление](https://redico.ru/produkciya/kids/party-i-stulya-detskie/)
-- [Парфюмерия: как сверить состав отдушки, аллергены и этикетку](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-parfyumerii/)
 - [Пелёнки впитывающие одноразовые — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/pelenki-vpityvayuschie-odnorazovye/)
 - [Пелёнки детские — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/pelenki-detskie/)
 - [Пелёнки фланелевые — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/pelenki-flanelevye/)

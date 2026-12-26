@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Извещатель пожарный тепловой максимальный — сертификация и оформление](https://redico.ru/produkciya/fire/izveschatel-pozharnyy-teplovoy-maksimalnyy/)
 - [Изготовитель, импортёр и организация для претензий на этикетке: кого указывать](https://redico.ru/enciklopediya-sertifikacii-produkcii/izgotovitel-importer-i-organizaciya-dlya-pretenziy-na-etiketke/)
 - [Изделия из морских животных: запреты на перемещение](https://redico.ru/enciklopediya-sertifikacii-produkcii/izdeliya-iz-ohranyaemyh-morskih-zhivotnyh/)
 - [Изделия хозяйственно-бытового назначения: указатель по документам](https://redico.ru/enciklopediya-sertifikacii-produkcii/hozbytovye-izdeliya-ukazatel/)
@@ -12,7 +13,7 @@
 - [Импорт РЭС и ВЧУ: лицензия Минпромторга и как её получить](https://redico.ru/enciklopediya-sertifikacii-produkcii/licenziya-minpromtorga-na-res/)
 - [Импорт игрушек в 2027 году. Какие остатки сырья допустимы с 27 марта](https://redico.ru/enciklopediya-sertifikacii-produkcii/import-igrushek-materialy-2027/)
 - [Импорт из Китая](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-import-iz-kitaya/)
-- [Импорт косметики: уполномоченное лицо, документы, таможня](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-import-kosmetiki/)
+- [Импорт косметики — документы по ТР ТС 009/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-import-kosmetiki/)
 - [Импорт оборудования под давлением: документы EN и ТР ТС 032/2013](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-032-import-i-dokumentaciya-en/)
 - [Импорт пива в Россию из ЕАЭС и третьих стран](https://redico.ru/enciklopediya-sertifikacii-produkcii/import-piva-markirovka-eaes-treti-strany/)
 - [Импорт по странам](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-import-po-stranam/)
@@ -151,4 +152,3 @@
 - [Костюм брючный женский — декларация и оформление](https://redico.ru/produkciya/light/kostyum-bryuchnyy-zhenskiy/)
 - [Костюм вельветовый — декларация и оформление](https://redico.ru/produkciya/light/kostyum-velvetovyy/)
 - [Костюм деловой — декларация и оформление](https://redico.ru/produkciya/light/kostyum-delovoy/)
-- [Костюм льняной — декларация и оформление](https://redico.ru/produkciya/light/kostyum-lnyanoy/)

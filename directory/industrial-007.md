@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Электрические узлы и оборудование](https://redico.ru/produkciya/equip/nizkovoltnoe-oborudovanie-i-ems/)
 - [Электрический конвектор](https://redico.ru/produkciya/elec/elektricheskiy-konvektor/)
 - [Электроизоляционные материалы: документы и классы нагревостойкости](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektroizolyacionnyh-materialov/)
 - [Электромеханический замок — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/elektromehanicheskiy-zamok/)

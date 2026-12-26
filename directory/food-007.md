@@ -10,6 +10,7 @@
 - [Сертификация весовых дозаторов](https://redico.ru/produkciya/equip/vesovoy-dozator/)
 - [Сертификация вычислительной, офисной и аудиовидеотехники](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-it-i-audiovideotehnika/)
 - [Сертификация газовой плиты с электророзжигом — подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/plita-gazovaya-s-elektrorozzhigom/)
+- [Сертификация гирлянд: ТР ТС 004/020 и электробезопасность](https://redico.ru/blog/material/sertifikaciya-girlyand-tr-ts-004-020-bezopasnost/)
 - [Сертификация датчиков и промышленной автоматики](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-datchikov-i-avtomatiki/)
 - [Сертификация детских электронных викторин с автономным блоком](https://redico.ru/produkciya/kids/elektronnye-viktoriny-s-avtonomnym-blokom/)
 - [Сертификация дронов и БПЛА для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-dronov/)
@@ -151,4 +152,3 @@
 - [ТВ-приставки, Android TV Box и медиаплееры: сертификат, РЭС и нотификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tv-pristavki-android-tv-box-i-mediapleery-dokumenty/)
 - [ТН ВЭД 8509 и 8516: какие бытовые приборы входят в перечень ПП № 2425, а какие нет](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-8509-8516-bytovye-pribory-v-perechne-pp-2425/)
 - [ТН ВЭД группа 32: краски, лаки и красители — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-32-chto-sertificiruetsya/)
-- [ТН ВЭД группа 40: резина и резиновые изделия — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-40-chto-sertificiruetsya/)

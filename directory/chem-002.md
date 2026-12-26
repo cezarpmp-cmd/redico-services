@@ -53,6 +53,7 @@
 - [ТР ЕАЭС 041/2017 о безопасности химической продукции: статус и подготовка к запуску](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-obzor/)
 - [ТР ЕАЭС 041: химическая продукция, классификация и паспорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-himicheskaya-produkciya/)
 - [ТР ЕАЭС 053/2026 о безопасности лакокрасочных материалов: что регулирует и когда применяется](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-053-obzor/)
+- [ТР ЕАЭС 054/2026: бытовая химия и моющие средства с 2032 года](https://redico.ru/blog/material/tr-eaes-054-2026-bytovaya-himiya-moyushchie-sredstva/)
 - [ТР ТС 024/2011 «Технический регламент на масложировую продукцию»](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-024-obzor/)
 - [ТР ТС 025/2012: виды взрослой, детской и специальной мебели — документы и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-025-ukazatel-po-vidam-mebeli/)
 - [Тесты для аквариумной воды — сертификация](https://redico.ru/produkciya/home/testy-dlya-akvariumnoy-vody/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Оборудование маломерных судов: что подлежит сертификации по ТР ТС 026/2012](https://redico.ru/produkciya/spec/deklaraciya-tr-ts-026-2012/)
 - [Оборудование на 60 Гц и 110 В из США и Японии: как подтвердить соответствие](https://redico.ru/enciklopediya-sertifikacii-produkcii/oborudovanie-60-gc-i-110-v-iz-ssha-i-yaponii-dokumenty/)
 - [Оборудование переработки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-pererabotki/)
 - [Оборудование пищевых производств](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-pischevyh-proizvodstv/)
@@ -151,4 +152,3 @@
 - [Разрешение на применение оборудования Ростехнадзора: что действует вместо него](https://redico.ru/enciklopediya-sertifikacii-produkcii/razreshenie-na-primenenie-rostehnadzora/)
 - [Расчёт на прочность оборудования под давлением по ТР ТС 032/2013](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-032-raschet-na-prochnost/)
 - [Регистрация опасного производственного объекта: что после сертификата](https://redico.ru/enciklopediya-sertifikacii-produkcii/registraciya-opo-rostehnadzor/)
-- [Резьбонакатные станки для металлических заготовок](https://redico.ru/produkciya/equip/rezbonakatnye-stanki/)

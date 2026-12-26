@@ -2,6 +2,7 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Декларация ТР ТС 004/2011 и 020/2011 на инструмент](https://redico.ru/produkciya/tools/deklaraciya-tr-ts-004-2011-020-2011/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на медицинские изделия](https://redico.ru/produkciya/med/deklaraciya-tr-ts-004-2011-020-2011/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на спортивные товары](https://redico.ru/produkciya/sport/deklaraciya-tr-ts-004-2011-020-2011/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на электронику](https://redico.ru/produkciya/elec/deklaraciya-tr-ts-004-2011-020-2011/)
@@ -151,4 +152,3 @@
 - [Карта памяти для видеорегистратора — сертификация электроники и испытания](https://redico.ru/produkciya/auto/karta-pamyati-dlya-videoregistratora/)
 - [Картины, фоторамки, постеры и холсты: нужны ли документы на ввоз и продажу](https://redico.ru/enciklopediya-sertifikacii-produkcii/kartiny-fotoramki-postery-i-holsty-dokumenty/)
 - [Картриджи и тонер для принтеров: документы для маркетплейса](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-kartridzhi-i-toner-dlya-printerov-dlya-marketpleysa/)
-- [Каски, защитные очки и щитки по ТР ТС 019: требования и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-019-siz-golovy-i-glaz/)

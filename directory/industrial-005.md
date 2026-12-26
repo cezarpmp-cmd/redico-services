@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Резьбонакатные станки для металлических заготовок](https://redico.ru/produkciya/equip/rezbonakatnye-stanki/)
 - [Рейсмусовые и фуговальные станки — сертификат или декларация](https://redico.ru/enciklopediya-sertifikacii-produkcii/reysmusovye-fugovalnye-stanki-sertifikat-deklaraciya/)
 - [Рейсмусовые станки — сертификация](https://redico.ru/produkciya/equip/reysmusovye-stanki/)
 - [Ремонт оборудования за рубежом](https://redico.ru/enciklopediya-sertifikacii-produkcii/pererabotka-i-remont-oborudovaniya/)
@@ -151,4 +152,3 @@
 - [Средства измерений в составе оборудования: встроенные датчики и весовые модули — когда нужен утверждённый тип](https://redico.ru/enciklopediya-sertifikacii-produkcii/si-v-sostave-oborudovaniya/)
 - [Средство для мойки доильного оборудования — СГР и оформление](https://redico.ru/produkciya/agro/sredstvo-dlya-moyki-doilnogo-oborudovaniya/)
 - [Срок оформления сертификата средств связи от заявки до выдачи](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-oformleniya-sertifikata-sredstv-svyazi/)
-- [Срок службы оборудования по ТР ТС 010: кто устанавливает и как указать в документации](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-sluzhby-oborudovaniya-tr-ts-010/)

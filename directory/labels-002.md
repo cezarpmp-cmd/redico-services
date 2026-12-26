@@ -104,7 +104,6 @@
 - [Документы на импорт и продажи через Москву и область: что проверяют](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-import-i-prodazhi-cherez-moskvu-i-moskovskuyu-oblast/)
 - [Документы на когтеточки и игровые комплексы для кошек](https://redico.ru/enciklopediya-sertifikacii-produkcii/kogtetochki-i-igrovye-kompleksy-dlya-koshek-dokumenty/)
 - [Документы на корма для птиц, рыб, грызунов и рептилий: состав, испытания, маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/korma-dlya-ekzoticheskih-zhivotnyh/)
-- [Документы на косметику для маркетплейсов: декларация или СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kosmetiki-dlya-marketpleysov/)
 - [Документы на обувь для маркетплейсов: что нужно продавцу](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-obuvi-dlya-marketpleysov/)
 - [Документы на одежду для маркетплейсов: что нужно продавцу](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-odezhdy-dlya-marketpleysov/)
 - [Документы на одноразовую посуду](https://redico.ru/produkciya/home/odnorazovaya-posuda/)
@@ -152,3 +151,4 @@
 - [Зубная паста от кариеса](https://redico.ru/produkciya/cosm/zubnaya-pasta-ot-kariesa/)
 - [Иван-чай — декларация и маркировка травяного чая](https://redico.ru/produkciya/food/ivan-chay/)
 - [Игровая приставка с сетевым модулем — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/igrovaya-pristavka-s-setevym-modulem/)
+- [Игрушечное оружие — сертификация по ТР ТС 008/2011](https://redico.ru/produkciya/kids/igrushechnoe-oruzhie/)

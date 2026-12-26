@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Испытания игрушек на воспламеняемость по ТР ТС 008/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushek-na-vosplamenyaemost/)
 - [Испытания игрушек на мелкие детали — учёт отделившихся элементов](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushek-na-melkie-detali/)
 - [Испытания игрушечных каталок — шнур и ручка](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushechnyh-katalok/)
 - [Испытания игрушечных колясок — устойчивость и складная рама](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-igrushechnyh-kolyasok/)
@@ -151,4 +152,3 @@
 - [Ланч-бокс детский — сертификация, испытания и сроки](https://redico.ru/produkciya/kids/lanch-boks-detskiy/)
 - [Ланчбокс школьный — сертификация, испытания и сроки](https://redico.ru/produkciya/kids/lanchboks-shkolnyy/)
 - [Ласты детские](https://redico.ru/produkciya/sport/lasty-detskie/)
-- [Ледянка детская — сертификат и оформление](https://redico.ru/produkciya/kids/ledyanka-detskaya/)

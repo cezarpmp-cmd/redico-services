@@ -2,6 +2,7 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Одежда для взрослых](https://redico.ru/produkciya/light/odezhda-dlya-vzroslyh/)
 - [Одежда для домашних животных — требования к сертификации](https://redico.ru/produkciya/home/odezhda-dlya-domashnih-zhivotnyh/)
 - [Одежда для новорождённых](https://redico.ru/produkciya/kids/odezhda-dlya-novorozhdennyh/)
 - [Одежда дошкольная — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/odezhda-doshkolnaya/)
@@ -151,4 +152,3 @@
 - [Сертификация товаров для дома](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tovarov-dlya-doma/)
 - [Сертификация товаров для йоги и фитнеса](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tovarov-dlya-yogi-i-fitnesa/)
 - [Сертификация флисовой одежды](https://redico.ru/produkciya/light/flisovaya-odezhda/)
-- [Сертификация школьной формы: пиджаки, брюки, сорочки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shkolnoy-formy/)

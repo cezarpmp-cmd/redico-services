@@ -19,6 +19,7 @@
 - [«Электрический штабелёр»](https://redico.ru/produkciya/equip/elektricheskiy-shtabeler/)
 - [Ёлочные гирлянды: документы и требования безопасности](https://redico.ru/enciklopediya-sertifikacii-produkcii/elochnye-girlyandy-dokumenty/)
 - [Ёлочные игрушки и новогодний декор: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elochnyh-igrushek/)
+- [Ёлочные украшения и наборы для творчества: сертификат ТР ТС 008](https://redico.ru/blog/material/elochnye-ukrasheniya-nabory-dlya-tvorchestva-sertifikaciya/)
 - [АИС-транспондер — требования к радиоэлектронному устройству](https://redico.ru/produkciya/notif/ais-transponder/)
 - [Аварийный радиобуй — требования к радиоэлектронному устройству](https://redico.ru/produkciya/notif/avariynyy-radiobuy/)
 - [Авиационное радиооборудование: документы и одобрение](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-aviacionnoe-radiooborudovanie/)
@@ -151,4 +152,3 @@
 - [Двухканальный видеорегистратор — сертификация электроники и испытания](https://redico.ru/produkciya/auto/dvuhkanalnyy-videoregistrator/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на автоэлектронику: что оформлять сейчас](https://redico.ru/produkciya/auto/deklaraciya-tr-ts-004-2011-020-2011/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на детские товары](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-004-2011-020-2011/)
-- [Декларация ТР ТС 004/2011 и 020/2011 на инструмент](https://redico.ru/produkciya/tools/deklaraciya-tr-ts-004-2011-020-2011/)

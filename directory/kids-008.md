@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [ТН ВЭД группа 63: готовые текстильные изделия — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-63-tekstilnye-izdeliya/)
 - [ТН ВЭД группа 64: обувь — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-64-chto-sertificiruetsya/)
 - [ТН ВЭД группа 95: игрушки, игры и спортивный инвентарь — что подлежит сертификации](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-95-igrushki-i-sport/)
 - [ТН ВЭД группа 96: прочие готовые изделия (зубные щётки, зажигалки, ручки) — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-96-chto-sertificiruetsya/)
@@ -50,6 +51,7 @@
 - [Упаковка по ТР ТС 005: как объединять материалы и готовить образцы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-005-upakovka/)
 - [Уровень звука игрушек: выбор режима измерения и проверка протокола](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-uroven-zvuka-igrushek/)
 - [Утеплённые детские ботинки. Как описать защитную манжету](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-uteplennye-botinki-vkhod-snega/)
+- [Уходовая косметика: требования ТР ТС 009/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-uhodovaya-kosmetika/)
 - [Фитбол детский — сертификация и оформление](https://redico.ru/produkciya/sport/fitbol-detskiy/)
 - [Фитбол детский — сертификация, цена и сроки](https://redico.ru/produkciya/kids/fitbol-detskiy/)
 - [Фитбол с рожками — сертификат при игровом назначении](https://redico.ru/produkciya/sport/fitbol-s-rozhkami/)

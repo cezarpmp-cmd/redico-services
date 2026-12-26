@@ -2,6 +2,7 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
+- [Маркировка шин и покрышек: обозначения на боковине, цифровые коды и сертификат](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-shin/)
 - [Маркировка электрооборудования: что наносится на прибор](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-markirovka-elektrooborudovaniya/)
 - [Маркировка энергоэффективности по ТР ЕАЭС 048/2019 и 261-ФЗ: этикетка, классы, кто наносит и с какого срока](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-energoeffektivnosti-261-fz-i-tr-eaes-048/)
 - [Мармелад без сахара — сахара, подсластители и подтверждение маркировки](https://redico.ru/produkciya/food/marmelad-bez-sahara/)
@@ -113,7 +114,6 @@
 - [Отменяет ли маркировка «14+» требование к СГР на детскую косметику](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskaya-kosmetika-14-plus-i-sgr/)
 - [Отруби пшеничные кормовые — декларация на кормовое сырьё и испытания](https://redico.ru/produkciya/agro/otrubi-pshenichnye-kormovye/)
 - [Офисная бумага — сертификация по виду изделия](https://redico.ru/produkciya/pack/ofisnaya-bumaga/)
-- [Оформить документы на косметику: декларация или СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-kosmetiku/)
 - [Оформить документы на светильники и лампы: комплект, испытания, энергоэтикетка](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-svetotehniku/)
 - [Оформление декларации на женские капоры по ТР ТС 017/2011](https://redico.ru/produkciya/light/kapory-zhenskie/)
 - [Оформление подтверждения соответствия на рабочие ботинки с металлоподноском](https://redico.ru/produkciya/light/rabochie-botinki-s-metallopodnoskom/)
@@ -127,7 +127,6 @@
 - [ПП № 867 от 10.07.2026: что изменилось в постановлении № 353 и для кого](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-867-izmeneniya-pp-353/)
 - [Пазлы: когда нужен сертификат на игрушки, а когда достаточно документа-основания — правило 500 деталей](https://redico.ru/enciklopediya-sertifikacii-produkcii/pazly-dokumenty/)
 - [Панировочные смеси. Документы и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-panirovochnye-smesi/)
-- [Парфюмерия: как сверить состав отдушки, аллергены и этикетку](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-parfyumerii/)
 - [Парфюмерия: спиртовая основа, аллергены композиции и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-parfyumeriya-i-allergeny/)
 - [Паста пенне — контроль рецептур и форматов](https://redico.ru/produkciya/food/pasta-penne/)
 - [Паста тальятелле — ленты, яйцо и хранение](https://redico.ru/produkciya/food/pasta-talyatelle/)
@@ -152,3 +151,4 @@
 - [Пирожное тирамису — состав крема, пропитка и хранение](https://redico.ru/produkciya/food/pirozhnoe-tiramisu/)
 - [Пирожные безе — яичный белок, сушка и крем](https://redico.ru/produkciya/food/pirozhnye-beze/)
 - [Пирожные корзиночки — песочная основа и разные начинки](https://redico.ru/produkciya/food/pirozhnye-korzinochki/)
+- [Пирожные макарон — миндаль, белок и начинка](https://redico.ru/produkciya/food/pirozhnye-makaron/)

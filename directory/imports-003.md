@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Громкоговоритель потолочный для СОУЭ — сертификат и оформление](https://redico.ru/produkciya/fire/gromkogovoritel-potolochnyy-dlya-soue/)
 - [Груз встал на таможне с киргизским сертификатом: что делать](https://redico.ru/enciklopediya-sertifikacii-produkcii/gruz-vstal-na-tamozhne-kirgizskiy-sertifikat/)
 - [Груз пришёл без маркировки на русском языке: можно ли выпустить и продавать](https://redico.ru/enciklopediya-sertifikacii-produkcii/gruz-prishel-bez-markirovki-na-russkom-yazyke/)
 - [Грузовые шины и двойной индекс нагрузки](https://redico.ru/produkciya/auto/gruzovye-shiny/)
@@ -151,4 +152,3 @@
 - [Извещатель пожарный дымовой аспирационный — сертификация и оформление](https://redico.ru/produkciya/fire/izveschatel-pozharnyy-dymovoy-aspiracionnyy/)
 - [Извещатель пожарный дымовой линейный — сертификация и оформление](https://redico.ru/produkciya/fire/izveschatel-pozharnyy-dymovoy-lineynyy/)
 - [Извещатель пожарный дымовой оптико-электронный точечный — сертификация и оформление](https://redico.ru/produkciya/fire/izveschatel-pozharnyy-dymovoy-optiko-elektronnyy-tochechnyy/)
-- [Извещатель пожарный тепловой максимальный — сертификация и оформление](https://redico.ru/produkciya/fire/izveschatel-pozharnyy-teplovoy-maksimalnyy/)

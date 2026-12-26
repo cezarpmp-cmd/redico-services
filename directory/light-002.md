@@ -2,6 +2,7 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Испытания детских носовых платков и купальных простыней](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-nosovyh-platkov-i-kupalnyh-prostyney/)
 - [Испытания детских слюнявчиков — комбинация текстиля и полимера](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-slyunyavchikov/)
 - [Испытания детской обуви по ГОСТ 26165-2021](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskoy-obuvi-gost-26165-2021/)
 - [Испытания женского трикотажного белья по ГОСТ 31405-2009](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-zhenskogo-trikotazhnogo-belya-gost-31405-2009/)
@@ -151,4 +152,3 @@
 - [Одежда больших размеров — сертификат или декларация](https://redico.ru/produkciya/light/odezhda-bolshih-razmerov/)
 - [Одежда для беременных и кормящих: нужна ли декларация и как классифицировать](https://redico.ru/enciklopediya-sertifikacii-produkcii/odezhda-dlya-beremennyh-i-kormyashchih-dokumenty/)
 - [Одежда для беременных — сертификат или декларация](https://redico.ru/produkciya/light/odezhda-dlya-beremennyh/)
-- [Одежда для взрослых](https://redico.ru/produkciya/light/odezhda-dlya-vzroslyh/)

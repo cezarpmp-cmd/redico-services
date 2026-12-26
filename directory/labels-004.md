@@ -2,8 +2,6 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
-- [Кондиционеры](https://redico.ru/produkciya/elec/kondicionery/)
-- [Консервированные побеги бамбука — декларация и маркировка](https://redico.ru/produkciya/food/konservirovannye-pobegi-bambuka/)
 - [Консилеры](https://redico.ru/produkciya/cosm/konsilery/)
 - [Контракт с китайским поставщиком: что включить, чтобы оформить сертификацию](https://redico.ru/enciklopediya-sertifikacii-produkcii/kontrakt-s-kitayskim-postavshchikom-chto-vklyuchit-dlya-sertifikacii/)
 - [Контроль упаковки рыбных консервов по ГОСТ 11771-93](https://redico.ru/enciklopediya-sertifikacii-produkcii/kontrol-upakovki-rybnyh-konservov-gost-11771-93/)
@@ -87,6 +85,7 @@
 - [Маркировка бакалеи в «Честном ЗНАКе»: снеки, соусы, специи, макароны, мёд, крупы и мука](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-bakaleynoy-produkcii/)
 - [Маркировка безалкогольного пива и поэкземплярный учёт](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-bezalkogolnogo-piva-poekzemplyarny-uchet/)
 - [Маркировка безалкогольных напитков и соков — Data Matrix, УПД и учёт](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-bezalkogolnyh-napitkov-i-sokov/)
+- [Маркировка бритв и лезвий с 1 февраля 2027 года](https://redico.ru/blog/material/markirovka-britv-i-lezviy-1-fevralya-2027/)
 - [Маркировка бытовой техники](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-bytovoy-tehniki/)
 - [Маркировка бытовой химии и моющих средств](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-bytovoy-himii/)
 - [Маркировка велосипедов и велосипедных рам](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-velosipedov/)
@@ -122,6 +121,7 @@
 - [Маркировка образцов для испытаний модельного ряда — коды изделий](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-obrazcov-dlya-ispytaniy-modelnogo-ryada/)
 - [Маркировка обуви в «Честном ЗНАКе»: пошаговый порядок](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-obuvi-chestnyy-znak/)
 - [Маркировка оптики и очков: оправы, солнцезащитные и корригирующие очки, линзы](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-optiki-i-ochkov/)
+- [Маркировка остатков игрушек до 28 февраля 2027 года](https://redico.ru/blog/material/markirovka-ostatkov-igrushek-28-fevralya-2027/)
 - [Маркировка парфюмерии в системе «Честный ЗНАК»](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-parfyumerii/)
 - [Маркировка пива в кегах от приёмки до розлива](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-piva-v-kegah-priemka-rozliv/)
 - [Маркировка пива и напитков в «Честном ЗНАКе»](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-piva-i-napitkov/)
@@ -132,6 +132,7 @@
 - [Маркировка при импорте — как проверить знак ЕАС и этикетку](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-pri-importe/)
 - [Маркировка продукции в ЕАЭС: когда наносят знак ЕАС](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-produkcii-eaes-spravochnik/)
 - [Маркировка продукции: виды и требования](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-produkcii/)
+- [Маркировка радиаторов с 1 декабря 2027 года — УПД и остатки](https://redico.ru/blog/material/markirovka-radiatorov-1-dekabrya-2027-upd-ostatki/)
 - [Маркировка радиоэлектроники](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-radioelektroniki/)
 - [Маркировка растительных масел в «Честном ЗНАКе»: этапы 2024–2026 и поэкземплярный учёт с 1 ноября 2026 года](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-rastitelnyh-masel/)
 - [Маркировка сладостей и кондитерских изделий в «Честном ЗНАКе»: этапы, исключения и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-sladostey-i-konditerskih-izdeliy/)
@@ -151,4 +152,3 @@
 - [Маркировка удобрений в «Честном ЗНАКе»: какие упаковки маркируют и с какого срока](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-udobreniy/)
 - [Маркировка упаковки: материал, пищевой контакт и EAC](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-005-markirovka-upakovki-i-edinyy-znak/)
 - [Маркировка чая, кофе и какао в «Честном ЗНАКе» — сроки, фасовка и исключения](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-chaya-kofe-i-kakao/)
-- [Маркировка шин и покрышек: обозначения на боковине, цифровые коды и сертификат](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-shin/)

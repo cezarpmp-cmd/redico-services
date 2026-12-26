@@ -132,6 +132,7 @@
 - [Испытания электрооборудования машин по ГОСТ Р 51838-2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-r-51838-2012-ispytaniya-elektrooborudovaniya-mashin/)
 - [Испытательное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-ispytatelnoe-oborudovanie/)
 - [КРУ, камеры КСО, измерительные трансформаторы и конденсаторы: декларирование по ПП 2425](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-kru-kamery-transformatory-izmeritelnye/)
+- [Казань](https://redico.ru/geografiya-raboty/kazan/)
 - [Как выбрать орган по сертификации средств связи и проверить его аккредитацию](https://redico.ru/enciklopediya-sertifikacii-produkcii/kak-vybrat-organ-po-sertifikacii-sredstv-svyazi/)
 - [Как вывезти оборудование с шифрованием на ремонт за рубеж](https://redico.ru/enciklopediya-sertifikacii-produkcii/vyvoz-shifrovalnogo-oborudovaniya-na-remont/)
 - [Как найти ОКПД 2 по ГОСТу, артикулу или номеру партии при приёмке](https://redico.ru/enciklopediya-sertifikacii-produkcii/okpd-2-po-gostu-artikulu-i-nomeru-partii-priemka/)
@@ -151,4 +152,3 @@
 - [Картины, фоторамки, постеры и холсты: нужны ли документы на ввоз и продажу](https://redico.ru/enciklopediya-sertifikacii-produkcii/kartiny-fotoramki-postery-i-holsty-dokumenty/)
 - [Категорирование оборудования под давлением: как определить категорию](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-032-kategorirovanie-oborudovaniya/)
 - [Климатическое исполнение оборудования: что означают обозначения](https://redico.ru/enciklopediya-sertifikacii-produkcii/klimaticheskoe-ispolnenie/)
-- [Климатическое оборудование](https://redico.ru/produkciya/equip/klimaticheskoe-oborudovanie/)

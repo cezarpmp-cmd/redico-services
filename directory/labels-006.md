@@ -2,13 +2,13 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
-- [Пирожные макарон — миндаль, белок и начинка](https://redico.ru/produkciya/food/pirozhnye-makaron/)
 - [Пирожные трубочки — вид теста и наполнение](https://redico.ru/produkciya/food/pirozhnye-trubochki/)
 - [Пирожные эклеры — заварное тесто, крем и охлаждение](https://redico.ru/produkciya/food/pirozhnye-eklery/)
 - [Питание для беременных женщин — госрегистрация, сертификация и испытания](https://redico.ru/produkciya/sgr/pitanie-dlya-beremennyh-zhenschin/)
 - [Питание для кормящих матерей — госрегистрация, сертификация и испытания](https://redico.ru/produkciya/sgr/pitanie-dlya-kormyaschih-materey/)
 - [Питательный крем для рук](https://redico.ru/produkciya/cosm/pitatelnyy-krem-dlya-ruk/)
 - [Питьевые фонтанчики для животных — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/pitevye-fontanchiki-dlya-zhivotnyh/)
+- [Пищевая продукция и напитки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pischevaya-produkciya-i-napitki/)
 - [Пищевая ценность на этикетке: что и как указывать](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-022-pishchevaya-cennost/)
 - [Пищевая ценность сухих смесей до приготовления на этикетке](https://redico.ru/enciklopediya-sertifikacii-produkcii/pishchevaya-cennost-do-prigotovleniya/)
 - [Пищевой лёд: документы, производство и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/pishchevoy-led-dokumenty/)
@@ -55,7 +55,6 @@
 - [Продукция «без лактозы»: как подтвердить заявление на этикетке](https://redico.ru/enciklopediya-sertifikacii-produkcii/bez-laktozy-podtverzhdenie-zayavleniya/)
 - [Прослеживаемость товаров: что это и кого касается](https://redico.ru/enciklopediya-sertifikacii-produkcii/proslezhivaemost-tovarov/)
 - [Протеиновые смеси — требования к сертификации, образцы и маркировка](https://redico.ru/produkciya/food/proteinovye-smesi/)
-- [Протокол испытаний косметики — проверка формулы и кода версии](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-kosmetiki/)
 - [Протокол испытаний на партию товара — связь с товаросопроводительными документами](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-na-partiyu-tovara/)
 - [Протокол испытаний на срок годности пищевой продукции — как заказать и проверить](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-na-srok-godnosti-pishchevoy-produkcii/)
 - [Протокол испытаний одежды — слой и состав комплекта](https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-odezhdy/)
@@ -152,3 +151,4 @@
 - [Сертификат ТР ТС 017/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/sertifikat-tr-ts-017-2011/)
 - [Сертификат есть, а надзор нашёл нарушение маркировки: нет русского языка или знака ЕАС](https://redico.ru/enciklopediya-sertifikacii-produkcii/nadzor-nashel-narushenie-markirovki-pri-nalichii-sertifikata/)
 - [Сертификат или декларация на детские меховые шапки](https://redico.ru/produkciya/kids/shapki-iz-naturalnogo-meha-detskie/)
+- [Сертификат на беговел: какой документ нужен и как его оформить](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-begovelov/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Каски, защитные очки и щитки по ТР ТС 019: требования и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-019-siz-golovy-i-glaz/)
 - [Кисти, спонжи и аксессуары для макияжа: нужен ли сертификат или декларация](https://redico.ru/enciklopediya-sertifikacii-produkcii/kisti-spongi-i-aksessuary-dlya-makiyazha-dokumenty/)
 - [Классы защиты от поражения электрическим током: 0, I, II, III](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-klassy-zashchity-ot-porazheniya-tokom/)
 - [Клеевой пистолет электрический — сертификация и испытания](https://redico.ru/produkciya/tools/kleevoy-pistolet-elektricheskiy/)
@@ -33,6 +34,7 @@
 - [Литиевые и никель-металлгидридные аккумуляторы: декларация по ПП 2425, п. 31.2](https://redico.ru/enciklopediya-sertifikacii-produkcii/litievye-akkumulyatory-i-batarei-dokumenty/)
 - [Любительская радиосвязь: ввоз трансиверов и разрешения](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-lyubitelskaya-radiosvyaz/)
 - [Малолитражный водонагреватель](https://redico.ru/produkciya/elec/malolitrazhnyy-vodonagrevatel/)
+- [Маркировка бритв и лезвий с 1 февраля 2027 года](https://redico.ru/blog/material/markirovka-britv-i-lezviy-1-fevralya-2027/)
 - [Маркировка пива в кегах от приёмки до розлива](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-piva-v-kegah-priemka-rozliv/)
 - [Маркировка радиоэлектроники](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-radioelektroniki/)
 - [Массажёр электрический — сертификация массажёра по назначению и питанию](https://redico.ru/produkciya/med/massazher-elektricheskiy/)
@@ -150,5 +152,3 @@
 - [Проверка размеров вилок и розеток по ГОСТ 7396.1-89](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-razmerov-vilok-i-rozetok-gost-7396-1-89/)
 - [Проверка размеров литиевых батареек по ГОСТ Р МЭК 60086-2-2-2026](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-razmerov-litievyh-batareek-gost-r-mek-60086-2-2-2026/)
 - [Проволочные бондеры микроэлектроники: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-provolochnye-bondery-mikroelektroniki/)
-- [Промышленные УФ-реакторы для воды: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-promyshlennye-uf-reaktory-vody/)
-- [Промышленные литиевые АКБ](https://redico.ru/produkciya/gostr/akkumulyator-litiy-ionnyy-promyshlennyy/)

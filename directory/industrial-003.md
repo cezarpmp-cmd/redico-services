@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Климатическое оборудование](https://redico.ru/produkciya/equip/klimaticheskoe-oborudovanie/)
 - [Клининговое оборудование — сертификация](https://redico.ru/produkciya/equip/kliningovoe-oborudovanie/)
 - [Коботы-паллетизаторы: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-koboty-palletizatory/)
 - [Код ТН ВЭД и назначение грузоподъёмного оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/kod-tnved-identifikaciya-gruzopodemnogo-oborudovaniya/)
@@ -151,4 +152,3 @@
 - [Оборудование коммутации сети подвижной спутниковой радиосвязи — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-kommutacii-seti-podvizhnoy-sputnikovoy-radiosvyazi/)
 - [Оборудование линейного тракта линии связи — сертификация и оформление](https://redico.ru/produkciya/svyaz/oborudovanie-lineynogo-trakta-linii-svyazi/)
 - [Оборудование магистральной ВОЛС: сертификат связи](https://redico.ru/produkciya/svyaz/oborudovanie-magistralnoy-volokonno-opticheskoy-linii-svyazi/)
-- [Оборудование маломерных судов: что подлежит сертификации по ТР ТС 026/2012](https://redico.ru/produkciya/spec/deklaraciya-tr-ts-026-2012/)

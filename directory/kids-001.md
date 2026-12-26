@@ -25,6 +25,7 @@
 - [«Товары для детей и подростков»](https://redico.ru/produkciya/kids/tovary-dlya-detey-i-podrostkov/)
 - [Ёлочные игрушки и новогодний декор: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elochnyh-igrushek/)
 - [Ёлочные игрушки — требования к сертификации](https://redico.ru/produkciya/home/elochnye-igrushki/)
+- [Ёлочные украшения и наборы для творчества: сертификат ТР ТС 008](https://redico.ru/blog/material/elochnye-ukrasheniya-nabory-dlya-tvorchestva-sertifikaciya/)
 - [Автокресла i-Size](https://redico.ru/produkciya/kids/avtokreslo-detskoe-standarta-i-size/)
 - [Автокресла с ISOFIX](https://redico.ru/produkciya/kids/avtokreslo-detskoe-s-krepleniem-isofix/)
 - [Автокресло детское группы 1-2-3 — сертификат и оформление](https://redico.ru/produkciya/kids/avtokreslo-detskoe-gruppy-1-2-3/)
@@ -151,4 +152,3 @@
 - [Декларация на мебельные стеллажи: напольные, модульные, деревянные и металлические](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-bytovye-stellazhi-tr-ts-025/)
 - [Декларация на мебельные сундуки: крышки, хранение и требования ТР ТС 025/2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-sunduki-mebelnye-tr-ts-025/)
 - [Декларация на мебельные ширмы: устойчивость, назначение и ТР ТС 025/2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-mebelnye-shirmy-tr-ts-025/)
-- [Декларация на меламиновую посуду, испытания и ограничения](https://redico.ru/produkciya/home/melaminovaya-posuda/)

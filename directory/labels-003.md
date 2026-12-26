@@ -2,7 +2,6 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
-- [Игрушечное оружие — сертификация по ТР ТС 008/2011](https://redico.ru/produkciya/kids/igrushechnoe-oruzhie/)
 - [Идентификация образца при испытаниях: как доказать, что испытан ваш товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/identifikaciya-obrazca-pri-ispytaniyah/)
 - [Идентификация продукции для подтверждения соответствия](https://redico.ru/enciklopediya-sertifikacii-produkcii/identifikaciya-produkcii/)
 - [Идентификация транспортного средства: VIN и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-018-identifikaciya-i-vin/)
@@ -12,7 +11,6 @@
 - [Изображения ингредиентов и надпись «со вкусом» на пищевой этикетке](https://redico.ru/enciklopediya-sertifikacii-produkcii/izobrazhenie-ingredientov-na-pishchevoy-etiketke/)
 - [Икра имитированная — сертификация, образцы и испытания](https://redico.ru/produkciya/food/ikra-imitirovannaya/)
 - [Иммуномодулятор для животных — ветеринарные требования по назначению и маркировке](https://redico.ru/produkciya/agro/immunomodulyator-dlya-zhivotnyh/)
-- [Импорт косметики: уполномоченное лицо, документы, таможня](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-import-kosmetiki/)
 - [Импортная наклейка и оригинальная этикетка продукта](https://redico.ru/enciklopediya-sertifikacii-produkcii/sverka-importnoy-nakleyki-s-originalnoy-pishchevoy-etiketkoy/)
 - [Ингибитор роста волос](https://redico.ru/produkciya/cosm/ingibitor-rosta-volos/)
 - [Инкубатор для сельскохозяйственной птицы — проверка требований к сертификации и испытания](https://redico.ru/produkciya/agro/inkubator-dlya-selskohozyaystvennoy-pticy/)
@@ -25,7 +23,6 @@
 - [Испытания бытовых удлинителей по ГОСТ IEC 60884-2-7-2016](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-bytovyh-udliniteley-gost-iec-60884-2-7-2016/)
 - [Испытания воды в оборотной таре — показатели после розлива](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vody-v-oborotnoy-tare/)
 - [Испытания детского крема под подгузник — контакт с кожей под покрытием](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskogo-krema-pod-podguznik/)
-- [Испытания жидкого мыла — свободная щёлочь и pH](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-zhidkogo-myla/)
 - [Испытания защитных перчаток по ГОСТ EN 388: истирание, порез, раздир и прокол](https://redico.ru/enciklopediya-sertifikacii-produkcii/siz-perchatki/)
 - [Испытания кабелей после транспортировки по ГОСТ 18690-2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kabeley-posle-transportirovki-gost-18690-2012/)
 - [Испытания кабельных муфт — соответствие кабельной конструкции](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kabelnyh-muft/)
@@ -67,6 +64,7 @@
 - [Как идентифицировать партию без серийных номеров](https://redico.ru/enciklopediya-sertifikacii-produkcii/partiya-bez-seriynyh-nomerov/)
 - [Как маркировать напитки с подсластителями и указывать «без сахара»](https://redico.ru/enciklopediya-sertifikacii-produkcii/markirovka-napitkov-s-podslastitelyami/)
 - [Как оформить государственную регистрацию продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-kak-oformit/)
+- [Как оформить декларацию или СГР на косметику](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-kosmetiku/)
 - [Как оформить декларацию на зефир, пастилу, мармелад и халву](https://redico.ru/enciklopediya-sertifikacii-produkcii/zefir-pastila-marmelad-dokumenty/)
 - [Как оформить документы на молочную продукцию](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-molochku/)
 - [Как оформить сертификат на автокресло или бустер](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-avtokresel-i-busterov/)
@@ -152,3 +150,5 @@
 - [Компрессионный трикотаж — как различить обычную одежду, СИЗ и медизделие](https://redico.ru/produkciya/med/kompressionnyy-trikotazh/)
 - [Конверт для коляски или детская одежда. Как определить назначение](https://redico.ru/enciklopediya-sertifikacii-produkcii/konvert-v-kolyasku-ili-odezhda-identifikaciya/)
 - [Кондитерский декор: какие документы нужны на посыпки, сахарную мастику и вафельные картинки](https://redico.ru/enciklopediya-sertifikacii-produkcii/konditerskiy-dekor-posypki-mastika-dokumenty/)
+- [Кондиционеры](https://redico.ru/produkciya/elec/kondicionery/)
+- [Консервированные побеги бамбука — декларация и маркировка](https://redico.ru/produkciya/food/konservirovannye-pobegi-bambuka/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Костюм льняной — декларация и оформление](https://redico.ru/produkciya/light/kostyum-lnyanoy/)
 - [Костюм смокинг — декларация и оформление](https://redico.ru/produkciya/light/kostyum-smoking/)
 - [Костюм тройка — декларация и оформление](https://redico.ru/produkciya/light/kostyum-troyka/)
 - [Кран-балка — сертификат и оформление](https://redico.ru/produkciya/equip/kran-balka/)
@@ -92,6 +93,7 @@
 - [Мембранные установки ультрафильтрации: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ultrafiltracionnye-membrannye-skidy/)
 - [Место декларирования товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/mesto-deklarirovaniya-tovarov/)
 - [Метеостанции, гигрометры и будильники: документы для маркетплейса](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-meteostancii-gigrometry-i-budilniki-dlya-marketpleysa/)
+- [Метрология и поверка](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-metrologiya-i-poverka/)
 - [Мешки и шарики для стирки: нужны ли документы продавцу](https://redico.ru/enciklopediya-sertifikacii-produkcii/meshki-i-shariki-dlya-stirki-dokumenty/)
 - [Микопротеин — сертификация и оформление](https://redico.ru/produkciya/sgr/mikoprotein/)
 - [Микроволновая печь — проверка условий ввоза и подтверждения соответствия на РЭС и ВЧУ](https://redico.ru/produkciya/notif/mikrovolnovaya-pech/)
@@ -150,5 +152,3 @@
 - [Нотификация в ЕАЭС: как выбрать страну регистрации и проверить запись](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-v-eaes-rossiya-kazahstan-kirgiziya-armeniya/)
 - [Нотификация для свободной таможенной зоны и свободного склада](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-dlya-svobodnoy-tamozhennoy-zony-i-sklada/)
 - [Нотификация на базовые станции: пункт 8 перечня 2.19](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-bazovye-stancii/)
-- [Нотификация на видеонаблюдение и устройства умного дома](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-videonablyudenie-i-umnyy-dom/)
-- [Нотификация на медтехнику, платёжные терминалы и считыватели](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-medtehniku-i-terminaly/)

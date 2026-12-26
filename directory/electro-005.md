@@ -2,6 +2,8 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Сертификация электротехники: набор регламентов, схемы, испытания и навигатор по видам оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektrotehniki/)
+- [Сертификация ярусных печей](https://redico.ru/produkciya/equip/yarusnaya-pech/)
 - [Система управления аккумулятором (BMS) — аккумулятор, преобразователь или кабель](https://redico.ru/produkciya/elec/sistema-upravleniya-akkumulyatorom-bms/)
 - [Система электронного документооборота с электронной подписью — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/sistema-elektronnogo-dokumentooborota-s-elektronnoy-podpisyu/)
 - [Система электронной очереди — сертификация, условия и оформление](https://redico.ru/produkciya/elec/sistema-elektronnoy-ocheredi/)
@@ -150,5 +152,3 @@
 - [Электрические испытания оптокабеля по ГОСТ Р МЭК 60794-1-24-2020](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-r-mek-60794-1-24-2020-elektricheskie-ispytaniya-optokabelya/)
 - [Электрические испытания: безопасность, изоляция, электромагнитная совместимость](https://redico.ru/enciklopediya-sertifikacii-produkcii/elektricheskie-ispytaniya/)
 - [Электрические консервные ножи — сертификат и декларация по комплектации](https://redico.ru/produkciya/elec/elektricheskie-konservnye-nozhi/)
-- [Электрические котлы и обогреватели для животноводства](https://redico.ru/produkciya/equip/elektricheskie-kotly-i-obogrevateli-dlya-zhivotnovodstva/)
-- [Электрические мельницы для соли и перца — сертификат, декларация и испытания](https://redico.ru/produkciya/elec/elektricheskie-melnicy-dlya-soli-i-perca/)

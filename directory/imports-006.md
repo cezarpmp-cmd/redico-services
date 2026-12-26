@@ -2,6 +2,8 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Нотификация на видеонаблюдение и устройства умного дома](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-videonablyudenie-i-umnyy-dom/)
+- [Нотификация на медтехнику, платёжные терминалы и считыватели](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-medtehniku-i-terminaly/)
 - [Нотификация на наушники, умные часы и носимую электронику](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-nosimuyu-elektroniku/)
 - [Нотификация на ноутбуки, моноблоки и серверы: что проверить и какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-noutbuki/)
 - [Нотификация на рации, радиостанции и оборудование связи](https://redico.ru/enciklopediya-sertifikacii-produkcii/notifikaciya-na-radiostancii-i-svyaz/)
@@ -114,6 +116,7 @@
 - [Передатчики системы бесключевого доступа автомобиля](https://redico.ru/produkciya/elec/peredatchiki-besklyuchevogo-dostupa-avtomobilya/)
 - [Передающие контроллеры MCTRL и комнатные антенны](https://redico.ru/produkciya/svyaz/peredayushchie-kontrollery-mctrl-i-komnatnye-antenny/)
 - [Переработка на таможенной территории и вне её: процедуры](https://redico.ru/enciklopediya-sertifikacii-produkcii/pererabotka-na-tamozhennoy-territorii/)
+- [Перечень 2.16 Радиоэлектронные средства и высокочастотные устройства](https://redico.ru/perechen-216/)
 - [Перечень 2.19 Шифровальные средства](https://redico.ru/perechen-219/)
 - [Перечень РЭС и ВЧУ, при ввозе которых документы не требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/perechen-res-bez-razreshitelnyh/)
 - [Перечень игрушек по ТР ТС 008/2011 и коды ТН ВЭД ЕАЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-perechen-igrushek-i-kody-tn-ved/)
@@ -141,6 +144,7 @@
 - [Пильный диск по дереву — декларация и оформление](https://redico.ru/produkciya/tools/pilnyy-disk-po-derevu/)
 - [Пильный диск — декларация и оформление](https://redico.ru/produkciya/tools/pilnyy-disk/)
 - [Пинпад — сертификация при ввозе](https://redico.ru/produkciya/notif/pinpad/)
+- [Пищевая продукция и напитки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pischevaya-produkciya-i-napitki/)
 - [Плавки — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/plavki/)
 - [Планирование документов при импорте: что делать до отгрузки](https://redico.ru/enciklopediya-sertifikacii-produkcii/logistika-i-dokumenty-planirovanie/)
 - [Планшет для работы — сертификация, условия и оформление](https://redico.ru/produkciya/elec/planshet-dlya-raboty/)
@@ -148,7 +152,3 @@
 - [Планшет с поддержкой LTE — сертификация, условия и оформление](https://redico.ru/produkciya/elec/planshet-s-podderzhkoy-lte/)
 - [Планшет со встроенным LTE-модемом — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/planshet-so-vstroennym-lte-modemom/)
 - [Планшетный компьютер — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/planshetnyy-kompyuter/)
-- [Платье вязаное — декларация и оформление](https://redico.ru/produkciya/light/plate-vyazanoe/)
-- [Платье коктейльное — декларация ТР ТС 017/2011](https://redico.ru/produkciya/light/plate-kokteylnoe/)
-- [Платье рубашечное — декларация и оформление](https://redico.ru/produkciya/light/plate-rubashechnoe/)
-- [Платье свадебное — декларация и оформление](https://redico.ru/produkciya/light/plate-svadebnoe/)
