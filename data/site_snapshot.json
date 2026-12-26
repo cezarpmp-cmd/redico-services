@@ -5,17 +5,17 @@
     "https://redico.ru/": {
       "title": "Сертификация продукции, испытания и лицензии | REDICO",
       "h1": "Какие документы нужны на ваш товар?",
-      "sha256": "f882c97bd606680cd30b6f0314b3dc0704031b148cec15b668f5b1bc8b7b6012"
+      "sha256": "270b926a0e0f47978e7ac85c95d8ed0171c324b75c3480e287bd76f3f58b07dd"
     },
     "https://redico.ru/deklaraciya/": {
-      "title": "Декларация о соответствии ЕАЭС — оформление, цена и сроки в Москве",
+      "title": "Декларация о соответствии ТР ТС и ТР ЕАЭС — цена и сроки | REDICO",
       "h1": "Оформление декларации о соответствии ТР ТС и ЕАЭС",
-      "sha256": "4521d4385a7f5f06d1db9d79860c2f47fd45bd285cb363c355310d17d690748a"
+      "sha256": "f400c4e6b9658b56a44515777f2ab5f5386f6bb1d1f7392201ef4a3c4f5e7a99"
     },
     "https://redico.ru/dobrovolnaya-sertifikaciya/": {
       "title": "Добровольная сертификация продукции и услуг — цены | REDICO",
       "h1": "Добровольная сертификация продукции, работ и услуг",
-      "sha256": "10d49cf5f14a289d0de6a3059416bbdb49b366484a9c230385e82fded30be3c4"
+      "sha256": "01d9ce3ea1cf91335c7209a1d743515d30e25557534b48d83d4a011da9439414"
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-ozon/": {
       "title": "Документы для Ozon: подготовка и загрузка сертификата — REDICO",
@@ -95,7 +95,7 @@
     "https://redico.ru/licenziya-res-vchu/": {
       "title": "Ввоз РЭС и ВЧУ — нужна ли лицензия Минпромторга | REDICO",
       "h1": "Лицензия Минпромторга на ввоз РЭС и ВЧУ",
-      "sha256": "6af6337b5a5f7bb4afe2b163f4631ed6729755b1bb0d21534326d2f4e43ca6f5"
+      "sha256": "ce043926a0a275beb76ac6a17976c74b189b7b5e159b6bc93d83d333d1665c6e"
     },
     "https://redico.ru/markirovka-pishchevoy-produkcii/": {
       "title": "Маркировка пищевой продукции — проверка этикетки | REDICO",
@@ -108,9 +108,9 @@
       "sha256": "f9bfba1b9a8dd1e23fbd45f35f9cd71b233963079186e59031da64222d527d8b"
     },
     "https://redico.ru/notifikaciya/": {
-      "title": "Нотификация ЕАЭС — проверка в реестре и оформление | REDICO",
+      "title": "Нотификация ФСБ — проверка в реестре ЕАЭС и оформление | REDICO",
       "h1": "Проверка и оформление нотификации ЕАЭС на оборудование",
-      "sha256": "e923011f77dadb7e15ee1d708dbebccb24c4f030f4dabd64a47db0c30e0d2c34"
+      "sha256": "85ae9691bd72b3c60e805eeda994089865f35d43cf260d7b8fbc52e330f13086"
     },
     "https://redico.ru/oformlenie-sertifikata-proishozhdeniya/": {
       "title": "Сертификат происхождения общей формы в ТПП | REDICO",
@@ -120,7 +120,7 @@
     "https://redico.ru/otkaznoe-pismo/": {
       "title": "Отказное письмо на продукцию — 5 500 ₽ | REDICO",
       "h1": "Оформить отказное письмо на продукцию для маркетплейса или таможни",
-      "sha256": "58ce75f4adde3fc1c2c6a628749e64dfeb75852549ff91637f8e5531bb25f8c5"
+      "sha256": "a48aa4189dae0979fe8bec41740ab3272ff9eb03fe0c40d09bc271957fefcceb"
     },
     "https://redico.ru/pasport-bezopasnosti-sds/": {
       "title": "Паспорт безопасности химической продукции — SDS и MSDS | REDICO",
@@ -448,7 +448,7 @@
       "sha256": "f97bab680020d415b82a6e25fcf4f2fb575891a486b187c64bb6b4c3966c2d8c"
     },
     "https://redico.ru/protokol-ispytaniy/": {
-      "title": "Протокол испытаний продукции — оформление и проверка | REDICO",
+      "title": "Испытания продукции и протокол для сертификации | REDICO",
       "h1": "Протокол испытаний продукции для сертификата, декларации и СГР",
       "sha256": "0ced433b4372ea2a8968940ca47f7cffab0475f18fd520a8fcd617634745270b"
     },
@@ -458,9 +458,9 @@
       "sha256": "ab58441130018c2b50608c4b50032e5d650ec38b10acae7028091697e33a766b"
     },
     "https://redico.ru/razrabotka-tu/": {
-      "title": "Разработка ТУ на продукцию — цена и сроки | REDICO",
+      "title": "Разработка технических условий на продукцию — цена и сроки | REDICO",
       "h1": "Разработка технических условий (ТУ) на продукцию",
-      "sha256": "128b427d6ec91f74b8e620049dde2628d9f4c430dfaa31198cb7175ebc60710c"
+      "sha256": "8902dacba1cb21313ff0c7e68b3375b23b08ffbd5f55034b38847449581960a2"
     },
     "https://redico.ru/ru-medizdeliya/": {
       "title": "Регистрация медицинских изделий в РФ и ЕАЭС — цена, сроки, РУ | REDICO",
@@ -485,7 +485,7 @@
     "https://redico.ru/sertifikaciya-dlya-marketpleysov/": {
       "title": "Сертификация товаров для маркетплейсов — цена и документы | REDICO",
       "h1": "Сертификация товаров для маркетплейсов Ozon и Wildberries",
-      "sha256": "d8acbccbc2d89c41d46c0674f5fb1c3ba5a9ab83fcd31fb5afd3bb088b343d06"
+      "sha256": "3137f5784c80693fd9ce92e42d763247b9ccb7377330c03649f714a3d587bdf9"
     },
     "https://redico.ru/sertifikaciya-dlya-proizvoditeley/": {
       "title": "Сертификация продукции собственного производства — ТУ, цены | REDICO",
@@ -505,7 +505,7 @@
     "https://redico.ru/sertifikaciya-iso-9001/": {
       "title": "Сертификация ISO 9001 — аудит СМК, цена и сроки | REDICO",
       "h1": "Сертификация системы менеджмента качества по ISO 9001",
-      "sha256": "5796f85d62644b94464a6cfe6aab78195b43289a908bf5cdda6a4d2b40481b34"
+      "sha256": "390ea8f190610679b960980c6121d6331ed5083f6ef3f15777c6377df77bb465"
     },
     "https://redico.ru/sertifikaciya-mashin-i-oborudovaniya/": {
       "title": "Сертификация оборудования и машин по ТР ТС 010/2011 | REDICO",
@@ -545,7 +545,7 @@
     "https://redico.ru/sertifikat-tr-ts/": {
       "title": "Сертификат соответствия ТР ТС и ТР ЕАЭС — цена и сроки | REDICO",
       "h1": "Оформление сертификата соответствия ТР ТС и ТР ЕАЭС",
-      "sha256": "563c8fc8fdf1970024ea3b4d128ebd9bae87d82abddf28d75ab5bc4060d521eb"
+      "sha256": "cb00e74b8098b9c8017f42c0128ba88592884114c0eb8a001fdb9f1806bcd400"
     },
     "https://redico.ru/sertifikaty-proishozhdeniya/": {
       "title": "Сертификат происхождения товара — формы, сроки и проверка | REDICO",
@@ -555,7 +555,7 @@
     "https://redico.ru/sgr/": {
       "title": "Оформление СГР на продукцию — цена и сроки в ЕАЭС | REDICO",
       "h1": "Свидетельство о государственной регистрации продукции (СГР) в ЕАЭС",
-      "sha256": "2d0737e55d21623b3910521e26925ced07df5bce6a511010acec2a6762cc5cd2"
+      "sha256": "9c6c389db6f4cfd8c87e2e32e603b974f7762f56c59bc991ce71dfddae4d8cea"
     },
     "https://redico.ru/tamozhennym-brokeram/": {
       "title": "Проверка документов для таможенных брокеров — ввоз в РФ | REDICO",
@@ -597,12 +597,12 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/deklaraciya/",
-      "first_observed_on": "2026-12-22"
+      "first_observed_on": "2026-12-26"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/dobrovolnaya-sertifikaciya/",
-      "first_observed_on": "2026-12-23"
+      "first_observed_on": "2026-12-26"
     },
     {
       "kind": "page_content_changed",
@@ -667,7 +667,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/licenziya-res-vchu/",
-      "first_observed_on": "2026-12-25"
+      "first_observed_on": "2026-12-26"
     },
     {
       "kind": "page_content_changed",
@@ -682,7 +682,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/notifikaciya/",
-      "first_observed_on": "2026-12-23"
+      "first_observed_on": "2026-12-26"
     },
     {
       "kind": "page_content_changed",
@@ -692,7 +692,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/otkaznoe-pismo/",
-      "first_observed_on": "2026-12-23"
+      "first_observed_on": "2026-12-26"
     },
     {
       "kind": "page_content_changed",
@@ -1017,7 +1017,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/razrabotka-tu/",
-      "first_observed_on": "2026-12-22"
+      "first_observed_on": "2026-12-26"
     },
     {
       "kind": "page_content_changed",
@@ -1042,7 +1042,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikaciya-dlya-marketpleysov/",
-      "first_observed_on": "2026-12-23"
+      "first_observed_on": "2026-12-26"
     },
     {
       "kind": "page_content_changed",
@@ -1062,7 +1062,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikaciya-iso-9001/",
-      "first_observed_on": "2026-12-22"
+      "first_observed_on": "2026-12-26"
     },
     {
       "kind": "page_content_changed",
@@ -1102,7 +1102,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikat-tr-ts/",
-      "first_observed_on": "2026-12-23"
+      "first_observed_on": "2026-12-26"
     },
     {
       "kind": "page_content_changed",
@@ -1112,7 +1112,7 @@
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sgr/",
-      "first_observed_on": "2026-12-25"
+      "first_observed_on": "2026-12-26"
     },
     {
       "kind": "page_content_changed",
@@ -1148,6 +1148,370 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/zaklyuchenie-tpp-bu/",
       "first_observed_on": "2026-12-24"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-ozon/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-wildberries/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-detskaya-posuda-i-izdeliya-po-uhodu/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-dieticheskoe-lechebnoe-i-profilakticheskoe-pitanie/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-ili-deklaraciya-na-kosmetiku/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-lakokrasochnye-materialy/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-materialy-dlya-vodopodgotovki/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-mineralnaya-voda-lechebnaya/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-moyushchie-i-chistyashchie-sredstva/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkciya-kontaktiruyushchaya-s-pishchey/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkty-prikorma-detskoe-pitanie/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/kejsy/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/markirovka-pishchevoy-produkcii/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/metrologiya-registraciya-sredstv-izmereniy/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/pasport-bezopasnosti-sds/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/pasport-rukovodstvo-po-ekspluatacii/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/agro/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/auto/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/auto/avtomobilnye-akkumulyatory/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/auto/avtomobilnye-elektricheskie-uzly/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/build/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/build/asfaltobetonnye-smesi/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/build/beton-i-zhbi/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/build/gidroizolyaciya-i-paroizolyaciya/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/build/keramogranit-klinker-i-oblicovka/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/chem/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/chem/udobreniya-i-tehnicheskie-soli/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/cosm/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/cosm/detskaya-kosmetika/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/cosm/dezinficiruyuschie-sredstva/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/cosm/pomady-i-bleski-dlya-gub/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/elec/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/elec/akkumulyatory/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/elec/bytovaya-tehnika/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/elec/kabel-i-provod/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/equip/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/equip/generatory-i-elektrostancii/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/equip/konveyery-i-transportery/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/equip/laboratornye-pribory-i-rashodniki/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/equip/nasosnoe-oborudovanie/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/equip/promyshlennye-izmeritelnye-pribory/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/equip/roboty-i-avtomatizaciya/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/equip/separatory-i-centrifugi/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/equip/vodopodgotovka-i-filtraciya/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/fire/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/food/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/food/bady-i-sportivnoe-pitanie/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/food/hleb-i-vypechka/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/food/kofe-i-chay/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/food/konfety-i-drazhe/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/gostr/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/home/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/home/mebel/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/home/posuda-i-kuhonnye-prinadlezhnosti/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/home/sredstva-dlya-mytya-posudy/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/home/stakany-i-bokaly/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/kids/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/kids/detskaya-obuv/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/kids/detskaya-posuda-i-soski/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/kids/igrushki/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/kids/kolyaski-i-avtokresla/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/lift/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/light/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/light/hudi-i-svitshoty/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/light/trikotazh-i-futbolki/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/light/verhnyaya-odezhda/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/med/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/notif/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/pack/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/pack/pischevaya-upakovka/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/sgr/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/spec/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/sport/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/svyaz/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/tools/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/tools/dreli-shurupoverty/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/produkciya/tools/sredstva-individualnoy-zashchity/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/razrabotka-obosnovaniya-bezopasnosti/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/sertifikaciya-dlya-inostrannyh-proizvoditeley/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/sertifikaciya-dlya-proizvoditeley/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/sertifikaciya-dlya-tenderov/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/sertifikaciya-hoztovarov/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/sertifikaciya-mashin-i-oborudovaniya/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/sertifikaciya-oborudovaniya-pod-davleniem/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/sertifikaciya-pod-svoim-brendom/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/sertifikaciya-sss/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/sertifikaciya-transportnyh-sredstv-i-komponentov/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/tamozhennym-brokeram/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/tehnicheskaya-dokumentaciya/"
+    },
+    {
+      "kind": "page_unavailable",
+      "source_url": "https://redico.ru/tyazhelye-reglamenty/"
     },
     {
       "kind": "tariff_scope_changed",
