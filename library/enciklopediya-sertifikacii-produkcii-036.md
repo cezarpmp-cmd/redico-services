@@ -2,9 +2,17 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Пищевая продукция](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pischevaya-produkciya/)
+
+
+
+## [Пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pozharnaya-bezopasnost/)
+
+Сертификаты пожарной безопасности: ТР ЕАЭС 043, ФЗ 123, огнетушители, пожарная техника, кабели, отделочные материалы, испытания на горючесть.
+
 ## [Решение проблем](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-reshenie-problem/)
 
-
+Что делать, если таможня задержала груз, маркетплейс заблокировал карточку, пришёл штраф или документ стал недействительным: первые шаги и подробные разборы.
 
 ## [Роботы и автоматизация](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-roboty-i-avtomatizaciya/)
 
@@ -20,7 +28,7 @@
 
 ## [Сертификация по видам продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-sertifikaciya-po-vidam-produkcii/)
 
-
+Сводные разборы по видам продукции: какой документ нужен, по какому регламенту или перечню, сроки и стоимость оформления.
 
 ## [Шифровальные средства и экспортный контроль](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-shifrovalnye-sredstva-i-eksportnyy-kontrol/)
 
@@ -28,7 +36,7 @@
 
 ## [Складское оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-skladskoe-oborudovanie/)
 
-
+Складское оборудование. Почему в заявке важна конструкция ходовой части? Укажите тип привода, положение оператора, высоту подъёма и центр тяжести груза.
 
 ## [Средства защиты и охрана труда](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-sredstva-zaschity-i-ohrana-truda/)
 
@@ -48,7 +56,7 @@
 
 ## [Технологическое оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tehnologicheskoe-oborudovanie/)
 
-
+Технологическое оборудование. Когда проверяют линию целиком, а когда отдельные машины?
 
 ## [Товары для дома и быта](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tovary-dlya-doma-i-byta/)
 
@@ -72,7 +80,7 @@
 
 ## [Упаковочное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-upakovochnoe-oborudovanie/)
 
-
+Упаковочное оборудование. Как определить, на какие модули распространяется декларация?
 
 ## [Водоподготовка и очистка воды](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-vodopodgotovka-i-ochistka-vody/)
 
@@ -393,11 +401,3 @@ DECT-телефон ввозят без разрешительных докум�
 ## [РЭС и ВЧУ с несколькими диапазонами: как сверить радиорежимы до ввоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-vchu-neskolko-diapazonov-proverka-vvoza/)
 
 Для многодиапазонного устройства запишите каждый радиорежим отдельной строкой. Сверьте полосу частот, вид аппаратуры, показатель мощности и источник данных для поставляемой версии. Вывод об исключении или реестровой записи делайте после проверки всех применимых условий и режимов.
-
-## [РЭС и ВЧУ в свободной таможенной зоне и на свободном складе](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-vchu-svobodnaya-tamozhennaya-zona-i-sklad/)
-
-При помещении РЭС и ВЧУ под процедуру свободной таможенной зоны или свободного склада пункт 8 приложения № 15 к Решению ЕЭК № 30 предусматривает заключение или сведения из единого реестра с учётом исключений. При последующем выпуске в ЕАЭС основания проверяют по новой процедуре и фактическому…
-
-## [РЭС и ВЧУ на таможенном складе и при транзите](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-vchu-tamozhennyy-sklad-i-tranzit/)
-
-При помещении РЭС и ВЧУ под процедуры таможенного транзита или таможенного склада действует исключение по подпункту «б» пункта 9 приложения № 15 к Решению ЕЭК № 30. По разделу 2.16 лицензию, заключение и сведения из реестра не представляют. При наличии применимых требований раздела 2.19 проверяют…

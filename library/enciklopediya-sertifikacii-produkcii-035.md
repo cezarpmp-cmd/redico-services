@@ -2,6 +2,10 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Проверка экологических заявлений бытовой химии по ГОСТ Р 71175-2023](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-ekologicheskih-zayavleniy-bytovoy-himii-gost-r-71175-2023/)
+
+Приведите надпись дословно. Заявление об упаковке и утверждение о составе средства для стирки требуют разных доказательств.
+
 ## [Фиксаторы подъёмника СТО. Как проверить документы на удержание](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-fiksatorov-podemnika-sto/)
 
 Проверьте предусмотренные функции фиксаторов и их размыкания. В протоколе укажите конструкцию подъёмника, состояние и наблюдаемую работу устройств.
@@ -121,6 +125,10 @@
 ## [Проверка сортности трикотажных шарфов по ГОСТ 1164-86](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-sortnosti-trikotazhnyh-sharfov-gost-1164-86/)
 
 На схеме шарфа отметьте каждую затяжку и её расположение. Для определения сорта важно соотнести вид дефекта с особенностями рисунка.
+
+## [Как проверить рецептуру косметики перед декларацией или СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-sostava-kosmetiki-tr-ts-009/)
+
+Проверка рецептуры косметики — сопоставление ингредиентов, их концентраций и назначения готового продукта с требованиями ТР ТС 009/2011. Для этого используют актуальные приложения 1–5, а не только список INCI на упаковке.
 
 ## [Маркетплейс проверит старые карточки за 180 дней: как подготовить каталог к проверке документов](https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-staryh-kartochek-180-dney/)
 
@@ -276,7 +284,7 @@
 
 ## [Аддитивное производство](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-additivnoe-proizvodstvo/)
 
-
+Аддитивное производство. Влияет ли материал печати на перечень требований? Покажите тип сырья, источник нагрева, зону движения головки и систему вентиляции.
 
 ## [Бытовая техника и электроника](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-bytovaya-tehnika-i-elektronika/)
 
@@ -288,7 +296,7 @@
 
 ## [Детские товары](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-detskie-tovary/)
 
-
+Сертификаты, декларации и СГР на детские товары: ТР ТС 007 и 008, игрушки, одежда, посуда, коляски, автокресла; возрастные группы и испытания.
 
 ## [Документы и процедуры](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-dokumenty-i-procedury/)
 
@@ -300,7 +308,7 @@
 
 ## [Электроника и связь](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-elektronika-i-svyaz/)
 
-
+Электроника и связь. Когда у двух похожих устройств различаются требования ЭМС? Перечислите активные цепи, источники питания, длину подключаемых кабелей и режимы максимальной нагрузки.
 
 ## [Электротехника и энергетика](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-elektrotehnika-i-energetika/)
 
@@ -308,7 +316,7 @@
 
 ## [ГОСТ Р и добровольная сертификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-gost-r-i-dobrovolnaya-sertifikaciya/)
 
-
+Национальная система сертификации: ПП 2425, декларирование и сертификация ГОСТ Р, добровольные сертификаты, отказные письма и отрицательные решения.
 
 ## [Химия и опасные грузы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-himiya-i-opasnye-gruzy/)
 
@@ -336,7 +344,7 @@
 
 ## [Лазерное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-lazernoe-oborudovanie/)
 
-
+Лазерное оборудование. Как определить объект поставки лазерной системы? Приложите описание технологической операции, длину волны, мощность и схему защитного кожуха.
 
 ## [Лёгкая промышленность и текстиль](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-legkaya-promyshlennost-i-tekstil/)
 
@@ -344,7 +352,7 @@
 
 ## [Маркетплейсы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-marketpleysy/)
 
-
+Документы для Wildberries и Ozon: какие сертификаты и декларации требуют площадки, блокировки карточек, отказное письмо и отрицательное решение, проверки 2026 года.
 
 ## [Маркировка и этикетка](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-markirovka-i-etiketka/)
 
@@ -360,11 +368,11 @@
 
 ## [Металлы, сырьё, материалы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-metally-syre-materialy/)
 
-
+Документы на металлы, сырьё и материалы: трубы, прокат, резинотехнические изделия, полимеры — ПП 2425, ГОСТ, отказные письма для сырья.
 
 ## [Метрология и поверка](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-metrologiya-i-poverka/)
 
-
+Средства измерений: утверждение типа, поверка, калибровка, ввоз измерительных приборов, связь метрологии с сертификацией.
 
 ## [Оборудование аккумуляторных производств](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-akkumulyatornyh-proizvodstv/)
 
@@ -380,7 +388,7 @@
 
 ## [Оборудование пищевых производств](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-pischevyh-proizvodstv/)
 
-
+Оборудование пищевых производств. Какие сведения собрать о контакте оборудования с продуктом?
 
 ## [Оборудование производства электроники](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-proizvodstva-elektroniki/)
 
@@ -388,16 +396,8 @@
 
 ## [Ответственность и проверки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-otvetstvennost-i-proverki/)
 
-
+Штрафы и проверки за отсутствие документов: КоАП, проверки Росстандарта и Роспотребнадзора, поддельные сертификаты, уголовная ответственность.
 
 ## [Пищевая продукция и напитки](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pischevaya-produkciya-i-napitki/)
 
-
-
-## [Пищевая продукция](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pischevaya-produkciya/)
-
-
-
-## [Пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pozharnaya-bezopasnost/)
-
-Сертификаты пожарной безопасности: ТР ЕАЭС 043, ФЗ 123, огнетушители, пожарная техника, кабели, отделочные материалы, испытания на горючесть.
+Пищевые документы в ЕАЭС. 300 статей о декларациях, маркировке, ввозе, испытаниях, упаковке, прослеживаемости и работе с поставщиками.

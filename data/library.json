@@ -81,6 +81,29 @@
     ]
   },
   {
+    "title": "Экосбор за упаковку с 1 января 2027 года — как считать массу",
+    "url": "https://redico.ru/blog/material/ekosbor-upakovka-rop-1-yanvarya-2027/",
+    "summary": "С 1 января 2027 года обязанность по утилизации в России распространяется на 100% массы упаковки, подпадающей под РОП. За отчётный 2026 год по-прежнему учитывают 75%, даже если расчёт подают в 2027 году. Для импортёра это означает, что при одинаковом объёме поставок в двух периодах изменится масса, за которую нужно подтвердить утилизацию или рассчитать экологический сбор.",
+    "section": "blog",
+    "published_on": "2026-12-26",
+    "summary_source_url": "https://redico.ru/blog/material/ekosbor-upakovka-rop-1-yanvarya-2027/",
+    "summary_source_kind": "page_excerpt"
+  },
+  {
+    "title": "Ёлочные украшения и наборы для творчества: сертификат ТР ТС 008",
+    "url": "https://redico.ru/blog/material/elochnye-ukrasheniya-nabory-dlya-tvorchestva-sertifikaciya/",
+    "summary": "Ёлочный декор не требует сертификата ТР ТС 008/2011; детский игровой набор для его изготовления подлежит сертификации. Готовые ёлочные украшения, искусственные ёлки и праздничный декор не являются игрушками в смысле ТР ТС 008/2011. Набор для изготовления украшений оценивают как игрушку, если по назначению, конструкции и информации изготовителя он предназначен для игры детей до 14 лет. Электрические изделия проверяются дополнительно по применимым электротехническим регламентам.",
+    "section": "blog",
+    "published_on": "2026-12-26",
+    "official_source_urls": [
+      "https://docs.eaeunion.org/documents/201/673/",
+      "https://docs.eaeunion.org/documents/435/8156/",
+      "https://docs.eaeunion.org/documents/461/10947/"
+    ],
+    "summary_source_url": "https://redico.ru/blog/material/elochnye-ukrasheniya-nabory-dlya-tvorchestva-sertifikaciya/",
+    "summary_source_kind": "page_excerpt"
+  },
+  {
     "title": "Для оборудования Ex i обновлены стандарты по ТР ТС 012/2011",
     "url": "https://redico.ru/blog/material/ex-i-gost-31610-11-2025-reshenie-eek-160/",
     "summary": "ГОСТ 31610.11-2025 (IEC 60079-11:2023) внесён в перечень стандартов добровольного применения и в перечень методов испытаний. Он касается оборудования с искробезопасной электрической цепью «i» и связанных устройств. Новые позиции — 20¹ и 16¹ соответственно. В позициях 20 и 16 прежний ГОСТ 31610.11-2014 (IEC 60079-11:2011) можно применять до 1 июля 2028 года по условиям обоих перечней. Решение Коллегии ЕЭК от 08.12.2026 № 160, пункты 2–3 приложения.",
@@ -105,6 +128,43 @@
       "https://publication.pravo.gov.ru/File/Pdf?eoNumber=0001202612180030#page=21",
       "https://publication.pravo.gov.ru/document/0001202202220006"
     ]
+  },
+  {
+    "title": "Маркировка бритв и лезвий с 1 февраля 2027 года",
+    "url": "https://redico.ru/blog/material/markirovka-britv-i-lezviy-1-fevralya-2027/",
+    "summary": "С 1 февраля 2027 года при продаже бритв и лезвий в России кассир сканирует Data Matrix на каждой маркированной упаковке. При оптовой поставке тех же товаров в электронном УПД указывают GTIN и количество. Для обычных немаркированных остатков последний день продажи или завершения маркировки — 31 января 2027 года.",
+    "section": "blog",
+    "published_on": "2026-12-26",
+    "official_source_urls": [
+      "https://publication.pravo.gov.ru/document/0001202606010090"
+    ],
+    "summary_source_url": "https://redico.ru/blog/material/markirovka-britv-i-lezviy-1-fevralya-2027/",
+    "summary_source_kind": "page_excerpt"
+  },
+  {
+    "title": "Маркировка остатков игрушек до 28 февраля 2027 года",
+    "url": "https://redico.ru/blog/material/markirovka-ostatkov-igrushek-28-fevralya-2027/",
+    "summary": "28 февраля 2027 года — последний день маркировки переходящих остатков детских игрушек в России. С 1 марта немаркированные игрушки из этой категории нельзя пускать в оборот. К этому же дню магазину и поставщику потребуется наладить поэкземплярный учёт при отгрузке и приёмке, а рознице — передачу сведений о продаже через кассу.",
+    "section": "blog",
+    "published_on": "2026-12-26",
+    "official_source_urls": [
+      "https://publication.pravo.gov.ru/document/0001202505310037",
+      "https://publication.pravo.gov.ru/document/0001202609010012"
+    ],
+    "summary_source_url": "https://redico.ru/blog/material/markirovka-ostatkov-igrushek-28-fevralya-2027/",
+    "summary_source_kind": "page_excerpt"
+  },
+  {
+    "title": "Маркировка радиаторов с 1 декабря 2027 года — УПД и остатки",
+    "url": "https://redico.ru/blog/material/markirovka-radiatorov-1-dekabrya-2027-upd-ostatki/",
+    "summary": "С 1 декабря 2027 года при отгрузке и приёмке маркированных радиаторов в России потребуется передавать сведения о каждом экземпляре. Одновременно заканчивается продажа старых запасов без кодов. Для их маркировки остаются ещё три месяца, по 29 февраля 2028 года включительно. До оформления таких остатков отгружать их покупателю нельзя.",
+    "section": "blog",
+    "published_on": "2026-12-26",
+    "official_source_urls": [
+      "https://publication.pravo.gov.ru/document/0001202611300132"
+    ],
+    "summary_source_url": "https://redico.ru/blog/material/markirovka-radiatorov-1-dekabrya-2027-upd-ostatki/",
+    "summary_source_kind": "page_excerpt"
   },
   {
     "title": "Промышленные репелленты: когда меняются санитарные требования",
@@ -141,6 +201,19 @@
     "published_on": "2026-11-24"
   },
   {
+    "title": "Сертификация гирлянд: ТР ТС 004/020 и электробезопасность",
+    "url": "https://redico.ru/blog/material/sertifikaciya-girlyand-tr-ts-004-020-bezopasnost/",
+    "summary": "Сетевые бытовые гирлянды на 220 В обычно требуют сертификата по ТР ТС 004/2011 и 020/2011; иные модели идентифицируют отдельно. Новогодняя электрогирлянда может стать источником пожара при повреждённой изоляции, неисправном контакте, перегреве, перегрузке сети или использовании в неподходящей среде. При выборе гирлянды следует проверять обязательные документы о соответствии, маркировку ЕАС, параметры питания и условия эксплуатации. Актуальность: 26 декабря 2026 года. Редакция REDICO. Материал подготовлен для импортёров, производителей, магазинов и потребителей.",
+    "section": "blog",
+    "published_on": "2026-12-26",
+    "official_source_urls": [
+      "https://docs.eaeunion.org/documents/199/646/",
+      "https://docs.eaeunion.org/upload/iblock/651/5ip975sncteeqewcy90b3z5tr0ki9lks/cuc_15122011_879_doc.html"
+    ],
+    "summary_source_url": "https://redico.ru/blog/material/sertifikaciya-girlyand-tr-ts-004-020-bezopasnost/",
+    "summary_source_kind": "page_excerpt"
+  },
+  {
     "title": "ТР ЕАЭС 047/2018 начнёт действовать 1 июля 2027 года",
     "url": "https://redico.ru/blog/material/tr-eaes-047-2018-perenos-na-1-iyulya-2027/",
     "summary": "ЕЭК перенесла запуск техрегламента о безопасности алкогольной продукции с 1 января на 1 июля 2027 года. Решение опубликовано 11 декабря 2026 года. По пункту 2 оно вступает в силу по истечении 10 календарных дней с даты опубликования. Расчётная дата — 21 декабря 2026 года. Изменение распространяется на отношения с 1 января 2027 года. Решение Совета ЕЭК от 25.11.2026 № 129, пункты 1–2.",
@@ -153,6 +226,31 @@
       "https://docs.eaeunion.org/documents/335/4311/",
       "https://docs.eaeunion.org/upload/iblock/fb3/qz1bs68zp35cb9z6tm7mobg6r6603rig/err_20072022_99_doc.pdf"
     ]
+  },
+  {
+    "title": "ТР ЕАЭС 054/2026: бытовая химия и моющие средства с 2032 года",
+    "url": "https://redico.ru/blog/material/tr-eaes-054-2026-bytovaya-himiya-moyushchie-sredstva/",
+    "summary": "ТР ЕАЭС 054/2026 вступит в силу 1 января 2032 года и установит новые требования к бытовой химии и моющим средствам. Регламент принят Решением Совета ЕЭК от 25 ноября 2026 года № 136, опубликованным 17 декабря 2026 года. Для большинства видов продукции предусмотрено декларирование соответствия, для отдельных категорий — обязательная государственная регистрация с выдачей СГР. До начала применения нового регламента необходимо соблюдать действующие требования. Актуальность: 26 декабря 2026 года. Экспертный разбор REDICO для производителей, импортёров и продавцов бытовой химии на рынке России и ЕАЭС.",
+    "section": "blog",
+    "published_on": "2026-12-26",
+    "official_source_urls": [
+      "https://docs.eaeunion.org/documents/461/11101/",
+      "https://docs.eaeunion.org/upload/iblock/cb3/mj03mt7yz8876l9ph9jgqstn3aipawl8/Reshenie-Soveta-_-136-ot-25-noyabrya-2026-g.pdf"
+    ],
+    "summary_source_url": "https://redico.ru/blog/material/tr-eaes-054-2026-bytovaya-himiya-moyushchie-sredstva/",
+    "summary_source_kind": "page_excerpt"
+  },
+  {
+    "title": "ТР ТС 009/2011: проект изменений состава косметики",
+    "url": "https://redico.ru/blog/material/tr-ts-009-2011-proekt-izmeneniy-veshchestva-kosmetika-2026/",
+    "summary": "В декабре 2026 года представлен проект изменений ТР ТС 009/2011: предлагается актуализировать перечни веществ, применяемых в косметике. Речь идёт о приложениях 1–5 технического регламента «О безопасности парфюмерно-косметической продукции». Обсуждение проекта не означает вступления новых норм в силу. Производители и импортёры должны продолжать соблюдать действующую редакцию технического регламента и следить за официальным принятием поправок и переходными положениями. Актуальность: 26 декабря 2026 года. Редакция REDICO. Статус материала: проект нормативного акта, а не утверждённые обязательные требования.",
+    "section": "blog",
+    "published_on": "2026-12-26",
+    "official_source_urls": [
+      "https://docs.eaeunion.org/documents/435/9762/"
+    ],
+    "summary_source_url": "https://redico.ru/blog/material/tr-ts-009-2011-proekt-izmeneniy-veshchestva-kosmetika-2026/",
+    "summary_source_kind": "page_excerpt"
   },
   {
     "title": "ТР ТС 032/2013: как изменятся схемы для оборудования под давлением",
@@ -3301,8 +3399,10 @@
   {
     "title": "Единый лицевой счёт участника ВЭД: как устроен",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/edinyy-licevoy-schet-tamozhnya/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Как работает единый лицевой счёт участника ВЭД: авансовые платежи, что списывают при подаче декларации, как проверить остаток, оформить зачёт или вернуть средства.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/edinyy-licevoy-schet-tamozhnya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Единый перечень продукции, подлежащей обязательной оценке соответствия",
@@ -8579,9 +8679,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания дезодоранта — эффект и длительность действия",
+    "title": "Испытания дезодоранта: эффект и длительность действия",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-dezodoranta/",
-    "summary": "Если респонденты оценивали только запах, в выводе нельзя приписать результату измеренное снижение массы пота.",
+    "summary": "Испытания дезодоранта включают проверку параметра «эффект и длительность действия» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -8739,9 +8839,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания духов на стойкость аромата при хранении — сравнение с эталоном",
+    "title": "Испытания духов на стойкость аромата при хранении: сравнение с эталоном",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-duhov-na-stoykost-aromata-pri-hranenii/",
-    "summary": "Как отличить изменение аромата от исходной особенности? Сопоставьте пробу с согласованным эталоном той же композиции и проверьте дату выпуска.",
+    "summary": "Испытания духов на стойкость аромата при хранении включают проверку параметра «сравнение с эталоном» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -9305,17 +9405,17 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания геля для душа — состав отдушки и красители",
+    "title": "Испытания геля для душа: состав отдушки и красители",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-gelya-dlya-dusha/",
-    "summary": "Для ягодного геля заменили отдушку и добавили краситель. Обозначьте два изменения, чтобы проверка не ограничилась только ароматом.",
+    "summary": "Испытания геля для душа включают проверку параметра «состав отдушки и красители» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания геля для волос — вязкость и распределение",
+    "title": "Испытания геля для волос: вязкость и распределение",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-gelya-dlya-volos/",
-    "summary": "Почему два прибора могут показать разные значения? Для структурированного геля важны режим сдвига, геометрия измерительной системы и история подготовки.",
+    "summary": "Испытания геля для волос включают проверку параметра «вязкость и распределение» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -9513,9 +9613,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания губной помады — пигменты линейки оттенков",
+    "title": "Испытания губной помады: пигменты линейки оттенков",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-gubnoy-pomady/",
-    "summary": "Сверьте перечни CI двух ближайших оттенков. Появление нового пигмента зафиксируйте отдельной строкой даже при совпадении базовой массы.",
+    "summary": "Испытания губной помады включают проверку параметра «пигменты линейки оттенков» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -10187,7 +10287,7 @@
   {
     "title": "Испытания компактной пудры по ГОСТ 31698-2013",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kompaktnoy-pudry-gost-31698-2013/",
-    "summary": "Если пудра крошится в коробке, передайте целое изделие в штатном футляре. Порошок без вкладыша не позволяет оценить устойчивость блока в упаковке.",
+    "summary": "Испытания компактной пудры по ГОСТ 31698-2013 проводят по применимой методике с учётом состава и назначения продукции. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -10249,9 +10349,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания кондиционера для волос — облегчение расчёсывания",
+    "title": "Испытания кондиционера для волос: облегчение расчёсывания",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kondicionera-dlya-volos/",
-    "summary": "Если усилие уменьшилось с 10 до 7 условных единиц, снижение составляет 30 %. Проверьте, как получили исходное значение.",
+    "summary": "Испытания кондиционера для волос включают проверку параметра «облегчение расчёсывания» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -10395,31 +10495,31 @@
   {
     "title": "Испытания косметических кремов по ГОСТ 31460-2012",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kosmeticheskih-kremov-gost-31460-2012/",
-    "summary": "Укажите тип крема и код рецептуры. Для претензии к расслоению приложите данные об упаковке и фото до перемешивания содержимого.",
+    "summary": "Испытания косметических кремов по ГОСТ 31460-2012 проводят по применимой методике с учётом состава и назначения продукции. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания косметического пилинга — кислоты в готовой формуле",
+    "title": "Испытания косметического пилинга: кислоты в готовой формуле",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kosmeticheskogo-pilinga/",
-    "summary": "Два состава имеют одинаковый pH при разной доле свободной кислоты. Запросите форму активного компонента и информацию о нейтрализации.",
+    "summary": "Испытания косметического пилинга включают проверку параметра «кислоты в готовой формуле» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания косметической глины — однородность помола",
+    "title": "Испытания косметической глины: однородность помола",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kosmeticheskoy-gliny/",
-    "summary": "Можно судить о порошке по виду маски? В готовой смеси могут оставаться комки. Для оценки помола нужна характеристика исходного порошка.",
+    "summary": "Испытания косметической глины включают проверку параметра «однородность помола» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания косметической сыворотки — стабильность активного компонента",
+    "title": "Испытания косметической сыворотки: стабильность активного компонента",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kosmeticheskoy-syvorotki/",
-    "summary": "Образец исследовали в запаянной ампуле, а продавать планируют в прозрачном флаконе с пипеткой. Запросите оценку последствий смены упаковки.",
+    "summary": "Испытания косметической сыворотки включают проверку параметра «стабильность активного компонента» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -10427,23 +10527,23 @@
   {
     "title": "Испытания косметики для бритья по ГОСТ 31692-2012",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kosmetiki-dlya-britya-gost-31692-2012/",
-    "summary": "Крем, гель и готовая пена требуют разных описаний состояния при проверке. Для сравнения укажите, оценивали ли средство сразу после выхода из упаковки.",
+    "summary": "Испытания косметики для бритья по ГОСТ 31692-2012 проводят по применимой методике с учётом состава и назначения продукции. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания косметики для интимной гигиены — зона применения и pH",
+    "title": "Испытания косметики для интимной гигиены: зона применения и pH",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kosmetiki-dlya-intimnoy-gigieny/",
-    "summary": "Если один и тот же гель позиционируют и для обычного душа, и для интимного ухода, приложите оба текста назначения для определения процедуры.",
+    "summary": "Испытания косметики для интимной гигиены включают проверку параметра «зона применения и pH» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания косметики: обязательные показатели и дополнительные тесты",
+    "title": "Испытания косметики для декларации и СГР",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kosmetiki/",
-    "summary": "Лабораторные испытания косметики подбирают по рецептуре, назначению, возрасту пользователя и форме выпуска. Протокол фиксирует результаты проверки образца для декларации или государственной регистрации. Стабильность, эффективность консерванта и заявленные свойства оценивают по отдельным основаниям.",
+    "summary": "Испытания косметики для декларации или СГР подтверждают применимые показатели безопасности по ТР ТС 009/2011. Программу составляют по типу продукции, составу, назначению, возрасту и способу применения; одинакового набора испытаний для всех кремов, шампуней и парфюмерии нет.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -10529,9 +10629,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания краски для волос — компоненты окислительной системы",
+    "title": "Испытания краски для волос: компоненты окислительной системы",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-kraski-dlya-volos/",
-    "summary": "При равных массах красителя и проявителя доля вещества, внесённого только с красителем, в смеси уменьшается вдвое до учёта возможных реакций.",
+    "summary": "Испытания краски для волос включают проверку параметра «компоненты окислительной системы» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -10545,25 +10645,25 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания крема для депиляции — активные вещества и время контакта",
+    "title": "Испытания крема для депиляции: активные вещества и время контакта",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-krema-dlya-depilyacii/",
-    "summary": "Если средство для ног разрешено держать дольше, чем версию для лица, сохраните разные инструкции и свяжите их с кодами продуктов.",
+    "summary": "Испытания крема для депиляции включают проверку параметра «активные вещества и время контакта» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания крема для лица — увлажняющее действие",
+    "title": "Испытания крема для лица: увлажняющее действие",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-krema-dlya-lica/",
-    "summary": "Пример. В рекламе указано 24 часа увлажнения. Результат через два часа позволяет описать только проверенный интервал и условия наблюдения.",
+    "summary": "Испытания крема для лица включают проверку параметра «увлажняющее действие» при наличии соответствующего требования или согласованной задачи. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания крема для рук — стойкость эффекта после мытья",
+    "title": "Испытания крема для рук: стойкость эффекта после мытья",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-krema-dlya-ruk/",
-    "summary": "Если текст обещает эффект после трёх смываний, в отчёте найдите данные именно после третьего контакта с водой.",
+    "summary": "Испытания крема для рук включают проверку параметра «стойкость эффекта после мытья» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -10783,17 +10883,17 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания лака для ногтей — растворители и время высыхания",
+    "title": "Испытания лака для ногтей: растворители и время высыхания",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-laka-dlya-nogtey/",
-    "summary": "Для двух слоёв покрытия уточните, отсчитывается ли время от первого мазка или после окончания нанесения второго слоя.",
+    "summary": "Испытания лака для ногтей включают проверку параметра «растворители и время высыхания» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания лака для волос — стойкость фиксации",
+    "title": "Испытания лака для волос: стойкость фиксации",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-laka-dlya-volos/",
-    "summary": "Для заявления о восьми часах фиксации найдите наблюдение через восемь часов и условия влажности, при которых проведено сравнение.",
+    "summary": "Испытания лака для волос включают проверку параметра «стойкость фиксации» при наличии соответствующего требования или согласованной задачи. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -11053,9 +11153,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания масла для тела — показатели окисления",
+    "title": "Испытания масла для тела: показатели окисления",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-masla-dlya-tela/",
-    "summary": "Указанная в бланке кислотность масла и pH водной вытяжки относятся к разным характеристикам. Сверьте, какую из них обещает спецификация.",
+    "summary": "Испытания масла для тела включают проверку параметра «показатели окисления» при наличии соответствующего требования или согласованной задачи. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -11101,9 +11201,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания масок для лица — количество пропитки и время контакта",
+    "title": "Испытания масок для лица: количество пропитки и время контакта",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-masok-dlya-lica/",
-    "summary": "Пример. Два саше содержат по 25 г пропитки, но площадь полотен разная. При сравнении уточните массу жидкости на единицу площади.",
+    "summary": "Испытания масок для лица включают проверку параметра «количество пропитки и время контакта» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -11319,9 +11419,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания мицеллярной воды — совместимость с диспенсером",
+    "title": "Испытания мицеллярной воды: совместимость с диспенсером",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-micellyarnoy-vody/",
-    "summary": "Зачем проверять цвет во флаконе и вне его? Тонированная упаковка может менять видимый оттенок. Для сравнения нужна одинаковая тара наблюдения.",
+    "summary": "Испытания мицеллярной воды включают проверку параметра «совместимость с диспенсером» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -11457,7 +11557,7 @@
   {
     "title": "Испытания моющей косметики по ГОСТ 31696-2012",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-moyushchey-kosmetiki-gost-31696-2012/",
-    "summary": "Для жидкого средства укажите область нанесения и способ смывания. Согласуйте, какой компонент или свойство будет определено для этой формулы.",
+    "summary": "Испытания моющей косметики по ГОСТ 31696-2012 проводят по применимой методике с учётом состава и назначения продукции. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -11495,9 +11595,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания мусса для волос — устойчивость пены",
+    "title": "Испытания мусса для волос: устойчивость пены",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-mussa-dlya-volos/",
-    "summary": "К какому образцу относится результат на пену? Уточните, использовалась ли штатная система выдачи. Один и тот же состав может образовывать разную пену.",
+    "summary": "Испытания мусса для волос включают проверку параметра «устойчивость пены» при наличии соответствующего требования или согласованной задачи. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -12117,9 +12217,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания одеколона — объёмная доля спирта",
+    "title": "Испытания одеколона: объёмная доля спирта",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-odekolona/",
-    "summary": "Почему расходятся массовая и объёмная доли? Они выражены на разных основаниях. Для обоснованного пересчёта уточните плотность и температуру.",
+    "summary": "Испытания одеколона включают проверку параметра «объёмная доля спирта» при наличии соответствующего требования или согласованной задачи. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -12205,9 +12305,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания ополаскивателя для рта — этанол в готовой жидкости",
+    "title": "Испытания ополаскивателя для рта: этанол в готовой жидкости",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-opolaskivatelya-dlya-rta/",
-    "summary": "Состав с отдушкой на спиртовом носителе требует проверки источника этанола. Запросите спецификацию самой отдушки.",
+    "summary": "Испытания ополаскивателя для рта включают проверку параметра «этанол в готовой жидкости» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -12285,9 +12385,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания отбеливающей зубной пасты — подтверждение удаления налёта",
+    "title": "Испытания отбеливающей зубной пасты: подтверждение удаления налёта",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-otbelivayushchey-zubnoy-pasty/",
-    "summary": "Шкала окраски до чистки и после неё сама по себе не устанавливает механизм эффекта. Разделите удаление налёта и заявленное изменение тона.",
+    "summary": "Испытания отбеливающей зубной пасты включают проверку параметра «подтверждение удаления налёта» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -12443,9 +12543,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания парфюмерной воды — содержание душистых веществ",
+    "title": "Испытания парфюмерной воды: содержание душистых веществ",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-parfyumernoy-vody/",
-    "summary": "Можно подтвердить категорию только названием Eau de Parfum? Название на упаковке сопоставляют с характеристиками конкретного состава и документами изготовителя.",
+    "summary": "Испытания парфюмерной воды включают проверку параметра «содержание душистых веществ» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -12459,17 +12559,17 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания парфюмерных масел — взаимодействие с роликовым аппликатором",
+    "title": "Испытания парфюмерных масел: взаимодействие с роликовым аппликатором",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-parfyumernyh-masel/",
-    "summary": "Нужна ли проба без аппликатора? Она полезна для сравнения, если требуется понять, связано ли изменение состава с упаковкой.",
+    "summary": "Испытания парфюмерных масел включают проверку параметра «взаимодействие с роликовым аппликатором» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания парфюмерных наборов — идентификация миниатюр",
+    "title": "Испытания парфюмерных наборов: идентификация миниатюр",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-parfyumernyh-naborov/",
-    "summary": "Как проверить набор с тремя ароматами? Составьте перечень содержимого и привяжите каждую композицию к конкретному результату. Общий код коробки этой связи не показывает.",
+    "summary": "Испытания парфюмерных наборов включают проверку параметра «идентификация миниатюр» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -13133,7 +13233,7 @@
   {
     "title": "Испытания помады на жировосковой основе по ГОСТ 31649-2012",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-pomady-na-zhirovoskovoy-osnove-gost-31649-2012/",
-    "summary": "Для губной помады привяжите результат к конкретному оттенку и рецептуре. При повреждении стика дополнительно отметьте положение выдвижного механизма.",
+    "summary": "Испытания помады на жировосковой основе по ГОСТ 31649-2012 проводят по применимой методике с учётом состава и назначения продукции. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -13457,9 +13557,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания пудры для лица — состав минеральной основы",
+    "title": "Испытания пудры для лица: состав минеральной основы",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-pudry-dlya-lica/",
-    "summary": "У прессованной версии есть связующее масло. Отдельно запишите, какие компоненты добавляет стадия прессования.",
+    "summary": "Испытания пудры для лица включают проверку параметра «состав минеральной основы» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -14081,15 +14181,15 @@
   {
     "title": "Испытания шампуня на хлориды по ГОСТ 26878-86",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-shampunya-na-hloridy-gost-26878-86/",
-    "summary": "Проверьте ограничения метода для красящих, мыльных и интенсивно окрашенных шампуней. Передайте исполнителю состав и фото жидкого средства.",
+    "summary": "Испытания шампуня на хлориды по ГОСТ 26878-86 проводят по применимой методике с учётом состава и назначения продукции. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания шампуня — кислотность и тип основы",
+    "title": "Испытания шампуня: кислотность и тип основы",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-shampunya/",
-    "summary": "Шампунь оценён в разбавленном виде. В протоколе найдите концентрацию и условия измерения перед сопоставлением с паспортом изготовителя.",
+    "summary": "Испытания шампуня включают проверку параметра «кислотность и тип основы» при наличии соответствующего требования или согласованной задачи. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -14551,9 +14651,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания солнцезащитного крема — SPF и защита от UVA",
+    "title": "Испытания солнцезащитного крема: SPF и защита от UVA",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-solncezashchitnogo-krema/",
-    "summary": "Пример. Заявление «водостойкий SPF 50» содержит две проверяемые части. В доказательствах найдите оценку фактора и условия его сохранения после контакта с водой.",
+    "summary": "Испытания солнцезащитного крема включают проверку параметра «SPF и защита от UVA» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -14599,9 +14699,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания спрея для волос — равномерность распыления",
+    "title": "Испытания спрея для волос: равномерность распыления",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-spreya-dlya-volos/",
-    "summary": "Достаточно протокола на распылительную головку? Распыление зависит от вязкости и свойств состава. Для готового средства важна комбинация с насадкой.",
+    "summary": "Испытания спрея для волос включают проверку параметра «равномерность распыления» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -14985,9 +15085,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания сухого шампуня — остаток на волосах",
+    "title": "Испытания сухого шампуня: остаток на волосах",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-suhogo-shampunya/",
-    "summary": "Если продукт рассчитан на брюнеток, тест только на светлых прядях не отражает заметность белого остатка на целевой группе.",
+    "summary": "Испытания сухого шампуня включают проверку параметра «остаток на волосах» при наличии соответствующего требования или согласованной задачи. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -15001,9 +15101,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания сухой пудры для укладки — дозирование порошка",
+    "title": "Испытания сухой пудры для укладки: дозирование порошка",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-suhoy-pudry-dlya-ukladki/",
-    "summary": "Почему важна степень заполнения? Поведение порошка при выдаче может меняться по мере опустошения упаковки. Сравните результаты в начале и конце использования.",
+    "summary": "Испытания сухой пудры для укладки включают проверку параметра «дозирование порошка» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -15419,9 +15519,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания тоника для лица — стабильность кислотности",
+    "title": "Испытания тоника для лица: стабильность кислотности",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tonika-dlya-lica/",
-    "summary": "Как сопоставить результаты с разными температурами? Уточните температуру измерений и способ подготовки образца. Изменение pH оценивают при согласованных условиях.",
+    "summary": "Испытания тоника для лица включают проверку параметра «стабильность кислотности» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -15611,9 +15711,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания туалетной воды — прозрачность после охлаждения",
+    "title": "Испытания туалетной воды: прозрачность после охлаждения",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tualetnoy-vody/",
-    "summary": "Что указывать при временном помутнении? Запросите запись о состоянии жидкости сразу после охлаждения и при возвращении к условиям оценки.",
+    "summary": "Испытания туалетной воды включают проверку параметра «прозрачность после охлаждения» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -15651,9 +15751,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания туши для ресниц — водостойкость покрытия",
+    "title": "Испытания туши для ресниц: водостойкость покрытия",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tushi-dlya-resnic/",
-    "summary": "Фотографии сразу после нанесения и после контакта с водой должны позволять различить разводы и частичное осыпание туши.",
+    "summary": "Испытания туши для ресниц включают проверку параметра «водостойкость покрытия» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -15661,7 +15761,7 @@
   {
     "title": "Испытания твёрдого мыла по ГОСТ 790-2023",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tverdogo-myla-gost-790-2023/",
-    "summary": "Уточните, относится ли мыло к хозяйственному или туалетному. В протоколе разделите фактическую массу бруска и результат анализа его состава.",
+    "summary": "Испытания твёрдого мыла по ГОСТ 790-2023 проводят по применимой методике с учётом состава и назначения продукции. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -15675,9 +15775,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания твёрдого туалетного мыла — свободная щёлочь",
+    "title": "Испытания твёрдого туалетного мыла: свободная щёлочь",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-tverdogo-tualetnogo-myla/",
-    "summary": "Достаточно ли измерить pH раствора? Значение pH и содержание свободной щёлочи различаются. Сверьте название показателя в требованиях к мылу.",
+    "summary": "Испытания твёрдого туалетного мыла включают проверку параметра «свободная щёлочь» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -16039,9 +16139,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания влажных косметических салфеток — взаимодействие пропитки и полотна",
+    "title": "Испытания влажных косметических салфеток: взаимодействие пропитки и полотна",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vlazhnyh-kosmeticheskih-salfetok/",
-    "summary": "В образце из верхнего слоя пачки и у нижней салфетки разное количество жидкости. Предусмотрите раздельную идентификацию позиций.",
+    "summary": "Испытания влажных косметических салфеток включают проверку параметра «взаимодействие пропитки и полотна» при наличии соответствующего требования или согласованной задачи.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -16463,9 +16563,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания жидкого мыла — свободная щёлочь и pH",
+    "title": "Испытания жидкого мыла: свободная щёлочь и pH",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-zhidkogo-myla/",
-    "summary": "В линейке есть калийное мыло и гель на ПАВ. Вынесите в заявку разные основы, даже если на лицевой этикетке написано одинаковое название.",
+    "summary": "Испытания жидкого мыла включают проверку параметра «свободная щёлочь и pH» при наличии соответствующего требования или согласованной задачи. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -16473,7 +16573,7 @@
   {
     "title": "Испытания жидкой косметики по ГОСТ 31679-2012",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-zhidkoy-kosmetiki-gost-31679-2012/",
-    "summary": "При споре об осадке сначала выясните, должна ли композиция быть однородной. Для двухфазного средства приложите инструкцию перед применением.",
+    "summary": "Испытания жидкой косметики по ГОСТ 31679-2012 проводят по применимой методике с учётом состава и назначения продукции. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -16495,9 +16595,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Испытания зубной пасты — массовая доля фтора",
+    "title": "Испытания зубной пасты: массовая доля фтора",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-zubnoy-pasty/",
-    "summary": "Пример. При содержании фтора 0,1 % по массе получается 1000 мг/кг фтора. Этот пересчёт не относится к проценту всей фторсодержащей соли.",
+    "summary": "Испытания зубной пасты включают проверку параметра «массовая доля фтора» при наличии соответствующего требования или согласованной задачи. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -16505,7 +16605,7 @@
   {
     "title": "Испытания зубных паст по ГОСТ 7983-2016",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-zubnyh-past-gost-7983-2016/",
-    "summary": "Приложите полный состав и заявленное назначение пасты. Отдельно сформулируйте, какой показатель должен подтверждать конкретную надпись на упаковке.",
+    "summary": "Испытания зубных паст по ГОСТ 7983-2016 проводят по применимой методике с учётом состава и назначения продукции. Для декларации или СГР отдельно сверяют обязательные показатели безопасности по ТР ТС 009/2011: конкретный показатель качества не заменяет их полный перечень.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -19531,6 +19631,14 @@
     "summary_source_kind": "public_feed"
   },
   {
+    "title": "Микробиологические испытания косметики: показатели и образцы",
+    "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/mikrobiologicheskie-ispytaniya-kosmetiki/",
+    "summary": "Микробиологические испытания косметики проверяют безопасность готового средства по применимым требованиям статьи 5 и приложения 7 ТР ТС 009/2011. Набор показателей зависит от категории и состава; есть исключения, установленные регламентом.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
+  },
+  {
     "title": "Микрозелень и проростки: какие документы нужны на выращивание и продажу",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/mikrozelen-i-prorostki-dokumenty/",
     "summary": "Микрозелень в лотке и готовые к употреблению влажные проростки идентифицируют по стадии выращивания, способу реализации и обращению с товаром после сбора. Эти сведения нужны для выбора формы оценки и контроля безопасности.",
@@ -20451,10 +20559,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "Нужен ли сертификат на косметику: декларация или СГР",
+    "title": "Нужен ли сертификат на косметику для продажи?",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-kosmetiku/",
-    "summary": "Сертификат на крем не нужен: ТР ТС 009 предусматривает для косметики декларирование или государственную регистрацию. СГР требуется для продукции приложения 12 — в частности, детской косметики, средств для искусственного загара, осветления кожи и татуажа, — а остальную готовую косметику декларируют.…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "ТР ТС 009/2011 предусматривает декларирование либо государственную регистрацию готовой косметики в области регламента. Обязательная сертификация в форме сертификата соответствия не установлена этим регламентом.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Нужен ли сертификат на мебель и домашний текстиль",
@@ -21003,10 +21113,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "Оформить документы на косметику: декларация или СГР",
+    "title": "Как оформить декларацию или СГР на косметику",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-kosmetiku/",
-    "summary": "Для оформления косметики сначала разделяют ассортимент по требованиям ТР ТС 009/2011: обычные позиции декларируют, а категории приложения № 12 направляют на государственную регистрацию. Затем проверяют изготовителя, заявителя, рецептуры, маркировку и доказательства безопасности. Только после такой…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Для оформления документов на косметику определите назначение, возраст и способ применения каждого средства. Сопоставьте ассортимент с приложением 12 ТР ТС 009/2011, запросите рецептуру, этикетку, сведения изготовителя и идентифицируемые образцы, затем согласуйте применимые испытания и форму оценки.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Оформить документы на краски и лаки: перечень и требования",
@@ -24595,9 +24707,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Протокол испытаний косметики — проверка формулы и кода версии",
+    "title": "Протокол испытаний косметики для декларации и СГР",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/protokol-ispytaniy-kosmetiki/",
-    "summary": "Для проверки косметики свяжите название на этикетке с кодом рецептуры изготовителя. Уточните, какие оттенки, отдушки и версии формулы представлены образцами, и какая область применения заявлена.",
+    "summary": "Протокол испытаний косметики должен однозначно связывать испытанный образец с заявленным товаром и содержать результаты по применимым показателям.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -25197,6 +25309,14 @@
     "summary_source_kind": "public_feed"
   },
   {
+    "title": "Как проверить рецептуру косметики перед декларацией или СГР",
+    "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-sostava-kosmetiki-tr-ts-009/",
+    "summary": "Проверка рецептуры косметики — сопоставление ингредиентов, их концентраций и назначения готового продукта с требованиями ТР ТС 009/2011. Для этого используют актуальные приложения 1–5, а не только список INCI на упаковке.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
+  },
+  {
     "title": "Маркетплейс проверит старые карточки за 180 дней: как подготовить каталог к проверке документов",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/proverka-staryh-kartochek-180-dney/",
     "summary": "Карточки, размещённые до 1 октября 2026 года, площадки проверят по государственным реестрам в течение 180 дней. Когда именно придёт очередь вашей карточки, неизвестно, поэтому готовиться нужно ко всему каталогу сразу. Выгрузите каталог, сверьте каждый документ с реестром, найдите карточки без…",
@@ -25467,8 +25587,10 @@
   {
     "title": "Аддитивное производство",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-additivnoe-proizvodstvo/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Аддитивное производство. Влияет ли материал печати на перечень требований? Покажите тип сырья, источник нагрева, зону движения головки и систему вентиляции.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-additivnoe-proizvodstvo/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Бытовая техника и электроника",
@@ -25489,8 +25611,10 @@
   {
     "title": "Детские товары",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-detskie-tovary/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Сертификаты, декларации и СГР на детские товары: ТР ТС 007 и 008, игрушки, одежда, посуда, коляски, автокресла; возрастные группы и испытания.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-detskie-tovary/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Документы и процедуры",
@@ -25511,8 +25635,10 @@
   {
     "title": "Электроника и связь",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-elektronika-i-svyaz/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Электроника и связь. Когда у двух похожих устройств различаются требования ЭМС? Перечислите активные цепи, источники питания, длину подключаемых кабелей и режимы максимальной нагрузки.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-elektronika-i-svyaz/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Электротехника и энергетика",
@@ -25525,8 +25651,10 @@
   {
     "title": "ГОСТ Р и добровольная сертификация",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-gost-r-i-dobrovolnaya-sertifikaciya/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Национальная система сертификации: ПП 2425, декларирование и сертификация ГОСТ Р, добровольные сертификаты, отказные письма и отрицательные решения.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-gost-r-i-dobrovolnaya-sertifikaciya/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Химия и опасные грузы",
@@ -25577,8 +25705,10 @@
   {
     "title": "Лазерное оборудование",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-lazernoe-oborudovanie/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Лазерное оборудование. Как определить объект поставки лазерной системы? Приложите описание технологической операции, длину волны, мощность и схему защитного кожуха.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-lazernoe-oborudovanie/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Лёгкая промышленность и текстиль",
@@ -25591,8 +25721,10 @@
   {
     "title": "Маркетплейсы",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-marketpleysy/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Документы для Wildberries и Ozon: какие сертификаты и декларации требуют площадки, блокировки карточек, отказное письмо и отрицательное решение, проверки 2026 года.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-marketpleysy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Маркировка и этикетка",
@@ -25621,14 +25753,18 @@
   {
     "title": "Металлы, сырьё, материалы",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-metally-syre-materialy/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Документы на металлы, сырьё и материалы: трубы, прокат, резинотехнические изделия, полимеры — ПП 2425, ГОСТ, отказные письма для сырья.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-metally-syre-materialy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Метрология и поверка",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-metrologiya-i-poverka/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Средства измерений: утверждение типа, поверка, калибровка, ввоз измерительных приборов, связь метрологии с сертификацией.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-metrologiya-i-poverka/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Оборудование аккумуляторных производств",
@@ -25657,8 +25793,10 @@
   {
     "title": "Оборудование пищевых производств",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-pischevyh-proizvodstv/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Оборудование пищевых производств. Какие сведения собрать о контакте оборудования с продуктом?",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-oborudovanie-pischevyh-proizvodstv/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Оборудование производства электроники",
@@ -25671,14 +25809,18 @@
   {
     "title": "Ответственность и проверки",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-otvetstvennost-i-proverki/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Штрафы и проверки за отсутствие документов: КоАП, проверки Росстандарта и Роспотребнадзора, поддельные сертификаты, уголовная ответственность.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-otvetstvennost-i-proverki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Пищевая продукция и напитки",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pischevaya-produkciya-i-napitki/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Пищевые документы в ЕАЭС. 300 статей о декларациях, маркировке, ввозе, испытаниях, упаковке, прослеживаемости и работе с поставщиками.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pischevaya-produkciya-i-napitki/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Пищевая продукция",
@@ -25697,8 +25839,10 @@
   {
     "title": "Решение проблем",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-reshenie-problem/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Что делать, если таможня задержала груз, маркетплейс заблокировал карточку, пришёл штраф или документ стал недействительным: первые шаги и подробные разборы.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-reshenie-problem/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Роботы и автоматизация",
@@ -25727,8 +25871,10 @@
   {
     "title": "Сертификация по видам продукции",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-sertifikaciya-po-vidam-produkcii/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Сводные разборы по видам продукции: какой документ нужен, по какому регламенту или перечню, сроки и стоимость оформления.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-sertifikaciya-po-vidam-produkcii/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Шифровальные средства и экспортный контроль",
@@ -25741,8 +25887,10 @@
   {
     "title": "Складское оборудование",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-skladskoe-oborudovanie/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Складское оборудование. Почему в заявке важна конструкция ходовой части? Укажите тип привода, положение оператора, высоту подъёма и центр тяжести груза.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-skladskoe-oborudovanie/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Средства защиты и охрана труда",
@@ -25779,8 +25927,10 @@
   {
     "title": "Технологическое оборудование",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tehnologicheskoe-oborudovanie/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Технологическое оборудование. Когда проверяют линию целиком, а когда отдельные машины?",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-tehnologicheskoe-oborudovanie/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Товары для дома и быта",
@@ -25825,8 +25975,10 @@
   {
     "title": "Упаковочное оборудование",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-upakovochnoe-oborudovanie/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Упаковочное оборудование. Как определить, на какие модули распространяется декларация?",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-upakovochnoe-oborudovanie/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Водоподготовка и очистка воды",
@@ -28771,16 +28923,20 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "Документы на косметику для маркетплейсов: декларация или СГР",
+    "title": "Сертификация косметики для маркетплейсов",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kosmetiki-dlya-marketpleysov/",
-    "summary": "При продаже косметики на маркетплейсе необходимо иметь надлежащую оценку соответствия по ТР ТС 009/2011: для обычной косметики, как правило, декларацию, а для категорий приложения № 12 — СГР. Дополнительно проверяют сведения на этикетке, заявленные свойства и правила площадки. Одобрение карточки…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Продажа косметики на маркетплейсе не отменяет обязательную оценку соответствия. Для готовой косметики вне приложения 12 ТР ТС 009/2011 оформляют декларацию, для перечисленных категорий — СГР. Сверяйте карточку товара, маркировку, изготовителя и область действия документа.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
-    "title": "Сертификация косметики: порядок оформления документов",
+    "title": "Сертификация косметики: декларация или СГР",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kosmetiki/",
-    "summary": "Чтобы оформить документы на косметику, подготовьте назначение товара, рецептуру, проект маркировки и сведения об изготовителе. По приложению 12 ТР ТС 009/2011 определяют, требуется ли СГР. Для остальных товаров в области регламента оформляют декларацию. Комплект доказательств зависит от формы…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Сертификация косметики по ТР ТС 009/2011 означает оценку соответствия: готовую косметику из приложения 12 регистрируют с выдачей СГР, остальную косметику в области регламента декларируют. Обязательный сертификат соответствия этот регламент не предусматривает.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Сертификация отопительных котлов: газовые, электрические, твердотопливные",
@@ -28827,10 +28983,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "Документы на кремы и уходовую косметику",
+    "title": "Сертификация кремов и уходовой косметики",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kremov/",
-    "summary": "Кремы, сыворотки, маски и другую уходовую косметику декларируют по ТР ТС 009/2011. Главные сложности — предельные концентрации кислот, ретинола и отдельных консервантов, а также функциональные заявления на упаковке, каждое из которых нужно подтвердить. Для детской косметики и ряда других групп…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Обычные кремы, сыворотки и маски для взрослых декларируют по ТР ТС 009/2011 при отсутствии оснований приложения 12. Для детских, семейных, осветляющих и иных средств из этого приложения требуется СГР. Сначала сверяют назначение и рецептуру, затем выбирают испытательные образцы.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Криогенный топливный бак для СПГ: сертификация по ТР ТС 018",
@@ -29313,9 +29471,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "Сертификация мыла",
+    "title": "Сертификация мыла — декларация на туалетное мыло",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-myla/",
-    "summary": "Мыло идентифицируют по назначению, составу, способу применения и заявлениям изготовителя. Косметический, хозяйственный и дезинфицирующий продукт проверяют по соответствующим основаниям. Одного отдельного слова о свойствах недостаточно для установления всего правового режима.",
+    "summary": "Туалетное мыло для очищения кожи в сфере ТР ТС 009/2011 обычно декларируют; детские и семейные средства из приложения 12 проходят СГР. Назначение определяет режим: хозяйственное мыло для стирки или уборки нельзя автоматически оформлять как косметическое.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -29669,10 +29827,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "Парфюмерия: как сверить состав отдушки, аллергены и этикетку",
+    "title": "Сертификация парфюмерии — документы на духи",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-parfyumerii/",
-    "summary": "На духи, парфюмерную и туалетную воду оформляют декларацию по ТР ТС 009/2011, обязательной сертификации нет. Детская парфюмерия проходит государственную регистрацию. Аллергены отдушки из установленного перечня выносят в состав при превышении порогов, а маркировку средствами идентификации и…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Готовая парфюмерия в сфере ТР ТС 009/2011 обычно декларируется, если не относится к приложению 12. Для духов, туалетной и парфюмерной воды сверяют спиртовую основу, композицию, ограничения ингредиентов, применимые испытания и маркировку.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Сертификация оборудования для салонов красоты",
@@ -30489,10 +30649,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "Документы на шампуни: что требуется для продажи",
+    "title": "Документы на шампунь: декларация и СГР",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shampuney/",
-    "summary": "Шампуни для взрослых, а также бальзамы, кондиционеры и маски декларируют по ТР ТС 009/2011, сертификат на них не нужен. Детские шампуни проходят государственную регистрацию. Заявления о лечении кожи головы выводят продукт из косметики, а противоперхотные формулы и обещания роста волос требуют…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Обычный шампунь для взрослых в сфере ТР ТС 009/2011 декларируют. Для детских и семейных шампуней, предназначенных в том числе для детей до 14 лет, применяют государственную регистрацию. Форму оценки и набор испытаний уточняют по составу и назначению.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Шаттлы для контейнерного хранения: оформить документы для ввоза и продажи",
@@ -32747,9 +32909,9 @@
     "summary_source_kind": "public_feed"
   },
   {
-    "title": "СГР или декларация на косметику: как определить",
+    "title": "СГР или декларация на косметику — приложение 12 ТР ТС 009/2011",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-ili-deklaraciya-na-kosmetiku/",
-    "summary": "Для косметики в области ТР ТС 009/2011 СГР требуется по категориям приложения 12. Остальные виды косметики декларируют. Сверьте назначение, возраст, способ применения и рецептуру. Например, семейное средство для детей от пяти лет относится к позиции 14, а SPF сам по себе форму оценки не определяет.",
+    "summary": "СГР нужна для косметики, которая относится к одной из категорий приложения 12 ТР ТС 009/2011. Остальную готовую косметику в сфере регламента декларируют.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -32821,10 +32983,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "СГР на косметику особого назначения: загар, осветление кожи, депиляция, интимная гигиена",
+    "title": "Государственная регистрация косметики особого назначения",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-kosmetika-osobogo-naznacheniya/",
-    "summary": "Государственной регистрации подлежит косметика из приложения 12, выделенная по активному характеру воздействия или применению на чувствительных участках. К ней относятся средства для искусственного загара, осветления кожи, депиляции, интимной гигиены и пилинги. Режим определяет заявленное действие,…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Государственная регистрация косметики обязательна для категорий, прямо перечисленных в приложении 12 ТР ТС 009/2011, включая средства для искусственного загара, осветления кожи, депиляции, пилинги и интимную косметику. Обычный SPF без иных оснований из перечня не делает продукт объектом СГР.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Косметика с наноматериалами: государственная регистрация",
@@ -35873,6 +36037,14 @@
     "summary_source_kind": "public_feed"
   },
   {
+    "title": "Токсикологическая оценка косметики по ТР ТС 009/2011",
+    "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/toksikologicheskie-ispytaniya-kosmetiki/",
+    "summary": "Токсикологическая оценка косметики подтверждает применимые показатели безопасности в соответствии со статьёй 5 и приложением 8 ТР ТС 009/2011. Её программу определяют по назначению, составу и способу применения, а методику — по действующим требованиям регламента и перечням стандартов.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
+  },
+  {
     "title": "Сертификация толокаров, педальных машин и колясок для кукол",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/tolokary-pedalnye-mashiny-i-kolyaski-dlya-kukol/",
     "summary": "Толокар и педальный автомобиль для детской игры в области ТР ТС 008/2011 требуют сертификата. Коляска для кукол тоже может быть игрушкой. Для коляски, в которой взрослый перевозит ребёнка, и для детского велосипеда соответствующей размерной группы применяют ТР ТС 007/2011.",
@@ -37687,10 +37859,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "Импорт косметики: уполномоченное лицо, документы, таможня",
+    "title": "Импорт косметики — документы по ТР ТС 009/2011",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-import-kosmetiki/",
-    "summary": "При импорте косметики в Россию нужно определить форму оценки по ТР ТС 009/2011, проверить полномочия заявителя, документальное сопровождение и потребительскую маркировку. Обычную косметику обычно декларируют, а позиции приложения № 12 требуют СГР. Использование ранее зарегистрированных чужих…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Для импорта готовой косметики сначала определяют применимость ТР ТС 009/2011 и форму оценки. Для товаров приложения 12 требуется СГР до ввоза в целях обращения, для остальных – декларация в соответствии с применимой схемой.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Средства для интимной гигиены: государственная регистрация и клинические данные",
@@ -37699,10 +37873,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "Изменения ТР ТС 009 в 2026 году: Решение № 74, перечни веществ и судьба деклараций",
+    "title": "ТР ТС 009/2011: изменения с 28 октября 2026 и 1 января 2027",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-izmeneniya-2025-2027/",
-    "summary": "Решение № 74 применяется с 28 октября 2026 года. С 1 января 2027 года для косметики с выделяющими формальдегид веществами из приложения 4 используют порог предупреждения свыше 0,001 % (10 ppm) максимальной теоретической концентрации выделяемого формальдегида. Решение № 31 сохраняет действие…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Решение Совета ЕЭК № 74 действует с 28 октября 2026 года, за исключением подпункта «д» пункта 4, вступающего в силу 1 января 2027 года. Переходные положения установлены решением Коллегии № 31.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Средства для окраски и обесцвечивания волос: требования и испытания",
@@ -37717,9 +37893,9 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "ТР ТС 009/2011 «О безопасности парфюмерно-косметической продукции»",
+    "title": "ТР ТС 009/2011 — требования к косметике и парфюмерии",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-obzor/",
-    "summary": "Косметику идентифицируют по назначению, составу, способу применения и возрасту. Для продукции в области ТР ТС 009 проверяют декларирование и точные основания государственной регистрации по приложению 12. Доказательства, маркировка и состав должны относиться к фактической рецептуре.",
+    "summary": "ТР ТС 009/2011 устанавливает требования к безопасности парфюмерно-косметической продукции в ЕАЭС. Для продукции из приложения 12 предусмотрена государственная регистрация, для прочей готовой косметики в сфере регламента — декларация.",
     "section": "enciklopediya-sertifikacii-produkcii",
     "summary_source_url": "https://redico.ru/llms-full.txt",
     "summary_source_kind": "public_feed"
@@ -37731,10 +37907,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "ТР ТС 009/2011: подтверждение соответствия парфюмерно-косметической продукции",
+    "title": "Оценка соответствия парфюмерно-косметической продукции",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-parfyumerno-kosmeticheskaya-produkciya/",
-    "summary": "ТР ТС 009/2011 распространяется на парфюмерно-косметическую продукцию для нанесения на кожу, волосы, ногти, губы, зубы и слизистую полости рта. Готовую косметику из приложения 12 регистрируют с получением СГР, остальную в области регламента декларируют. Отнесение определяют назначение, состав и…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Оценку соответствия готовой парфюмерно-косметической продукции проводят по ТР ТС 009/2011. Вид обязательного документа зависит от попадания в приложение 12: для перечисленных категорий предусмотрена государственная регистрация, для прочей косметики в сфере регламента — декларирование.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Защитные средства для кожи: косметика, дерматологические СИЗ и документы",
@@ -37761,10 +37939,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "Подтверждение соответствия средств для волос: шампуни, краски, укладка и завивка",
+    "title": "Документы на средства для волос по ТР ТС 009/2011",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-sredstva-dlya-volos/",
-    "summary": "Средства для волос в области ТР ТС 009 декларируют, если они не входят в категории приложения 12. Государственная регистрация нужна для средств химического окрашивания, осветления, мелирования, завивки и распрямления волос, а также для детской и семейной косметики. Поэтому сначала проверяют…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Шампуни, кондиционеры и обычные средства укладки для взрослых обычно декларируют по ТР ТС 009/2011. Для химического окрашивания, осветления, мелирования, завивки, распрямления, детской или семейной косметики действуют категории приложения 12 и требуется СГР.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Средства для загара и автозагары: регистрация, дигидроксиацетон, предупреждения",
@@ -37773,10 +37953,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "Подтверждение соответствия уходовой косметики",
+    "title": "Уходовая косметика: требования ТР ТС 009/2011",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-uhodovaya-kosmetika/",
-    "summary": "Обычный уходовый крем, лосьон или скраб декларируют по ТР ТС 009. Свидетельство о государственной регистрации нужно, если продукт адресован детям, предназначен для искусственного загара или осветления кожи либо заявлен как пилинг. Солнцезащитный крем и обычный скраб декларируют. Режим определяет…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Уходовую косметику для взрослых в области ТР ТС 009/2011 обычно декларируют. Но осветляющие, детские, семейные и другие средства из приложения 12 проходят государственную регистрацию. Состав и заявленное действие важнее одного торгового наименования.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "ТР ТС 009/2011: указатель по видам парфюмерно-косметической продукции",
@@ -41871,10 +42053,12 @@
     "section": "enciklopediya-sertifikacii-produkcii"
   },
   {
-    "title": "Виды испытаний: приёмо-сдаточные, периодические, типовые, квалификационные",
+    "title": "Виды испытаний продукции: приёмо-сдаточные, периодические и типовые",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/vidy-ispytaniy-priemo-sdatochnye-tipovye/",
-    "summary": "Виды испытаний продукции различаются назначением, объёмом, периодичностью и исполнителем. Приёмо-сдаточные изготовитель проводит на каждой партии, квалификационные — при постановке на производство, периодические подтверждают стабильность выпуска, а типовые — что изменение не ухудшило…",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Приёмо-сдаточные испытания помогают принять выпускаемую продукцию, периодические — проверить сохранение её характеристик во времени, типовые — оценить влияние изменений конструкции или технологии. Приёмочные и квалификационные испытания относятся к отдельным этапам разработки и освоения выпуска.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/llms-full.txt",
+    "summary_source_kind": "public_feed"
   },
   {
     "title": "Виды контрольных (надзорных) мероприятий по 248-ФЗ: что вправе делать проверяющий",
@@ -43077,8 +43261,10 @@
   {
     "title": "Как проходит оценка соответствия заточных станков и точил",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/zatochnye-stanki-i-tochila-dokumenty/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Какие документы нужны для заточного станка, настольного точила и ручной машины. Как сопоставить привод, оснастку и ограждения по паспорту.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/zatochnye-stanki-i-tochila-dokumenty/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Завод напечатал старую этикетку: заказать проверку партии и план исправления",
@@ -43123,8 +43309,10 @@
   {
     "title": "Как заполнить заявку на сертификацию или декларирование?",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/zayavka-na-sertifikaciyu-kak-zapolnit/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Что указать о заявителе, изготовителе, моделях и партии. Как проверить заявку и подготовить доказательства для оценки соответствия.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/zayavka-na-sertifikaciyu-kak-zapolnit/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Заявку на тендер отклонили из-за сертификата: почему так происходит и что делать",
@@ -43201,8 +43389,10 @@
   {
     "title": "Что потребуется для ввоза и продажи живой рыбы, раков, устриц и мидий",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/zhivaya-ryba-raki-ustricy-vvoz/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Как проверить документы для ввоза и продажи живой пищевой рыбы и моллюсков. Чем отличаются ветеринарные процедуры и декларация.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/zhivaya-ryba-raki-ustricy-vvoz/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Журнал термологгера при перевозке пищевой партии",
@@ -43365,8 +43555,10 @@
   {
     "title": "Нужен ли ТР ТС 009 для шампуней, спреев, кондиционеров и зубных паст для животных?",
     "url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/zootovary-zookosmetika-shampuni-spreyi/",
-    "summary": "",
-    "section": "enciklopediya-sertifikacii-produkcii"
+    "summary": "Почему косметика для питомцев не входит в ТР ТС 009/2011 и какие особенности состава и назначения меняют требования к документам.",
+    "section": "enciklopediya-sertifikacii-produkcii",
+    "summary_source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/zootovary-zookosmetika-shampuni-spreyi/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "ЗОС: заключение о соответствии — что это и когда требуется",
@@ -43439,8 +43631,10 @@
   {
     "title": "Задать вопрос AI-ассистенту →",
     "url": "https://redico.ru/ai-assistent/",
-    "summary": "",
-    "section": "guides"
+    "summary": "Задайте вопрос о документах на продукцию, испытаниях или проверке декларации. Ассистент подберёт ответ со ссылкой на материалы REDICO.",
+    "section": "guides",
+    "summary_source_url": "https://redico.ru/ai-assistent/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Декларация о соответствии ЕАЭС",
@@ -43489,8 +43683,10 @@
   {
     "title": "Читать кейс",
     "url": "https://redico.ru/klimaticheskaya-kamera-kitay-rossiya-dubay/",
-    "summary": "",
-    "section": "guides"
+    "summary": "Реальный кейс REDICO 2025–2026: сопровождение климатической камеры для испытательного центра в Кемерово — ввоз из Китая и последующий вывоз в Дубай.",
+    "section": "guides",
+    "summary_source_url": "https://redico.ru/klimaticheskaya-kamera-kitay-rossiya-dubay/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Контакты",
@@ -43565,8 +43761,10 @@
   {
     "title": "Все партнёры REDICO",
     "url": "https://redico.ru/partnyory/",
-    "summary": "",
-    "section": "guides"
+    "summary": "С кем мы работаем: промышленные холдинги, импортёры и производители. Отзывы, отраслевой опыт и совместные проекты экспертного центра REDICO.",
+    "section": "guides",
+    "summary_source_url": "https://redico.ru/partnyory/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Паспорт безопасности химической продукции SDS / MSDS",
@@ -43583,8 +43781,10 @@
   {
     "title": "Перечень 2.16 Радиоэлектронные средства и высокочастотные устройства",
     "url": "https://redico.ru/perechen-216/",
-    "summary": "",
-    "section": "guides"
+    "summary": "Перечень 2.16 Решения ЕЭК № 30 и исключения при ввозе РЭС и ВЧУ. Поиск по устройствам и коду ТН ВЭД, полосы частот и условия приложения № 2.",
+    "section": "guides",
+    "summary_source_url": "https://redico.ru/perechen-216/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Перечень 2.19 Шифровальные средства",
@@ -43597,8 +43797,10 @@
   {
     "title": "Политика обработки персональных данных",
     "url": "https://redico.ru/politika-pd/",
-    "summary": "",
-    "section": "guides"
+    "summary": "Политика обработки персональных данных ООО «РЭДИ КОНСАЛТ»: какие данные собираются, цели обработки, сроки хранения и права субъекта данных.",
+    "section": "guides",
+    "summary_source_url": "https://redico.ru/politika-pd/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Обоснование безопасности",
@@ -43687,14 +43889,18 @@
   {
     "title": "Декларация на средства связи Оформление ДСС",
     "url": "https://redico.ru/sertifikaciya-sss/deklaraciya-minsvyazi/",
-    "summary": "",
-    "section": "guides"
+    "summary": "Декларация Минсвязи на средства связи по 126-ФЗ. Испытания, документы и регистрация в Минцифры. Цена 120 000 ₽, срок 10 рабочих дней. Проверка ДСС по номеру.",
+    "section": "guides",
+    "summary_source_url": "https://redico.ru/sertifikaciya-sss/deklaraciya-minsvyazi/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Сертификация средств связи",
     "url": "https://redico.ru/sertifikaciya-sss/sertifikat-minsvyazi/",
-    "summary": "",
-    "section": "guides"
+    "summary": "Обязательная сертификация средств связи по ПП РФ № 113. Подбор схемы, испытания и получение сертификата Минсвязи от 441 000 ₽. Проверка ССС в реестре Минцифры.",
+    "section": "guides",
+    "summary_source_url": "https://redico.ru/sertifikaciya-sss/sertifikat-minsvyazi/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Транспортные средства и компоненты",
@@ -61912,8 +62118,10 @@
   {
     "title": "Казань",
     "url": "https://redico.ru/geografiya-raboty/kazan/",
-    "summary": "",
-    "section": "regions"
+    "summary": "Сертификация и декларирование продукции в Казани. Уточним сроки испытаний стеклянных банок и рассчитаем стоимость проверки оборудования для розлива.",
+    "section": "regions",
+    "summary_source_url": "https://redico.ru/geografiya-raboty/kazan/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Хабаровск",
@@ -62038,8 +62246,10 @@
   {
     "title": "Реестр нотификаций Проверка нотификации по номеру",
     "url": "https://redico.ru/reestr-notifikaciy/",
-    "summary": "",
-    "section": "resources"
+    "summary": "Перейдите в Единый реестр нотификаций ЕАЭС. Сверьте номер, изготовителя, обозначение модели и перечень охваченных модификаций.",
+    "section": "resources",
+    "summary_source_url": "https://redico.ru/reestr-notifikaciy/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Органы по сертификации Реестр аккредитованных органов",
@@ -62068,8 +62278,10 @@
   {
     "title": "Коды ТН ВЭД По названию товара или коду",
     "url": "https://redico.ru/tnved/",
-    "summary": "",
-    "section": "resources"
+    "summary": "Ищите код ТН ВЭД по товару или части номера. Сравните описание позиции, материал, назначение и примечания с характеристиками изделия.",
+    "section": "resources",
+    "summary_source_url": "https://redico.ru/tnved/",
+    "summary_source_kind": "page_metadata"
   },
   {
     "title": "Физико-механические",
