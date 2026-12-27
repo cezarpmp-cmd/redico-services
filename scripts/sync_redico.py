@@ -12,6 +12,7 @@ from urllib.request import Request, urlopen, HTTPRedirectHandler, build_opener
 from urllib.error import HTTPError
 from pathlib import Path
 from render import read, dump, render, ROOT
+from page_history import MSK, observe
 
 HOST = "redico.ru"
 HOME = "https://redico.ru/"
@@ -41,11 +42,22 @@ def fetch(url):
         if len(raw)>MAX_BYTES: raise ValueError("Response too large")
         return raw.decode(r.headers.get_content_charset() or "utf-8",errors="strict")
 
+def dynamic_element(attrs):
+    # Only explicit markers. Dates, prices, legal references and ordinary
+    # aria-live regions can carry editorial information.
+    return (("data-redico-dynamic" in attrs and
+             (attrs["data-redico-dynamic"] or "").lower() in {"", "true", "1"})
+            or (attrs.get("role") or "").lower() == "timer"
+            or "post-views-count" in (attrs.get("class") or "").split())
+
+
 class PageParser(HTMLParser):
     VOID={"area","base","br","col","embed","hr","img","input","link","meta","param","source","track","wbr"}
     SKIP={"script","style","noscript","svg","template","iframe","footer","nav","form"}
     def __init__(self):
         super().__init__(convert_charrefs=True)
+        self.stable_content = []
+        self.stable_body = []
         self.stack=[];self.cards=[];self.current=None;self.title=[];self.h1=[];self.headings=[];self.content=[];self.body=[];self.has_main=False
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
@@ -78,8 +90,15 @@ class PageParser(HTMLParser):
             if any("ra-price-value" in a.get("class","").split() for _,a in self.stack):c["price"].append(data)
             elif "strong" in tags:c["label"].append(data)
             elif "small" in tags:c["scope"].append(data)
-        if "body" in tags:self.body.append(t)
-        if "main" in tags or "article" in tags:self.content.append(t)
+        stable = not any(dynamic_element(attrs) for _, attrs in self.stack)
+        if "body" in tags:
+            self.body.append(t)
+            if stable:
+                self.stable_body.append(t)
+        if "main" in tags or "article" in tags:
+            self.content.append(t)
+            if stable:
+                self.stable_content.append(t)
 
 def parse(html):
     p=PageParser();p.feed(html);p.close()
@@ -113,18 +132,22 @@ def reconcile(prices,actual,day):
     return review,updates
 
 def snapshot(p):
-    # Store only public page title/H1 and a digest; never full scraped copy.
+    # Keep the original text digest comparable with old snapshots.
     title=normalize("".join(p.title)); h1=normalize("".join(p.h1))
     content=" ".join(p.content or p.body)
     if len(content)<100:raise ValueError("Page content too short")
     if len(title)>400 or len(h1)>400:raise ValueError("Unexpected heading")
-    return {"title":title,"h1":h1,"sha256":hashlib.sha256(content.encode()).hexdigest()}
+    stable = " ".join(p.stable_content if p.content else p.stable_body)
+    result = {"title": title, "h1": h1, "sha256": hashlib.sha256(content.encode()).hexdigest()}
+    if stable:
+        result["content_sha256_v1"] = hashlib.sha256(stable.encode()).hexdigest()
+    return result
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument("--dry-run",action="store_true");args=parser.parse_args()
-    day=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date().isoformat()
+    day=datetime.datetime.now(MSK).date().isoformat()
     prices=read("pricing");services=read("services")
-    state=read("site_snapshot"); old=state.get("pages",{}); pages=dict(old)
+    state=read("site_snapshot"); pages=dict(state.get("pages",{}))
     pending=state.get("review_queue",[])
     # Main page is mandatory. Network/HTTP/structure failure -> no file changes.
     html=fetch(HOME)
@@ -133,7 +156,7 @@ def main():
     old_pending={ (x["kind"],x.get("id"),x.get("source_url")):x for x in pending if x["kind"] not in {"tariff_scope_changed","tariff_large_change","page_unavailable"} }
     for r in reviews:old_pending[(r["kind"],r.get("id"),r.get("source_url"))]=r
     targets=list(dict.fromkeys([s["service_url"] for s in services]+[CASES]+[h["url"] for h in read("hubs")]))
-    pages[HOME]=snapshot(parse(html))
+    observe(pages, old_pending, HOME, snapshot(parse(html)), day, review=False)
     successes=0
     succeeded=set()
     for url in targets:
@@ -154,9 +177,7 @@ def main():
             continue
         successes+=1
         succeeded.add(url)
-        if url in old and old[url]["sha256"]!=fresh["sha256"]:
-            old_pending[("page_content_changed",None,url)]={"kind":"page_content_changed","source_url":url,"first_observed_on":day}
-        pages[url]=fresh
+        observe(pages, old_pending, url, fresh, day)
     if not successes:raise RuntimeError("No detail pages retrieved; baseline preserved")
     # Keep previously unavailable entries for pages not processed in a partial run.
     if successes<len(targets):
