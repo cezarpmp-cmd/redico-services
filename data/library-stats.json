@@ -1,11 +1,11 @@
 {
-  "total": 8497,
-  "summaries": 8494,
-  "missing_summaries": 3,
-  "coverage_percent": 99.96,
+  "total": 8880,
+  "summaries": 8874,
+  "missing_summaries": 6,
+  "coverage_percent": 99.93,
   "sections": {
-    "blog": 22,
-    "enciklopediya-sertifikacii-produkcii": 6197,
+    "blog": 34,
+    "enciklopediya-sertifikacii-produkcii": 6568,
     "forms": 9,
     "guides": 61,
     "produkciya": 2178,
@@ -16,16 +16,16 @@
   },
   "summary_coverage_by_section": {
     "blog": {
-      "total": 22,
-      "summaries": 22,
+      "total": 34,
+      "summaries": 34,
       "missing_summaries": 0,
       "coverage_percent": 100.0
     },
     "enciklopediya-sertifikacii-produkcii": {
-      "total": 6197,
-      "summaries": 6194,
-      "missing_summaries": 3,
-      "coverage_percent": 99.95
+      "total": 6568,
+      "summaries": 6562,
+      "missing_summaries": 6,
+      "coverage_percent": 99.91
     },
     "forms": {
       "total": 9,
@@ -71,12 +71,12 @@
     }
   },
   "summary_sources": {
-    "page_excerpt": 39,
+    "page_excerpt": 51,
     "page_metadata": 1352,
     "page_schema": 94,
-    "previous": 3248,
+    "previous": 3218,
     "product_snapshot": 763,
-    "public_feed": 2998
+    "public_feed": 3396
   },
   "source": "https://redico.ru/llms-full.txt"
 }
