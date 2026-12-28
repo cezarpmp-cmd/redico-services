@@ -2,6 +2,10 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Экспорт продуктов питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/eksport-produktov-pitaniya/)
+- [Электрическая картофелечистка — сертификат и подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-kartofelechistka/)
+- [Электрическая коптильня — сертификат на бытовую модель](https://redico.ru/produkciya/elec/elektricheskaya-koptilnya/)
+- [Электрическая орешница — сертификат на прибор для печенья](https://redico.ru/produkciya/elec/elektricheskaya-oreshnica/)
 - [Электрическая пельменница — сертификат на машинку для лепки пельменей](https://redico.ru/produkciya/elec/elektricheskaya-pelmennica/)
 - [Электрическая помпа для питьевой воды — сертификат и санитарные подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-pompa-dlya-vody/)
 - [Электрическая яйцеварка — сертификат, испытания и требования к ввозу](https://redico.ru/produkciya/elec/elektricheskaya-yaytsevarka/)

@@ -2,6 +2,11 @@
 
 [Все страницы раздела](beauty.md) · [Навигатор](README.md)
 
+- [Нужен ли ТР ТС 009 для шампуней, спреев, кондиционеров и зубных паст для животных?](https://redico.ru/enciklopediya-sertifikacii-produkcii/zootovary-zookosmetika-shampuni-spreyi/)
+- [Нужен ли сертификат на детские товары: разбор по позициям](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-detskie-tovary/)
+- [Нужен ли сертификат на изделия ручной работы и сувениры](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-hendmeyd-i-suveniry/)
+- [Нужен ли сертификат на косметику для продажи?](https://redico.ru/enciklopediya-sertifikacii-produkcii/nuzhen-li-sertifikat-na-kosmetiku/)
+- [Область применения ТР ЕАЭС 041: что входит и что исключено](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-eaes-041-oblast-primeneniya/)
 - [Область применения ТР ТС 007: что входит и что исключено](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-oblast-primeneniya-i-isklyucheniya/)
 - [Один документ на карточку с вариациями: размеры, цвета и комплектации](https://redico.ru/enciklopediya-sertifikacii-produkcii/odin-dokument-na-kartochki-s-variaciyami-razmerov-i-cvetov/)
 - [Одна декларация на духи: как включить ароматы и объёмы](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-parfyumeriya-aromaty-i-obemy/)
@@ -67,6 +72,8 @@
 - [Сертификация парфюмерии — документы на духи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-parfyumerii/)
 - [Сертификация салфеток: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-salfetok/)
 - [Сертификация товаров 18+](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tovarov-18-plus/)
+- [Сколько действует СГР на косметику, выданное до 24 декабря 2025 года](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-starogo-sgr-na-kosmetiku/)
+- [Сколько действует СГР на косметику, продукты и бытовую химию](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-deystviya-sgr-po-reglamentam/)
 - [Сколько стоят документы для запуска на маркетплейсе: бюджет по категориям и как не платить за лишнее](https://redico.ru/enciklopediya-sertifikacii-produkcii/skolko-stoyat-dokumenty-dlya-zapuska-na-marketpleyse/)
 - [Сколько хранить СГР и подтверждающие документы на косметику](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-hraneniya-dokumentov-sgr-na-kosmetiku/)
 - [Скраб для лица](https://redico.ru/produkciya/cosm/skrab-dlya-lica/)

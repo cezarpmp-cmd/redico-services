@@ -2,6 +2,11 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Документы на стерилизаторы бутылочек и подогреватели детского питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sterilizatorov-butylochek/)
+- [Документы на сыр: декларация, испытания и этикетка](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-syra/)
+- [Документы на тонизирующие напитки: декларация, кофеин и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-toniziruyushchie-napitki/)
+- [Документы на умные часы и комплект поставки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-umnyh-chasov/)
+- [Документы на фены, стайлеры и приборы для укладки](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-fenov-i-stayerov/)
 - [Документы на чай, кофе и напитки на их основе](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-chaya-i-kofe/)
 - [Документы, сроки и стоимость](https://redico.ru/produkciya/elec/dokumenty-i-ceny/)
 - [Документы, стоимость и сроки](https://redico.ru/produkciya/equip/dokumenty-i-ceny/)
@@ -63,7 +68,6 @@
 - [Испытания варёных мясных колбас по ГОСТ 23670-2019](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-varenyh-myasnyh-kolbas-gost-23670-2019/)
 - [Испытания вкладышей для пищевой тары — целостность при извлечении](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vkladyshey-dlya-pishchevoy-tary/)
 - [Испытания газированных напитков — содержание диоксида углерода](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-gazirovannyh-napitkov/)
-- [Испытания детской одноразовой посуды из бумаги и картона](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskoy-odnorazovoy-posudy-iz-bumagi/)
 - [Испытания детской посуды из полипропилена по ТР ТС 007/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskoy-posudy-iz-polipropilena/)
 - [Испытания дисковых элементов питания — размеры и контактные поверхности](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-diskovyh-elementov-pitaniya/)
 - [Испытания источников бесперебойного питания на автономность — время работы от батареи](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-istochnikov-bespereboynogo-pitaniya-na-avtonomnost/)
@@ -148,7 +152,3 @@
 - [Камеры и видеоустройства](https://redico.ru/produkciya/elec/kamery-i-videoustroystva/)
 - [Канистра для пищевых продуктов](https://redico.ru/produkciya/pack/kanistra-dlya-pischevyh-produktov/)
 - [Картонная коробка](https://redico.ru/produkciya/pack/kartonnaya-korobka/)
-- [Картонные крышки и укупорочные средства](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-005-kartonnye-ukuporochnye-sredstva/)
-- [Картонный лоток для пищевых продуктов](https://redico.ru/produkciya/pack/kartonnyy-lotok-dlya-pischevyh-produktov/)
-- [Картриджи и тонер для принтеров: документы для маркетплейса](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-kartridzhi-i-toner-dlya-printerov-dlya-marketpleysa/)
-- [Категории мясной продукции и мясосодержащие продукты](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-034-kategorii-i-myasosoderzhashchie/)

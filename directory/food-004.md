@@ -2,6 +2,10 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Картонные крышки и укупорочные средства](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-005-kartonnye-ukuporochnye-sredstva/)
+- [Картонный лоток для пищевых продуктов](https://redico.ru/produkciya/pack/kartonnyy-lotok-dlya-pischevyh-produktov/)
+- [Картриджи и тонер для принтеров: документы для маркетплейса](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-kartridzhi-i-toner-dlya-printerov-dlya-marketpleysa/)
+- [Категории мясной продукции и мясосодержащие продукты](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-034-kategorii-i-myasosoderzhashchie/)
 - [Каша безмолочная быстрого приготовления — молочный аллерген и назначение](https://redico.ru/produkciya/food/kasha-bezmolochnaya-bystrogo-prigotovleniya/)
 - [Каша рисовая быстрого приготовления — рисовая база и молочный компонент](https://redico.ru/produkciya/food/kasha-risovaya-bystrogo-prigotovleniya/)
 - [Каши быстрого приготовления и овсяные хлопья: декларация и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/kashi-bystrogo-prigotovleniya-ovsyanye-hlopya/)
@@ -148,7 +152,3 @@
 - [Наименование пищевой продукции: придуманное и настоящее](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-022-naimenovanie-produkcii/)
 - [Наименования молочной продукции и заменитель молочного жира](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-033-naimenovaniya-i-zamenitel-zhira/)
 - [Наклейка на русском языке поверх иностранной этикетки: когда допустима](https://redico.ru/enciklopediya-sertifikacii-produkcii/naklejka-na-russkom-yazyke-poverh-inostrannoy-etiketki/)
-- [Наклонная кухонная вытяжка](https://redico.ru/produkciya/elec/naklonnaya-kuhonnaya-vytyazhka/)
-- [Налобный фонарь — сертификация](https://redico.ru/produkciya/sport/nalobnyy-fonar/)
-- [Наноматериал в пищевой продукции — СГР и оформление](https://redico.ru/produkciya/sgr/nanomaterial-v-pischevoy-produkcii/)
-- [Напитки на растительной основе — овёс, соя и другие растительные основы](https://redico.ru/produkciya/food/napitki-na-rastitelnom-syre/)

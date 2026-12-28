@@ -2,6 +2,10 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Наклонная кухонная вытяжка](https://redico.ru/produkciya/elec/naklonnaya-kuhonnaya-vytyazhka/)
+- [Налобный фонарь — сертификация](https://redico.ru/produkciya/sport/nalobnyy-fonar/)
+- [Наноматериал в пищевой продукции — СГР и оформление](https://redico.ru/produkciya/sgr/nanomaterial-v-pischevoy-produkcii/)
+- [Напитки на растительной основе — овёс, соя и другие растительные основы](https://redico.ru/produkciya/food/napitki-na-rastitelnom-syre/)
 - [Напитки функциональные — обогащение, заявления и назначение](https://redico.ru/produkciya/food/napitki-funkcionalnye/)
 - [Напиток с гуараной — декларация или СГР и проверка требований](https://redico.ru/produkciya/sgr/napitok-s-guaranoy/)
 - [Напиток с таурином — декларация или СГР и проверка требований](https://redico.ru/produkciya/sgr/napitok-s-taurinom/)
@@ -148,7 +152,3 @@
 - [Пищевые красители — разрешённый краситель и условия применения](https://redico.ru/produkciya/food/pischevye-krasiteli/)
 - [Пищевые красители: декларация и СГР для нового вида](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-pishchevyh-krasiteley/)
 - [Плазморезы и установки плазменной резки: как определить границы оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/apparaty-plazmennoy-rezki-dokumenty/)
-- [Платёжные терминалы и банкоматы: сертификат, декларация и нотификация ФСБ](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-platyozhnyh-terminalov-i-bankomatov/)
-- [Пледы с подогревом — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/pledy-s-podogrevom/)
-- [Плита электрическая индукционная](https://redico.ru/produkciya/elec/plita-elektricheskaya-indukcionnaya/)
-- [Плита электрическая настольная](https://redico.ru/produkciya/elec/plita-elektricheskaya-nastolnaya/)

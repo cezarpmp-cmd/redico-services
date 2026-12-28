@@ -2,6 +2,10 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Платёжные терминалы и банкоматы: сертификат, декларация и нотификация ФСБ](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-platyozhnyh-terminalov-i-bankomatov/)
+- [Пледы с подогревом — проверка требований к сертификации и испытания](https://redico.ru/produkciya/home/pledy-s-podogrevom/)
+- [Плита электрическая индукционная](https://redico.ru/produkciya/elec/plita-elektricheskaya-indukcionnaya/)
+- [Плита электрическая настольная](https://redico.ru/produkciya/elec/plita-elektricheskaya-nastolnaya/)
 - [Плита электрическая с духовым шкафом](https://redico.ru/produkciya/elec/plita-elektricheskaya-s-duhovym-shkafom/)
 - [Повербанки](https://redico.ru/produkciya/elec/poverbanki/)
 - [Поверенный электросчётчик — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/poverennyy-elektroschetchik/)
@@ -148,7 +152,3 @@
 - [Сепараторы и медогонки](https://redico.ru/produkciya/agro/separatory-i-medogonki/)
 - [Серверное и сетевое оборудование](https://redico.ru/produkciya/elec/servernoe-i-setevoe-oborudovanie/)
 - [Серверный ИБП — сертификация ИБП и батарей](https://redico.ru/produkciya/elec/servernyy-ibp/)
-- [Сертификат ТР ТС 019/2011 на спортивные товары](https://redico.ru/produkciya/sport/sertifikat-tr-ts-019-2011/)
-- [Сертификат на бытовой льдогенератор](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-bytovyh-ldogeneratorov/)
-- [Сертификат на утюг и проверка требований](https://redico.ru/produkciya/elec/utyugi/)
-- [Сертификация GPS-трекеров: какие документы нужны и как отличить трекер от СНПИ](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-gps-trekerov/)

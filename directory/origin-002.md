@@ -2,6 +2,13 @@
 
 [Все страницы раздела](origin.md) · [Навигатор](README.md)
 
+- [Сертификация пищевой продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-pishchevoy-produkcii/)
+- [Сертификация полимерных труб](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-trub-pnd/)
+- [Сертификация прицепов и полуприцепов: ОТТС, СБКТС и категории по полной массе](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-pricepov/)
+- [Сертификация семян и посадочного материала](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-semyan/)
+- [Сертификация сырья для БАД: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-syrya-dlya-bad/)
+- [Сертификация теплоизоляции трубопроводов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-teploizolyacii-truboprovodov/)
+- [Сертификация товаров из Турции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tovarov-iz-turcii/)
 - [Сертификация услуг и систем менеджмента](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-uslug/)
 - [Система капельного полива — проверка и отказное письмо](https://redico.ru/produkciya/agro/sistemy-kapelnogo-poliva/)
 - [Сметана деревенская — декларация, пробы и протокол](https://redico.ru/produkciya/food/smetana-derevenskaya/)

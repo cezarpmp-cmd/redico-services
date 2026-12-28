@@ -2,6 +2,10 @@
 
 [Все страницы раздела](food.md) · [Навигатор](README.md)
 
+- [Сыр творожный классический — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-tvorozhnyy-klassicheskiy/)
+- [ТВ-приставки, Android TV Box и медиаплееры: сертификат, РЭС и нотификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/tv-pristavki-android-tv-box-i-mediapleery-dokumenty/)
+- [ТН ВЭД 8509 и 8516: какие бытовые приборы входят в перечень ПП № 2425, а какие нет](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-8509-8516-bytovye-pribory-v-perechne-pp-2425/)
+- [ТН ВЭД группа 32: краски, лаки и красители — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-32-chto-sertificiruetsya/)
 - [ТН ВЭД группа 40: резина и резиновые изделия — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppa-40-chto-sertificiruetsya/)
 - [ТН ВЭД группы 02–04: мясо, рыба, молочная продукция — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-02-04-chto-sertificiruetsya/)
 - [ТН ВЭД группы 19–21: кондитерские и переработанные продукты — какие документы требуются](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-19-21-chto-sertificiruetsya/)
@@ -148,7 +152,3 @@
 - [Экспорт в Узбекистан: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/eksport-v-uzbekistan/)
 - [Экспорт в Южную Корею](https://redico.ru/enciklopediya-sertifikacii-produkcii/eksport-v-yuzhnuyu-koreyu/)
 - [Экспорт в Японию](https://redico.ru/enciklopediya-sertifikacii-produkcii/eksport-v-yaponiyu/)
-- [Экспорт продуктов питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/eksport-produktov-pitaniya/)
-- [Электрическая картофелечистка — сертификат и подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-kartofelechistka/)
-- [Электрическая коптильня — сертификат на бытовую модель](https://redico.ru/produkciya/elec/elektricheskaya-koptilnya/)
-- [Электрическая орешница — сертификат на прибор для печенья](https://redico.ru/produkciya/elec/elektricheskaya-oreshnica/)

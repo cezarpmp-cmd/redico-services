@@ -2,8 +2,6 @@
 
 [Все страницы раздела](chem.md) · [Навигатор](README.md)
 
-- [Растворитель технический — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-tehnicheskiy/)
-- [Растворитель чистый для анализа — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-chistyy-dlya-analiza/)
 - [Реагент для бассейнов — сертификация по назначению](https://redico.ru/produkciya/chem/reagent-dlya-basseynov/)
 - [Реагенты для анализаторов — регистрация и сертификация](https://redico.ru/produkciya/med/reagenty-dlya-analizatorov/)
 - [Реагенты для водоподготовки](https://redico.ru/produkciya/chem/reagenty-dlya-vodopodgotovki-karty/)
@@ -42,6 +40,7 @@
 - [Соль химическая реактивная — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/sol-himicheskaya-reaktivnaya/)
 - [Сольвент нефтяной — сертификация и испытания](https://redico.ru/produkciya/chem/solvent-neftyanoy/)
 - [Сорбент нефтепродуктов — сертификация и испытания](https://redico.ru/produkciya/chem/sorbent-nefteproduktov/)
+- [Состав вкладной стельки ясельной и малодетской обуви](https://redico.ru/enciklopediya-sertifikacii-produkcii/yaselnaya-obuv-vkladnaya-stelka-sostav/)
 - [Состав сырья и символы по уходу на ярлыке: требования ТР ТС 017 и ГОСТ ISO 3758](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-sostav-syrya-i-simvoly-uhoda/)
 - [Средства для водоподготовки](https://redico.ru/produkciya/chem/sredstva-dlya-vodopodgotovki/)
 - [Средства для окраски и обесцвечивания волос: требования и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-kraski-dlya-volos/)
@@ -86,7 +85,6 @@
 - [Химия и опасные грузы](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-himiya-i-opasnye-gruzy/)
 - [Центрифуги и сепараторы промышленные и лабораторные: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/centrifugi-i-separatory-dokumenty/)
 - [Чернила и тонеры — сертификация и испытания](https://redico.ru/produkciya/chem/chernila-i-tonery/)
-- [Что проверить в протоколе испытаний войлока и листового фетра](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-vojloka-fetra/)
 - [Щелочные аккумуляторы и батареи: декларирование](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-akkumulyatory-shchelochnye/)
 - [Экспертиза проектной документации ТР ЕАЭС 049/2020 на химическую продукцию](https://redico.ru/produkciya/chem/ekspertiza-proektnoy-dokumentacii-tr-eaes-049-2020/)
 - [Электролизные установки для питьевой воды — СГР, декларация и ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/elektroliznye-ustanovki-dlya-vodopodgotovki-dokumenty/)
