@@ -97,16 +97,16 @@
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-ili-deklaraciya-na-kosmetiku/": {
       "title": "СГР или декларация на косметику — как определить нужный документ",
       "h1": "Когда косметике нужна СГР, а когда декларация соответствия?",
-      "sha256": "91cc2abdf94dbd8b6e21599dd93b1a5082974fd582c38addb13484c392dbedbc",
-      "content_sha256_v1": "91cc2abdf94dbd8b6e21599dd93b1a5082974fd582c38addb13484c392dbedbc",
+      "sha256": "61770afb0d2bba282aa3898101ac6ad6a2985ef2b0782e03c1fb7003e5d38e08",
+      "content_sha256_v1": "61770afb0d2bba282aa3898101ac6ad6a2985ef2b0782e03c1fb7003e5d38e08",
       "history": {
         "first_observed_on": "2026-12-20",
-        "last_observed_on": "2026-12-27",
-        "revision_count": 4,
-        "content_revision_count": 2,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-29",
+        "revision_count": 5,
+        "content_revision_count": 3,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-20",
-        "last_content_observed_on": "2026-12-23"
+        "last_content_observed_on": "2026-12-29"
       }
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-lakokrasochnye-materialy/": {
@@ -241,16 +241,16 @@
     "https://redico.ru/licenziya-res-vchu/": {
       "title": "Ввоз РЭС и ВЧУ — нужна ли лицензия Минпромторга | REDICO",
       "h1": "Лицензия Минпромторга на ввоз РЭС и ВЧУ",
-      "sha256": "ce043926a0a275beb76ac6a17976c74b189b7b5e159b6bc93d83d333d1665c6e",
-      "content_sha256_v1": "ce043926a0a275beb76ac6a17976c74b189b7b5e159b6bc93d83d333d1665c6e",
+      "sha256": "d30cc7587769627fc3d27b2db9dea83758e99f3016f300e8a1ca6c20060d2b9c",
+      "content_sha256_v1": "d30cc7587769627fc3d27b2db9dea83758e99f3016f300e8a1ca6c20060d2b9c",
       "history": {
         "first_observed_on": "2026-12-18",
-        "last_observed_on": "2026-12-26",
-        "revision_count": 6,
-        "content_revision_count": 1,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-29",
+        "revision_count": 7,
+        "content_revision_count": 2,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-22",
-        "last_content_observed_on": "2026-12-22"
+        "last_content_observed_on": "2026-12-29"
       }
     },
     "https://redico.ru/markirovka-pishchevoy-produkcii/": {
@@ -516,18 +516,18 @@
       }
     },
     "https://redico.ru/produkciya/cosm/": {
-      "title": "Декларация и СГР на косметику по ТР ТС 009/2011 | REDICO",
+      "title": "Сертификация косметики и парфюмерии — декларация и СГР | REDICO",
       "h1": "Декларация и СГР на косметику и парфюмерию",
       "sha256": "c8ffc2dbcdca1c6cfbec6040e0e6062959af2c16f2080f6be6d97e9b2cd1e03c",
       "content_sha256_v1": "c8ffc2dbcdca1c6cfbec6040e0e6062959af2c16f2080f6be6d97e9b2cd1e03c",
       "history": {
         "first_observed_on": "2026-12-20",
-        "last_observed_on": "2026-12-28",
-        "revision_count": 8,
-        "content_revision_count": 2,
+        "last_observed_on": "2026-12-29",
+        "revision_count": 9,
+        "content_revision_count": 3,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-24",
-        "last_content_observed_on": "2026-12-28"
+        "last_content_observed_on": "2026-12-29"
       }
     },
     "https://redico.ru/produkciya/cosm/detskaya-kosmetika/": {
@@ -1261,16 +1261,16 @@
     "https://redico.ru/razrabotka-tu/": {
       "title": "Разработка технических условий на продукцию — цена и сроки | REDICO",
       "h1": "Разработка технических условий (ТУ) на продукцию",
-      "sha256": "8902dacba1cb21313ff0c7e68b3375b23b08ffbd5f55034b38847449581960a2",
-      "content_sha256_v1": "8902dacba1cb21313ff0c7e68b3375b23b08ffbd5f55034b38847449581960a2",
+      "sha256": "8b6340946148bf04c68457e7df36261bfa7723d8c638f2afa4d7661f1d2394a7",
+      "content_sha256_v1": "8b6340946148bf04c68457e7df36261bfa7723d8c638f2afa4d7661f1d2394a7",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-28",
-        "revision_count": 4,
-        "content_revision_count": 2,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-29",
+        "revision_count": 5,
+        "content_revision_count": 3,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-22",
-        "last_content_observed_on": "2026-12-26"
+        "last_content_observed_on": "2026-12-29"
       }
     },
     "https://redico.ru/ru-medizdeliya/": {
@@ -1516,16 +1516,16 @@
     "https://redico.ru/sertifikat-tr-ts/": {
       "title": "Сертификат соответствия ТР ТС и ТР ЕАЭС — цена и сроки | REDICO",
       "h1": "Оформление сертификата соответствия ТР ТС и ТР ЕАЭС",
-      "sha256": "30f55254333555eb7fa112d1478473e0ae34e0c8e025985354381e1117d4c6fe",
-      "content_sha256_v1": "30f55254333555eb7fa112d1478473e0ae34e0c8e025985354381e1117d4c6fe",
+      "sha256": "1b9632209ced97b48576a1635db1615e2b54ab41c5d0f917e7a2e9af1a018657",
+      "content_sha256_v1": "1b9632209ced97b48576a1635db1615e2b54ab41c5d0f917e7a2e9af1a018657",
       "history": {
         "first_observed_on": "2026-12-18",
-        "last_observed_on": "2026-12-28",
-        "revision_count": 7,
-        "content_revision_count": 2,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-29",
+        "revision_count": 8,
+        "content_revision_count": 3,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-20",
-        "last_content_observed_on": "2026-12-22"
+        "last_content_observed_on": "2026-12-29"
       }
     },
     "https://redico.ru/sertifikaty-proishozhdeniya/": {
@@ -1546,16 +1546,16 @@
     "https://redico.ru/sgr/": {
       "title": "Оформление СГР на продукцию — цена и сроки в ЕАЭС | REDICO",
       "h1": "Свидетельство о государственной регистрации продукции (СГР) в ЕАЭС",
-      "sha256": "80dd242117490dbc95bc610da366a3f3e1623579d476d7ddc47f0a5cdbab61b9",
-      "content_sha256_v1": "80dd242117490dbc95bc610da366a3f3e1623579d476d7ddc47f0a5cdbab61b9",
+      "sha256": "7a68124ae3bfe9865a4439c637ab3eaaa7a5d81d2b7f0236d5f51e08166b0d5c",
+      "content_sha256_v1": "7a68124ae3bfe9865a4439c637ab3eaaa7a5d81d2b7f0236d5f51e08166b0d5c",
       "history": {
         "first_observed_on": "2026-12-18",
-        "last_observed_on": "2026-12-27",
-        "revision_count": 8,
-        "content_revision_count": 2,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-29",
+        "revision_count": 9,
+        "content_revision_count": 3,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-21",
-        "last_content_observed_on": "2026-12-22"
+        "last_content_observed_on": "2026-12-29"
       }
     },
     "https://redico.ru/tamozhennym-brokeram/": {
@@ -1712,10 +1712,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-ili-deklaraciya-na-kosmetiku/",
       "first_observed_on": "2026-12-20",
-      "last_observed_on": "2026-12-27",
-      "revision_count": 4,
-      "content_revision_count": 2,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-29",
+      "revision_count": 5,
+      "content_revision_count": 3,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -1802,10 +1802,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/licenziya-res-vchu/",
       "first_observed_on": "2026-12-18",
-      "last_observed_on": "2026-12-26",
-      "revision_count": 6,
-      "content_revision_count": 1,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-29",
+      "revision_count": 7,
+      "content_revision_count": 2,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -1973,9 +1973,9 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/cosm/",
       "first_observed_on": "2026-12-20",
-      "last_observed_on": "2026-12-28",
-      "revision_count": 8,
-      "content_revision_count": 2,
+      "last_observed_on": "2026-12-29",
+      "revision_count": 9,
+      "content_revision_count": 3,
       "last_change_kind": "content"
     },
     {
@@ -2432,10 +2432,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/razrabotka-tu/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-28",
-      "revision_count": 4,
-      "content_revision_count": 2,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-29",
+      "revision_count": 5,
+      "content_revision_count": 3,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -2585,10 +2585,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikat-tr-ts/",
       "first_observed_on": "2026-12-18",
-      "last_observed_on": "2026-12-28",
-      "revision_count": 7,
-      "content_revision_count": 2,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-29",
+      "revision_count": 8,
+      "content_revision_count": 3,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -2603,10 +2603,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sgr/",
       "first_observed_on": "2026-12-18",
-      "last_observed_on": "2026-12-27",
-      "revision_count": 8,
-      "content_revision_count": 2,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-29",
+      "revision_count": 9,
+      "content_revision_count": 3,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
