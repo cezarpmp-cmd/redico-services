@@ -2,6 +2,7 @@
 
 [Все страницы раздела](fire.md) · [Навигатор](README.md)
 
+- [Пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pozharnaya-bezopasnost/)
 - [Пожарная безопасность](https://redico.ru/produkciya/fire/)
 - [Пожарная безопасность объекта: указатель по требованиям и документам](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-bezopasnost-ukazatel/)
 - [Пожарная и удельная пожарная нагрузка: определение, единицы и расчёт по СП 12.13130](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-nagruzka-udelnaya-opredelenie/)

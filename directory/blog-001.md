@@ -9,6 +9,7 @@
 - [Для оборудования Ex i обновлены стандарты по ТР ТС 012/2011](https://redico.ru/blog/material/ex-i-gost-31610-11-2025-reshenie-eek-160/)
 - [Импорт через агента — какие договоры указать в заявлении на лицензию Минпромторга](https://redico.ru/blog/material/import-cherez-agenta-licenziya-minpromtorga-grafa-17/)
 - [Импорт серверов — можно ли оформить одну нотификацию ФСБ на версии с шифрованием дисков и без него](https://redico.ru/blog/material/import-serverov-notifikaciya-shifrovanie-diskov/)
+- [/blog/material/licenzii-na-vvoz-govyadiny-kvoty-2027/](https://redico.ru/blog/material/licenzii-na-vvoz-govyadiny-kvoty-2027/)
 - [/blog/material/licenziya-minpromtorga-vvoz-organov-tkaney-krovi/](https://redico.ru/blog/material/licenziya-minpromtorga-vvoz-organov-tkaney-krovi/)
 - [Ввоз по контракту в юанях — какой курс взять для графы 11 заявления на лицензию Минпромторга](https://redico.ru/blog/material/licenziya-minpromtorga-vvoz-yuani-kurs-grafa-11/)
 - [Лицензия Минпромторга на ввоз — как указать три разные страны в одном заявлении](https://redico.ru/blog/material/licenziya-na-vvoz-tri-strany-v-zayavlenii/)
@@ -151,4 +152,3 @@
 - [/blog/material/vvoz-mrt-23-6-mgc-bez-licenzii-vchu/](https://redico.ru/blog/material/vvoz-mrt-23-6-mgc-bez-licenzii-vchu/)
 - [Ввоз операционной системы на флешке — когда нужны сведения о нотификации ФСБ](https://redico.ru/blog/material/vvoz-operacionnoy-sistemy-na-fleshke/)
 - [/blog/material/vvoz-poliolov-licenziya-minpromtorga/](https://redico.ru/blog/material/vvoz-poliolov-licenziya-minpromtorga/)
-- [Нужна ли нотификация ФСБ при ввозе портативной игровой приставки для себя](https://redico.ru/blog/material/vvoz-portativnoy-igrovoy-pristavki-dlya-sebya/)

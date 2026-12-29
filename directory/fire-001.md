@@ -13,6 +13,7 @@
 - [Бамбуковые панели — сертификация](https://redico.ru/produkciya/build/bambukovye-paneli/)
 - [Блок индикации пожарный — сертификация и испытания](https://redico.ru/produkciya/fire/blok-indikacii-pozharnyy/)
 - [Боевая одежда пожарного — сертификация и испытания](https://redico.ru/produkciya/fire/boevaya-odezhda-pozharnogo/)
+- [В документах на обивку дивана нет сведений о пожарной опасности. Что запросить у поставщика?](https://redico.ru/enciklopediya-sertifikacii-produkcii/net-svedeniy-o-pozharnoy-opasnosti-obivki-divana/)
 - [Ведро пожарное конусное — декларация и оформление](https://redico.ru/produkciya/fire/vedro-pozharnoe-konusnoe/)
 - [Вентиляционное оборудование по ТР ТС 010](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-ventilyacionnoe-oborudovanie/)
 - [Вентиляционные клапаны — сертификация и испытания](https://redico.ru/produkciya/equip/ventilyacionnye-klapany/)
@@ -151,4 +152,3 @@
 - [Подтверждение соответствия на воздушно-пенный пожарный ствол](https://redico.ru/produkciya/fire/stvol-pozharnyy-vozdushno-pennyy/)
 - [Подшлемник пожарного — сертификация и испытания](https://redico.ru/produkciya/fire/podshlemnik-pozharnogo/)
 - [Пожарная автоцистерна — декларация и испытания](https://redico.ru/produkciya/fire/avtocisterna-pozharnaya/)
-- [Пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pozharnaya-bezopasnost/)

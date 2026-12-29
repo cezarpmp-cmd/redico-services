@@ -2,6 +2,7 @@
 
 [Все страницы раздела](blog.md) · [Навигатор](README.md)
 
+- [Нужна ли нотификация ФСБ при ввозе портативной игровой приставки для себя](https://redico.ru/blog/material/vvoz-portativnoy-igrovoy-pristavki-dlya-sebya/)
 - [/blog/material/vvoz-r32-r134a-ballony-licenziya-na-granice/](https://redico.ru/blog/material/vvoz-r32-r134a-ballony-licenziya-na-granice/)
 - [/blog/material/vvoz-radionyan-videonyan-chastoty-res/](https://redico.ru/blog/material/vvoz-radionyan-videonyan-chastoty-res/)
 - [/blog/material/vvoz-rf-lifting-1-mgc-vchu/](https://redico.ru/blog/material/vvoz-rf-lifting-1-mgc-vchu/)

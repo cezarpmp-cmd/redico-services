@@ -2,6 +2,9 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [Герметики и смазки для питьевой воды — СГР, испытания и коды ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/germetiki-i-smazki-dlya-pitevoy-vody-sgr-i-tn-ved/)
+- [Гетры, легинсы, кюлоты и подследники: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-getr-leginsov-i-podslednikov/)
+- [Гиалуроновая кислота в капсулах — госрегистрация, сертификация и испытания](https://redico.ru/produkciya/sgr/gialuronovaya-kislota-v-kapsulah/)
 - [Гибридные семена кукурузы — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/gibridnye-semena-kukuruzy/)
 - [Гидроаккумулятор для питьевой воды — СГР и оформление](https://redico.ru/produkciya/sgr/gidroakkumulyator-dlya-pitevoy-vody/)
 - [Гидроаккумуляторы и расширительные баки — ТР ТС 032/2013, СГР и ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/gidroakkumulyatory-i-rasshiritelnye-baki-tr-ts-032/)
@@ -53,6 +56,7 @@
 - [Декларация соответствия на свежие яблоки](https://redico.ru/produkciya/food/yabloki-svezhie/)
 - [Декоративная косметика](https://redico.ru/produkciya/cosm/dekorativnaya-kosmetika/)
 - [Депакеры пищевых отходов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-depakery-pishchevyh-othodov/)
+- [Деревянный поддон — сертификация и оформление](https://redico.ru/produkciya/pack/derevyannyy-poddon/)
 - [Десикант — сертификация средства для растений по заявленной функции](https://redico.ru/produkciya/chem/desikant/)
 - [Детская зубная паста](https://redico.ru/produkciya/cosm/detskaya-zubnaya-pasta/)
 - [Детская зубная паста со щёткой в наборе: как проверить документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-detskaya-pasta-komplekt-s-schetkoy/)
@@ -148,7 +152,3 @@
 - [Ингибитор роста волос](https://redico.ru/produkciya/cosm/ingibitor-rosta-volos/)
 - [Инозитол — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/inozitol/)
 - [Иностранные протоколы испытаний в комплекте для СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/inostrannye-protokoly-ispytaniy-dlya-sgr/)
-- [Инсектицидная приманка — государственная регистрация по действию и области применения](https://redico.ru/produkciya/chem/insekticidnaya-primanka/)
-- [Инсектицидное средство для ферм — СГР и оформление](https://redico.ru/produkciya/agro/insekticidnoe-sredstvo-dlya-ferm/)
-- [Инсектицидный мелок — государственная регистрация по действию и области применения](https://redico.ru/produkciya/chem/insekticidnyy-melok/)
-- [Интимные средства: когда это косметика на СГР, а когда продукция вне ТР ТС 009](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-intimnaya-kosmetika/)
