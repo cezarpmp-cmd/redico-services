@@ -13,8 +13,9 @@ def build():
     services = {s['id']: s for s in read('services')}
     cases = {c['id']: c for c in read('cases')}
     children = {key: [h for h in hubs if h['parent'] == key] for key in by_id}
+    videos = sum(h.get('format') != 'text' for h in hubs)
     index = ['# REDICO · Товарные хабы',
-             f'**{len(hubs)} направлений** · По два примера продукции и видеопамятка в каждом разделе.',
+             f'**Разделов — {len(hubs)}** · В каждом есть примеры продукции. Видеопамяток — {videos}.',
              '[Карточки товаров](../products/README.md) · [Все услуги](../README.md) · [Каталог REDICO](https://redico.ru/produkciya/)',
              '| Товарная группа | Специализированные разделы |\n|---|---|']
     for h in sorted(hubs, key=lambda a:a['name']):
@@ -29,10 +30,14 @@ def build():
         if parent:
             nav.append(link(parent))
         nav.append(f'[Карточки группы](../products/{group}.md)')
-        video = f'../media/hubs/{slug}'
-        page = [' · '.join(nav), '# '+h['name'], '> **С чего начать**<br>\n> '+h['summary'],
-                f'[![Видеопамятка по теме «{h["name"]}»]({video}.png)]({video}.mp4)',
-                f'**[Видеопамятка · 35 секунд]({video}.mp4)** · [Страница на redico.ru]({h["url"]})']
+        page = [' · '.join(nav), '# '+h['name'], '> **С чего начать**<br>\n> '+h['summary']]
+        source = f'[Страница на redico.ru]({h["url"]})'
+        if h.get('format') == 'text':
+            page.append(source)
+        else:
+            video = f'../media/hubs/{slug}'
+            page.extend([f'[![Видеопамятка по теме «{h["name"]}»]({video}.png)]({video}.mp4)',
+                         f'**[Видеопамятка · 35 секунд]({video}.mp4)** · ' + source])
         if children[slug]:
             page.extend(['## Подразделы',' · '.join(map(link,children[slug]))])
         if slug in ('sport','protection'):

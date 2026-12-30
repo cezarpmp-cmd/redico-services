@@ -60,20 +60,27 @@ class Tests(unittest.TestCase):
     def test_hub_media_and_search(self):
         hubs = read("hubs")
         narration = read("hub-narration")
-        self.assertGreaterEqual(len(hubs), 60)
-        self.assertEqual(set(narration), {h["id"] for h in hubs})
+        video_ids = {h["id"] for h in hubs if h.get("format") != "text"}
+        self.assertGreaterEqual(len(video_ids), 60)
+        self.assertEqual(set(narration), video_ids)
+        self.assertEqual(video_ids, set(read("hub-voice-text")))
+        self.assertEqual({h["id"] for h in hubs} - video_ids, {"tobacco"})
         for h in hubs:
             with self.subTest(hub=h["id"]):
                 slug = h["id"]
                 page = (ROOT / "hubs" / f"{slug}.md").read_text()
-                self.assertEqual(narration[slug], [
-                    h["name"] + ".", h["summary"], "Примеры. " + ". ".join(h["product_labels"]) + "."
-                ])
                 self.assertEqual(len(h["product_labels"]), len(h["product_urls"]))
                 self.assertGreaterEqual(len(set(h["keywords"])), 2)
                 for phrase in h["keywords"]:
                     self.assertIn(phrase, page)
                 self.assertTrue((ROOT / "media/icons" / (h["icon"] + ".svg")).is_file())
+                if slug not in video_ids:
+                    self.assertNotIn("media/hubs/", page)
+                    self.assertNotIn("Видеопамятка", page)
+                    continue
+                self.assertEqual(narration[slug], [
+                    h["name"] + ".", h["summary"], "Примеры. " + ". ".join(h["product_labels"]) + "."
+                ])
                 for ext in ("mp4", "png"):
                     path = f"media/hubs/{slug}.{ext}"
                     self.assertIn(path, page)
@@ -124,6 +131,25 @@ class Tests(unittest.TestCase):
                 self.assertIn(f'[{hub["name"]}]({group}.md)', index)
                 page = (ROOT / "products" / f"{group}.md").read_text()
                 self.assertIn(f'[Выбор услуги](../hubs/{hub["id"]}.md)', page)
+
+    def test_tobacco_import_and_navigation(self):
+        from tempfile import TemporaryDirectory
+        from enrich import render_products
+        root = "https://redico.ru/produkciya/tobacco/"
+        hub = next(h for h in read("hubs") if h["url"] == root)
+        self.assertEqual((hub["id"], hub["format"]), ("tobacco", "text"))
+        self.assertIn(root, {r["url"] for r in read("directory") if r["section"] == "products"})
+        records = {u: r for u, r in read("product-pages").items() if u.startswith(root)}
+        self.assertGreaterEqual(len(records), 21)
+        self.assertTrue(set(hub["product_urls"]) <= records.keys())
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            render_products(folder, records, set(records), records, 100)
+            page = (folder / "tobacco.md").read_text()
+            self.assertIn(f'[{hub["name"]}](tobacco.md)', (folder / "README.md").read_text())
+            self.assertIn("[Выбор услуги](../hubs/tobacco.md)", page)
+            self.assertEqual(page.rstrip(), (ROOT / "products/tobacco.md").read_text().rstrip())
+            self.assertEqual(page.count("](../hubs/tobacco.md)"), 1 + len(hub["product_urls"]))
 
     def test_hub_navigation(self):
         from urllib.parse import urljoin

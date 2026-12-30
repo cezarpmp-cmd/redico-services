@@ -102,6 +102,7 @@
 - [Средства индивидуальной защиты](../hubs/protection.md)
 - [Средства связи](../hubs/communications.md)
 - [Стаканы и бокалы](../hubs/glasses.md)
+- [Табачная продукция и принадлежности](../hubs/tobacco.md)
 - [Трикотаж и футболки](../hubs/knitwear.md)
 - [Удобрения и технические соли](../hubs/fertilizers.md)
 - [Упаковка и тара](../hubs/pack.md)

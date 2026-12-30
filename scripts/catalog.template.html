@@ -57,7 +57,7 @@ const asset=url=>url;
 let query='',group='',scrollPos=0;
 function catalog(){
  document.title='Товарные хабы REDICO';
- main.innerHTML='<div class="intro"><h1>Документы на продукцию</h1><p>Выберите товар, чтобы узнать, что подготовить для расчёта, посмотреть видеопамятку и найти подходящую услугу.</p></div><div class="filters"><input type="search" aria-label="Поиск по товарам и услугам" placeholder="Поиск по товару или услуге"><select aria-label="Товарная группа"><option value="">Все товарные группы</option></select></div><div class="row"><div id="results" class="count" aria-live="polite"></div><button id="clear" hidden>Сбросить фильтры</button></div><div class="tiles"></div>';
+ main.innerHTML='<div class="intro"><h1>Документы на продукцию</h1><p>Выберите товар, чтобы узнать, что подготовить для расчёта и как выбрать услугу.</p></div><div class="filters"><input type="search" aria-label="Поиск по товарам и услугам" placeholder="Поиск по товару или услуге"><select aria-label="Товарная группа"><option value="">Все товарные группы</option></select></div><div class="row"><div id="results" class="count" aria-live="polite"></div><button id="clear" hidden>Сбросить фильтры</button></div><div class="tiles"></div>';
  const input=main.querySelector('input'); input.value=query;
  const select=main.querySelector('select'),clear=main.querySelector('#clear');
  const roots=hubs.filter(h=>!h.parent).sort((a,b)=>a.name.localeCompare(b.name,'ru'));
@@ -72,7 +72,7 @@ function catalog(){
    if(group && (h.parent||h.id)!==group) return false;
    const txt=norm([h.name,...h.keywords,...h.product_labels,...h.service_ids.map(k=>data.services[k][0])].join(' '));return words.every(w=>txt.includes(w))});
   document.querySelector('#results').textContent=matches.length?'Найдено разделов — '+matches.length+' из '+hubs.length:'Совпадений нет. Попробуйте часть названия товара.';
-  document.querySelector('.tiles').innerHTML=matches.map(h=>`<a class="tile" href="#${h.id}"><div class="row"><img alt="" src="${asset('media/icons/'+h.icon+'.svg')}"><span aria-hidden="true">→</span></div><h3>${esc(h.name)}</h3><p>${h.product_labels.map(esc).join(' · ')}</p><small><b>00:35</b><span>Услуг — ${h.service_ids.length}</span></small></a>`).join('');
+  document.querySelector('.tiles').innerHTML=matches.map(h=>`<a class="tile" href="#${h.id}"><div class="row"><img alt="" src="${asset('media/icons/'+h.icon+'.svg')}"><span aria-hidden="true">→</span></div><h3>${esc(h.name)}</h3><p>${h.product_labels.map(esc).join(' · ')}</p><small>${h.format==='text'?'<span>Памятка</span>':'<b>00:35</b>'}<span>Услуг — ${h.service_ids.length}</span></small></a>`).join('');
  }
  input.oninput=select.onchange=filter;
  clear.onclick=()=>{input.value=select.value='';filter();input.focus()};
@@ -92,7 +92,7 @@ function view(){
  <div class="summary"><div><b>Какие документы нужны</b>Выбор зависит от назначения и характеристик товара. <a href="${esc(h.url)}">Условия для этой продукции</a></div>
  <div><b>Стоимость</b>Расчёт после идентификации продукции с учётом необходимых испытаний.</div>
  <div><b>Срок оформления</b>Уточняется по схеме оценки и программе испытаний.</div></div>
- <div class="detail"><section><video controls playsinline preload="metadata" poster="${asset(path+'.png')}" src="${asset(path+'.mp4')}" aria-label="Видеопамятка"></video>
+ <div class="detail"><section>${h.format==='text'?'':`<video controls playsinline preload="metadata" poster="${asset(path+'.png')}" src="${asset(path+'.mp4')}" aria-label="Видеопамятка"></video>`}
  <h2>${h.id==='storage'?'Примеры комплектующих':'Примеры продукции'}</h2>${h.product_urls.map((u,i)=>line(u,h.product_labels[i])).join('')}
  ${children.length?'<h2>Подразделы</h2><div class="chips">'+children.map(local).join('')+'</div>':''}
  ${h.case_ids.length?'<h2>Кейсы REDICO</h2>'+h.case_ids.map(k=>line(data.cases[k][1],data.cases[k][0])).join(''):''}</section>

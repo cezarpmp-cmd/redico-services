@@ -102,7 +102,7 @@ def render_clip(task):
     print(i,h['id'],flush=True)
 
 if __name__=='__main__':
-    hubs=read('hubs')
+    hubs=[h for h in read('hubs') if h.get('format') != 'text']
     MEDIA.mkdir(parents=True,exist_ok=True)
     dump('hub-narration',{h['id']:[h['name']+'.',h['summary'],'Примеры. '+'. '.join(h['product_labels'])+'.'] for h in hubs})
     # PyMuPDF requires isolated processes.
