@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Электрическая тёрка](https://redico.ru/produkciya/elec/elektricheskaya-terka/)
 - [Электрическая точилка для ножей — сертификат и подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-tochilka-dlya-nozhey/)
 - [Электрическая яйцеварка — сертификат, испытания и требования к ввозу](https://redico.ru/produkciya/elec/elektricheskaya-yaytsevarka/)
 - [Электрические чайники](https://redico.ru/produkciya/elec/elektricheskie-chayniki-karty/)
@@ -42,6 +43,7 @@
 - [Электросчётчик с пультом — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/elektroschetchik-s-pultom/)
 - [Электросчётчики](https://redico.ru/produkciya/elec/elektroschetchiki/)
 - [Электрошашлычница](https://redico.ru/produkciya/elec/elektroshashlychnica/)
+- [/produkciya/elec/elektroskovoroda/](https://redico.ru/produkciya/elec/elektroskovoroda/)
 - [Электросушилка для рук с бесконтактным включением](https://redico.ru/produkciya/elec/elektrosushilka-dlya-ruk/)
 - [Электровелосипеды — как проверить категорию и требования](https://redico.ru/produkciya/elec/elektrovelosipedy/)
 - [Электровеник для сухой уборки — сертификат и требования к продаже](https://redico.ru/produkciya/elec/elektrovenik/)
@@ -150,5 +152,3 @@
 - [Кофемашина профессиональная — требования к оборудованию для общепита](https://redico.ru/produkciya/elec/kofemashina-professionalnaya/)
 - [Кофемашина рожковая](https://redico.ru/produkciya/elec/kofemashina-rozhkovaya/)
 - [Кофемашина встраиваемая](https://redico.ru/produkciya/elec/kofemashina-vstraivaemaya/)
-- [Сертификат на бытовую кофемашину](https://redico.ru/produkciya/elec/kofemashiny/)
-- [Виды кофемолок](https://redico.ru/produkciya/elec/kofemolki/)

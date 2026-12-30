@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Масло после депиляции — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/maslo-posle-depilyacii/)
 - [Масляные духи — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/maslyanye-duhi/)
 - [Массажёр антицеллюлитный — сертификация и оформление](https://redico.ru/produkciya/cosm/massazher-anticellyulitnyy/)
 - [Массажёр для кожи головы — сертификация и оформление](https://redico.ru/produkciya/cosm/massazher-dlya-kozhi-golovy/)
@@ -44,7 +45,7 @@
 - [Мыло для бровей — декларация на косметику для фиксации](https://redico.ru/produkciya/cosm/mylo-dlya-brovey/)
 - [Мыло хозяйственное — декларация ТР ТС 024/2011 и испытания](https://redico.ru/produkciya/cosm/mylo-hozyaystvennoe/)
 - [Декларация на туалетное мыло и гели для душа](https://redico.ru/produkciya/cosm/mylo-i-geli-dlya-dusha/)
-- [/produkciya/cosm/mylo-ruchnoy-raboty/](https://redico.ru/produkciya/cosm/mylo-ruchnoy-raboty/)
+- [Декларация соответствия на мыло ручной работы](https://redico.ru/produkciya/cosm/mylo-ruchnoy-raboty/)
 - [Мыло сиропное — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/mylo-siropnoe/)
 - [Декларация на туалетное мыло](https://redico.ru/produkciya/cosm/mylo-tualetnoe/)
 - [Мыло жидкое — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/mylo-zhidkoe/)
@@ -151,4 +152,3 @@
 - [Профессиональный химический пилинг — СГР и оформление](https://redico.ru/produkciya/cosm/professionalnyy-himicheskiy-piling/)
 - [Пудра для объёма волос — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/pudra-dlya-obema-volos/)
 - [Пудра и румяна — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/pudra-i-rumyana/)
-- [Пудра для лица — декларация или СГР](https://redico.ru/produkciya/cosm/pudry/)

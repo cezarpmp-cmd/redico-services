@@ -2,6 +2,7 @@
 
 [Все страницы раздела](chem.md) · [Навигатор](README.md)
 
+- [Растворитель технический — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-tehnicheskiy/)
 - [Растворитель чистый для анализа — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-chistyy-dlya-analiza/)
 - [Реагент для бассейнов — сертификация по назначению](https://redico.ru/produkciya/chem/reagent-dlya-basseynov/)
 - [Реагенты для анализаторов — регистрация и сертификация](https://redico.ru/produkciya/med/reagenty-dlya-analizatorov/)
@@ -90,4 +91,5 @@
 - [Экспертиза проектной документации ТР ЕАЭС 049/2020 на химическую продукцию](https://redico.ru/produkciya/chem/ekspertiza-proektnoy-dokumentacii-tr-eaes-049-2020/)
 - [Электролизные установки для питьевой воды — СГР, декларация и ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/elektroliznye-ustanovki-dlya-vodopodgotovki-dokumenty/)
 - [Электроловушки для насекомых и электрические отпугиватели грызунов: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-elektroprilovushki-i-otpugivateli-nasekomyh-i-gryzunov/)
+- [Эссенция уксусная — требования к подтверждению соответствия](https://redico.ru/produkciya/food/essenciya-uksusnaya/)
 - [Эфирные масла: СГР, декларация на косметику или документы на ароматизатор — как определить по коду, сырью и этикетке](https://redico.ru/enciklopediya-sertifikacii-produkcii/efirnye-masla-dokumenty/)

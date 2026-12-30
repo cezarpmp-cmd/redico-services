@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Сертификат на бытовую кофемашину](https://redico.ru/produkciya/elec/kofemashiny/)
+- [Виды кофемолок](https://redico.ru/produkciya/elec/kofemolki/)
 - [Кофеварка гейзерная — сертификация и оформление](https://redico.ru/produkciya/elec/kofevarka-geyzernaya/)
 - [Кофеварка капельная](https://redico.ru/produkciya/elec/kofevarka-kapelnaya/)
 - [Кофеварки](https://redico.ru/produkciya/elec/kofevarki/)
@@ -72,6 +74,7 @@
 - [Миксеры](https://redico.ru/produkciya/elec/miksery/)
 - [Мини-печь](https://redico.ru/produkciya/elec/mini-pech/)
 - [Мини-швейная машина](https://redico.ru/produkciya/elec/mini-shveynaya-mashina/)
+- [/produkciya/elec/mnogofunkcionalnaya-dushevaya-kabina/](https://redico.ru/produkciya/elec/mnogofunkcionalnaya-dushevaya-kabina/)
 - [Многослотовое зарядное устройство для аккумуляторов и ТСД](https://redico.ru/produkciya/elec/mnogoslotnoe-zaryadnoe-ustroystvo/)
 - [Многотарифный электросчётчик — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/mnogotarifnyy-elektroschetchik/)
 - [Мобильный кондиционер](https://redico.ru/produkciya/elec/mobilnyy-kondicioner/)
@@ -149,6 +152,3 @@
 - [Осциллограф — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/oscillograf/)
 - [Островная кухонная вытяжка](https://redico.ru/produkciya/elec/ostrovnaya-kuhonnaya-vytyazhka/)
 - [Осушитель воздуха](https://redico.ru/produkciya/elec/osushitel-vozduha/)
-- [Осушители воздуха](https://redico.ru/produkciya/elec/osushiteli-vozduha/)
-- [Отказное письмо на электронику](https://redico.ru/produkciya/elec/otkaznoe-pismo/)
-- [Отпариватели](https://redico.ru/produkciya/elec/otparivateli/)

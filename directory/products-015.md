@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Детские средства гигиены](https://redico.ru/produkciya/cosm/detskie-sredstva-gigieny/)
 - [Детский бальзам от опрелостей — государственная регистрация и подготовка к оформлению](https://redico.ru/produkciya/cosm/detskiy-balzam-ot-oprelostey/)
 - [СГР на детский гель для душа по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/detskiy-gel-dlya-dusha/)
 - [Детский крем для ног — государственная регистрация и подготовка к оформлению](https://redico.ru/produkciya/cosm/detskiy-krem-dlya-nog/)
@@ -151,4 +152,3 @@
 - [Масло для ванны — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/maslo-dlya-vanny/)
 - [Масло для загара — сертификация, цена и сроки](https://redico.ru/produkciya/cosm/maslo-dlya-zagara/)
 - [Масло и сыворотка для волос — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/maslo-i-syvorotka-dlya-volos/)
-- [Масло после депиляции — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/maslo-posle-depilyacii/)

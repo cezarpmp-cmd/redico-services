@@ -2,6 +2,9 @@
 
 [Все страницы раздела](fire.md) · [Навигатор](README.md)
 
+- [Подтверждение соответствия на воздушно-пенный пожарный ствол](https://redico.ru/produkciya/fire/stvol-pozharnyy-vozdushno-pennyy/)
+- [Подшлемник пожарного — сертификация и испытания](https://redico.ru/produkciya/fire/podshlemnik-pozharnogo/)
+- [Пожарная автоцистерна — декларация и испытания](https://redico.ru/produkciya/fire/avtocisterna-pozharnaya/)
 - [Пожарная безопасность](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-pozharnaya-bezopasnost/)
 - [Пожарная безопасность](https://redico.ru/produkciya/fire/)
 - [Пожарная безопасность объекта: указатель по требованиям и документам](https://redico.ru/enciklopediya-sertifikacii-produkcii/pozharnaya-bezopasnost-ukazatel/)

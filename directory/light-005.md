@@ -1,0 +1,9 @@
+# Одежда, обувь и текстиль
+
+[Все страницы раздела](light.md) · [Навигатор](README.md)
+
+- [Электрические полотенцесушители и сушилки для белья: сертификат по ТР ТС 004](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-elektrosushilki-dlya-polotenec-i-odezhdy/)
+- [Электрические сушилки для обуви и перчаток: документы по ТР ТС 004 и 020](https://redico.ru/enciklopediya-sertifikacii-produkcii/sushilki-dlya-obuvi-i-perchatok-elektricheskie-dokumenty/)
+- [Электрическое сопротивление обуви по ГОСТ IEC 61340-4-3-2020](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-iec-61340-4-3-2020-elektricheskoe-soprotivlenie-obuvi/)
+- [Этикетка детской одежды. Как сверить состав верха и подкладки](https://redico.ru/enciklopediya-sertifikacii-produkcii/etiketka-detskoi-odezhdy-verh-i-podkladka/)
+- [Ясельные тапочки и закрытая пяточная часть](https://redico.ru/enciklopediya-sertifikacii-produkcii/yaselnye-tapochki-zadnik-materialy/)

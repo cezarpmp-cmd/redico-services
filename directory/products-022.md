@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Складной электрический чайник — сертификат на бытовую модель](https://redico.ru/produkciya/elec/skladnoy-elektricheskiy-chaynik/)
+- [Смарт-часы с функцией ЭКГ — сертификация](https://redico.ru/produkciya/elec/smart-chasy-s-funkciey-ekg/)
+- [Смарт-часы с GPS — сертификация, условия и оформление](https://redico.ru/produkciya/elec/smart-chasy-s-gps/)
 - [Смарт-часы с NFC — сертификация, условия и оформление](https://redico.ru/produkciya/elec/smart-chasy-s-nfc/)
 - [Смарт-часы](https://redico.ru/produkciya/elec/smart-chasy/)
 - [Смарт-камера — требования к питанию, передаче и импорту](https://redico.ru/produkciya/elec/smart-kamera/)
@@ -149,6 +152,3 @@
 - [Веб-камеры для ПК — декларация и проверка комплектации](https://redico.ru/produkciya/elec/veb-kamery-dlya-pk/)
 - [Векторный анализатор цепей для проверки ВЧ-компонентов](https://redico.ru/produkciya/elec/vektornyy-analizator-cepey/)
 - [Вентиляторы, кондиционеры и обогреватели](https://redico.ru/produkciya/elec/ventilyatory-kondicionery-i-obogrevateli/)
-- [Вентиляторы](https://redico.ru/produkciya/elec/ventilyatory/)
-- [Вертикальный пылесос](https://redico.ru/produkciya/elec/vertikalnyy-pylesos/)
-- [Видеодомофон с датчиком движения — сертификация и оформление](https://redico.ru/produkciya/elec/videodomofon-s-datchikom-dvizheniya/)

@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Осушители воздуха](https://redico.ru/produkciya/elec/osushiteli-vozduha/)
+- [Отказное письмо на электронику](https://redico.ru/produkciya/elec/otkaznoe-pismo/)
+- [Отпариватели](https://redico.ru/produkciya/elec/otparivateli/)
 - [Панель управления охранной сигнализацией — сертификация, условия и оформление](https://redico.ru/produkciya/elec/panel-upravleniya-ohrannoy-signalizaciey/)
 - [Панорамная IP-камера — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/panoramnaya-ip-kamera/)
 - [О продукции](https://redico.ru/produkciya/elec/parovarka/)
@@ -149,6 +152,3 @@
 - [Сканер штрихкода — сертификация, условия и оформление](https://redico.ru/produkciya/elec/skaner-shtrihkoda/)
 - [Сканеры — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/skanery/)
 - [Складная стиральная машина — сертификация бытовой мини-машины](https://redico.ru/produkciya/elec/skladnaya-stiralnaya-mashina/)
-- [Складной электрический чайник — сертификат на бытовую модель](https://redico.ru/produkciya/elec/skladnoy-elektricheskiy-chaynik/)
-- [Смарт-часы с функцией ЭКГ — сертификация](https://redico.ru/produkciya/elec/smart-chasy-s-funkciey-ekg/)
-- [Смарт-часы с GPS — сертификация, условия и оформление](https://redico.ru/produkciya/elec/smart-chasy-s-gps/)

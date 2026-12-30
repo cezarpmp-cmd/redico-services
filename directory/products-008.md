@@ -42,6 +42,7 @@
 - [Гипсоволокнистый лист (ГВЛ) — сертификация и испытания](https://redico.ru/produkciya/build/gipsovoloknistyy-list-gvl/)
 - [Глинозёмистый цемент — сертификат и оформление](https://redico.ru/produkciya/build/glinozemistyy-cement/)
 - [Декларация на готовый кладочный раствор М100 и М150](https://redico.ru/produkciya/build/gotovyy-kladochnyy-rastvor/)
+- [/produkciya/build/graviy-dlya-dorozhnogo-stroitelstva/](https://redico.ru/produkciya/build/graviy-dlya-dorozhnogo-stroitelstva/)
 - [Адгезионная грунтовка — сертификация и испытания](https://redico.ru/produkciya/build/gruntovka-adgezionnaya/)
 - [О продукции](https://redico.ru/produkciya/build/gruntovka-antikorroziynaya/)
 - [Антисептическая грунтовка — сертификация и испытания](https://redico.ru/produkciya/build/gruntovka-antisepticheskaya/)
@@ -151,4 +152,3 @@
 - [Декларация на оцинкованный стальной лист](https://redico.ru/produkciya/build/list-stalnoy-ocinkovannyy/)
 - [Бетонный водоотводный лоток — сертификация и испытания](https://redico.ru/produkciya/build/lotok-vodootvodnyy-betonnyy/)
 - [Пластиковый водоотводный лоток — сертификация и испытания](https://redico.ru/produkciya/build/lotok-vodootvodnyy-plastikovyy/)
-- [Водоотводный лоток — сертификация и испытания](https://redico.ru/produkciya/build/lotok-vodootvodnyy/)

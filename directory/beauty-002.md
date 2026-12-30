@@ -2,12 +2,14 @@
 
 [Все страницы раздела](beauty.md) · [Навигатор](README.md)
 
+- [Мист для тела](https://redico.ru/produkciya/cosm/mist-dlya-tela/)
 - [Мицеллярная вода и средства для снятия макияжа](https://redico.ru/produkciya/cosm/micellyarnaya-voda-i-sredstva-dlya-snyatiya-makiyazha/)
 - [Мужская косметика](https://redico.ru/produkciya/cosm/muzhskaya-kosmetika/)
 - [Мужской косметический набор](https://redico.ru/produkciya/cosm/muzhskoy-kosmeticheskiy-nabor/)
 - [Мыло для детей](https://redico.ru/produkciya/cosm/mylo-detskoe/)
 - [Мыло и средства для очищения: граница с бытовой химией и антибактериальные заявления](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-009-mylo-i-ochishchayushchie-sredstva/)
 - [Набор для депиляции](https://redico.ru/produkciya/cosm/nabor-dlya-depilyacii/)
+- [Набор для изготовления мыла — компоненты и готовое мыло](https://redico.ru/produkciya/kids/nabor-dlya-izgotovleniya-myla/)
 - [Наборы для маникюра и педикюра](https://redico.ru/produkciya/cosm/nabory-dlya-manikyura-i-pedikyura/)
 - [Нетканые салфетки (5603) для уборки, косметологии и гигиены: какой документ](https://redico.ru/enciklopediya-sertifikacii-produkcii/netkanye-salfetki-dlya-uborki-i-kosmetologii/)
 - [Нужен ли СГР игрушке или детскому изделию](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-nuzhen-li-na-igrushki/)
@@ -43,6 +45,7 @@
 - [Патчи для глаз и патчи от прыщей: косметика, медицинское изделие или лекарство — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/patchi-dlya-glaz-kosmetika-ili-medizdelie/)
 - [Пенал-косметичка — декларация и оформление](https://redico.ru/produkciya/kids/penal-kosmetichka/)
 - [Перечень для СГР](https://redico.ru/produkciya/cosm/sgr-tr-ts-009-2011/)
+- [Пилка для педикюра — сертификация и оформление](https://redico.ru/produkciya/cosm/pilka-dlya-pedikyura/)
 - [Пипетка для косметики](https://redico.ru/produkciya/pack/pipetka-dlya-kosmeticheskoy-produkcii/)
 - [Пластыри и перевязочные средства: медизделие, лекарство или косметика](https://redico.ru/enciklopediya-sertifikacii-produkcii/plastyri-i-perevyazochnye-sredstva/)
 - [Подарочные наборы косметики и парфюмерии: документы на набор и на каждое средство](https://redico.ru/enciklopediya-sertifikacii-produkcii/podarochnye-nabory-kosmetiki-i-parfyumerii-dokumenty/)

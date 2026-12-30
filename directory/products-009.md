@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Водоотводный лоток — сертификация и испытания](https://redico.ru/produkciya/build/lotok-vodootvodnyy/)
 - [Профиль ЛСТК — сертификация и испытания](https://redico.ru/produkciya/build/lstk-profili/)
 - [Люк канализационный — сертификация и оформление](https://redico.ru/produkciya/build/lyuk-kanalizacionnyy/)
 - [Малая архитектурная форма — проверка и отказное письмо](https://redico.ru/produkciya/build/malye-arhitekturnye-formy/)
@@ -151,4 +152,3 @@
 - [Подоконник из искусственного камня — сертификация и оформление](https://redico.ru/produkciya/build/podokonnik-iz-iskusstvennogo-kamnya/)
 - [Подоконник из натурального камня — сертификация и оформление](https://redico.ru/produkciya/build/podokonnik-iz-naturalnogo-kamnya/)
 - [Подоконник композитный — сертификация и оформление](https://redico.ru/produkciya/build/podokonnik-kompozitnyy/)
-- [Подоконник ПВХ — сертификация](https://redico.ru/produkciya/build/podokonnik-pvh/)

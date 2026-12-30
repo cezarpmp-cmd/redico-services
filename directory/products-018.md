@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Восстанавливающая маска для волос — декларация и испытания](https://redico.ru/produkciya/cosm/vosstanavlivayuschaya-maska-dlya-volos/)
 - [Восстанавливающий бальзам для волос — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/vosstanavlivayuschiy-balzam-dlya-volos/)
 - [Закрепитель загара — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/zakrepitel-zagara/)
 - [Запечённые тени для век — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/zapechennye-teni-dlya-vek/)
@@ -151,4 +152,3 @@
 - [Электрическая щётка для уборки — сертификат и проверка требований](https://redico.ru/produkciya/elec/elektricheskaya-schetka-dlya-uborki/)
 - [Электрошвабра для влажной уборки — сертификат и подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-shvabra/)
 - [Электрическая сушилка для посуды — сертификат на прибор с нагревом](https://redico.ru/produkciya/elec/elektricheskaya-sushilka-dlya-posudy/)
-- [Электрическая тёрка](https://redico.ru/produkciya/elec/elektricheskaya-terka/)

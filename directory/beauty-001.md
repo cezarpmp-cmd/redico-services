@@ -20,6 +20,7 @@
 - [Бальзамы и гигиеническая помада для губ: декларация или СГР](https://redico.ru/enciklopediya-sertifikacii-produkcii/balzamy-i-gigienicheskaya-pomada-dlya-gub-dokumenty/)
 - [Баночка для косметики](https://redico.ru/produkciya/pack/banochka-dlya-kosmeticheskoy-produkcii/)
 - [Бафы, бандана, балаклавы и тканевые маски: документы по ТР ТС 017](https://redico.ru/enciklopediya-sertifikacii-produkcii/tkanevye-maski-bafy-i-bandany-dokumenty/)
+- [Бигуди — сертификация и оформление](https://redico.ru/produkciya/cosm/bigudi/)
 - [В маске для лица нашли следы вещества. Что приложить к декларации?](https://redico.ru/enciklopediya-sertifikacii-produkcii/kosmetika-net-svedeniy-o-sledovyh-kolichestvah/)
 - [Вакуумные эмульгаторы для косметики: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnye-emulgatory-kosmetiki/)
 - [Ватные диски, палочки и вата: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/vatnye-izdeliya-dokumenty/)
@@ -151,4 +152,3 @@
 - [Массажные свечи для тела](https://redico.ru/produkciya/cosm/massazhnye-svechi-dlya-tela/)
 - [Менструальные чаши: СГР, медицинское изделие или косметика](https://redico.ru/enciklopediya-sertifikacii-produkcii/menstrualnye-chashi-dokumenty/)
 - [Микробиологические испытания косметики: показатели и образцы](https://redico.ru/enciklopediya-sertifikacii-produkcii/mikrobiologicheskie-ispytaniya-kosmetiki/)
-- [Мист для тела](https://redico.ru/produkciya/cosm/mist-dlya-tela/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Нефть товарная, подготовленная к транспортированию — условия оформления подтверждения соответствия](https://redico.ru/produkciya/chem/neft-tovarnaya-podgotovlennaya-k-transportirovaniyu/)
 - [Невымываемый антисептик для древесины — сертификация и испытания](https://redico.ru/produkciya/chem/nevymyvaemyy-antiseptik-dlya-drevesiny/)
 - [Нейтрализатор для прачечных — сертификация по назначению](https://redico.ru/produkciya/chem/neytralizator-dlya-prachechnyh/)
 - [Нитроаммофоска (NPK) — регистрация и декларация в РФ](https://redico.ru/produkciya/chem/nitroammofoska-npk/)
@@ -151,4 +152,3 @@
 - [Соединительная деталь магистрального трубопровода — требования к трубам, деталям и покрытиям для магистральных трубопроводов](https://redico.ru/produkciya/chem/soedinitelnaya-detal-magistralnogo-truboprovoda/)
 - [Соль химическая реактивная — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/sol-himicheskaya-reaktivnaya/)
 - [Сольвент нефтяной — сертификация и испытания](https://redico.ru/produkciya/chem/solvent-neftyanoy/)
-- [Соляная кислота техническая — сертификация и оформление](https://redico.ru/produkciya/chem/solyanaya-kislota-tehnicheskaya/)

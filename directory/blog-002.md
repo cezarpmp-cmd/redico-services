@@ -2,6 +2,8 @@
 
 [Все страницы раздела](blog.md) · [Навигатор](README.md)
 
+- [/blog/material/vvoz-mrt-23-6-mgc-bez-licenzii-vchu/](https://redico.ru/blog/material/vvoz-mrt-23-6-mgc-bez-licenzii-vchu/)
+- [Ввоз операционной системы на флешке — когда нужны сведения о нотификации ФСБ](https://redico.ru/blog/material/vvoz-operacionnoy-sistemy-na-fleshke/)
 - [/blog/material/vvoz-poliolov-licenziya-minpromtorga/](https://redico.ru/blog/material/vvoz-poliolov-licenziya-minpromtorga/)
 - [Нужна ли нотификация ФСБ при ввозе портативной игровой приставки для себя](https://redico.ru/blog/material/vvoz-portativnoy-igrovoy-pristavki-dlya-sebya/)
 - [/blog/material/vvoz-r32-r134a-ballony-licenziya-na-granice/](https://redico.ru/blog/material/vvoz-r32-r134a-ballony-licenziya-na-granice/)

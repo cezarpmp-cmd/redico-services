@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Пудра для лица — декларация или СГР](https://redico.ru/produkciya/cosm/pudry/)
 - [Расчёска для бороды — сертификация и оформление](https://redico.ru/produkciya/cosm/rascheska-dlya-borody/)
 - [Рассыпчатые тени для век — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/rassypchatye-teni-dlya-vek/)
 - [Размягчитель для педикюра — сертификация по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/razmyagchitel-dlya-pedikyura/)
@@ -151,4 +152,3 @@
 - [Воск для укладки волос — декларация и испытания](https://redico.ru/produkciya/cosm/vosk-dlya-ukladki-volos/)
 - [Воск для усов — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/vosk-dlya-usov/)
 - [Восковые полоски для депиляции — СГР на косметику, подготовка к оформлению и испытания](https://redico.ru/produkciya/cosm/voskovye-poloski-dlya-depilyacii/)
-- [Восстанавливающая маска для волос — декларация и испытания](https://redico.ru/produkciya/cosm/vosstanavlivayuschaya-maska-dlya-volos/)

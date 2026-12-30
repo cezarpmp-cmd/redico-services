@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Дымовая шашка от насекомых — государственная регистрация по действию и области применения](https://redico.ru/produkciya/chem/dymovaya-shashka-ot-nasekomyh/)
 - [Едкий калий технический — сертификация и оформление](https://redico.ru/produkciya/chem/edkiy-kaliy-tehnicheskiy/)
 - [Едкий натр технический — сертификация и оформление](https://redico.ru/produkciya/chem/edkiy-natr-tehnicheskiy/)
 - [Экспертиза проектной документации ТР ЕАЭС 049/2020 на химическую продукцию](https://redico.ru/produkciya/chem/ekspertiza-proektnoy-dokumentacii-tr-eaes-049-2020/)
@@ -151,4 +152,3 @@
 - [Муравьиная кислота техническая — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/muravinaya-kislota-tehnicheskaya/)
 - [Насосная станция магистрального нефтепровода — сертификация и оформление](https://redico.ru/produkciya/chem/nasosnaya-stanciya-magistralnogo-nefteprovoda/)
 - [Нефть обессоленная — условия оформления подтверждения соответствия](https://redico.ru/produkciya/chem/neft-obessolennaya/)
-- [Нефть товарная, подготовленная к транспортированию — условия оформления подтверждения соответствия](https://redico.ru/produkciya/chem/neft-tovarnaya-podgotovlennaya-k-transportirovaniyu/)

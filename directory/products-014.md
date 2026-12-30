@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Соляная кислота техническая — сертификация и оформление](https://redico.ru/produkciya/chem/solyanaya-kislota-tehnicheskaya/)
 - [Сорбент нефтепродуктов — сертификация и испытания](https://redico.ru/produkciya/chem/sorbent-nefteproduktov/)
 - [Спиртовое дезинфицирующее средство — условия государственной регистрации](https://redico.ru/produkciya/chem/spirtovoe-dezinficiruyuschee-sredstvo/)
 - [Средства для водоподготовки](https://redico.ru/produkciya/chem/sredstva-dlya-vodopodgotovki/)
@@ -151,4 +152,3 @@
 - [СГР на детскую пену для ванны по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/detskaya-pena-dlya-vanny/)
 - [Детская присыпка — государственная регистрация и подготовка к оформлению](https://redico.ru/produkciya/cosm/detskaya-prisypka/)
 - [СГР на детскую зубную пасту по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/detskaya-zubnaya-pasta/)
-- [Детские средства гигиены](https://redico.ru/produkciya/cosm/detskie-sredstva-gigieny/)
