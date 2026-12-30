@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Экструдер для профиля — сертификация и оформление](https://redico.ru/produkciya/equip/ekstruder-dlya-profilya/)
+- [Экструдер для труб — сертификация и оформление](https://redico.ru/produkciya/equip/ekstruder-dlya-trub/)
 - [Экструдер-гранулятор — сертификация и оформление](https://redico.ru/produkciya/equip/ekstruder-granulyator/)
 - [Экструдер одношнековый — сертификация и испытания](https://redico.ru/produkciya/equip/ekstruder-odnoshnekovyy/)
 - [Экструдеры — сертификация и испытания](https://redico.ru/produkciya/equip/ekstrudery/)
@@ -150,5 +152,3 @@
 - [Краны и грузоподъёмное оборудование](https://redico.ru/produkciya/equip/krany-i-gruzopodemnoe/)
 - [Краскопульт пневматический — сертификация и оформление](https://redico.ru/produkciya/equip/kraskopult-pnevmaticheskiy/)
 - [Крышный промышленный вентилятор — декларация и оформление](https://redico.ru/produkciya/equip/kryshnyy-promyshlennyy-ventilyator/)
-- [Куттер промышленный — декларация и оформление](https://redico.ru/produkciya/equip/kutter-promyshlennyy/)
-- [Куттеры — декларация и оформление](https://redico.ru/produkciya/equip/kuttery/)

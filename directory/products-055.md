@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Умная колонка с голосовым помощником — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-kolonka-s-golosovym-pomoschnikom/)
+- [Умная кормушка для животных — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-kormushka-dlya-zhivotnyh/)
+- [Умная лампа Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-lampa-wi-fi/)
+- [Документы на умную розетку с Wi‑Fi](https://redico.ru/produkciya/notif/umnaya-rozetka-wi-fi/)
 - [Умное кольцо — сертификация при ввозе](https://redico.ru/produkciya/notif/umnoe-kolco/)
 - [Умные часы — сертификация при ввозе](https://redico.ru/produkciya/notif/umnye-chasy/)
 - [Умные напольные весы — сертификация при ввозе](https://redico.ru/produkciya/notif/umnye-napolnye-vesy/)
@@ -148,7 +152,3 @@
 - [Декларация на коробку для салатов — подготовка к оформлению и испытания](https://redico.ru/produkciya/pack/korobka-dlya-salatov/)
 - [Коробка для суши](https://redico.ru/produkciya/pack/korobka-dlya-sushi/)
 - [Коробка для тортов](https://redico.ru/produkciya/pack/korobka-dlya-tortov/)
-- [Коробки для капкейков: декларация на пищевую упаковку и выбор образцов](https://redico.ru/produkciya/pack/korobki-dlya-kapkeykov/)
-- [Крафт-мешок — декларация и оформление](https://redico.ru/produkciya/pack/kraft-meshok/)
-- [Крафтовый дой-пак](https://redico.ru/produkciya/pack/kraftovyy-doy-pak/)
-- [Декларация на круглый пластиковый контейнер](https://redico.ru/produkciya/pack/kruglyy-plastikovyy-konteyner/)

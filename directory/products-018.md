@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Восстанавливающий бальзам для волос — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/vosstanavlivayuschiy-balzam-dlya-volos/)
+- [Закрепитель загара — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/zakrepitel-zagara/)
 - [Запечённые тени для век — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/zapechennye-teni-dlya-vek/)
 - [Декларация на косметический защитный крем для рук](https://redico.ru/produkciya/cosm/zaschitnyy-krem-dlya-ruk/)
 - [Зеркало косметическое — сертификация и оформление](https://redico.ru/produkciya/cosm/zerkalo-kosmeticheskoe/)
@@ -150,5 +152,3 @@
 - [Электрошвабра для влажной уборки — сертификат и подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-shvabra/)
 - [Электрическая сушилка для посуды — сертификат на прибор с нагревом](https://redico.ru/produkciya/elec/elektricheskaya-sushilka-dlya-posudy/)
 - [Электрическая тёрка](https://redico.ru/produkciya/elec/elektricheskaya-terka/)
-- [Электрическая точилка для ножей — сертификат и подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-tochilka-dlya-nozhey/)
-- [Электрическая яйцеварка — сертификат, испытания и требования к ввозу](https://redico.ru/produkciya/elec/elektricheskaya-yaytsevarka/)

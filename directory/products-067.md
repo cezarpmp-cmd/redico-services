@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Система пылеудаления для перфоратора — сертификация и требования](https://redico.ru/produkciya/tools/sistema-pyleudaleniya-dlya-perforatora/)
+- [Система выравнивания плитки — сертификация и оформление](https://redico.ru/produkciya/tools/sistema-vyravnivaniya-plitki/)
+- [«Скобы для степлера»](https://redico.ru/produkciya/tools/skoby-dlya-steplera/)
+- [Скребок для снега — сертификация и оформление](https://redico.ru/produkciya/tools/skrebok-dlya-snega/)
 - [Скребок строительный — сертификация и оформление](https://redico.ru/produkciya/tools/skrebok-stroitelnyy/)
 - [Слесарный инструмент и оснастка](https://redico.ru/produkciya/tools/slesarnyy-instrument/)
 - [Снегоуборщик — сертификация, испытания и сроки](https://redico.ru/produkciya/tools/snegouborschik/)

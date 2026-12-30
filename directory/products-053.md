@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Средства для мытья лежачих больных — сертификация](https://redico.ru/produkciya/med/sredstva-dlya-mytya-lezhachih-bolnyh/)
+- [Средства защиты лица и глаз](https://redico.ru/produkciya/med/sredstva-zaschity-lica-i-glaz/)
+- [Предметные стёкла: назначение, свойства и сертификация](https://redico.ru/produkciya/med/stekla-predmetnye/)
+- [Стельки ортопедические детские — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-detskie/)
 - [Стельки ортопедические для плоскостопия — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-dlya-ploskostopiya/)
 - [Стельки ортопедические каркасные — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-karkasnye/)
 - [Стельки ортопедические силиконовые — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-silikonovye/)
@@ -148,7 +152,3 @@
 - [Холодильник с Wi-Fi — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/holodilnik-s-wi-fi/)
 - [Игровая консоль — сертификация при ввозе](https://redico.ru/produkciya/notif/igrovaya-konsol/)
 - [О продукции](https://redico.ru/produkciya/notif/indukcionnaya-plita/)
-- [Инфракрасный термометр с Bluetooth — регистрация прибора или комплекса с беспроводным модулем](https://redico.ru/produkciya/notif/infrakrasnyy-termometr-s-bluetooth/)
-- [IP-АТС — сертификация и оформление](https://redico.ru/produkciya/notif/ip-ats/)
-- [IP-камера видеонаблюдения: когда нужна нотификация](https://redico.ru/produkciya/notif/ip-kamera-videonablyudeniya/)
-- [IP-телефон — сертификация при ввозе](https://redico.ru/produkciya/notif/ip-telefon/)

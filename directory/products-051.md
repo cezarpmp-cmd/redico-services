@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Регистрационные сертификация](https://redico.ru/produkciya/med/kateter-aspiracionnyy/)
+- [РУ на центральный венозный катетер](https://redico.ru/produkciya/med/kateter-centralnyy-venoznyy/)
+- [Регистрация мочевых катетеров](https://redico.ru/produkciya/med/kateter-mochevoy/)
+- [Катетер назальный кислородный — сертификация и оформление](https://redico.ru/produkciya/med/kateter-nazalnyy-kislorodnyy/)
 - [Регистрация периферического внутривенного катетера](https://redico.ru/produkciya/med/kateter-vnutrivennyy-perifericheskiy/)
 - [Катетеры и зонды — как проверить маршрут регистрации медизделия](https://redico.ru/produkciya/med/katetery-i-zondy/)
 - [Кетгут хирургический — сертификация и оформление](https://redico.ru/produkciya/med/ketgut-hirurgicheskiy/)
@@ -148,7 +152,3 @@
 - [Наконечники стоматологические — сертификация и оформление](https://redico.ru/produkciya/med/nakonechniki-stomatologicheskie/)
 - [Наркозные аппараты — регистрация и сертификация](https://redico.ru/produkciya/med/narkoznye-apparaty/)
 - [Нарукавники защитные — декларация и оформление](https://redico.ru/produkciya/med/narukavniki-zaschitnye/)
-- [Насос инфузионный — сертификация и оформление](https://redico.ru/produkciya/med/nasos-infuzionnyy/)
-- [Регистрация шприцевых насосов и дозаторов](https://redico.ru/produkciya/med/nasos-shpricevoy/)
-- [Носилки медицинские — сертификация и оформление](https://redico.ru/produkciya/med/nosilki-medicinskie/)
-- [Регистрация хирургических ножниц](https://redico.ru/produkciya/med/nozhnicy-hirurgicheskie/)

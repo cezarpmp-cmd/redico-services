@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Фольгированная теплоизоляция — декларация и оформление](https://redico.ru/produkciya/build/folgirovannaya-teploizolyaciya/)
 - [Фотообои — сертификация и испытания](https://redico.ru/produkciya/build/fotooboi/)
 - [Фурнитура оконная — сертификация и испытания](https://redico.ru/produkciya/build/furnitura-okonnaya/)
 - [Габион и сетка — проверка и отказное письмо](https://redico.ru/produkciya/build/gabiony-i-setka/)
@@ -151,4 +152,3 @@
 - [Бетонный водоотводный лоток — сертификация и испытания](https://redico.ru/produkciya/build/lotok-vodootvodnyy-betonnyy/)
 - [Пластиковый водоотводный лоток — сертификация и испытания](https://redico.ru/produkciya/build/lotok-vodootvodnyy-plastikovyy/)
 - [Водоотводный лоток — сертификация и испытания](https://redico.ru/produkciya/build/lotok-vodootvodnyy/)
-- [Профиль ЛСТК — сертификация и испытания](https://redico.ru/produkciya/build/lstk-profili/)

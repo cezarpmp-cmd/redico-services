@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Мёд и продукты пчеловодства — ветсанэкспертиза, декларация или СГР](https://redico.ru/produkciya/food/med-i-produkty-pchelovodstva/)
+- [Мёд натуральный акациевый — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/med-naturalnyy-akacievyy/)
 - [Мёд натуральный цветочный — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/med-naturalnyy-cvetochnyy/)
 - [Мёд натуральный гречишный — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/med-naturalnyy-grechishnyy/)
 - [Мёд натуральный каштановый — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/med-naturalnyy-kashtanovyy/)
@@ -25,6 +27,7 @@
 - [Сухое молоко — сухое молоко и влагозащитная упаковка](https://redico.ru/produkciya/food/moloko-suhoe/)
 - [Декларация на топлёное молоко](https://redico.ru/produkciya/food/moloko-toplenoe/)
 - [Ультрапастеризованное молоко — ультрапастеризация и асептический розлив](https://redico.ru/produkciya/food/moloko-ultrapasterizovannoe/)
+- [/produkciya/food/morkov-stolovaya/](https://redico.ru/produkciya/food/morkov-stolovaya/)
 - [Мороженое эскимо — декларация, пробы и протокол](https://redico.ru/produkciya/food/morozhenoe-eskimo/)
 - [Мороженое фруктовый лёд — декларация, пробы и протокол](https://redico.ru/produkciya/food/morozhenoe-fruktovyy-led/)
 - [Декларация на мороженое и замороженные десерты](https://redico.ru/produkciya/food/morozhenoe-i-deserty/)
@@ -149,6 +152,3 @@
 - [Пряники имбирные — пряности, глазурь и декор](https://redico.ru/produkciya/food/pryaniki-imbirnye/)
 - [Пряники мятные — мятный вкус и состав глазури](https://redico.ru/produkciya/food/pryaniki-myatnye/)
 - [Пряники с начинкой — состав начинки и охват вкусов](https://redico.ru/produkciya/food/pryaniki-s-nachinkoy/)
-- [Пряники шоколадные — какао в тесте и покрытии](https://redico.ru/produkciya/food/pryaniki-shokoladnye/)
-- [Пряники сувенирные — наборы, декор и съедобные элементы](https://redico.ru/produkciya/food/pryaniki-suvenirnye/)
-- [Пряники тульские — начинка, маркировка и место изготовления](https://redico.ru/produkciya/food/pryaniki-tulskie/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Термопанель фасадная — сертификация и оформление](https://redico.ru/produkciya/build/termopanel-fasadnaya/)
 - [Терморегулятор для тёплого пола — сертификация и оформление](https://redico.ru/produkciya/build/termoregulyator-dlya-teplogo-pola/)
 - [Термостатический смеситель — декларация и оформление](https://redico.ru/produkciya/build/termostaticheskiy-smesitel/)
 - [Товарный бетон — декларация и оформление](https://redico.ru/produkciya/build/tovarnyy-beton/)
@@ -151,4 +152,3 @@
 - [Древесная зола — сертификация и проверка назначения](https://redico.ru/produkciya/chem/drevesnaya-zola/)
 - [Двухкомпонентный эпоксидный клей — сертификация и испытания](https://redico.ru/produkciya/chem/dvuhkomponentnyy-epoksidnyy-kley/)
 - [Дымовая шашка от насекомых — государственная регистрация по действию и области применения](https://redico.ru/produkciya/chem/dymovaya-shashka-ot-nasekomyh/)
-- [Едкий калий технический — сертификация и оформление](https://redico.ru/produkciya/chem/edkiy-kaliy-tehnicheskiy/)

@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Декларация на печатные детские комиксы по ТР ТС 007](https://redico.ru/produkciya/kids/komiksy-pechatnye-detskie/)
+- [Комод-пеленальник детский — сертификация и испытания](https://redico.ru/produkciya/kids/komod-pelenalnik-detskiy/)
+- [Комод с пеленальником — сертификация и испытания](https://redico.ru/produkciya/kids/komod-s-pelenalnikom/)
+- [Комплект детский дошкольный — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/komplekt-detskiy-doshkolnyy/)
 - [Комплект детский пижамный — сертификат и оформление](https://redico.ru/produkciya/kids/komplekt-detskiy-pizhamnyy/)
 - [Комплект детский праздничный — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/komplekt-detskiy-prazdnichnyy/)
 - [Комплект детский школьный — сертификат и оформление](https://redico.ru/produkciya/kids/komplekt-detskiy-shkolnyy/)
@@ -148,7 +152,3 @@
 - [Накладка на унитаз детская — сертификация, испытания и сроки](https://redico.ru/produkciya/kids/nakladka-na-unitaz-detskaya/)
 - [Наколенники детские — сертификация и оформление](https://redico.ru/produkciya/kids/nakolenniki-detskie/)
 - [Налокотники детские — сертификация и оформление](https://redico.ru/produkciya/kids/nalokotniki-detskie/)
-- [Наматрасник детский — сертификат и оформление](https://redico.ru/produkciya/kids/namatrasnik-detskiy/)
-- [Сертификат на напольные детские качели для дома](https://redico.ru/produkciya/kids/napolnye-detskie-kacheli-dlya-doma/)
-- [Настольная игра-головоломка — сертификат и оформление](https://redico.ru/produkciya/kids/nastolnaya-igra-golovolomka/)
-- [Настольная игра-ходилка — сертификат и оформление](https://redico.ru/produkciya/kids/nastolnaya-igra-hodilka/)

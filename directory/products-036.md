@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Сжиженный природный газ (СПГ) — декларация и условия оформления](https://redico.ru/produkciya/gostr/szhizhennyy-prirodnyy-gaz-spg/)
+- [Талреп — сертификация и оформление](https://redico.ru/produkciya/gostr/talrep/)
+- [Тарелка фарфоровая: декларация ГОСТ Р (ПП РФ 2425) и сроки оформления](https://redico.ru/produkciya/gostr/tarelka-farforovaya/)
+- [Тарелка стеклянная — требования и декларация ГОСТ Р (ПП РФ 2425)](https://redico.ru/produkciya/gostr/tarelka-steklyannaya/)
 - [Таз пластмассовый — декларация и оформление](https://redico.ru/produkciya/gostr/taz-plastmassovyy/)
 - [Тёрка кухонная — декларация и оформление](https://redico.ru/produkciya/gostr/terka-kuhonnaya/)
 - [Топливные брикеты — проверка требований по назначению и виду готового продукта](https://redico.ru/produkciya/gostr/toplivnye-brikety/)
@@ -148,7 +152,3 @@
 - [О продукции](https://redico.ru/produkciya/home/etazherki/)
 - [Факелы садовые — когда нужна сертификация](https://redico.ru/produkciya/home/fakely-sadovye/)
 - [Фарфоровые бульонницы — декларация и подготовка к оформлению](https://redico.ru/produkciya/home/farforovye-bulonnicy/)
-- [Фарфоровые подставки для яиц — декларация на сервировочную посуду](https://redico.ru/produkciya/home/farforovye-podstavki-dlya-yaic/)
-- [Фартуки кухонные — декларация и испытания](https://redico.ru/produkciya/home/fartuki-kuhonnye/)
-- [Фильтры аквариумные — сертификация, испытания и сроки](https://redico.ru/produkciya/home/filtry-akvariumnye/)
-- [Фильтры для воды](https://redico.ru/produkciya/home/filtry-dlya-vody/)

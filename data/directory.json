@@ -5664,6 +5664,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/build/bitum-i-gidroizolyaciya/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/build/blok-arbolitovyy/",
     "title": "Арболитовый блок — сертификация и испытания",
     "section": "products",
@@ -13744,6 +13750,12 @@
     "title": "Декларация на туалетное мыло и гели для душа",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/cosm/mylo-ruchnoy-raboty/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/cosm/mylo-siropnoe/",
@@ -28038,6 +28050,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/food/morkov-stolovaya/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/food/morozhenoe-eskimo/",
     "title": "Мороженое эскимо — декларация, пробы и протокол",
     "section": "products",
@@ -28990,6 +29008,12 @@
     "title": "СГР Роспотребнадзора на пищевую продукцию",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/food/shampinony-svezhie/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/food/shariki-shokoladnye-dlya-zavtraka/",
@@ -60115,7 +60139,7 @@
   },
   {
     "url": "https://redico.ru/blog/material/licenzii-na-vvoz-govyadiny-kvoty-2027/",
-    "title": null,
+    "title": "Ввоз говядины по квотам 2027 года — Минпромторг примет решение по лицензии за пять рабочих дней",
     "section": "blog",
     "in_library": false
   },
@@ -60164,6 +60188,12 @@
   {
     "url": "https://redico.ru/blog/material/neskolko-modeley-res-odna-licenziya-minpromtorga/",
     "title": null,
+    "section": "blog",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/blog/material/organicheskie-udobreniya-2425-sgr/",
+    "title": "Органические удобрения: нужны ли декларация по ПП № 2425 и СГР?",
     "section": "blog",
     "in_library": false
   },

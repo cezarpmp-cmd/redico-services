@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Слайсеры — декларация и оформление](https://redico.ru/produkciya/equip/slaysery/)
+- [Сменные патроны осушителя воздуха — как определить требования к поставке](https://redico.ru/produkciya/equip/smennye-patrony-osushitelya-vozduha/)
 - [Смеситель для приготовления восстановленного молока](https://redico.ru/produkciya/equip/smesitel-dlya-vosstanovleniya-moloka/)
 - [Солнечная сушилка для сельскохозяйственной продукции](https://redico.ru/produkciya/equip/solnechnaya-sushilka-dlya-selhozprodukcii/)
 - [Окрасочное сопло — сертификация и испытания](https://redico.ru/produkciya/equip/soplo-okrasochnoe/)
@@ -150,5 +152,3 @@
 - [Установка ультразвуковой сварки — сертификация](https://redico.ru/produkciya/equip/ustanovka-ultrazvukovoy-svarki/)
 - [Установка воздушной очистки флаконов. Какие сведения запросить у завода?](https://redico.ru/produkciya/equip/ustanovka-vozdushnoy-ochistki-flakonov/)
 - [Утверждение типа СИ на оборудование](https://redico.ru/produkciya/equip/utverzhdenie-tipa-si/)
-- [«Узкопроходный штабелёр»](https://redico.ru/produkciya/equip/uzkoprohodnyy-shtabeler/)
-- [Вакуумные насосы — декларация ТР ТС 010/2011](https://redico.ru/produkciya/equip/vakuumnye-nasosy/)

@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Картридж для фильтра воды — сертификация и испытания](https://redico.ru/produkciya/sgr/kartridzh-dlya-filtra-vody/)
+- [Казеиновый протеин — СГР и оформление](https://redico.ru/produkciya/sgr/kazeinovyy-protein/)
+- [Кисломолочная детская смесь — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/kislomolochnaya-detskaya-smes/)
+- [Кислородная вода — сертификация и испытания](https://redico.ru/produkciya/sgr/kislorodnaya-voda/)
 - [Клей для наращивания ресниц — декларация и оформление](https://redico.ru/produkciya/sgr/kley-dlya-naraschivaniya-resnic/)
 - [Коагулянты и флокулянты для питьевой воды — сертификация и испытания](https://redico.ru/produkciya/sgr/koagulyanty-i-flokulyanty-dlya-pitevoy-vody/)
 - [Коэнзим Q10 — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/koenzim-q10/)
@@ -148,7 +152,3 @@
 - [Автокраны — сертификация и испытания](https://redico.ru/produkciya/spec/avtokrany/)
 - [Автолесовозы и сортиментовозы](https://redico.ru/produkciya/spec/avtolesovozy/)
 - [Машины для обслуживания нефтяных и газовых скважин](https://redico.ru/produkciya/spec/avtomobili-dlya-obsluzhivaniya-skvazhin/)
-- [Автомобили для инкассации и перевозки ценных грузов](https://redico.ru/produkciya/spec/avtomobili-inkassatsii/)
-- [Грузовые автомобили с краном-манипулятором](https://redico.ru/produkciya/spec/avtomobili-s-kmu/)
-- [Автомобили скорой медицинской помощи и реанимобили](https://redico.ru/produkciya/spec/avtomobili-skoroy-pomoshchi/)
-- [Автомобили аварийно-спасательных служб и полиции](https://redico.ru/produkciya/spec/avtomobili-spasateley-i-politsii/)

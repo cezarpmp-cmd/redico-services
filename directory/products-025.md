@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Куттер промышленный — декларация и оформление](https://redico.ru/produkciya/equip/kutter-promyshlennyy/)
+- [Куттеры — декларация и оформление](https://redico.ru/produkciya/equip/kuttery/)
 - [Кузнечно-прессовое оборудование — декларация ТР ТС 010/2011](https://redico.ru/produkciya/equip/kuznechno-pressovoe/)
 - [Лабораторное оборудование](https://redico.ru/produkciya/equip/laboratornoe-oborudovanie/)
 - [Лабораторные центрифуги](https://redico.ru/produkciya/equip/laboratornye-centrifugi-karty/)
@@ -150,5 +152,3 @@
 - [Передвижной тельфер — сертификация и испытания](https://redico.ru/produkciya/equip/peredvizhnoy-telfer/)
 - [Оборудование для переработки пластика](https://redico.ru/produkciya/equip/pererabotka-plastika/)
 - [Перфоратор термоусадочной плёнки. Как определить требования к станку?](https://redico.ru/produkciya/equip/perforator-termousadochnoy-plenki/)
-- [Петельная швейная машина — сертификация и оформление](https://redico.ru/produkciya/equip/petelnaya-shveynaya-mashina/)
-- [Сертификация пил для мяса](https://redico.ru/produkciya/equip/pila-dlya-myasa/)

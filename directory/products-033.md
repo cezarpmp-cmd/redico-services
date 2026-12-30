@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Пряники шоколадные — какао в тесте и покрытии](https://redico.ru/produkciya/food/pryaniki-shokoladnye/)
+- [Пряники сувенирные — наборы, декор и съедобные элементы](https://redico.ru/produkciya/food/pryaniki-suvenirnye/)
+- [Пряники тульские — начинка, маркировка и место изготовления](https://redico.ru/produkciya/food/pryaniki-tulskie/)
 - [Пряники заварные — заварка теста и влажность](https://redico.ru/produkciya/food/pryaniki-zavarnye/)
 - [Декларация соответствия на пряники](https://redico.ru/produkciya/food/pryaniki/)
 - [Декларация на пуаре](https://redico.ru/produkciya/food/puare/)
@@ -34,6 +37,7 @@
 - [Сельдь мороженая — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/seld-morozhenaya/)
 - [Семечки подсолнечника и тыквы обжаренные — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/semechki-podsolnechnika-i-tykvy-obzharennye/)
 - [СГР Роспотребнадзора на пищевую продукцию](https://redico.ru/produkciya/food/sgr-rospotrebnadzora/)
+- [/produkciya/food/shampinony-svezhie/](https://redico.ru/produkciya/food/shampinony-svezhie/)
 - [Шоколадные шарики для завтрака — декларация и испытания](https://redico.ru/produkciya/food/shariki-shokoladnye-dlya-zavtraka/)
 - [Шарики тапиоки для бабл-ти — декларация и маркировка пищевой продукции](https://redico.ru/produkciya/food/shariki-tapioki-dlya-babl-ti/)
 - [Шашлык куриный маринованный — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/shashlyk-kurinyy-marinovannyy/)
@@ -148,7 +152,3 @@
 - [Сыр камамбер — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-kamamber/)
 - [Сыр маскарпоне — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-maskarpone/)
 - [Сыр моцарелла — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-mocarella/)
-- [О продукции](https://redico.ru/produkciya/food/syr-parmezan/)
-- [Сыр рикотта — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-rikotta/)
-- [Сыр сулугуни — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-suluguni/)
-- [Сыр творожный для чизкейка — декларация, пробы и протокол](https://redico.ru/produkciya/food/syr-tvorozhnyy-dlya-chizkeyka/)

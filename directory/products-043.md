@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Наматрасник детский — сертификат и оформление](https://redico.ru/produkciya/kids/namatrasnik-detskiy/)
+- [Сертификат на напольные детские качели для дома](https://redico.ru/produkciya/kids/napolnye-detskie-kacheli-dlya-doma/)
+- [Настольная игра-головоломка — сертификат и оформление](https://redico.ru/produkciya/kids/nastolnaya-igra-golovolomka/)
+- [Настольная игра-ходилка — сертификат и оформление](https://redico.ru/produkciya/kids/nastolnaya-igra-hodilka/)
 - [Настольная игра мемори — оформление и испытания](https://redico.ru/produkciya/kids/nastolnaya-igra-memori/)
 - [Настольная игра-стратегия — сертификат и оформление](https://redico.ru/produkciya/kids/nastolnaya-igra-strategiya/)
 - [Настольная игра-викторина — оформление и испытания](https://redico.ru/produkciya/kids/nastolnaya-igra-viktorina/)
@@ -148,7 +152,3 @@
 - [Шезлонг детский — сертификат и оформление](https://redico.ru/produkciya/kids/shezlong-detskiy/)
 - [Шезлонг-качели детские — сертификат и оформление](https://redico.ru/produkciya/kids/shezlong-kacheli-detskie/)
 - [Шезлонг-стульчик для кормления — сертификат и оформление](https://redico.ru/produkciya/kids/shezlong-stulchik-dlya-kormleniya/)
-- [Школьная форма](https://redico.ru/produkciya/kids/shkolnaya-forma/)
-- [Школьная мебель](https://redico.ru/produkciya/kids/shkolnaya-mebel/)
-- [Декларация на школьно-письменные принадлежности](https://redico.ru/produkciya/kids/shkolnye-prinadlezhnosti/)
-- [Шлем защитный детский — сертификация и оформление](https://redico.ru/produkciya/kids/shlem-zaschitnyy-detskiy/)

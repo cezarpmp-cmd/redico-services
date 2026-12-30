@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Инфракрасный термометр с Bluetooth — регистрация прибора или комплекса с беспроводным модулем](https://redico.ru/produkciya/notif/infrakrasnyy-termometr-s-bluetooth/)
+- [IP-АТС — сертификация и оформление](https://redico.ru/produkciya/notif/ip-ats/)
+- [IP-камера видеонаблюдения: когда нужна нотификация](https://redico.ru/produkciya/notif/ip-kamera-videonablyudeniya/)
+- [IP-телефон — сертификация при ввозе](https://redico.ru/produkciya/notif/ip-telefon/)
 - [Кассовый аппарат с фискальным накопителем — сертификация и оформление](https://redico.ru/produkciya/notif/kassovyy-apparat-s-fiskalnym-nakopitelem/)
 - [Кнопочный телефон с Bluetooth — сертификация при ввозе](https://redico.ru/produkciya/notif/knopochnyy-telefon-s-bluetooth/)
 - [Кондиционер с Wi-Fi модулем — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/kondicioner-s-wi-fi-modulem/)
@@ -148,7 +152,3 @@
 - [Тонометр с Bluetooth — регистрация прибора или комплекса с беспроводным модулем](https://redico.ru/produkciya/notif/tonometr-s-bluetooth/)
 - [Транкинговая радиостанция TETRA — проверка условий ввоза и подтверждения соответствия на РЭС и ВЧУ](https://redico.ru/produkciya/notif/trankingovaya-radiostanciya-tetra/)
 - [ТВ-приставка Smart TV — сертификация при ввозе](https://redico.ru/produkciya/notif/tv-pristavka-smart-tv/)
-- [Умная колонка с голосовым помощником — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-kolonka-s-golosovym-pomoschnikom/)
-- [Умная кормушка для животных — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-kormushka-dlya-zhivotnyh/)
-- [Умная лампа Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-lampa-wi-fi/)
-- [Документы на умную розетку с Wi‑Fi](https://redico.ru/produkciya/notif/umnaya-rozetka-wi-fi/)

@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Декларация на алкогольный бальзам](https://redico.ru/produkciya/food/balzam-alkogolnyy/)
+- [Бананы свежие — декларация и требования к ввозу](https://redico.ru/produkciya/food/banany-svezhie/)
 - [Баранки с маком — посыпка и сырьевые декларация](https://redico.ru/produkciya/food/baranki-s-makom/)
 - [Батончики злаковые — декларация, пробы и протокол](https://redico.ru/produkciya/food/batonchiki-zlakovye/)
 - [Биокефир — декларация, пробы и протокол](https://redico.ru/produkciya/food/biokefir/)
@@ -150,5 +152,3 @@
 - [Кефир термостатный — декларация, пробы и протокол](https://redico.ru/produkciya/food/kefir-termostatnyy/)
 - [Кешью — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/keshyu/)
 - [Декларация на кетчуп](https://redico.ru/produkciya/food/ketchup/)
-- [Кетчупы — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/ketchupy/)
-- [Килька в томатном соусе — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/kilka-v-tomatnom-souse/)

@@ -46,6 +46,7 @@
 - [Биде — сертификация и испытания](https://redico.ru/produkciya/build/bide/)
 - [Биметаллический радиатор отопления — сертификация и испытания](https://redico.ru/produkciya/build/bimetallicheskiy-radiator-otopleniya/)
 - [Биокамин — сертификация](https://redico.ru/produkciya/build/biokamin/)
+- [/produkciya/build/bitum-i-gidroizolyaciya/](https://redico.ru/produkciya/build/bitum-i-gidroizolyaciya/)
 - [Арболитовый блок — сертификация и испытания](https://redico.ru/produkciya/build/blok-arbolitovyy/)
 - [Бетонный фундаментный блок — сертификация и испытания](https://redico.ru/produkciya/build/blok-fundamentnyy/)
 - [Керамический блок — сертификация и испытания](https://redico.ru/produkciya/build/blok-keramicheskiy/)
@@ -151,4 +152,3 @@
 - [Керамические фасадные элементы — сертификация и испытания](https://redico.ru/produkciya/build/fasadnye-keramicheskie-elementy/)
 - [Фибробетон — декларация и оформление](https://redico.ru/produkciya/build/fibrobeton/)
 - [Фибролитовая плита — сертификация и испытания](https://redico.ru/produkciya/build/fibrolitovaya-plita/)
-- [Фольгированная теплоизоляция — декларация и оформление](https://redico.ru/produkciya/build/folgirovannaya-teploizolyaciya/)

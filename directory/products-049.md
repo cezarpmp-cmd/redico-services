@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Скатерть-клеёнка](https://redico.ru/produkciya/light/skatert-kleenka/)
+- [Скатерть-раннер — декларация и оформление](https://redico.ru/produkciya/light/skatert-ranner/)
+- [Складной рюкзак — декларация, испытания и сроки](https://redico.ru/produkciya/light/skladnoy-ryukzak/)
+- [Слитный купальный костюм — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/slitnyy-kupalnyy-kostyum/)
 - [Снуд — декларация и оформление](https://redico.ru/produkciya/light/snud/)
 - [Солнцезащитные очки — когда нужна сертификация для заявленного применения](https://redico.ru/produkciya/light/solncezaschitnye-ochki/)
 - [Спальные мешки — сертификат или декларация](https://redico.ru/produkciya/light/spalnye-meshki/)
@@ -148,7 +152,3 @@
 - [Анализатор глюкозы — сертификация и оформление](https://redico.ru/produkciya/med/analizator-glyukozy/)
 - [Регистрация иммуноферментного анализатора](https://redico.ru/produkciya/med/analizator-immunofermentnyy/)
 - [Регистрация анализатора мочи](https://redico.ru/produkciya/med/analizator-mochi/)
-- [Анализатор воды — сертификация прибора для контроля состава и качества](https://redico.ru/produkciya/med/analizator-vody/)
-- [Анализаторы крови — регистрация и сертификация](https://redico.ru/produkciya/med/analizatory-krovi/)
-- [Антисептик кожный спиртовой — СГР на кожный антисептик по назначению](https://redico.ru/produkciya/med/antiseptik-kozhnyy-spirtovoy/)
-- [Антисептик кожный — СГР на кожный антисептик по назначению](https://redico.ru/produkciya/med/antiseptik-kozhnyy/)

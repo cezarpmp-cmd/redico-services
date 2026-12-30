@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Мобильный телефон — сертификация и оформление](https://redico.ru/produkciya/svyaz/mobilnyy-telefon/)
+- [Декларация связи на мобильный Wi-Fi-роутер](https://redico.ru/produkciya/svyaz/mobilnyy-wi-fi-router/)
+- [Моноблок с беспроводным адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/monoblok-s-besprovodnym-adapterom/)
+- [Морская абонентская радиостанция — сертификация и оформление](https://redico.ru/produkciya/svyaz/morskaya-abonentskaya-radiostanciya/)
 - [Мультиварка с сетевым модулем — сертификация, условия и оформление](https://redico.ru/produkciya/svyaz/multivarka-s-setevym-modulem/)
 - [Наушники с активным шумоподавлением — сертификация прибора и проверка радиофункций](https://redico.ru/produkciya/svyaz/naushniki-s-aktivnym-shumopodavleniem/)
 - [Неуправляемый абонентский коммутатор Ethernet — сертификация и оформление](https://redico.ru/produkciya/svyaz/neupravlyaemyy-abonentskiy-kommutator-ethernet/)
@@ -148,7 +152,3 @@
 - [Абразивный круг — декларация и оформление](https://redico.ru/produkciya/tools/abrazivnyy-krug/)
 - [Аэратор газонный — сертификация, испытания и сроки](https://redico.ru/produkciya/tools/aerator-gazonnyy/)
 - [Аккумуляторный заклёпочник — порядок подтверждения соответствия](https://redico.ru/produkciya/tools/akkumulyatornyy-zaklepochnik/)
-- [Алмазная коронка — сертификация](https://redico.ru/produkciya/tools/almaznaya-koronka/)
-- [Алмазный диск по керамограниту — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-disk-po-keramogranitu/)
-- [Алмазный диск турбо — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-disk-turbo/)
-- [Алмазный отрезной диск — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-otreznoy-disk/)

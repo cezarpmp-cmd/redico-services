@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Полки под телевизор — декларация и испытания](https://redico.ru/produkciya/home/polki-pod-televizor/)
+- [Декларация на угловые полки для ванной](https://redico.ru/produkciya/home/polki-uglovye-dlya-vannoy/)
+- [Сертификация полотенец и текстиля для ванной](https://redico.ru/produkciya/home/polotenca-i-tekstil-dlya-vannoy/)
+- [Полотенца кухонные — декларация и испытания](https://redico.ru/produkciya/home/polotenca-kuhonnye/)
 - [Половники](https://redico.ru/produkciya/home/polovniki/)
 - [Поролоновые губки — сертификация и испытания](https://redico.ru/produkciya/home/porolonovye-gubki/)
 - [Постеры в раме — требования к сертификации](https://redico.ru/produkciya/home/postery-v-rame/)
@@ -148,7 +152,3 @@
 - [Столовые ножи](https://redico.ru/produkciya/home/stolovye-nozhi/)
 - [Столовые приборы для рыбы](https://redico.ru/produkciya/home/stolovye-pribory-dlya-ryby/)
 - [Столовые вилки](https://redico.ru/produkciya/home/stolovye-vilki/)
-- [Столы](https://redico.ru/produkciya/home/stoly-karty/)
-- [«Столы»](https://redico.ru/produkciya/home/stoly/)
-- [Стопки](https://redico.ru/produkciya/home/stopki/)
-- [Стулья и модели мебели](https://redico.ru/produkciya/home/stulya-karty/)

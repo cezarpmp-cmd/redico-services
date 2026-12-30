@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Панама шляпа соломенная — декларация и оформление](https://redico.ru/produkciya/light/panama-shlyapa-solomennaya/)
+- [Панама тактическая — декларация и оформление](https://redico.ru/produkciya/light/panama-takticheskaya/)
+- [Панама вязаная — декларация и оформление](https://redico.ru/produkciya/light/panama-vyazanaya/)
+- [Парео — декларация, испытания и сроки](https://redico.ru/produkciya/light/pareo/)
 - [Парикмахерский фартук — декларация и оформление](https://redico.ru/produkciya/light/parikmaherskiy-fartuk/)
 - [Пеньюары для стрижки взрослых — декларация по ТР ТС 017/2011](https://redico.ru/produkciya/light/penyuary-dlya-strizhki-vzroslyh/)
 - [Перчатки для сенсорных экранов — декларация и оформление](https://redico.ru/produkciya/light/perchatki-dlya-sensornyh-ekranov/)
@@ -148,7 +152,3 @@
 - [Сигнальный жилет — сертификат и оформление](https://redico.ru/produkciya/light/signalnyy-zhilet/)
 - [Синтетические ткани — декларация и оформление](https://redico.ru/produkciya/light/sinteticheskie-tkani/)
 - [Синтетическое одеяло — декларация и оформление](https://redico.ru/produkciya/light/sinteticheskoe-odeyalo/)
-- [Скатерть-клеёнка](https://redico.ru/produkciya/light/skatert-kleenka/)
-- [Скатерть-раннер — декларация и оформление](https://redico.ru/produkciya/light/skatert-ranner/)
-- [Складной рюкзак — декларация, испытания и сроки](https://redico.ru/produkciya/light/skladnoy-ryukzak/)
-- [Слитный купальный костюм — сертификация ТР ТС 017/2011](https://redico.ru/produkciya/light/slitnyy-kupalnyy-kostyum/)

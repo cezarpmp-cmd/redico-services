@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Электрическая точилка для ножей — сертификат и подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-tochilka-dlya-nozhey/)
+- [Электрическая яйцеварка — сертификат, испытания и требования к ввозу](https://redico.ru/produkciya/elec/elektricheskaya-yaytsevarka/)
 - [Электрические чайники](https://redico.ru/produkciya/elec/elektricheskie-chayniki-karty/)
 - [Сертификация электрических чайников для дома →](https://redico.ru/produkciya/elec/elektricheskie-chayniki/)
 - [Электрические консервные ножи — сертификат и декларация по комплектации](https://redico.ru/produkciya/elec/elektricheskie-konservnye-nozhi/)
@@ -150,5 +152,3 @@
 - [Кофемашина встраиваемая](https://redico.ru/produkciya/elec/kofemashina-vstraivaemaya/)
 - [Сертификат на бытовую кофемашину](https://redico.ru/produkciya/elec/kofemashiny/)
 - [Виды кофемолок](https://redico.ru/produkciya/elec/kofemolki/)
-- [Кофеварка гейзерная — сертификация и оформление](https://redico.ru/produkciya/elec/kofevarka-geyzernaya/)
-- [Кофеварка капельная](https://redico.ru/produkciya/elec/kofevarka-kapelnaya/)

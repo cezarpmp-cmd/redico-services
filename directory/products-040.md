@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Столы](https://redico.ru/produkciya/home/stoly-karty/)
+- [«Столы»](https://redico.ru/produkciya/home/stoly/)
+- [Стопки](https://redico.ru/produkciya/home/stopki/)
+- [Стулья и модели мебели](https://redico.ru/produkciya/home/stulya-karty/)
 - [О продукции](https://redico.ru/produkciya/home/stulya/)
 - [Сучкорезы — требования к сертификации](https://redico.ru/produkciya/home/suchkorezy/)
 - [Мебельный сундук для хранения](https://redico.ru/produkciya/home/sunduki-mebelnye/)
@@ -148,7 +152,3 @@
 - [Бутылочки для кормления](https://redico.ru/produkciya/kids/butylochki-dlya-kormleniya-karty/)
 - [О продукции](https://redico.ru/produkciya/kids/butylochki-dlya-kormleniya/)
 - [Часы обучающие — оформление и испытания](https://redico.ru/produkciya/kids/chasy-obuchayuschie/)
-- [Человечек для новорождённых — сертификация и оформление](https://redico.ru/produkciya/kids/chelovechek-dlya-novorozhdennyh/)
-- [Чепчики для новорождённых — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/chepchiki-dlya-novorozhdennyh/)
-- [Сертификация детских чешек](https://redico.ru/produkciya/kids/cheshki-detskie/)
-- [Декларация на школьные циркули по ТР ТС 007/2011](https://redico.ru/produkciya/kids/cirkuli-shkolnye/)

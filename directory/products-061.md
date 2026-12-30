@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Футбольная экипировка — сертификация по виду экипировки](https://redico.ru/produkciya/sport/futbolnaya-ekipirovka/)
+- [Футбольная форма — декларация и оформление](https://redico.ru/produkciya/sport/futbolnaya-forma/)
+- [Футбольные бутсы — декларация и оформление](https://redico.ru/produkciya/sport/futbolnye-butsy/)
+- [Футбольные щитки — сертификация и оформление](https://redico.ru/produkciya/sport/futbolnye-schitki/)
 - [Футбольный мяч — требования к сертификации](https://redico.ru/produkciya/sport/futbolnyy-myach/)
 - [Футы (защита стопы) — сертификация спортивной защитной экипировки](https://redico.ru/produkciya/sport/futy-zaschita-stopy/)
 - [Гандбольный мяч — требования к сертификации](https://redico.ru/produkciya/sport/gandbolnyy-myach/)
@@ -148,7 +152,3 @@
 - [Набор гантелей — сертификация и оформление](https://redico.ru/produkciya/sport/nabor-ganteley/)
 - [Набор гирь — сертификация и оформление](https://redico.ru/produkciya/sport/nabor-gir/)
 - [Набор настольных игр — сертификат и оформление](https://redico.ru/produkciya/sport/nabor-nastolnyh-igr/)
-- [Набор резиновых петель-эспандеров — сертификация и оформление](https://redico.ru/produkciya/sport/nabor-rezinovyh-petel-espanderov/)
-- [Наколенники защитные — сертификация спортивной защитной экипировки](https://redico.ru/produkciya/sport/nakolenniki-zaschitnye/)
-- [Налобный фонарь — сертификация](https://redico.ru/produkciya/sport/nalobnyy-fonar/)
-- [Налокотники защитные — сертификация спортивной защитной экипировки](https://redico.ru/produkciya/sport/nalokotniki-zaschitnye/)

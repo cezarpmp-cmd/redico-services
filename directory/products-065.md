@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Алмазная коронка — сертификация](https://redico.ru/produkciya/tools/almaznaya-koronka/)
+- [Алмазный диск по керамограниту — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-disk-po-keramogranitu/)
+- [Алмазный диск турбо — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-disk-turbo/)
+- [Алмазный отрезной диск — декларация и оформление](https://redico.ru/produkciya/tools/almaznyy-otreznoy-disk/)
 - [Анемометр — сертификация и оформление](https://redico.ru/produkciya/tools/anemometr/)
 - [Аппарат аргонодуговой сварки — сертификация](https://redico.ru/produkciya/tools/apparaty-argonnoy-svarki/)
 - [Бензопила — сертификация, испытания и сроки](https://redico.ru/produkciya/tools/benzopila/)
@@ -148,7 +152,3 @@
 - [Набор малярных кистей — сертификация и требования](https://redico.ru/produkciya/tools/nabor-malyarnyh-kistey/)
 - [Набор малярных валиков — сертификация и требования](https://redico.ru/produkciya/tools/nabor-malyarnyh-valikov/)
 - [Набор ножовок — сертификация и требования](https://redico.ru/produkciya/tools/nabor-nozhovok/)
-- [Набор отрезных дисков — декларация и оформление](https://redico.ru/produkciya/tools/nabor-otreznyh-diskov/)
-- [Набор отвёрток — сертификация](https://redico.ru/produkciya/tools/nabor-otvertok/)
-- [Набор пассатижей — сертификация и требования](https://redico.ru/produkciya/tools/nabor-passatizhey/)
-- [Набор щупов измерительных — сертификация и требования](https://redico.ru/produkciya/tools/nabor-schupov-izmeritelnyh/)

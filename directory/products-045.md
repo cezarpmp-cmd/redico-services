@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Гидростанция аттракциона](https://redico.ru/produkciya/lift/gidrostanciya-attrakciona/)
+- [Горка детская аттракционная — декларация и оформление](https://redico.ru/produkciya/lift/gorka-detskaya-attrakcionnaya/)
+- [Надувная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-naduvnaya/)
+- [Открытая водная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-vodnaya-otkrytogo-tipa/)
 - [Закрытая водная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-vodnaya-zakrytogo-tipa/)
 - [Водная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-vodnaya/)
 - [Гребёнка эскалатора — сертификация и испытания](https://redico.ru/produkciya/lift/grebenka-eskalatora/)
@@ -148,7 +152,3 @@
 - [Чехлы для мебели — сертификат или декларация](https://redico.ru/produkciya/light/chehly-dlya-mebeli/)
 - [Чехлы и обложки — декларация, испытания и сроки](https://redico.ru/produkciya/light/chehly-i-oblozhki/)
 - [Чемодан из ABS-пластика — декларация, испытания и сроки](https://redico.ru/produkciya/light/chemodan-iz-abs-plastika/)
-- [Чемодан на четырёх колёсах — декларация, испытания и сроки](https://redico.ru/produkciya/light/chemodan-na-chetyreh-kolesah/)
-- [Чемоданы — декларация, испытания и сроки](https://redico.ru/produkciya/light/chemodany/)
-- [О продукции](https://redico.ru/produkciya/light/chulochno-nosochnye-izdeliya/)
-- [Циновки — требования к сертификации](https://redico.ru/produkciya/light/cinovki/)

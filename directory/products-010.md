@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Подоконник с капиносом — сертификация и оформление](https://redico.ru/produkciya/build/podokonnik-s-kapinosom/)
 - [О продукции](https://redico.ru/produkciya/build/podokonniki/)
 - [Подвес для гипсокартона — сертификация и испытания](https://redico.ru/produkciya/build/podves-dlya-gipsokartona/)
 - [Подвесная раковина — сертификация и испытания](https://redico.ru/produkciya/build/podvesnaya-rakovina/)
@@ -151,4 +152,3 @@
 - [Тампонажный цемент — сертификат и оформление](https://redico.ru/produkciya/build/tamponazhnyy-cement/)
 - [Теплоизоляционные материалы — какие требования действуют для материала](https://redico.ru/produkciya/build/teploizolyacionnye-materialy/)
 - [Тёплый пол электрический — сертификация и испытания](https://redico.ru/produkciya/build/teplye-poly/)
-- [Термопанель фасадная — сертификация и оформление](https://redico.ru/produkciya/build/termopanel-fasadnaya/)

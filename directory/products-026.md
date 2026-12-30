@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Петельная швейная машина — сертификация и оформление](https://redico.ru/produkciya/equip/petelnaya-shveynaya-mashina/)
+- [Сертификация пил для мяса](https://redico.ru/produkciya/equip/pila-dlya-myasa/)
 - [«Планшайба токарная»](https://redico.ru/produkciya/equip/planshayba-tokarnaya/)
 - [Платформенные весы — сертификация и требования](https://redico.ru/produkciya/equip/platformennye-vesy/)
 - [Плазморезы — требования к аппарату и установке](https://redico.ru/produkciya/equip/plazmorezy/)
@@ -150,5 +152,3 @@
 - [Скребковый конвейер](https://redico.ru/produkciya/equip/skrebkovyy-konveyer/)
 - [Скруббер — сертификация и испытания](https://redico.ru/produkciya/equip/skrubber/)
 - [Сертификация слайсеров для бекона](https://redico.ru/produkciya/equip/slayser-dlya-bekona/)
-- [Слайсеры — декларация и оформление](https://redico.ru/produkciya/equip/slaysery/)
-- [Сменные патроны осушителя воздуха — как определить требования к поставке](https://redico.ru/produkciya/equip/smennye-patrony-osushitelya-vozduha/)

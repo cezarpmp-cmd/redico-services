@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Тренажёр для пресса — сертификация и оформление](https://redico.ru/produkciya/sport/trenazher-dlya-pressa/)
+- [Тренажёр-гиперэкстензия — сертификация и оформление](https://redico.ru/produkciya/sport/trenazher-giperekstenziya/)
+- [Тренажёр верхней тяги — сертификация и оформление](https://redico.ru/produkciya/sport/trenazher-verhney-tyagi/)
+- [Тренажёр жима ногами — сертификация и оформление](https://redico.ru/produkciya/sport/trenazher-zhima-nogami/)
 - [Тренажёры и спортивные комплексы](https://redico.ru/produkciya/sport/trenazhery-i-shvedskie-stenki/)
 - [Тренажёры](https://redico.ru/produkciya/sport/trenazhery-karty/)
 - [Тренажёры и требования к ним](https://redico.ru/produkciya/sport/trenazhery/)
@@ -148,7 +152,3 @@
 - [МФУ с Wi-Fi — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/mfu-s-wi-fi/)
 - [Многоквартирный IP-домофон — сертификация и оформление](https://redico.ru/produkciya/svyaz/mnogokvartirnyy-ip-domofon/)
 - [Мобильный телефон для пожилых с большими кнопками — сертификация и оформление](https://redico.ru/produkciya/svyaz/mobilnyy-telefon-dlya-pozhilyh-s-bolshimi-knopkami/)
-- [Мобильный телефон — сертификация и оформление](https://redico.ru/produkciya/svyaz/mobilnyy-telefon/)
-- [Декларация связи на мобильный Wi-Fi-роутер](https://redico.ru/produkciya/svyaz/mobilnyy-wi-fi-router/)
-- [Моноблок с беспроводным адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/monoblok-s-besprovodnym-adapterom/)
-- [Морская абонентская радиостанция — сертификация и оформление](https://redico.ru/produkciya/svyaz/morskaya-abonentskaya-radiostanciya/)

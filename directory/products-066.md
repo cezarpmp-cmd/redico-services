@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Набор отрезных дисков — декларация и оформление](https://redico.ru/produkciya/tools/nabor-otreznyh-diskov/)
+- [Набор отвёрток — сертификация](https://redico.ru/produkciya/tools/nabor-otvertok/)
+- [Набор пассатижей — сертификация и требования](https://redico.ru/produkciya/tools/nabor-passatizhey/)
+- [Набор щупов измерительных — сертификация и требования](https://redico.ru/produkciya/tools/nabor-schupov-izmeritelnyh/)
 - [Набор щупов — сертификация и требования](https://redico.ru/produkciya/tools/nabor-schupov/)
 - [Набор съёмников — сертификация и требования](https://redico.ru/produkciya/tools/nabor-semnikov/)
 - [Набор шестигранных ключей — сертификация и требования](https://redico.ru/produkciya/tools/nabor-shestigrannyh-klyuchey/)
@@ -148,7 +152,3 @@
 - [Утверждение типа и поверка штангенциркуля](https://redico.ru/produkciya/tools/shtangencirkul/)
 - [Штатив для лазерного нивелира — сертификация и оформление](https://redico.ru/produkciya/tools/shtativ-dlya-lazernogo-nivelira/)
 - [Штатив для лазерного уровня — сертификация и оформление](https://redico.ru/produkciya/tools/shtativ-dlya-lazernogo-urovnya/)
-- [Система пылеудаления для перфоратора — сертификация и требования](https://redico.ru/produkciya/tools/sistema-pyleudaleniya-dlya-perforatora/)
-- [Система выравнивания плитки — сертификация и оформление](https://redico.ru/produkciya/tools/sistema-vyravnivaniya-plitki/)
-- [«Скобы для степлера»](https://redico.ru/produkciya/tools/skoby-dlya-steplera/)
-- [Скребок для снега — сертификация и оформление](https://redico.ru/produkciya/tools/skrebok-dlya-snega/)

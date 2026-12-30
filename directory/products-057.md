@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Стеклянная банка для мёда](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-meda/)
+- [Стеклянная банка для соусов](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-sousov/)
+- [Стеклянная банка для специй](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-speciy/)
+- [Стеклянная банка с бугельной крышкой](https://redico.ru/produkciya/pack/steklyannaya-banka-s-bugelnoy-kryshkoy/)
 - [Стеклянная банка твист-офф](https://redico.ru/produkciya/pack/steklyannaya-banka-tvist-off/)
 - [Стеклянная банка](https://redico.ru/produkciya/pack/steklyannaya-banka/)
 - [Декларация на стеклянные бутыли](https://redico.ru/produkciya/pack/steklyannaya-butyl/)
@@ -148,7 +152,3 @@
 - [Изотоник в порошке — СГР и оформление](https://redico.ru/produkciya/sgr/izotonik-v-poroshke/)
 - [Кальций для детей — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/kalciy-dlya-detey/)
 - [Кальций с витамином D3 — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/kalciy-s-vitaminom-d3/)
-- [Картридж для фильтра воды — сертификация и испытания](https://redico.ru/produkciya/sgr/kartridzh-dlya-filtra-vody/)
-- [Казеиновый протеин — СГР и оформление](https://redico.ru/produkciya/sgr/kazeinovyy-protein/)
-- [Кисломолочная детская смесь — госрегистрация, СГР и испытания](https://redico.ru/produkciya/sgr/kislomolochnaya-detskaya-smes/)
-- [Кислородная вода — сертификация и испытания](https://redico.ru/produkciya/sgr/kislorodnaya-voda/)

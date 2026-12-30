@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Насос инфузионный — сертификация и оформление](https://redico.ru/produkciya/med/nasos-infuzionnyy/)
+- [Регистрация шприцевых насосов и дозаторов](https://redico.ru/produkciya/med/nasos-shpricevoy/)
+- [Носилки медицинские — сертификация и оформление](https://redico.ru/produkciya/med/nosilki-medicinskie/)
+- [Регистрация хирургических ножниц](https://redico.ru/produkciya/med/nozhnicy-hirurgicheskie/)
 - [Облучатель бактерицидный экранированный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-ekranirovannyy/)
 - [Облучатель бактерицидный мобильный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-mobilnyy/)
 - [Облучатель бактерицидный настенный — сертификация и оформление](https://redico.ru/produkciya/med/obluchatel-baktericidnyy-nastennyy/)
@@ -148,7 +152,3 @@
 - [Регистрация медицинских смотровых перчаток](https://redico.ru/produkciya/med/smotrovye-perchatki/)
 - [Регистрация спейсера для ингалятора: камера и совместимость](https://redico.ru/produkciya/med/speyser-dlya-ingalyatora/)
 - [Регистрация спирометра: измерения, программа и сертификация](https://redico.ru/produkciya/med/spirometr/)
-- [Средства для мытья лежачих больных — сертификация](https://redico.ru/produkciya/med/sredstva-dlya-mytya-lezhachih-bolnyh/)
-- [Средства защиты лица и глаз](https://redico.ru/produkciya/med/sredstva-zaschity-lica-i-glaz/)
-- [Предметные стёкла: назначение, свойства и сертификация](https://redico.ru/produkciya/med/stekla-predmetnye/)
-- [Стельки ортопедические детские — сертификация и оформление](https://redico.ru/produkciya/med/stelki-ortopedicheskie-detskie/)

@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Автомобили для инкассации и перевозки ценных грузов](https://redico.ru/produkciya/spec/avtomobili-inkassatsii/)
+- [Грузовые автомобили с краном-манипулятором](https://redico.ru/produkciya/spec/avtomobili-s-kmu/)
+- [Автомобили скорой медицинской помощи и реанимобили](https://redico.ru/produkciya/spec/avtomobili-skoroy-pomoshchi/)
+- [Автомобили аварийно-спасательных служб и полиции](https://redico.ru/produkciya/spec/avtomobili-spasateley-i-politsii/)
 - [Автомобильные шасси для последующей достройки](https://redico.ru/produkciya/spec/avtomobilnoe-shassi/)
 - [Автопоезда с прицепом-роспуском](https://redico.ru/produkciya/spec/avtopoezda-s-pritsepom-rospuskom/)
 - [Автосцепка железнодорожная — сертификат и оформление](https://redico.ru/produkciya/spec/avtoscepka-zheleznodorozhnaya/)
@@ -148,7 +152,3 @@
 - [Система гидронавесная трактора — сертификат ТР ТС 031/2012 и испытания](https://redico.ru/produkciya/spec/sistema-gidronavesnaya-traktora/)
 - [Скрепление рельсовое промежуточное — оценка соответствия ТР ТС 003/2011 и испытания](https://redico.ru/produkciya/spec/skreplenie-relsovoe-promezhutochnoe/)
 - [Служебные автомобили для перевозки лиц под стражей](https://redico.ru/produkciya/spec/sluzhebnye-avtomobili-perevozka-pod-strazhey/)
-- [О продукции](https://redico.ru/produkciya/spec/snegohody-i-vezdehody/)
-- [Столбик сигнальный дорожный — сертификация и сроки](https://redico.ru/produkciya/spec/stolbik-signalnyy-dorozhnyy/)
-- [Стойка дорожного знака — сертификат ТР ТС 014/2011 и проверка образцов](https://redico.ru/produkciya/spec/stoyka-dorozhnogo-znaka/)
-- [Стык рельсовый изолирующий — оценка соответствия ТР ТС 003/2011 и испытания](https://redico.ru/produkciya/spec/styk-relsovyy-izoliruyuschiy/)

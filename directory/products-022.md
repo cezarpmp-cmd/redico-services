@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Смарт-часы с NFC — сертификация, условия и оформление](https://redico.ru/produkciya/elec/smart-chasy-s-nfc/)
+- [Смарт-часы](https://redico.ru/produkciya/elec/smart-chasy/)
 - [Смарт-камера — требования к питанию, передаче и импорту](https://redico.ru/produkciya/elec/smart-kamera/)
 - [Смарт-плёнка PDLC с контроллером. Что проверить перед ввозом?](https://redico.ru/produkciya/elec/smart-plenka-pdlc-s-kontrollerom/)
 - [Смартфон с ёмким аккумулятором — сертификация, условия и оформление](https://redico.ru/produkciya/elec/smartfon-s-emkim-akkumulyatorom/)
@@ -150,5 +152,3 @@
 - [Вентиляторы](https://redico.ru/produkciya/elec/ventilyatory/)
 - [Вертикальный пылесос](https://redico.ru/produkciya/elec/vertikalnyy-pylesos/)
 - [Видеодомофон с датчиком движения — сертификация и оформление](https://redico.ru/produkciya/elec/videodomofon-s-datchikom-dvizheniya/)
-- [Видеодомофон с записью — сертификация и оформление](https://redico.ru/produkciya/elec/videodomofon-s-zapisyu/)
-- [О продукции](https://redico.ru/produkciya/elec/videodomofony/)

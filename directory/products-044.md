@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Школьная форма](https://redico.ru/produkciya/kids/shkolnaya-forma/)
+- [Школьная мебель](https://redico.ru/produkciya/kids/shkolnaya-mebel/)
+- [Декларация на школьно-письменные принадлежности](https://redico.ru/produkciya/kids/shkolnye-prinadlezhnosti/)
+- [Шлем защитный детский — сертификация и оформление](https://redico.ru/produkciya/kids/shlem-zaschitnyy-detskiy/)
 - [Шведская стенка детская — сертификат и оформление](https://redico.ru/produkciya/kids/shvedskaya-stenka-detskaya/)
 - [Сиденье для купания детское — сертификация, испытания и сроки](https://redico.ru/produkciya/kids/sidene-dlya-kupaniya-detskoe/)
 - [Скакалка детская — сертификация, цена и сроки](https://redico.ru/produkciya/kids/skakalka-detskaya/)
@@ -148,7 +152,3 @@
 - [Эскалатор — сертификация и оформление](https://redico.ru/produkciya/lift/eskalator/)
 - [Эскалаторы и их детали](https://redico.ru/produkciya/lift/eskalatory-i-ih-detali/)
 - [Гидроаппарат безопасности лифта — сертификация и испытания](https://redico.ru/produkciya/lift/gidroapparat-lifta/)
-- [Гидростанция аттракциона](https://redico.ru/produkciya/lift/gidrostanciya-attrakciona/)
-- [Горка детская аттракционная — декларация и оформление](https://redico.ru/produkciya/lift/gorka-detskaya-attrakcionnaya/)
-- [Надувная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-naduvnaya/)
-- [Открытая водная горка — сертификат или декларация по степени риска](https://redico.ru/produkciya/lift/gorka-vodnaya-otkrytogo-tipa/)

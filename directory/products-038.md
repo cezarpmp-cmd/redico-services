@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Кухонные щипцы — сертификация и испытания материалов](https://redico.ru/produkciya/home/kuhonnye-schipcy/)
+- [Декларация на кухонные столы по ТР ТС 025/2012](https://redico.ru/produkciya/home/kuhonnye-stoly/)
+- [Кухонные таймеры — сертификация, испытания и сроки](https://redico.ru/produkciya/home/kuhonnye-taymery/)
+- [Кухонные вытяжки](https://redico.ru/produkciya/home/kuhonnye-vytyazhki/)
 - [Кулеры для воды](https://redico.ru/produkciya/home/kulery-dlya-vody/)
 - [Культиваторы ручные — требования к сертификации](https://redico.ru/produkciya/home/kultivatory-ruchnye/)
 - [Лабораторные столы](https://redico.ru/produkciya/home/laboratornye-stoly/)
@@ -148,7 +152,3 @@
 - [Полки и шкафы для обуви](https://redico.ru/produkciya/home/polki-i-shkafy-dlya-obuvi/)
 - [Полки и стойки для ванной — декларация и испытания](https://redico.ru/produkciya/home/polki-i-stoyki-dlya-vannoy/)
 - [Полки и вешалки](https://redico.ru/produkciya/home/polki-i-veshalki/)
-- [Полки под телевизор — декларация и испытания](https://redico.ru/produkciya/home/polki-pod-televizor/)
-- [Декларация на угловые полки для ванной](https://redico.ru/produkciya/home/polki-uglovye-dlya-vannoy/)
-- [Сертификация полотенец и текстиля для ванной](https://redico.ru/produkciya/home/polotenca-i-tekstil-dlya-vannoy/)
-- [Полотенца кухонные — декларация и испытания](https://redico.ru/produkciya/home/polotenca-kuhonnye/)

@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Чемодан на четырёх колёсах — декларация, испытания и сроки](https://redico.ru/produkciya/light/chemodan-na-chetyreh-kolesah/)
+- [Чемоданы — декларация, испытания и сроки](https://redico.ru/produkciya/light/chemodany/)
+- [О продукции](https://redico.ru/produkciya/light/chulochno-nosochnye-izdeliya/)
+- [Циновки — требования к сертификации](https://redico.ru/produkciya/light/cinovki/)
 - [Декларация ТР ТС 007/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-007-2011/)
 - [Декларация ТР ТС 017/2011 на продукцию лёгкой промышленности](https://redico.ru/produkciya/light/deklaraciya-tr-ts-017-2011/)
 - [Декларация на декоративные подушки по ТР ТС 017/2011](https://redico.ru/produkciya/light/dekorativnye-podushki/)
@@ -148,7 +152,3 @@
 - [Кепка вельветовая — декларация и оформление](https://redico.ru/produkciya/light/kepka-velvetovaya/)
 - [Кепка восьмиклинка — декларация и оформление](https://redico.ru/produkciya/light/kepka-vosmiklinka/)
 - [Кепки и бейсболки — декларация и оформление](https://redico.ru/produkciya/light/kepki-i-beysbolki/)
-- [Клатч — декларация, испытания и сроки](https://redico.ru/produkciya/light/klatch/)
-- [Колготки бесшовные — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-besshovnye/)
-- [Колготки детские — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/light/kolgotki-detskie/)
-- [Колготки и чулки — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-i-chulki/)

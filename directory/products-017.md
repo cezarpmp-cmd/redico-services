@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Расчёска для бороды — сертификация и оформление](https://redico.ru/produkciya/cosm/rascheska-dlya-borody/)
+- [Рассыпчатые тени для век — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/rassypchatye-teni-dlya-vek/)
 - [Размягчитель для педикюра — сертификация по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/razmyagchitel-dlya-pedikyura/)
 - [Декларация на ремувер для кутикулы по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/remuver-dlya-kutikuly/)
 - [Репеллентное средство — проверка санитарного маршрута по назначению](https://redico.ru/produkciya/cosm/repellenty/)
@@ -150,5 +152,3 @@
 - [Воск для усов — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/vosk-dlya-usov/)
 - [Восковые полоски для депиляции — СГР на косметику, подготовка к оформлению и испытания](https://redico.ru/produkciya/cosm/voskovye-poloski-dlya-depilyacii/)
 - [Восстанавливающая маска для волос — декларация и испытания](https://redico.ru/produkciya/cosm/vosstanavlivayuschaya-maska-dlya-volos/)
-- [Восстанавливающий бальзам для волос — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/vosstanavlivayuschiy-balzam-dlya-volos/)
-- [Закрепитель загара — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/zakrepitel-zagara/)

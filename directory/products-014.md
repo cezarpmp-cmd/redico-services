@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Сорбент нефтепродуктов — сертификация и испытания](https://redico.ru/produkciya/chem/sorbent-nefteproduktov/)
 - [Спиртовое дезинфицирующее средство — условия государственной регистрации](https://redico.ru/produkciya/chem/spirtovoe-dezinficiruyuschee-sredstvo/)
 - [Средства для водоподготовки](https://redico.ru/produkciya/chem/sredstva-dlya-vodopodgotovki/)
 - [Средство для чистки ковров — СГР, декларация и испытания](https://redico.ru/produkciya/chem/sredstvo-dlya-chistki-kovrov/)
@@ -151,4 +152,3 @@
 - [Детская присыпка — государственная регистрация и подготовка к оформлению](https://redico.ru/produkciya/cosm/detskaya-prisypka/)
 - [СГР на детскую зубную пасту по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/detskaya-zubnaya-pasta/)
 - [Детские средства гигиены](https://redico.ru/produkciya/cosm/detskie-sredstva-gigieny/)
-- [Детский бальзам от опрелостей — государственная регистрация и подготовка к оформлению](https://redico.ru/produkciya/cosm/detskiy-balzam-ot-oprelostey/)

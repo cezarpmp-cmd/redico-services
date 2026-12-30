@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Видеодомофон с записью — сертификация и оформление](https://redico.ru/produkciya/elec/videodomofon-s-zapisyu/)
+- [О продукции](https://redico.ru/produkciya/elec/videodomofony/)
 - [Видеоглазки — сертификация, условия и оформление](https://redico.ru/produkciya/elec/videoglazki/)
 - [О продукции](https://redico.ru/produkciya/elec/videokamery/)
 - [Видеокарта — сертификация, условия и оформление](https://redico.ru/produkciya/elec/videokarta/)
@@ -150,5 +152,3 @@
 - [Экскаватор колёсный — декларация и испытания](https://redico.ru/produkciya/equip/ekskavator-kolesnyy/)
 - [Экскаватор-погрузчик — декларация и испытания](https://redico.ru/produkciya/equip/ekskavator-pogruzchik/)
 - [Экструдер для плёнки — сертификация и оформление](https://redico.ru/produkciya/equip/ekstruder-dlya-plenki/)
-- [Экструдер для профиля — сертификация и оформление](https://redico.ru/produkciya/equip/ekstruder-dlya-profilya/)
-- [Экструдер для труб — сертификация и оформление](https://redico.ru/produkciya/equip/ekstruder-dlya-trub/)

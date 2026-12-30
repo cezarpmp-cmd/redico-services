@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Невымываемый антисептик для древесины — сертификация и испытания](https://redico.ru/produkciya/chem/nevymyvaemyy-antiseptik-dlya-drevesiny/)
 - [Нейтрализатор для прачечных — сертификация по назначению](https://redico.ru/produkciya/chem/neytralizator-dlya-prachechnyh/)
 - [Нитроаммофоска (NPK) — регистрация и декларация в РФ](https://redico.ru/produkciya/chem/nitroammofoska-npk/)
 - [Объекты магистральных трубопроводов](https://redico.ru/produkciya/chem/obekty-magistralnyh-truboprovodov/)
@@ -151,4 +152,3 @@
 - [Соль химическая реактивная — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/sol-himicheskaya-reaktivnaya/)
 - [Сольвент нефтяной — сертификация и испытания](https://redico.ru/produkciya/chem/solvent-neftyanoy/)
 - [Соляная кислота техническая — сертификация и оформление](https://redico.ru/produkciya/chem/solyanaya-kislota-tehnicheskaya/)
-- [Сорбент нефтепродуктов — сертификация и испытания](https://redico.ru/produkciya/chem/sorbent-nefteproduktov/)

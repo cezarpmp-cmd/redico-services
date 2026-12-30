@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Панель управления охранной сигнализацией — сертификация, условия и оформление](https://redico.ru/produkciya/elec/panel-upravleniya-ohrannoy-signalizaciey/)
+- [Панорамная IP-камера — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/panoramnaya-ip-kamera/)
 - [О продукции](https://redico.ru/produkciya/elec/parovarka/)
 - [Пароварки, йогуртницы, рисоварки и кофеварки](https://redico.ru/produkciya/elec/parovarki-yogurtnicy-risovarki-i-kofevarki/)
 - [Паровой пылесос](https://redico.ru/produkciya/elec/parovoy-pylesos/)
@@ -150,5 +152,3 @@
 - [Складной электрический чайник — сертификат на бытовую модель](https://redico.ru/produkciya/elec/skladnoy-elektricheskiy-chaynik/)
 - [Смарт-часы с функцией ЭКГ — сертификация](https://redico.ru/produkciya/elec/smart-chasy-s-funkciey-ekg/)
 - [Смарт-часы с GPS — сертификация, условия и оформление](https://redico.ru/produkciya/elec/smart-chasy-s-gps/)
-- [Смарт-часы с NFC — сертификация, условия и оформление](https://redico.ru/produkciya/elec/smart-chasy-s-nfc/)
-- [Смарт-часы](https://redico.ru/produkciya/elec/smart-chasy/)

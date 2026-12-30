@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Анализатор воды — сертификация прибора для контроля состава и качества](https://redico.ru/produkciya/med/analizator-vody/)
+- [Анализаторы крови — регистрация и сертификация](https://redico.ru/produkciya/med/analizatory-krovi/)
+- [Антисептик кожный спиртовой — СГР на кожный антисептик по назначению](https://redico.ru/produkciya/med/antiseptik-kozhnyy-spirtovoy/)
+- [Антисептик кожный — СГР на кожный антисептик по назначению](https://redico.ru/produkciya/med/antiseptik-kozhnyy/)
 - [Аппарат дарсонвализации — сертификация и оформление](https://redico.ru/produkciya/med/apparat-darsonvalizacii/)
 - [Аппарат для электрофореза — сертификация и оформление](https://redico.ru/produkciya/med/apparat-dlya-elektroforeza/)
 - [Регистрация аппарата ИВЛ: модели, функции и сертификация](https://redico.ru/produkciya/med/apparat-ivl/)
@@ -148,7 +152,3 @@
 - [Карпульный анестетик — регистрационный статус стоматологического анестетика](https://redico.ru/produkciya/med/karpulnyy-anestetik/)
 - [Кассеты рентгеновские — сертификация и оформление](https://redico.ru/produkciya/med/kassety-rentgenovskie/)
 - [Каталка медицинская — сертификация и оформление](https://redico.ru/produkciya/med/katalka-medicinskaya/)
-- [Регистрационные сертификация](https://redico.ru/produkciya/med/kateter-aspiracionnyy/)
-- [РУ на центральный венозный катетер](https://redico.ru/produkciya/med/kateter-centralnyy-venoznyy/)
-- [Регистрация мочевых катетеров](https://redico.ru/produkciya/med/kateter-mochevoy/)
-- [Катетер назальный кислородный — сертификация и оформление](https://redico.ru/produkciya/med/kateter-nazalnyy-kislorodnyy/)

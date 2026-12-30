@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [«Узкопроходный штабелёр»](https://redico.ru/produkciya/equip/uzkoprohodnyy-shtabeler/)
+- [Вакуумные насосы — декларация ТР ТС 010/2011](https://redico.ru/produkciya/equip/vakuumnye-nasosy/)
 - [Сертификация вакуумных печей](https://redico.ru/produkciya/equip/vakuumnye-pechi/)
 - [Вакуумный массажёр — сертификация и оформление](https://redico.ru/produkciya/equip/vakuumnyy-massazher/)
 - [Вакуумный тестер герметичности гибкой упаковки. Что проверить перед поставкой?](https://redico.ru/produkciya/equip/vakuumnyy-tester-germetichnosti-upakovki/)
@@ -150,5 +152,3 @@
 - [Панорамная маска пожарного дыхательного аппарата — сертификация и испытания](https://redico.ru/produkciya/fire/maska-panoramnaya-dyhatelnogo-apparata-pozharnogo/)
 - [Мат огнезащитный базальтовый — сертификат и оформление](https://redico.ru/produkciya/fire/mat-ognezaschitnyy-bazaltovyy/)
 - [Маяк проблесковый пожарный — сертификат и оформление](https://redico.ru/produkciya/fire/mayak-probleskovyy-pozharnyy/)
-- [Микрофонная консоль системы оповещения — сертификат и оформление](https://redico.ru/produkciya/fire/mikrofonnaya-konsol-sistemy-opovescheniya/)
-- [Модуль газового пожаротушения — сертификация и испытания](https://redico.ru/produkciya/fire/modul-gazovogo-pozharotusheniya/)

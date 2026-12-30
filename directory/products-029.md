@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Микрофонная консоль системы оповещения — сертификат и оформление](https://redico.ru/produkciya/fire/mikrofonnaya-konsol-sistemy-opovescheniya/)
+- [Модуль газового пожаротушения — сертификация и испытания](https://redico.ru/produkciya/fire/modul-gazovogo-pozharotusheniya/)
 - [Импульсный модуль порошкового пожаротушения — сертификация и испытания](https://redico.ru/produkciya/fire/modul-poroshkovogo-pozharotusheniya-impulsnyy/)
 - [Модуль пожаротушения тонкораспылённой водой — сертификация и испытания](https://redico.ru/produkciya/fire/modul-pozharotusheniya-tonkoraspylennoy-vodoy/)
 - [Модуль расширения шлейфов пожарной сигнализации — сертификация и испытания](https://redico.ru/produkciya/fire/modul-rasshireniya-shleyfov-pozharnoy-signalizacii/)
@@ -150,5 +152,3 @@
 - [Декларирование азиатских продуктов при импорте](https://redico.ru/produkciya/food/aziatskie-produkty/)
 - [СГР на БАД и специализированное спортивное питание](https://redico.ru/produkciya/food/bady-i-sportivnoe-pitanie/)
 - [Багет — варьирование размеров и стадии выпечки](https://redico.ru/produkciya/food/baget/)
-- [Декларация на алкогольный бальзам](https://redico.ru/produkciya/food/balzam-alkogolnyy/)
-- [Бананы свежие — декларация и требования к ввозу](https://redico.ru/produkciya/food/banany-svezhie/)

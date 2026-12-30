@@ -1,10 +1,10 @@
 {
-  "total": 10335,
-  "additional": 8122,
+  "total": 10340,
+  "additional": 8127,
   "sections": {
-    "products": 9987,
+    "products": 9991,
     "regions": 25,
-    "blog": 161,
+    "blog": 162,
     "testing": 3,
     "other": 159
   },
@@ -28,6 +28,7 @@
   },
   "maps": [
     "https://redico.ru/produkciya-sitemap.xml",
+    "https://redico.ru/redico-coverage-registry-products-sitemap.xml",
     "https://redico.ru/commercial-sitemap.xml",
     "https://redico.ru/geografiya-raboty/sitemap.xml",
     "https://redico.ru/redico-cosmetics-009-sitemap.xml",

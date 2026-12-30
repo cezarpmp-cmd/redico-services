@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Коробки для капкейков: декларация на пищевую упаковку и выбор образцов](https://redico.ru/produkciya/pack/korobki-dlya-kapkeykov/)
+- [Крафт-мешок — декларация и оформление](https://redico.ru/produkciya/pack/kraft-meshok/)
+- [Крафтовый дой-пак](https://redico.ru/produkciya/pack/kraftovyy-doy-pak/)
+- [Декларация на круглый пластиковый контейнер](https://redico.ru/produkciya/pack/kruglyy-plastikovyy-konteyner/)
 - [Крышка для бумажного стакана](https://redico.ru/produkciya/pack/kryshka-dlya-bumazhnogo-stakana/)
 - [Крышка для ПЭТ-бутылки](https://redico.ru/produkciya/pack/kryshka-dlya-pet-butylki/)
 - [Крышка для пластикового стакана](https://redico.ru/produkciya/pack/kryshka-dlya-plastikovogo-stakana/)
@@ -148,7 +152,3 @@
 - [Стеклянная тара](https://redico.ru/produkciya/pack/steklotara/)
 - [Стеклянная аптечная тара — стекло и совместимость с лекарственной формой](https://redico.ru/produkciya/pack/steklyannaya-aptechnaya-tara/)
 - [Стеклянная банка для консервирования](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-konservirovaniya/)
-- [Стеклянная банка для мёда](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-meda/)
-- [Стеклянная банка для соусов](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-sousov/)
-- [Стеклянная банка для специй](https://redico.ru/produkciya/pack/steklyannaya-banka-dlya-speciy/)
-- [Стеклянная банка с бугельной крышкой](https://redico.ru/produkciya/pack/steklyannaya-banka-s-bugelnoy-kryshkoy/)

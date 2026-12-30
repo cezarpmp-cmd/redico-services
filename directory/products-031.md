@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Кетчупы — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/ketchupy/)
+- [Килька в томатном соусе — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/kilka-v-tomatnom-souse/)
 - [Кимчи — декларация, подготовка к оформлению и испытания](https://redico.ru/produkciya/food/kimchi/)
 - [Киноа и булгур — декларация, образцы и маркировка](https://redico.ru/produkciya/food/kinoa-i-bulgur/)
 - [Декларация на ароматизированный кофе](https://redico.ru/produkciya/food/kofe-aromatizirovannyy/)
@@ -150,5 +152,3 @@
 - [Майонез и соусы на масляной основе — декларация, образцы и маркировка](https://redico.ru/produkciya/food/mayonez-i-sousy-na-maslyanoy-osnove/)
 - [Майонез — ТР ТС 024/2011, декларация и испытания](https://redico.ru/produkciya/food/mayonez/)
 - [Майонезы и соусы майонезные — ТР ТС 024/2011, декларация и испытания](https://redico.ru/produkciya/food/mayonezy-i-sousy-mayoneznye/)
-- [Мёд и продукты пчеловодства — ветсанэкспертиза, декларация или СГР](https://redico.ru/produkciya/food/med-i-produkty-pchelovodstva/)
-- [Мёд натуральный акациевый — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/med-naturalnyy-akacievyy/)

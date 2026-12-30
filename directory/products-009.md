@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Профиль ЛСТК — сертификация и испытания](https://redico.ru/produkciya/build/lstk-profili/)
 - [Люк канализационный — сертификация и оформление](https://redico.ru/produkciya/build/lyuk-kanalizacionnyy/)
 - [Малая архитектурная форма — проверка и отказное письмо](https://redico.ru/produkciya/build/malye-arhitekturnye-formy/)
 - [Мансардное окно деревянное — декларация и оформление](https://redico.ru/produkciya/build/mansardnoe-okno-derevyannoe/)
@@ -151,4 +152,3 @@
 - [Подоконник из натурального камня — сертификация и оформление](https://redico.ru/produkciya/build/podokonnik-iz-naturalnogo-kamnya/)
 - [Подоконник композитный — сертификация и оформление](https://redico.ru/produkciya/build/podokonnik-kompozitnyy/)
 - [Подоконник ПВХ — сертификация](https://redico.ru/produkciya/build/podokonnik-pvh/)
-- [Подоконник с капиносом — сертификация и оформление](https://redico.ru/produkciya/build/podokonnik-s-kapinosom/)

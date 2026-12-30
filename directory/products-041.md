@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Человечек для новорождённых — сертификация и оформление](https://redico.ru/produkciya/kids/chelovechek-dlya-novorozhdennyh/)
+- [Чепчики для новорождённых — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/chepchiki-dlya-novorozhdennyh/)
+- [Сертификация детских чешек](https://redico.ru/produkciya/kids/cheshki-detskie/)
+- [Декларация на школьные циркули по ТР ТС 007/2011](https://redico.ru/produkciya/kids/cirkuli-shkolnye/)
 - [Декларация ТР ТС 004/2011 и 020/2011 на детские товары](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-004-2011-020-2011/)
 - [Декларация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/deklaraciya-tr-ts-007-2011/)
 - [Деревянная игрушка-каталка — сертификат и оформление](https://redico.ru/produkciya/kids/derevyannaya-igrushka-katalka/)
@@ -148,7 +152,3 @@
 - [Колыбель детская — сертификация и испытания](https://redico.ru/produkciya/kids/kolybel-detskaya/)
 - [Комбинезон детский зимний — декларация и оформление](https://redico.ru/produkciya/kids/kombinezon-detskiy-zimniy/)
 - [Комбинезон для новорождённых](https://redico.ru/produkciya/kids/kombinezon-dlya-novorozhdennyh/)
-- [Декларация на печатные детские комиксы по ТР ТС 007](https://redico.ru/produkciya/kids/komiksy-pechatnye-detskie/)
-- [Комод-пеленальник детский — сертификация и испытания](https://redico.ru/produkciya/kids/komod-pelenalnik-detskiy/)
-- [Комод с пеленальником — сертификация и испытания](https://redico.ru/produkciya/kids/komod-s-pelenalnikom/)
-- [Комплект детский дошкольный — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/komplekt-detskiy-doshkolnyy/)

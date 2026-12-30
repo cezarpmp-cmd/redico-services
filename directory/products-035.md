@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [ГОСТ Р по ПП РФ № 2425 — сертификация для продукции](https://redico.ru/produkciya/gostr/dokumenty-i-ceny/)
+- [Доска разделочная деревянная — сертификация и оформление](https://redico.ru/produkciya/gostr/doska-razdelochnaya-derevyannaya/)
+- [Доска разделочная пластиковая — декларация и оформление](https://redico.ru/produkciya/gostr/doska-razdelochnaya-plastikovaya/)
+- [Дуршлаг — декларация и оформление](https://redico.ru/produkciya/gostr/durshlag/)
 - [Дюбель для газобетона — сертификация и оформление](https://redico.ru/produkciya/gostr/dyubel-dlya-gazobetona/)
 - [Дюбель фасадный тарельчатый — сертификация и оформление](https://redico.ru/produkciya/gostr/dyubel-fasadnyy-tarelchatyy/)
 - [Дюбель-гвоздь — сертификация и оформление](https://redico.ru/produkciya/gostr/dyubel-gvozd/)
@@ -148,7 +152,3 @@
 - [Судовое маловязкое топливо — декларация и условия оформления](https://redico.ru/produkciya/gostr/sudovoe-malovyazkoe-toplivo/)
 - [Пластмассовая сушилка для белья — сертификация и испытания](https://redico.ru/produkciya/gostr/sushilka-dlya-belya-plastmassovaya/)
 - [Рутиловые сварочные электроды — маркировка и сертификация партии](https://redico.ru/produkciya/gostr/svarochnyy-elektrod-s-rutilovym-pokrytiem/)
-- [Сжиженный природный газ (СПГ) — декларация и условия оформления](https://redico.ru/produkciya/gostr/szhizhennyy-prirodnyy-gaz-spg/)
-- [Талреп — сертификация и оформление](https://redico.ru/produkciya/gostr/talrep/)
-- [Тарелка фарфоровая: декларация ГОСТ Р (ПП РФ 2425) и сроки оформления](https://redico.ru/produkciya/gostr/tarelka-farforovaya/)
-- [Тарелка стеклянная — требования и декларация ГОСТ Р (ПП РФ 2425)](https://redico.ru/produkciya/gostr/tarelka-steklyannaya/)

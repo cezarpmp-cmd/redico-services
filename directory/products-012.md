@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Едкий калий технический — сертификация и оформление](https://redico.ru/produkciya/chem/edkiy-kaliy-tehnicheskiy/)
 - [Едкий натр технический — сертификация и оформление](https://redico.ru/produkciya/chem/edkiy-natr-tehnicheskiy/)
 - [Экспертиза проектной документации ТР ЕАЭС 049/2020 на химическую продукцию](https://redico.ru/produkciya/chem/ekspertiza-proektnoy-dokumentacii-tr-eaes-049-2020/)
 - [Электролит — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/elektrolity/)
@@ -151,4 +152,3 @@
 - [Насосная станция магистрального нефтепровода — сертификация и оформление](https://redico.ru/produkciya/chem/nasosnaya-stanciya-magistralnogo-nefteprovoda/)
 - [Нефть обессоленная — условия оформления подтверждения соответствия](https://redico.ru/produkciya/chem/neft-obessolennaya/)
 - [Нефть товарная, подготовленная к транспортированию — условия оформления подтверждения соответствия](https://redico.ru/produkciya/chem/neft-tovarnaya-podgotovlennaya-k-transportirovaniyu/)
-- [Невымываемый антисептик для древесины — сертификация и испытания](https://redico.ru/produkciya/chem/nevymyvaemyy-antiseptik-dlya-drevesiny/)

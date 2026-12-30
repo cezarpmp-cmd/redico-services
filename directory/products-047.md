@@ -2,6 +2,10 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Клатч — декларация, испытания и сроки](https://redico.ru/produkciya/light/klatch/)
+- [Колготки бесшовные — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-besshovnye/)
+- [Колготки детские — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/light/kolgotki-detskie/)
+- [Колготки и чулки — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-i-chulki/)
 - [Колготки капроновые — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-kapronovye/)
 - [Компрессионные колготки: сертификат или регистрация медизделия](https://redico.ru/produkciya/light/kolgotki-kompressionnye/)
 - [Колготки матовые — сертификат или декларация](https://redico.ru/produkciya/light/kolgotki-matovye/)
@@ -148,7 +152,3 @@
 - [Панама хлопковая — декларация и оформление](https://redico.ru/produkciya/light/panama-hlopkovaya/)
 - [Панама пляжная — декларация и оформление](https://redico.ru/produkciya/light/panama-plyazhnaya/)
 - [Панама с завязками — декларация и оформление](https://redico.ru/produkciya/light/panama-s-zavyazkami/)
-- [Панама шляпа соломенная — декларация и оформление](https://redico.ru/produkciya/light/panama-shlyapa-solomennaya/)
-- [Панама тактическая — декларация и оформление](https://redico.ru/produkciya/light/panama-takticheskaya/)
-- [Панама вязаная — декларация и оформление](https://redico.ru/produkciya/light/panama-vyazanaya/)
-- [Парео — декларация, испытания и сроки](https://redico.ru/produkciya/light/pareo/)
