@@ -1,21 +1,23 @@
 {
-  "updated_at": "2026-12-30T04:26:54+00:00",
-  "workflow_run_id": null,
-  "batch": 21,
-  "batch_with_summary": 21,
-  "total": 8666,
-  "with_summary": 8655,
-  "remaining": 10,
-  "retry": 1,
+  "updated_at": "2026-12-30T18:32:53+00:00",
+  "workflow_run_id": "52808952841",
+  "batch": 500,
+  "batch_with_summary": 500,
+  "total": 9166,
+  "with_summary": 9155,
+  "remaining": 5,
+  "retry": 0,
   "groups": 23,
-  "target_count": 7812,
-  "completed_percent": 99.87,
+  "target_count": 4232,
+  "completed_percent": 99.88,
   "batch_by_category": {
-    "tobacco": 21
+    "build": 1,
+    "elec": 2,
+    "equip": 97,
+    "food": 400
   },
   "remaining_by_category": {
-    "build": 1,
-    "cosm": 1,
-    "food": 8
+    "equip": 3,
+    "food": 2
   }
 }
