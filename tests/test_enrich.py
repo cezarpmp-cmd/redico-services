@@ -214,6 +214,43 @@ class ImportTests(unittest.TestCase):
             enrich.run()
         return "\n".join(logs.output)
 
+    def test_published_rows_and_reviewed_redirects_need_no_network(self):
+        alias = SECTION + "old/"
+        self.directory(OTHER_CARD, alias)
+        render.dump("library", [{"url": OTHER_CARD, "section": "produkciya"}])
+        render.dump("library-reviewed", {"products": {OTHER_CARD: {"replaces": alias}}})
+        log = self.run_import()
+        self.fetch.assert_not_called()
+        self.assertIn("pending=0", log)
+        self.assertEqual(render.read("product-pages"), {CARD: self.existing})
+
+    def test_incomplete_library_does_not_expand_the_request_queue(self):
+        self.directory(OTHER_CARD)
+        for rows in ([], [{"url": SECTION, "section": "blog"}]):
+            render.dump("library", rows)
+            with self.assertRaises(ValueError):
+                self.run_import()
+        self.fetch.assert_not_called()
+
+    def test_stale_true_flag_cannot_hide_a_new_product(self):
+        self.directory(OTHER_CARD)
+        rows = render.read("directory")
+        rows[1]["in_library"] = True
+        render.dump("directory", rows)
+        render.dump("library", [{"url": CARD, "section": "produkciya"}])
+        self.fetch.return_value = self.new
+        self.run_import()
+        self.fetch.assert_called_once_with(OTHER_CARD)
+
+    def test_missing_redirect_target_is_not_counted_as_published(self):
+        alias = SECTION + "old/"
+        self.directory(alias)
+        render.dump("library", [{"url": CARD, "section": "produkciya"}])
+        render.dump("library-reviewed", {"products": {OTHER_CARD: {"replaces": alias}}})
+        self.fetch.side_effect = enrich.ProductRejected("noindex_header", status=200)
+        self.run_import()
+        self.fetch.assert_called_once_with(alias)
+
     def test_empty_batch_persists_retry_without_replacing_prior_publication(self):
         last_good_paths = [
             self.root / "data" / f"product-{name}.json" for name in ("pages", "progress", "last-batch")

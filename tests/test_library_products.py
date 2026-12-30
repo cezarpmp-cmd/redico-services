@@ -228,6 +228,31 @@ class AdmissionTests(unittest.TestCase):
                 parse_page(P, html, P)
 
 
+class DirectoryMembershipTests(unittest.TestCase):
+    def test_exact_membership_preserves_metadata_and_is_idempotent(self):
+        from library_sync import directory_membership
+        directory_rows = directory(P, Q)
+        directory_rows[0].update(in_library=False, title="Мыло")
+        directory_rows.append({"url": HOME + "blog/", "section": "blog", "in_library": False})
+        report = {"total": 3, "sections": {"products": 2, "blog": 1},
+                  "additional": 2, "maps": ["original"], "topics": {"lab": 9}}
+        library = [{"url": P}, {"url": HOME + "blog/"}]
+        rows, stats = directory_membership(directory_rows, report, library)
+        self.assertEqual([r["in_library"] for r in rows], [True, False, True])
+        self.assertEqual(rows[0]["title"], "Мыло")
+        self.assertFalse(directory_rows[0]["in_library"])
+        self.assertEqual(stats, dict(report, additional=1))
+        self.assertEqual(directory_membership(rows, stats, library), (rows, stats))
+
+    def test_incomplete_or_duplicate_input_stops_publication(self):
+        from library_sync import directory_membership
+        report = {"total": 2, "sections": {"products": 2}}
+        for rows, records in [(directory(P), [{"url": P}]), (directory(P, Q), []),
+                              (directory(P, Q), [{"url": P}, {"url": P}])]:
+            with self.assertRaises(ValueError):
+                directory_membership(rows, report, records)
+
+
 class RepositoryTests(unittest.TestCase):
     def test_product_library_matches_generated_files(self):
         rows = read("library")

@@ -503,6 +503,18 @@ def validate_directory(directory, expected, last_count):
         raise ValueError("Product directory incomplete or inconsistent with statistics")
 
 
+def directory_membership(directory, report, records):
+    """Update exact URL membership without a new sitemap or page fetch."""
+    if len(directory) != report["total"] or Counter(r["section"] for r in directory) != report["sections"]:
+        raise ValueError("Directory section counts do not match statistics")
+    urls = {row["url"] for row in records}
+    if not urls or len(urls) != len(records):
+        raise ValueError("Empty or duplicate library URLs")
+    updated = [dict(row, in_library=row["url"] in urls) for row in directory]
+    additional = sum(not row["in_library"] for row in updated)
+    return updated, dict(report, additional=additional)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true", help="collect and report without writing the library")
@@ -534,7 +546,8 @@ def main():
     previous = read("library")
     directory = read("directory")
     previous_total = read("library-stats").get("product_coverage", {}).get("catalog", 0)
-    validate_directory(directory, read("directory-stats")["sections"]["products"], previous_total)
+    report = read("directory-stats")
+    validate_directory(directory, report["sections"]["products"], previous_total)
     reviewed = read("library-reviewed")
     records, diagnostics = build_library(
         raw, read("services"), read("hubs"), read("product-pages"),
@@ -547,8 +560,14 @@ def main():
         raise ValueError("Unexpected product coverage denominator change")
     stats["product_coverage"] = diagnostics["products_after"]
     stats["llms_full"] = diagnostics["llms_full"]
+    updated, updated_report = directory_membership(directory, report, records)
+    diagnostics["directory_flags_changed"] = sum(x != y for x, y in zip(directory, updated))
     if not args.dry_run:
         write_library(records, stats)
+        if updated != directory:
+            dump("directory", updated)
+        if updated_report != report:
+            dump("directory-stats", updated_report)
     print(json.dumps({"before": statistics(previous), "after": stats, "run": diagnostics}, ensure_ascii=False))
 
 

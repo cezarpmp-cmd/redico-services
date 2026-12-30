@@ -321,9 +321,23 @@ def run():
     started_at = datetime.now(timezone.utc)
     day = started_at.astimezone(MOSCOW).date().isoformat()
     records = read("product-pages")
+    # The directory may have been published before the latest library.
+    directory = read("directory")
+    library = optional("library", None)
+    if library is None:
+        covered = {row["url"] for row in directory if row["in_library"]}
+    else:
+        if not library:
+            raise ValueError("Empty library snapshot")
+        covered = {r["url"] for r in library if r["section"] == "produkciya"}
+        if not covered and any(row["section"] == "products" for row in directory):
+            raise ValueError("Missing published product section")
+        reviewed = optional("library-reviewed", {}).get("products", {})
+        covered.update({card["replaces"] for u, card in reviewed.items()
+                        if u in covered and card.get("replaces")})
     targets = {
-        url for row in read("directory") if row["section"] == "products" and not row["in_library"]
-        if (url := product_url(row["url"]))
+        url for row in directory if row["section"] == "products"
+        if (url := product_url(row["url"])) and url not in covered
     }
     pending = targets - records.keys()
     previous_errors = optional("product-retry", {})

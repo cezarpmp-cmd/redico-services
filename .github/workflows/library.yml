@@ -30,7 +30,7 @@ jobs:
         run: python3 -m unittest discover -s tests
       - name: Save public index
         run: |
-          git add library data/library.json data/library-stats.json
+          git add library data/library.json data/library-stats.json data/directory.json data/directory-stats.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
