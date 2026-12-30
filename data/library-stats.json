@@ -1,14 +1,14 @@
 {
-  "total": 9089,
-  "summaries": 9083,
-  "missing_summaries": 6,
-  "coverage_percent": 99.93,
+  "total": 11195,
+  "summaries": 11192,
+  "missing_summaries": 3,
+  "coverage_percent": 99.97,
   "sections": {
-    "blog": 34,
-    "enciklopediya-sertifikacii-produkcii": 6777,
+    "blog": 36,
+    "enciklopediya-sertifikacii-produkcii": 6780,
     "forms": 9,
-    "guides": 61,
-    "produkciya": 2178,
+    "guides": 62,
+    "produkciya": 4278,
     "regions": 14,
     "resources": 10,
     "tests": 5,
@@ -16,16 +16,16 @@
   },
   "summary_coverage_by_section": {
     "blog": {
-      "total": 34,
-      "summaries": 34,
+      "total": 36,
+      "summaries": 36,
       "missing_summaries": 0,
       "coverage_percent": 100.0
     },
     "enciklopediya-sertifikacii-produkcii": {
-      "total": 6777,
-      "summaries": 6771,
-      "missing_summaries": 6,
-      "coverage_percent": 99.91
+      "total": 6780,
+      "summaries": 6777,
+      "missing_summaries": 3,
+      "coverage_percent": 99.96
     },
     "forms": {
       "total": 9,
@@ -34,14 +34,14 @@
       "coverage_percent": 100.0
     },
     "guides": {
-      "total": 61,
-      "summaries": 61,
+      "total": 62,
+      "summaries": 62,
       "missing_summaries": 0,
       "coverage_percent": 100.0
     },
     "produkciya": {
-      "total": 2178,
-      "summaries": 2178,
+      "total": 4278,
+      "summaries": 4278,
       "missing_summaries": 0,
       "coverage_percent": 100.0
     },
@@ -71,12 +71,41 @@
     }
   },
   "summary_sources": {
-    "page_excerpt": 51,
-    "page_metadata": 1351,
-    "page_schema": 94,
-    "previous": 3218,
-    "product_snapshot": 763,
-    "public_feed": 3606
+    "page_excerpt": 58,
+    "page_metadata": 1360,
+    "page_schema": 97,
+    "previous": 3217,
+    "product_snapshot": 2825,
+    "public_feed": 3615,
+    "reviewed_page": 1,
+    "reviewed_product": 19
   },
-  "source": "https://redico.ru/llms-full.txt"
+  "source": "https://redico.ru/llms-full.txt",
+  "product_coverage": {
+    "catalog": 9990,
+    "in_library": 4278,
+    "coverage_percent": 42.82,
+    "missing": 5712,
+    "library_outside_catalog": 0,
+    "snapshots": 8645,
+    "snapshots_in_catalog": 8624,
+    "snapshots_outside_catalog": 21,
+    "llms_full_in_catalog": 0,
+    "priority": 4577,
+    "priority_missing": 2140,
+    "pending_by_reason": {
+      "duplicate": 2184,
+      "empty": 11,
+      "incomplete": 108,
+      "no_snapshot": 27,
+      "price": 324,
+      "quality": 13,
+      "template": 3045
+    }
+  },
+  "llms_full": {
+    "parsed": 6717,
+    "in_library": 6717,
+    "missing": 0
+  }
 }

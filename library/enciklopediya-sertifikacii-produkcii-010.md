@@ -2,6 +2,10 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Окисление изоляции кабеля связи по ГОСТ IEC 60811-410-2015](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-iec-60811-410-2015-okislenie-izolyacii-kabelya-svyazi/)
+
+Для кабеля связи сопоставьте полиолефиновую изоляцию и контакт с медью. Уточните источник условий испытания на окислительную деструкцию.
+
 ## [Тепловой удар для кабельной изоляции по ГОСТ IEC 60811-509-2015](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-iec-60811-509-2015-teplovoy-udar-dlya-kabelnoy-izolyacii/)
 
 Проверьте, о каком элементе кабеля сделан вывод. Оценка растрескивания оболочки при нагреве не заменяет проверку изоляции жил.
@@ -397,7 +401,3 @@
 ## [Вихретоковый контроль металлического слоя по ГОСТ Р ИСО 21968-2025](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-r-iso-21968-2025-vihretokovyy-kontrol-metallicheskogo-sloya/)
 
 Для фазового метода сообщите обе составляющие пары материалов. Возможность измерить немагнитное металлическое покрытие зависит в том числе от свойств основания.
-
-## [Усталость металла при изгибе по ГОСТ Р ИСО 22407-2025](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-r-iso-22407-2025-ustalost-metalla-pri-izgibe/)
-
-Различайте разрушение и остановку без разрушения. Если испытание завершили по достижении заданной базы, фактическое число циклов до разрушения неизвестно.

@@ -2,6 +2,14 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Испытания пластика корпусов электроники — бромированные антипирены](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-plastika-korpusov-elektroniki/)
+
+Если скрининг показал бром, установите, какой антипирен задекларирован поставщиком, и передайте его обозначение для выбора метода.
+
+## [Испытания пластиковых деталей после старения — сохранение свойств](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-plastikovyh-detaley-posle-stareniya/)
+
+Если прочность снизилась с 50 до 40 МПа, сохранилось 80 % исходного значения. Сопоставьте цифру с критерием по конкретному свойству.
+
 ## [Испытания пластиковых крышек — момент отвинчивания](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-plastikovyh-kryshek/)
 
 У крышки после первого открытия кольцо отделяется. Не объединяйте результаты первого и повторного отвинчивания в одну среднюю величину.
@@ -393,11 +401,3 @@
 ## [Испытания распылителей для упаковки — подтекание при перевозке](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-raspyliteley-dlya-upakovki/)
 
 При жалобе на утечку сфотографируйте состояние блокировки сразу при распаковке. Снимок после поворота распылителя не покажет исходное положение.
-
-## [Испытания рассольных сыров по ГОСТ 33959-2016](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-rassolnyh-syrov-gost-33959-2016/)
-
-Проверьте, где определяли соль — в сырной массе или в рассоле. Укажите время нахождения головки в заливке и момент отбора.
-
-## [Испытания растительного спреда — происхождение жиров](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-rastitel-nogo-spreda/)
-
-Пример. В 100 г спреда 60 г жира, включая 12 г молочного. Доля молочного жира в жировой фазе составляет 20 %.

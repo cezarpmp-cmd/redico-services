@@ -2,6 +2,14 @@
 
 [Все разделы](README.md) · [Список страниц](enciklopediya-sertifikacii-produkcii.md)
 
+## [Испытания двусторонних матрасов — изменение высоты и жёсткости](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-dvustoronnih-matrasov/)
+
+Пример. Для матраса исходной высотой 200 мм и высотой после нагрузки 194 мм изменение равно 6 мм, или 3 % исходной высоты.
+
+## [Испытания джема по ГОСТ 31712-2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-dzhema-gost-31712-2012/)
+
+Для джема с кусочками фруктов согласуйте, как оценивать распределение плодов и отделение жидкости. Опишите температуру образца при сравнении.
+
 ## [Испытания джинсов после стирки — перекос бокового шва](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-dzhinsov-posle-stirki/)
 
 Смещение бокового шва может появиться без заметной усадки. Разделите изменение длины и закручивание штанины.
@@ -393,11 +401,3 @@ ECT относится к кромке материала. Для готовог
 ## [Испытания хлопковых одежных тканей по ГОСТ 21790-2005](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-hlopkovyh-odezhnyh-tkaney-gost-21790-2005/)
 
 Сопоставьте направление нагрузки с расположением ткани в изделии. При смене отделки проверьте, к какому рулону относятся данные о прочности.
-
-## [Испытания бытовых холодильников с горючим хладагентом](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-holodilnikov-goryuchiy-hladagent/)
-
-Два холодильника на R600a могут потребовать разные проверки. Программу меняют расположение трубок, исполнение охлаждающей системы и положение реле, разъёмов и светильников относительно возможного места утечки.
-
-## [Испытания холодильников на стабильность температуры — контроль по зонам](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-holodilnikov-na-stabilnost-temperatury/)
-
-Значение на дисплее может быть уставкой. Запросите фактические данные по зонам хранения.
