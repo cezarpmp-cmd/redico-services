@@ -5,7 +5,10 @@ on:
     paths:
       - scripts/library_sync.py
       - scripts/library_sources.py
+      - scripts/library_products.py
+      - data/library-reviewed.json
       - tests/test_library_sync.py
+      - tests/test_library_products.py
       - .github/workflows/library.yml
   schedule:
     - cron: '35 2 * * *'
@@ -23,6 +26,8 @@ jobs:
           ref: main
       - run: python3 -m unittest discover -s tests
       - run: python3 scripts/library_sync.py
+      - name: Verify published coverage and generated links before committing
+        run: python3 -m unittest discover -s tests
       - name: Save public index
         run: |
           git add library data/library.json data/library-stats.json

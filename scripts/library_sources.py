@@ -8,9 +8,9 @@ from html.parser import HTMLParser
 from typing import NamedTuple
 from urllib.error import HTTPError
 from urllib.parse import parse_qsl, quote, unquote, urljoin, urlsplit
-from urllib.request import Request, build_opener
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from sync_redico import HOME, MAX_BYTES, SafeRedirect, UA, allowed
+from sync_redico import HOME, MAX_BYTES, UA, allowed
 
 TRACKING = {"gclid", "dclid", "fbclid", "msclkid", "yclid", "ysclid", "_openstat"}
 FILE_TYPES = (".doc", ".docx", ".xls", ".xlsx", ".pdf")
@@ -66,8 +66,9 @@ def public_url(value, base=HOME, *, document=False):
             return None
         return HOME + quote(slug)
     if re.search(
-        r"wp-|login|private|admin|(?:^|/)(?:author|page|tag|feed|documents|user|account)(?:/|$)"
-        r"|(?:^|/)(?:reestr[^/]*|tnved|okpd[^/]*)/.+|(?:^|/)sgr/\d",
+        r"wp-|login|private|(?:^|[/_-])admin(?:istrator|panel)?(?:$|[/_.-]|\d)"
+        r"|(?:^|/)(?:author|page|tag|feed|documents|user|account)(?:/|$)"
+        r"|(?:^|/)(?:reestr[^/]*|tnved|okpd[^/]*)/.+|^sgr/\d|(?:^|/)sgr/\d+(?:/|$)",
         slug, re.I,
     ) or slug.lower().endswith(FILE_TYPES):
         return None
@@ -78,7 +79,7 @@ def public_url(value, base=HOME, *, document=False):
 
 
 def noindex(value):
-    return bool(re.search(r"\bnoindex\b", value or "", re.I))
+    return bool(re.search(r"\bnoindex\b|(?:^|[\s,:])none(?=$|[\s,])", value or "", re.I))
 
 
 class Unavailable(ValueError):
@@ -88,10 +89,17 @@ class Unavailable(ValueError):
         self.stop = stop
 
 
+class NoRedirect(HTTPRedirectHandler):
+    # Redirects must not spend unmetered requests or supply a different page.
+    def redirect_request(self, *args):
+        return None
+
+
 class PublicSite:
     def __init__(self):
         self.deadline = time.monotonic() + 18 * 60
-        self.opener = build_opener(SafeRedirect())
+        self.opener = build_opener(NoRedirect())
+        self.remaining = 100  # feeds, listings and individual lookups combined
         self.last_request = 0.0
         self.backoff = False
 
@@ -102,8 +110,13 @@ class PublicSite:
             raise Unavailable("time_budget", stop=True)
         if not allowed(url):
             raise Unavailable("invalid_url")
+        if self.remaining <= 0:
+            raise Unavailable("request_budget", stop=True)
         time.sleep(max(0, 2 - (time.monotonic() - self.last_request)))
         self.last_request = time.monotonic()
+        if self.last_request >= self.deadline:
+            raise Unavailable("time_budget", stop=True)
+        self.remaining -= 1
         request = Request(
             url, headers={"User-Agent": UA, "Accept": content_type, "Accept-Encoding": "identity"}
         )
@@ -118,17 +131,25 @@ class PublicSite:
                     noindex(value) for value in response.headers.get_all("X-Robots-Tag", [])
                 ):
                     raise Unavailable("noindex")
+                if content_type == "text/html":
+                    for header in response.headers.get_all("Link", []):
+                        for href, params in re.findall(r"<([^>]*)>([^,]*)", header):
+                            if re.search(r"\brel\s*=.*?\bcanonical\b", params, re.I) and (
+                                not href or public_url(href, url) != url
+                            ):
+                                raise Unavailable("different_canonical")
                 body = response.read(max_bytes + 1)
                 if len(body) > max_bytes:
                     raise Unavailable("response_too_large")
                 return body.decode(response.headers.get_content_charset() or "utf-8-sig"), final_url
         except HTTPError as error:
-            self.backoff = error.code in BACKOFF_HTTP
+            self.backoff = error.code in BACKOFF_HTTP or 500 <= error.code < 600
             raise Unavailable(f"http_{error.code}", stop=self.backoff) from error
         except (OSError, UnicodeError, LookupError, ValueError) as error:
             if isinstance(error, Unavailable):
                 raise
-            raise Unavailable("request_failed") from error
+            self.backoff = isinstance(error, OSError)
+            raise Unavailable("request_failed", stop=self.backoff) from error
 
     def feed(self, url):
         body, final_url = self.read(url, "text/plain", 16_000_000)
@@ -166,6 +187,7 @@ class PageText(HTMLParser):
         self.capture = None
         self.descriptions = {}
         self.canonicals = []
+        self.base = None
         self.noindex = False
         self.headings = []
         self.leads = []
@@ -184,13 +206,14 @@ class PageText(HTMLParser):
             value = attr.get("content", "")
             if key in self.DESCRIPTION_KEYS and value:
                 self.descriptions.setdefault(key, []).append(value)
-            if key in {"robots", "googlebot", "yandex"}:
+            if key in {"robots", "googlebot", "bingbot", "yandex", "yandexbot"}:
                 self.noindex |= noindex(value)
             if key == "article:published_time" and value:
                 self.publication_dates.append(value)
+        if tag == "base" and head and self.base is None:
+            self.base = attr.get("href")
         if tag == "link" and head and "canonical" in attr.get("rel", "").lower().split():
-            if attr.get("href"):
-                self.canonicals.append(attr["href"])
+            self.canonicals.append(attr.get("href", ""))
         if tag in VOID_TAGS:
             if tag == "br" and self.capture and not hidden:
                 self.capture[2].append(" ")
@@ -318,7 +341,11 @@ def parse_page(url, body, final_url):
     page.close()
     if page.noindex:
         raise Unavailable("noindex")
-    if any(public_url(value, url) != url for value in page.canonicals):
+    try:
+        base = urljoin(url, page.base or "")
+    except ValueError as exc:
+        raise Unavailable("invalid_base") from exc
+    if any(public_url(value, base) != url for value in page.canonicals):
         raise Unavailable("different_canonical")
     if (
         not (page.headings or page.document_title)

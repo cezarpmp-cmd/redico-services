@@ -2,14 +2,16 @@
 
 import argparse
 from collections import Counter
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from hashlib import sha256
 import html
 from html.parser import HTMLParser
+from pathlib import Path
 import json
 import re
 from urllib.parse import unquote, urlsplit
 
+from library_products import PRODUCT_LIMIT, Products, dated, product_key, product_queue
 from library_sources import PublicSite, Unavailable, public_url
 from render import ROOT, dump, read
 from sync_redico import HOME
@@ -17,7 +19,7 @@ from sync_redico import HOME
 FEED = HOME + "llms-full.txt"
 SUPPLEMENTAL_FEEDS = (HOME + "llms-services.txt", HOME + "llms-products.txt")
 REPOSITORY = "https://github.com/cezarpmp-cmd/redico-services/blob/main/"
-DEFAULT_PAGE_LIMIT = 180
+DEFAULT_PAGE_LIMIT = 40
 MAX_SUMMARY_LENGTH = 650
 SUMMARY_FIELDS = ("summary", "summary_source_url", "summary_source_kind", "summary_observed_on")
 MSK = timezone(timedelta(hours=3))
@@ -40,7 +42,7 @@ LISTING_PATHS = (
 MARKDOWN_ENTRY = re.compile(r"^\s*(?:[-*+]\s+)?\[([^\]]+)\]\(([^) \t]+)\)\s*(.*)$")
 BARE_LINK = re.compile(r"https?://(?:www\.)?redico\.ru/[^\s<>\])]+", re.I)
 CONTACT_OR_ID = re.compile(
-    r"@|https?://|\+7[ (]|\b\d{10,}\b|(?:паспортные данные|ИНН|СНИЛС)\b", re.I
+    r"@|https?://|\+7[ (]|\b\d{10,}\b|(?:паспортные данные|ИНН(?=\b.{0,18}\d{4})|СНИЛС)\b", re.I
 )
 BOILERPLATE = re.compile(
     r"уточните, (?:нуж(?:ен|на|но) ли|требуется ли).{0,90}какие требования действуют"
@@ -135,6 +137,13 @@ def fill(row, description, source_kind, source_url):
 def extract(raw, source=FEED):
     rows = {}
     for line in raw.splitlines():
+        # A navigation row may contain several separate links, not a description.
+        links = re.findall(r"\[([^\]]+)\]\((https?://[^) \t]+)\)", line)
+        if len(links) > 1 and re.search(r"\)\s*[·|]\s*\[", line):
+            for title, url in links:
+                if not url.lower().endswith(".txt"):
+                    add(rows, url, title)
+            continue
         link = MARKDOWN_ENTRY.match(line)
         if link:
             title, url, description = link.groups()
@@ -277,11 +286,21 @@ def priority(row, service_urls):
     return 2
 
 
-def build_library(raw, services, hubs, product_pages, previous_records, load_page, page_limit, day, *, supplemental=()):
+def build_library(raw, services, hubs, product_pages, previous_records, load_page, page_limit, day, *, supplemental=(),
+                  directory=None, reviewed=None, offline=False, reviewed_pages=None):
     rows = extract(raw)
     if len(rows) < 100:
         raise ValueError("Unexpected public feed format")
+    feed_urls = set(rows)
     previous = original_rows(previous_records)
+    products = None
+    featured = {public_url(u) for hub in hubs for u in hub.get("product_urls", ())}
+    if directory is not None:
+        products = Products(directory, product_pages, reviewed or {}, previous, day, clean, checked_summary)
+        if not products.catalog or len(products.catalog) < 0.9 * sum(
+            r["section"] == "produkciya" for r in previous.values()
+        ):
+            raise ValueError("Unexpected product directory shrinkage")
     outcomes = Counter()
     service_urls = {public_url(item["service_url"]) for item in services}
     service_urls.discard(None)
@@ -292,8 +311,9 @@ def build_library(raw, services, hubs, product_pages, previous_records, load_pag
 
     listing_urls = dict.fromkeys([HOME + path for path in LISTING_PATHS] + [public_url(hub["url"]) for hub in hubs])
     checked = set()
+    product_listings = {}
     paused = False
-    for url in listing_urls:
+    for url in (() if offline else listing_urls):
         if url is None:
             continue
         try:
@@ -305,6 +325,8 @@ def build_library(raw, services, hubs, product_pages, previous_records, load_pag
                 break
             continue
         checked.add(url)
+        if products is not None and url in products.catalog and url not in previous:
+            product_listings[url] = page
         outcomes["listing_ok"] += 1
         add_listing(rows, url, page, body)
 
@@ -322,10 +344,20 @@ def build_library(raw, services, hubs, product_pages, previous_records, load_pag
     if len(rows) < 0.9 * len(previous_records) or not previous_summaries <= retained_summaries:
         raise ValueError("Index lost published records or annotations")
 
-    # Product snapshots are produced with URL, canonical and noindex checks in scripts/enrich.py.
-    for url, snapshot in product_pages.items():
+    for url, card in (reviewed_pages or {}).items():
+        if url in rows and rows[url]["section"] != "produkciya" and dated(card, day):
+            if fill(rows[url], card["summary"], "reviewed_page", url):
+                rows[url]["summary_observed_on"] = card["observed_on"]
+    if products is not None:
+        products.merge(rows, previous)
+        for url, page in product_listings.items():
+            if url in products.pending:
+                products.from_page(rows, url, page)
+
+    # Compatibility for callers without a full directory. Only fill already discovered rows.
+    for url, snapshot in (product_pages.items() if products is None else ()):
         row = rows.get(public_url(url))
-        if row and row["section"] == "produkciya":
+        if row and row["section"] == "produkciya" and not row["summary"]:
             if fill(row, snapshot["summary"], "product_snapshot", row["url"]) and snapshot.get("observed_on"):
                 row["summary_observed_on"] = snapshot["observed_on"]
 
@@ -338,19 +370,44 @@ def build_library(raw, services, hubs, product_pages, previous_records, load_pag
          and public_url(url) == url),
         key=order,
     )
-    if not paused:
-        for row in queue[:page_limit]:
+    used = 0
+    if not paused and not offline:
+        reserve = min(10, len(products.pending), page_limit // 2) if products is not None else 0
+        # The global budget leaves 28 requests after the feeds and all listings.
+        general_limit = min(page_limit, 28) - reserve if products is not None else page_limit
+        for row in queue[:general_limit]:
+            used += 1
             try:
                 page, _ = load_page(row["url"])
             except Unavailable as error:
                 outcomes[error.reason] += 1
                 if error.stop:
+                    paused = True
                     break
                 continue
             if fill_from_page(row, page):
                 outcomes["filled_from_page"] += 1
             else:
                 outcomes["no_usable_description"] += 1
+
+    if products is not None and not paused and not offline:
+        budget = min(PRODUCT_LIMIT, page_limit - used)
+        for url in product_queue(products.pending, featured, day):
+            if budget <= 0:
+                break
+            if url in checked or url in listing_urls:
+                continue
+            budget -= 1
+            outcomes["product_lookups"] += 1
+            try:
+                page, _ = load_page(url)
+            except Unavailable as error:
+                outcomes["product_" + error.reason] += 1
+                if error.stop:
+                    break
+                continue
+            if products.from_page(rows, url, page):
+                outcomes["product_page_added"] += 1
 
     # This reviewed repository text is a fallback for service/hub pages without a usable description.
     for item in services:
@@ -363,6 +420,16 @@ def build_library(raw, services, hubs, product_pages, previous_records, load_pag
                  REPOSITORY + "data/hubs.json")
 
     diagnostics = {"discovered": discovered, "carried_forward": carried, "pending_before_page_lookup": len(queue)}
+    if products is not None:
+        products.apply_moves(rows)
+        reasons = products.validate(rows, previous)
+        diagnostics["products_before"] = products.coverage(previous, feed_urls, featured)
+        diagnostics["products_after"] = products.coverage(rows, feed_urls, featured)
+        diagnostics["products_after"]["pending_by_reason"] = reasons
+        diagnostics["llms_full"] = {
+            "parsed": len(feed_urls), "in_library": len(feed_urls & rows.keys()),
+            "missing": len(feed_urls - rows.keys()),
+        }
     diagnostics.update(outcomes)
     return sorted(rows.values(), key=lambda row: (row["section"], row["url"])), diagnostics
 
@@ -399,6 +466,11 @@ def write_library(records, stats):
         "Для проверки действующих требований используйте [официальные источники](../normative/README.md).",
         "", "[Услуги](../README.md) · [Хабы](../hubs/README.md) · [JSON](../data/library.json)", "",
     ]
+    if "product_coverage" in stats:
+        products = stats["product_coverage"]
+        index.extend([f"В библиотеке {products['in_library']} из {products['catalog']} адресов каталога "
+                      f"продукции ({products['coverage_percent']}%). "
+                      f"Ожидают проверки — {products['missing']}.", ""])
     for key, label in GROUPS.items():
         subset = [row for row in records if row["section"] == key]
         if subset:
@@ -425,30 +497,56 @@ def optional(name, default):
     return read(name) if (ROOT / "data" / (name + ".json")).exists() else default
 
 
+def validate_directory(directory, expected, last_count):
+    urls = [product_key(r["url"]) for r in directory if r["section"] == "products"]
+    if not urls or None in urls or len(set(urls)) != expected or len(urls) != expected or expected < 0.9 * last_count:
+        raise ValueError("Product directory incomplete or inconsistent with statistics")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true", help="collect and report without writing the library")
     parser.add_argument("--page-limit", type=int, default=DEFAULT_PAGE_LIMIT, help="maximum extra page lookups")
+    parser.add_argument("--offline-feeds", type=Path, help="directory with the three feeds, no HTTP")
+    parser.add_argument("--as-of", type=date.fromisoformat, help="date for a reproducible offline replay")
     args = parser.parse_args()
+    if args.as_of and not args.offline_feeds:
+        parser.error("--as-of requires --offline-feeds")
     if args.page_limit < 0:
         parser.error("--page-limit must be at least zero")
 
     site = PublicSite()
-    raw = site.feed(FEED)
+
+    def feed(url):
+        if args.offline_feeds:
+            return (args.offline_feeds / url.rsplit("/", 1)[-1]).read_text(encoding="utf-8-sig")
+        return site.feed(url)
+
+    raw = feed(FEED)
     supplemental = []
     for source in SUPPLEMENTAL_FEEDS:
         try:
-            supplemental.append((source, site.feed(source)))
+            supplemental.append((source, feed(source)))
         except Unavailable as error:
             print(f"Supplemental feed unavailable: {source} ({error.reason})")
             if error.stop:
                 break
-    previous = optional("library", [])
+    previous = read("library")
+    directory = read("directory")
+    previous_total = read("library-stats").get("product_coverage", {}).get("catalog", 0)
+    validate_directory(directory, read("directory-stats")["sections"]["products"], previous_total)
+    reviewed = read("library-reviewed")
     records, diagnostics = build_library(
-        raw, read("services"), read("hubs"), optional("product-pages", {}),
-        previous, site.page, args.page_limit, datetime.now(MSK).date(), supplemental=supplemental,
+        raw, read("services"), read("hubs"), read("product-pages"),
+        previous, site.page, args.page_limit, args.as_of or datetime.now(MSK).date(),
+        supplemental=supplemental, directory=directory, reviewed=reviewed["products"],
+        reviewed_pages=reviewed["pages"], offline=bool(args.offline_feeds),
     )
     stats = statistics(records)
+    if diagnostics["products_after"]["catalog"] < 0.9 * previous_total:
+        raise ValueError("Unexpected product coverage denominator change")
+    stats["product_coverage"] = diagnostics["products_after"]
+    stats["llms_full"] = diagnostics["llms_full"]
     if not args.dry_run:
         write_library(records, stats)
     print(json.dumps({"before": statistics(previous), "after": stats, "run": diagnostics}, ensure_ascii=False))

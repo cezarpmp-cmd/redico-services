@@ -40,6 +40,15 @@ def category(u):
     if re.match('/(sertifikaciya-(v|vo)-|regiony/|goroda/|regions/|geografiya/)',p.path):return 'regions'
     if p.path.startswith(('/ispytaniya/','/ispytaniya-','/ispytanie-')):return 'testing'
     if p.path.startswith(('/tr-ts/','/perechni-tr-ts/','/obuchenie/','/uslugi/')):return 'other'
+MIXED_MAP = HOME + 'redico-coverage-registry-products-sitemap.xml'
+
+def include_map(url):
+    # This mixed sitemap also contains two products. category() still excludes registry rows.
+    if url == MIXED_MAP:
+        return True
+    return url.endswith('.xml') and not re.search(
+        'tnved|reestr|documents|sgr|okpd|author|attachment|post_tag|encycl|enciklop|registry', url, re.I)
+
 def run():
     lib=read('library');known={x['url']:x for x in lib};found=defaultdict(set);folder=ROOT/'directory';folder.mkdir(exist_ok=True)
     cards=read('product-pages') if (ROOT/'data/product-pages.json').exists() else {}
@@ -48,12 +57,13 @@ def run():
     sources=[]
     try:
         urls=xml(HOME+'sitemap.xml')
-        maps=[u for u in urls if u.endswith('.xml') and not re.search('tnved|reestr|documents|sgr|okpd|author|attachment|post_tag|encycl|enciklop|registry',u,re.I)]
+        maps=[u for u in urls if include_map(u)]
         print('map count',len(maps),'sample',[urlsplit(u).path for u in maps[:15]])
         for u in urls:
             if category(u):found[category(u)].add(u)
         for m in sorted(maps,key=lambda x:(not bool(re.search('product|produkci|page|blog|region|post-',x)),x))[:16]:
             for u in xml(m):
+                if m == MIXED_MAP and category(u) != 'products':continue
                 if category(u):found[category(u)].add(u)
             sources.append(m)
     except (OSError,ValueError,ET.ParseError) as e:
