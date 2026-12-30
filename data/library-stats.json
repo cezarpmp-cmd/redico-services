@@ -1,6 +1,6 @@
 {
-  "total": 12729,
-  "summaries": 12726,
+  "total": 13169,
+  "summaries": 13166,
   "missing_summaries": 3,
   "coverage_percent": 99.98,
   "sections": {
@@ -8,7 +8,7 @@
     "enciklopediya-sertifikacii-produkcii": 6780,
     "forms": 9,
     "guides": 62,
-    "produkciya": 5810,
+    "produkciya": 6250,
     "regions": 14,
     "resources": 10,
     "tests": 5,
@@ -40,8 +40,8 @@
       "coverage_percent": 100.0
     },
     "produkciya": {
-      "total": 5810,
-      "summaries": 5810,
+      "total": 6250,
+      "summaries": 6250,
       "missing_summaries": 0,
       "coverage_percent": 100.0
     },
@@ -71,35 +71,35 @@
     }
   },
   "summary_sources": {
-    "page_excerpt": 82,
-    "page_metadata": 1370,
-    "page_schema": 100,
+    "page_excerpt": 93,
+    "page_metadata": 1371,
+    "page_schema": 102,
     "previous": 3217,
     "product_snapshot": 2825,
     "public_feed": 3615,
     "reviewed_page": 1,
-    "reviewed_product": 1516
+    "reviewed_product": 1942
   },
   "source": "https://redico.ru/llms-full.txt",
   "product_coverage": {
     "catalog": 9990,
-    "in_library": 5810,
-    "coverage_percent": 58.16,
-    "missing": 4180,
+    "in_library": 6250,
+    "coverage_percent": 62.56,
+    "missing": 3740,
     "library_outside_catalog": 0,
     "snapshots": 8666,
     "snapshots_in_catalog": 8645,
     "snapshots_outside_catalog": 21,
     "llms_full_in_catalog": 0,
     "priority": 4579,
-    "priority_missing": 1278,
+    "priority_missing": 1027,
     "pending_by_reason": {
-      "duplicate": 1542,
+      "duplicate": 1312,
       "empty": 11,
       "incomplete": 14,
-      "price": 140,
+      "price": 74,
       "quality": 1,
-      "template": 2472
+      "template": 2328
     }
   },
   "llms_full": {
