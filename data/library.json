@@ -56326,6 +56326,15 @@
     "summary_source_kind": "page_excerpt"
   },
   {
+    "title": "Моющий концентрат для транспорта — сертификация по назначению",
+    "url": "https://redico.ru/produkciya/chem/moyuschiy-koncentrat-dlya-transporta/",
+    "summary": "Моющий концентрат для транспорта. Для химического состава сначала фиксируют зону применения и группу пользователей.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/chem/moyuschiy-koncentrat-dlya-transporta/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2026-12-30"
+  },
+  {
     "title": "Мука известняковая для известкования почв — сертификация и оформление",
     "url": "https://redico.ru/produkciya/chem/muka-izvestnyakovaya-dlya-izvestkovaniya-pochv/",
     "summary": "Мука известняковая для известкования почв: госрегистрация пестицидов и агрохимикатов. Срок — от 2 месяцев. Состав заявки и расчёт по описанию товара.",
@@ -63590,6 +63599,15 @@
     "summary_source_kind": "page_metadata"
   },
   {
+    "title": "Материнская плата — сертификация и испытания",
+    "url": "https://redico.ru/produkciya/elec/materinskaya-plata/",
+    "summary": "Для компьютерных комплектующих сначала устанавливают форму выпуска: компонент для встраивания или самостоятельное готовое устройство.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/materinskaya-plata/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2026-12-30"
+  },
+  {
     "title": "Mesh-система Wi-Fi — проверка комплекта и дополнительных узлов",
     "url": "https://redico.ru/produkciya/elec/mesh-sistema-wi-fi/",
     "summary": "Как описать основной роутер, спутниковые узлы и блоки питания Mesh-системы. Какие отличия учитывать при продаже отдельной точки доступа.",
@@ -64717,6 +64735,15 @@
     "summary_source_url": "https://redico.ru/produkciya/elec/promyshlennyy-svetilnik/",
     "summary_source_kind": "product_snapshot",
     "summary_observed_on": "2026-12-17"
+  },
+  {
+    "title": "Промышленный удлинитель — проверка требований к сертификации",
+    "url": "https://redico.ru/produkciya/elec/promyshlennyy-udlinitel/",
+    "summary": "Промышленный удлинитель. Подходит ли сертификат на бытовой удлинитель? Покажите типы промышленных разъёмов, номинальный ток и число фаз.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/promyshlennyy-udlinitel/",
+    "summary_source_kind": "page_schema",
+    "summary_observed_on": "2026-12-30"
   },
   {
     "title": "Промышленный водонагреватель — сертификация и испытания",
@@ -69674,6 +69701,15 @@
     "summary_source_kind": "page_metadata"
   },
   {
+    "title": "Рекуператоры — оценка по ТР ТС 010/2011",
+    "url": "https://redico.ru/produkciya/equip/rekuperatory/",
+    "summary": "Рекуператоры. Что меняет встроенный нагреватель в приточной установке? Приложите схему секций с расходом воздуха, напором и типом нагрева.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/rekuperatory/",
+    "summary_source_kind": "page_schema",
+    "summary_observed_on": "2026-12-30"
+  },
+  {
     "title": "Рентгеновские инспекционные системы",
     "url": "https://redico.ru/produkciya/equip/rentgen-inspekciya/",
     "summary": "Сравните размеры входного и выходного проёмов для продукции с чертежом испытанной модели. Сверьте расположение защитных элементов, сервисных дверей и блокировок.",
@@ -69962,6 +69998,15 @@
     "summary_source_url": "https://redico.ru/produkciya/equip/shpigorezka-promyshlennaya/",
     "summary_source_kind": "reviewed_product",
     "summary_observed_on": "2026-12-20"
+  },
+  {
+    "title": "Шпулярник — оценка по ТР ТС 010/2011",
+    "url": "https://redico.ru/produkciya/equip/shpulyarnik/",
+    "summary": "Для отдельно поставляемого компонента сверяют функцию, материал, объект установки и параметры рабочей среды.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/shpulyarnik/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2026-12-30"
   },
   {
     "title": "«Штабелёр с телескопической мачтой»",
@@ -72991,6 +73036,15 @@
     "summary_source_url": "https://redico.ru/produkciya/food/hleb-tostovyy/",
     "summary_source_kind": "product_snapshot",
     "summary_observed_on": "2026-12-17"
+  },
+  {
+    "title": "Хлебцы без глютена — сертификация и испытания",
+    "url": "https://redico.ru/produkciya/food/hlebcy-bez-glyutena/",
+    "summary": "Сначала сверяют назначение по документации изготовителя и сведения на этикетке.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/food/hlebcy-bez-glyutena/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2026-12-30"
   },
   {
     "title": "Хлебцы гречневые — состав смеси и перекрёстный контакт",
@@ -80872,6 +80926,15 @@
     "summary_observed_on": "2026-12-16"
   },
   {
+    "title": "Грунт для аквариума — требования к сертификации",
+    "url": "https://redico.ru/produkciya/home/grunt-dlya-akvariuma/",
+    "summary": "Документы по конструкции, назначению и применимому перечню. Изделие идентифицируют по роли в уходе за животным, материалу, рабочей нагрузке и конструкции.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/grunt-dlya-akvariuma/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2026-12-30"
+  },
+  {
     "title": "Сертификация интерьерного текстиля",
     "url": "https://redico.ru/produkciya/home/interernyy-tekstil/",
     "summary": "Как определить требования к готовым шторам, декоративным чехлам и тканям в рулонах. Что указать по составу и назначению коллекции.",
@@ -81609,6 +81672,15 @@
     "summary_observed_on": "2026-12-17"
   },
   {
+    "title": "Наборы аксессуаров для санузла — требования к сертификации",
+    "url": "https://redico.ru/produkciya/home/nabory-aksessuarov-dlya-sanuzla/",
+    "summary": "Документ по функции, материалу и конкретной позиции обязательных требований.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/nabory-aksessuarov-dlya-sanuzla/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2026-12-30"
+  },
+  {
     "title": "Наборы банок для хранения",
     "url": "https://redico.ru/produkciya/home/nabory-banok-dlya-hraneniya/",
     "summary": "Наборы банок для хранения. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.",
@@ -81729,6 +81801,15 @@
     "section": "produkciya",
     "summary_source_url": "https://redico.ru/produkciya/home/napolniteli-dlya-lotkov/",
     "summary_source_kind": "page_metadata"
+  },
+  {
+    "title": "Декларация на напольные вешалки по ТР ТС 025/2012",
+    "url": "https://redico.ru/produkciya/home/napolnye-veshalki/",
+    "summary": "Сопоставьте площадь опор, высоту, расположение крючков и перекладин, разрешённые регулировки и паспортные нагрузки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/napolnye-veshalki/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2026-12-30"
   },
   {
     "title": "Насосы садовые — сертификация и испытания",
@@ -82434,6 +82515,15 @@
     "section": "produkciya",
     "summary_source_url": "https://redico.ru/produkciya/home/shtorki-dlya-vannoy/",
     "summary_source_kind": "page_metadata"
+  },
+  {
+    "title": "Шторы для ванной полиэтиленовые — сертификация и испытания",
+    "url": "https://redico.ru/produkciya/home/shtory-dlya-vannoy-polietilenovye/",
+    "summary": "Шторы для ванной полиэтиленовые. Форма оценки зависит от назначения, основы и комплектности.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/shtory-dlya-vannoy-polietilenovye/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2026-12-30"
   },
   {
     "title": "Шумовки",
@@ -86582,6 +86672,15 @@
     "summary_observed_on": "2026-12-17"
   },
   {
+    "title": "Шезлонг-качели детские — проверка конструкции и электропривода",
+    "url": "https://redico.ru/produkciya/kids/shezlong-kacheli-detskie/",
+    "summary": "Шезлонг-качели детские. Что проверить у стульчика с электрическим приводом? Приложите схему сборки и фотографии фиксаторов в каждом положении.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/shezlong-kacheli-detskie/",
+    "summary_source_kind": "page_metadata",
+    "summary_observed_on": "2026-12-30"
+  },
+  {
     "title": "Школьная форма",
     "url": "https://redico.ru/produkciya/kids/shkolnaya-forma/",
     "summary": "Уточните, нужен ли сертификат на школьную форму. Для оценки по ТР ТС 007/2011 учитывают возраст, слой изделия, материал верха и подкладку.",
@@ -87445,6 +87544,15 @@
     "summary_source_url": "https://redico.ru/produkciya/lift/sistemy-upravleniya-liftami-i-attrakcionami/",
     "summary_source_kind": "reviewed_product",
     "summary_observed_on": "2026-12-17"
+  },
+  {
+    "title": "Тормоз лифтовой лебёдки — сертификация и испытания",
+    "url": "https://redico.ru/produkciya/lift/tormoz-liftovoy-lebedki/",
+    "summary": "На первом этапе выясняют, что изготовитель выпускает в обращение. Для комплектного лифта и перечисленных в приложении № 2 устройств безопасности предусмотрены собственные правила оценки.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/lift/tormoz-liftovoy-lebedki/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2026-12-30"
   },
   {
     "title": "Оценка соответствия одежды и текстиля для взрослых",
@@ -90431,6 +90539,15 @@
     "section": "produkciya",
     "summary_source_url": "https://redico.ru/produkciya/light/plyazhnye-tuniki/",
     "summary_source_kind": "reviewed_product",
+    "summary_observed_on": "2026-12-30"
+  },
+  {
+    "title": "Поликарбонатный чемодан — декларация, испытания и сроки",
+    "url": "https://redico.ru/produkciya/light/polikarbonatnyy-chemodan/",
+    "summary": "Декларация ТР ТС 017/2011 при отнесении товара к применимой группе. В заявке указывают, что готовое изделие предназначено для переноски вещей.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/light/polikarbonatnyy-chemodan/",
+    "summary_source_kind": "page_excerpt",
     "summary_observed_on": "2026-12-30"
   },
   {
