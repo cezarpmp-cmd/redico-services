@@ -11,7 +11,9 @@ import json
 import re
 from urllib.parse import unquote, urlsplit
 
-from library_products import PRODUCT_LIMIT, Products, dated, product_key, product_queue
+from library_products import (
+    PAGE_REJECTIONS, PRODUCT_LIMIT, ProductRetry, Products, dated, product_key, product_queue,
+)
 from library_sources import PublicSite, Unavailable, public_url
 from render import ROOT, dump, read
 from sync_redico import HOME
@@ -287,7 +289,7 @@ def priority(row, service_urls):
 
 
 def build_library(raw, services, hubs, product_pages, previous_records, load_page, page_limit, day, *, supplemental=(),
-                  directory=None, reviewed=None, offline=False, reviewed_pages=None):
+                  directory=None, reviewed=None, offline=False, reviewed_pages=None, product_retry=None):
     rows = extract(raw)
     if len(rows) < 100:
         raise ValueError("Unexpected public feed format")
@@ -370,9 +372,17 @@ def build_library(raw, services, hubs, product_pages, previous_records, load_pag
          and public_url(url) == url),
         key=order,
     )
+    due = set()
+    if products is not None:
+        if product_retry is None:
+            product_retry = ProductRetry({})
+        candidates = products.pending.keys() - checked - listing_urls.keys()
+        due = product_retry.eligible(candidates, day)
+        outcomes["product_lookups_deferred"] = len(candidates) - len(due)
+
     used = 0
     if not paused and not offline:
-        reserve = min(10, len(products.pending), page_limit // 2) if products is not None else 0
+        reserve = min(10, len(due), page_limit // 2)
         # The global budget leaves 28 requests after the feeds and all listings.
         general_limit = min(page_limit, 28) - reserve if products is not None else page_limit
         for row in queue[:general_limit]:
@@ -392,11 +402,9 @@ def build_library(raw, services, hubs, product_pages, previous_records, load_pag
 
     if products is not None and not paused and not offline:
         budget = min(PRODUCT_LIMIT, page_limit - used)
-        for url in product_queue(products.pending, featured, day):
+        for url in product_queue(due, featured, day):
             if budget <= 0:
                 break
-            if url in checked or url in listing_urls:
-                continue
             budget -= 1
             outcomes["product_lookups"] += 1
             try:
@@ -405,9 +413,14 @@ def build_library(raw, services, hubs, product_pages, previous_records, load_pag
                 outcomes["product_" + error.reason] += 1
                 if error.stop:
                     break
-                continue
-            if products.from_page(rows, url, page):
-                outcomes["product_page_added"] += 1
+                if error.reason not in PAGE_REJECTIONS:
+                    continue
+            else:
+                if products.from_page(rows, url, page):
+                    outcomes["product_page_added"] += 1
+                    continue
+            product_retry.attempts[url] = day.isoformat()
+            outcomes["product_lookups_postponed"] += 1
 
     # This reviewed repository text is a fallback for service/hub pages without a usable description.
     for item in services:
@@ -527,6 +540,8 @@ def main():
     if args.page_limit < 0:
         parser.error("--page-limit must be at least zero")
 
+    saved_retry = read("library-product-retry")
+    product_retry = ProductRetry(saved_retry)
     site = PublicSite()
 
     def feed(url):
@@ -553,7 +568,7 @@ def main():
         raw, read("services"), read("hubs"), read("product-pages"),
         previous, site.page, args.page_limit, args.as_of or datetime.now(MSK).date(),
         supplemental=supplemental, directory=directory, reviewed=reviewed["products"],
-        reviewed_pages=reviewed["pages"], offline=bool(args.offline_feeds),
+        reviewed_pages=reviewed["pages"], offline=bool(args.offline_feeds), product_retry=product_retry,
     )
     stats = statistics(records)
     if diagnostics["products_after"]["catalog"] < 0.9 * previous_total:
@@ -564,6 +579,8 @@ def main():
     diagnostics["directory_flags_changed"] = sum(x != y for x, y in zip(directory, updated))
     if not args.dry_run:
         write_library(records, stats)
+        if product_retry.attempts != saved_retry:
+            dump("library-product-retry", dict(sorted(product_retry.attempts.items())))
         if updated != directory:
             dump("directory", updated)
         if updated_report != report:

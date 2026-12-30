@@ -1,17 +1,17 @@
 """Public product admission and coverage regression tests, entirely offline."""
-from datetime import date
+from datetime import date, timedelta
 from email.message import Message
 from pathlib import Path
 import json
 import re
 import sys
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 from urllib.error import HTTPError
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from discover import category, include_map
-from library_products import Products, product_key, product_queue, ROOT as PRODUCTS
+from library_products import ProductRetry, Products, product_key, product_queue, ROOT as PRODUCTS
 from library_sources import PublicSite, Unavailable, parse_page, public_url
 from library_sync import HOME, build_library, checked_summary, clean, extract, original_rows, statistics, validate_directory
 from render import read, ROOT
@@ -226,6 +226,116 @@ class AdmissionTests(unittest.TestCase):
             html = f'<head>{tag}<link rel="canonical" href="/produkciya/cosm/mylo/"></head><h1>Мыло</h1>'
             with self.assertRaises(Unavailable):
                 parse_page(P, html, P)
+
+
+class ProductRetryTests(unittest.TestCase):
+    def replay(self, state, lookup, *, urls=(P, Q), day=DAY, limit=1, hubs=()):
+        def load(url):
+            if url not in urls:
+                raise Unavailable("http_404")
+            return lookup(url)
+
+        return build_library(RAW, [], hubs, {}, [], load, limit, day,
+                             directory=directory(*urls), product_retry=state)
+
+    def test_featured_rejection_yields_slot_for_seven_calendar_days(self):
+        state = ProductRetry({})
+        hubs = [{"url": PRODUCTS + "tools/", "name": "Инструменты", "product_urls": [Q]}]
+        lookup = Mock(side_effect=Unavailable("http_404"))
+        self.replay(state, lookup, hubs=hubs)
+        lookup.assert_called_once_with(Q)
+        self.assertEqual(state.attempts, {Q: DAY.isoformat()})
+        lookup.reset_mock()
+        _, run = self.replay(state, lookup, hubs=hubs)
+        lookup.assert_called_once_with(P)
+        self.assertEqual(run["product_lookups_deferred"], 1)
+        lookup.reset_mock()
+        self.replay(state, lookup, day=DAY + timedelta(days=6), hubs=hubs)
+        lookup.assert_not_called()
+        self.replay(state, lookup, day=DAY + timedelta(days=7), hubs=hubs)
+        lookup.assert_called_once_with(Q)
+        self.assertEqual(state.attempts, {Q: "2027-01-06"})
+
+    def test_no_usable_description_is_deferred_but_success_is_not(self):
+        state = ProductRetry({})
+        rows, run = self.replay(state, lambda u: html_page(u, canonical=u == Q), limit=2)
+        self.assertEqual({r["url"] for r in rows if r["section"] == "produkciya"}, {Q})
+        self.assertEqual(state.attempts, {P: DAY.isoformat()})
+        self.assertEqual(run["product_lookups_postponed"], 1)
+
+    def test_stops_and_transient_failures_never_defer_unseen_or_failed_urls(self):
+        for reason, stop in [("http_404", True), ("http_429", True), ("site_backoff", True),
+                             ("request_failed", True), ("time_budget", True), ("request_budget", True),
+                             ("request_failed", False), ("http_408", False), ("http_503", False)]:
+            with self.subTest(reason=reason, stop=stop):
+                state = ProductRetry({})
+                lookup = Mock(side_effect=Unavailable(reason, stop=stop))
+                self.replay(state, lookup, limit=2)
+                self.assertEqual(state.attempts, {})
+                self.assertEqual(lookup.call_count, 1 if stop else 2)
+
+    def test_backoff_retains_only_prior_permanent_failures(self):
+        state = ProductRetry({})
+        lookup = Mock(side_effect=[Unavailable("noindex"), Unavailable("request_failed", stop=True)])
+        self.replay(state, lookup, limit=2)
+        self.assertEqual(state.attempts, {P: DAY.isoformat()})
+
+    def test_only_twenty_attempts_even_when_many_urls_are_deferred(self):
+        urls = [PRODUCTS + f"cosm/item-{i}/" for i in range(45)]
+        state = ProductRetry({})
+        lookup = Mock(side_effect=Unavailable("different_canonical"))
+        for n in (20, 40, 45, 45):
+            self.replay(state, lookup, urls=urls, limit=40)
+            self.assertEqual(len(state.attempts), n)
+            self.assertEqual(lookup.call_count, n)
+        self.assertEqual({c.args[0] for c in lookup.call_args_list}, set(urls))
+
+    def test_offline_cards_and_reviews_override_cooldown_without_new_attempts(self):
+        for field in ("snapshot", "reviewed"):
+            with self.subTest(field=field):
+                removed = PRODUCTS + "cosm/gone/"
+                stale = PRODUCTS + "cosm/stale/"
+                state = ProductRetry({P: DAY.isoformat(), Q: DAY.isoformat(), removed: DAY.isoformat(),
+                                      stale: (DAY - timedelta(days=7)).isoformat()})
+                load = Mock(side_effect=AssertionError("network"))
+                rows, _ = build_library(RAW, [], [], {P: card()} if field == "snapshot" else {}, [], load, 40,
+                                        DAY, directory=directory(P, Q, stale), offline=True, product_retry=state,
+                                        reviewed={P: card()} if field == "reviewed" else {})
+                load.assert_not_called()
+                self.assertIn(P, {r["url"] for r in rows})
+                self.assertEqual(state.attempts, {Q: DAY.isoformat()})
+
+    def test_wrong_retry_file_is_rejected(self):
+        for state in [None, [], {P: None}, {P: "2026-02-31"}, {P: "20261229"},
+                      {P + "?utm_medium=test": DAY.isoformat()}, {HOME: DAY.isoformat()}]:
+            with self.subTest(state=state), self.assertRaises(ValueError):
+                ProductRetry(state)
+
+    def test_dry_run_does_not_save_network_failures(self):
+        import library_sync
+        # Simulate the command-line boundary and test writes without touching the actual data.
+        data = {"library-product-retry": {}, "library": [], "directory": directory(P),
+                "library-stats": {}, "directory-stats": {"sections": {"products": 1}, "total": 1},
+                "library-reviewed": {"products": {}, "pages": {}}, "services": [], "hubs": [], "product-pages": {}}
+        site = Mock()
+        site.feed.return_value = RAW
+        site.page.side_effect = Unavailable("http_404")
+        for args in (["--dry-run"], []):
+            site.page.reset_mock()
+            with patch.object(sys, "argv", ["library_sync.py", *args]), patch("builtins.print"), \
+                    patch.object(library_sync, "PublicSite", return_value=site), \
+                    patch.object(library_sync, "read", side_effect=data.__getitem__), \
+                    patch.object(library_sync, "write_library") as write, patch.object(library_sync, "dump") as dump:
+                library_sync.main()
+            site.page.assert_any_call(P)
+            self.assertEqual(data["library-product-retry"], {})
+            if args:
+                dump.assert_not_called()
+                write.assert_not_called()
+            else:
+                write.assert_called_once()
+                self.assertIn(("library-product-retry", {P: unittest.mock.ANY}),
+                              [c.args for c in dump.call_args_list])
 
 
 class DirectoryMembershipTests(unittest.TestCase):

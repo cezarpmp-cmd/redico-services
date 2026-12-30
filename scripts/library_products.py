@@ -12,6 +12,12 @@ from sync_redico import HOME
 ROOT = HOME + "produkciya/"
 PRIORITY_GROUPS = {"cosm", "sgr", "light", "kids", "home", "elec", "equip", "pack"}
 PRODUCT_LIMIT = 20
+RETRY_DAYS = 7
+# Only page-specific, non-transient rejections. Never defer transport errors or budget stops.
+PAGE_REJECTIONS = {
+    "http_301", "http_308", "http_400", "http_404", "http_410", "noindex", "different_canonical",
+    "invalid_base", "unexpected_type", "response_too_large", "redirected",
+}
 MAX_AGE = 30  # days, only for previously unpublished descriptions
 PRICE = re.compile(r"₽|\bруб(?:лей|ля|ль)?\b|\brub\b", re.I)
 PLACEHOLDER = re.compile(
@@ -31,6 +37,29 @@ def product_key(url):
     if key and key.startswith(ROOT) and re.fullmatch(r"(?:[a-z0-9_-]+/){0,2}", key[len(ROOT):]):
         return key
     return None
+
+
+class ProductRetry:
+    """Track only the date of the last failed individual product lookup, in Moscow time."""
+
+    def __init__(self, attempts):
+        if not isinstance(attempts, dict):
+            raise ValueError("Invalid library retry state")
+        self.attempts = {}
+        for url, stamp in attempts.items():
+            if not isinstance(url, str) or product_key(url) != url:
+                raise ValueError("Invalid library retry URL")
+            if not isinstance(stamp, str) or date.fromisoformat(stamp).isoformat() != stamp:
+                raise ValueError("Invalid library retry date")
+            self.attempts[url] = stamp
+
+    def eligible(self, pending, day):
+        # A local import can resolve an address even during its network cooldown.
+        self.attempts = {
+            url: stamp for url, stamp in self.attempts.items()
+            if url in pending and 0 <= (day - date.fromisoformat(stamp)).days < RETRY_DAYS
+        }
+        return set(pending) - self.attempts.keys()
 
 
 def normalized(text):
