@@ -1,14 +1,14 @@
 {
-  "total": 12231,
-  "summaries": 12228,
+  "total": 12729,
+  "summaries": 12726,
   "missing_summaries": 3,
   "coverage_percent": 99.98,
   "sections": {
-    "blog": 36,
+    "blog": 38,
     "enciklopediya-sertifikacii-produkcii": 6780,
     "forms": 9,
     "guides": 62,
-    "produkciya": 5314,
+    "produkciya": 5810,
     "regions": 14,
     "resources": 10,
     "tests": 5,
@@ -16,8 +16,8 @@
   },
   "summary_coverage_by_section": {
     "blog": {
-      "total": 36,
-      "summaries": 36,
+      "total": 38,
+      "summaries": 38,
       "missing_summaries": 0,
       "coverage_percent": 100.0
     },
@@ -40,8 +40,8 @@
       "coverage_percent": 100.0
     },
     "produkciya": {
-      "total": 5314,
-      "summaries": 5314,
+      "total": 5810,
+      "summaries": 5810,
       "missing_summaries": 0,
       "coverage_percent": 100.0
     },
@@ -71,35 +71,35 @@
     }
   },
   "summary_sources": {
-    "page_excerpt": 70,
-    "page_metadata": 1366,
-    "page_schema": 97,
+    "page_excerpt": 82,
+    "page_metadata": 1370,
+    "page_schema": 100,
     "previous": 3217,
     "product_snapshot": 2825,
     "public_feed": 3615,
     "reviewed_page": 1,
-    "reviewed_product": 1037
+    "reviewed_product": 1516
   },
   "source": "https://redico.ru/llms-full.txt",
   "product_coverage": {
     "catalog": 9990,
-    "in_library": 5314,
-    "coverage_percent": 53.19,
-    "missing": 4676,
+    "in_library": 5810,
+    "coverage_percent": 58.16,
+    "missing": 4180,
     "library_outside_catalog": 0,
     "snapshots": 8666,
     "snapshots_in_catalog": 8645,
     "snapshots_outside_catalog": 21,
     "llms_full_in_catalog": 0,
     "priority": 4579,
-    "priority_missing": 1500,
+    "priority_missing": 1278,
     "pending_by_reason": {
-      "duplicate": 1783,
+      "duplicate": 1542,
       "empty": 11,
-      "incomplete": 15,
-      "price": 156,
-      "quality": 2,
-      "template": 2709
+      "incomplete": 14,
+      "price": 140,
+      "quality": 1,
+      "template": 2472
     }
   },
   "llms_full": {
