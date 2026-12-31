@@ -2,8 +2,6 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
-- [Саженцы сливы — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-slivy/)
-- [Саженцы смородины — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-smorodiny/)
 - [Саженцы яблони — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-yabloni/)
 - [Сало, шпик и свиной жир: какие документы нужны на продажу и ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/salo-shpik-svinoy-zhir-dokumenty/)
 - [Санкционные ограничения и коды ТН ВЭД: как проверить свой товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/sankcionnye-ogranicheniya-i-kody-tn-ved/)
@@ -124,7 +122,6 @@
 - [Системы AOI для инспекции плат: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-aoi-opticheskaya-inspekciya-plat/)
 - [Системы вызова персонала, пейджеры для кафе и беспроводные кнопки вызова: какие нужны документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sistemy-vyzova-personala-pejdzhery-i-besprovodnye-knopki-dokumenty/)
 - [Системы фильтрации СОЖ: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sistemy-filtracii-sozh/)
-- [Сканер кодов DataMatrix — сертификация и оформление](https://redico.ru/produkciya/pack/skaner-kodov-datamatrix/)
 - [Сканер подтверждения соответствия с Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/skaner-dokumentov-s-wi-fi/)
 - [Сканер штрихкода — сертификация, условия и оформление](https://redico.ru/produkciya/elec/skaner-shtrihkoda/)
 - [Скатерти, клеёнки и сервировочные коврики: какие документы нужны на ввоз и продажу](https://redico.ru/enciklopediya-sertifikacii-produkcii/skaterti-kleenki-i-servirovochnye-kovriki-dokumenty/)
@@ -152,3 +149,6 @@
 - [Средства негласного получения информации (СТС НПИ): признаки, ввоз и ответственность](https://redico.ru/enciklopediya-sertifikacii-produkcii/sredstva-neglasnogo-polucheniya-informacii/)
 - [Средства по уходу за обувью, кожей и мебелью: нужен ли СГР, или иной документ](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-sredstva-uhoda-za-obuvyu-i-kozhey/)
 - [Средство защиты информации от несанкционированного доступа — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/sredstvo-zaschity-informacii-ot-nesankcionirovannogo-dostupa/)
+- [Средство криптографической защиты информации — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/sredstvo-kriptograficheskoy-zaschity-informacii/)
+- [Срок действия разовой лицензии на ввоз, если поставка переносится на январь](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-razovoy-licenzii-na-vvoz-postavka-v-yanvare/)
+- [Срок заключения РКН на временный ввоз: как оформить новое вместо продления](https://redico.ru/enciklopediya-sertifikacii-produkcii/prodlenie-zaklyucheniya-rkn/)

@@ -2,7 +2,6 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
-- [Карточку Wildberries перенесли другому продавцу. Что делать с документами](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-pri-perenose-kartochki-wildberries/)
 - [Квотирование ввоза и вывоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/kvotirovanie-tovarov/)
 - [Керамика и стекло: документы для групп 69 и 70 ТН ВЭД ЕАЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-69-70-chto-sertificiruetsya/)
 - [Керамическая плитка: показатели, испытания и импорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-keramicheskoy-plitki/)
@@ -152,3 +151,4 @@
 - [Насос гидроусилителя руля — сертификация по ТР ТС 018](https://redico.ru/produkciya/auto/nasos-gidrousilitelya-rulya/)
 - [Настольный компьютер — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/nastolnyy-kompyuter/)
 - [Наушники TWS — сертификация, условия и оформление](https://redico.ru/produkciya/elec/naushniki-tws/)
+- [Наушники с шумоподавлением — сертификация, условия и оформление](https://redico.ru/produkciya/elec/naushniki-s-shumopodavleniem/)

@@ -2,6 +2,8 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Сертификация насосов и насосного оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-nasosov/)
+- [Сертификация настенных и настольных часов](https://redico.ru/produkciya/home/nastennye-i-nastolnye-chasy/)
 - [Сертификация наушников](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-naushnikov/)
 - [Сертификация ноутбуков](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-noutbukov/)
 - [Сертификация оборудования для салонов красоты](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-parikmaherskogo-oborudovaniya/)
@@ -16,6 +18,7 @@
 - [Сертификация подъёмно-транспортного оборудования по ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-12-oborudovanie-podemnoe/)
 - [Сертификация портативного проектора — подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/portativnyy-proektor/)
 - [Сертификация принадлежностей для игрушечной электрической железной дороги](https://redico.ru/produkciya/kids/prinadlezhnosti-igrushechnoy-elektricheskoy-zheleznoy-dorogi/)
+- [Сертификация промышленной электрической вафельной печи](https://redico.ru/produkciya/equip/promyshlennaya-elektricheskaya-vafelnaya-pech/)
 - [Сертификация пылесосов — цена, подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/pylesosy/)
 - [Сертификация резака для керамогранита](https://redico.ru/produkciya/tools/rezak-dlya-keramogranita/)
 - [Сертификация розеток, выключателей и электроустановочных изделий](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektroustanovochnyh-izdeliy/)
@@ -62,6 +65,7 @@
 - [Системы AOI для инспекции плат: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-aoi-opticheskaya-inspekciya-plat/)
 - [Системы вызова персонала, пейджеры для кафе и беспроводные кнопки вызова: какие нужны документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sistemy-vyzova-personala-pejdzhery-i-besprovodnye-knopki-dokumenty/)
 - [Системы управления лифтами и аттракционами](https://redico.ru/produkciya/lift/sistemy-upravleniya-liftami-i-attrakcionami/)
+- [Сканер кодов DataMatrix — сертификация и оформление](https://redico.ru/produkciya/pack/skaner-kodov-datamatrix/)
 - [Складной электрический чайник — сертификат на бытовую модель](https://redico.ru/produkciya/elec/skladnoy-elektricheskiy-chaynik/)
 - [Сколько нужно сертификатов и протоколов на электротехнику: схема определения](https://redico.ru/enciklopediya-sertifikacii-produkcii/skolko-sertifikatov-i-protokolov/)
 - [Слайсеры, мясорубки и профессиональное кухонное оборудование: какой документ нужен](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-slayserov-i-professionalnoy-kuhni/)
@@ -148,7 +152,3 @@
 - [Умный чайник с Wi-Fi — сертификация прибора и проверка радиофункций](https://redico.ru/produkciya/svyaz/umnyy-chaynik-s-wi-fi/)
 - [Усилители и сабвуферы — сертификация электроники и испытания](https://redico.ru/produkciya/auto/usiliteli-i-sabvufery/)
 - [Установки вакуумной сушки трансформаторов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnaya-sushka-transformatorov/)
-- [Установки диэлектрического нагрева и ВЧ-сушки: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/vchu-dielektricheskiy-nagrev-i-sushka/)
-- [Установки плазменной активации поверхностей: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-plazmennaya-aktivaciya-poverhnostey/)
-- [Установки формирования аккумуляторных ячеек: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-formirovanie-akkumulyatornyh-yacheek/)
-- [Утверждение типа СИ на электронику](https://redico.ru/produkciya/elec/utverzhdenie-tipa-si/)

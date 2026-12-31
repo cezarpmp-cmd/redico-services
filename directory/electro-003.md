@@ -42,6 +42,7 @@
 - [Климатические испытания бытовой электроники по ГОСТ 11478-88](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-11478-88-klimaticheskie-ispytaniya-bytovoy-elektroniki/)
 - [Когда ставить лицензию Минпромторга на контроль в таможне](https://redico.ru/enciklopediya-sertifikacii-produkcii/licenziya-na-vvoz-postanovka-na-kontrol-do-deklarirovaniya/)
 - [Кольцевые лампы, селфи-палки и штативы: какие документы нужны продавцу](https://redico.ru/enciklopediya-sertifikacii-produkcii/kolcevye-lampy-shtativy-selfi-palki-dokumenty/)
+- [Комплект автономного питания — сертификация и испытания](https://redico.ru/produkciya/elec/komplekt-avtonomnogo-pitaniya/)
 - [Комплект документов на электронику для продавца маркетплейса: из чего он состоит](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektroniki-dlya-marketpleysov/)
 - [Комплект парктроника — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/komplekt-parktronika/)
 - [Комплекты солнечных станций для дома и дачи: панели, контроллер, инвертор и АКБ](https://redico.ru/enciklopediya-sertifikacii-produkcii/solnechnye-komplekty-dlya-doma-i-dachi-dokumenty/)
@@ -151,4 +152,3 @@
 - [Охранная сигнализация и СКУД: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ohrannoy-signalizacii/)
 - [Паллетообмотчик с рампой и фотодатчиком. Что проверить перед поставкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-palletobmotchika-s-rampoy-i-fotodatchikom/)
 - [Парктроник на 4 датчика — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik-na-4-datchika/)
-- [Парктроник на 8 датчиков — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik-na-8-datchikov/)

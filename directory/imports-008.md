@@ -2,7 +2,6 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
-- [Планшетный компьютер — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/planshetnyy-kompyuter/)
 - [Пломба с RFID-меткой для транспортной упаковки. Как проверить условия ввоза?](https://redico.ru/produkciya/notif/plomba-s-rfid-metkoy/)
 - [Пломбировочная наклейка — сертификация и оформление](https://redico.ru/produkciya/pack/plombirovochnaya-nakleyka/)
 - [Пневмоинструмент — сертификат и оформление](https://redico.ru/produkciya/equip/pnevmoinstrument/)
@@ -120,7 +119,6 @@
 - [Репитеры и усилители сотового сигнала: документы и ограничения](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-repitery-i-usiliteli-signala/)
 - [Ретранслятор сети подвижной радиотелефонной связи — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/retranslyator-seti-podvizhnoy-radiotelefonnoy-svyazi/)
 - [Ретранслятор сети радиодоступа — ввоз и подтверждение соответствия средств связи](https://redico.ru/produkciya/svyaz/retranslyator-seti-radiodostupa/)
-- [Ретро-консоль — сертификация, условия и оформление](https://redico.ru/produkciya/elec/retro-konsol/)
 - [Речевой информатор системы оповещения — сертификат и оформление](https://redico.ru/produkciya/fire/rechevoy-informator-sistemy-opovescheniya/)
 - [Решение Комиссии Таможенного союза № 299: санитарные меры](https://redico.ru/enciklopediya-sertifikacii-produkcii/npa-reshenie-299-sanitarnye-mery/)
 - [Решение проблем](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-reshenie-problem/)
@@ -152,3 +150,5 @@
 - [Саженцы и посадочный материал: фитосанитарные документы при ввозе, вывозе и продаже](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-sazhency/)
 - [Саженцы малины — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-maliny/)
 - [Саженцы плодовых культур — посадочные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-plodovyh-kultur/)
+- [Саженцы сливы — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-slivy/)
+- [Саженцы смородины — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-smorodiny/)

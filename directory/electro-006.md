@@ -2,6 +2,10 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Установки диэлектрического нагрева и ВЧ-сушки: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/vchu-dielektricheskiy-nagrev-i-sushka/)
+- [Установки плазменной активации поверхностей: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-plazmennaya-aktivaciya-poverhnostey/)
+- [Установки формирования аккумуляторных ячеек: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-formirovanie-akkumulyatornyh-yacheek/)
+- [Утверждение типа СИ на электронику](https://redico.ru/produkciya/elec/utverzhdenie-tipa-si/)
 - [Фильтры для питьевой воды: как проверить материалы и ресурс картриджа](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-filtrov-dlya-vody/)
 - [Фильтры, мешки, насадки и щётки к бытовой технике: нужен ли отдельный документ](https://redico.ru/enciklopediya-sertifikacii-produkcii/aksessuary-k-bytovoy-tehnike-filtry-meshki-nasadki-dokumenty/)
 - [Фитнес-браслеты: как проверить радиомодуль, зарядку и заявленные функции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-fitnes-brasletov/)

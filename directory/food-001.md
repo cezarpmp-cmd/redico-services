@@ -80,7 +80,7 @@
 - [Асептические наполнители пакетов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-asepticheskie-napolniteli-paketov/)
 - [Ассортимент пищевой СТМ в приложении к декларации](https://redico.ru/enciklopediya-sertifikacii-produkcii/prilozhenie-k-deklaracii-pishchevoy-stm-assortiment/)
 - [Аудио- и видеоаппаратура, приёмники теле- и радиовещания: сертификация по ТР ТС 004/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-91-10-audio-video/)
-- [Аудио- и видеотехника — сертификация, испытания и сроки](https://redico.ru/produkciya/elec/audio-i-videotehnika/)
+- [Аудио- и видеотехника — проверка требований к сертификации](https://redico.ru/produkciya/elec/audio-i-videotehnika/)
 - [Аэрозольная упаковка: баллоны, клапаны и наполненные аэрозоли — какая декларация и какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/aerozolnaya-upakovka-ballony-klapany-tr-ts-005/)
 - [БАД в порошке — СГР на БАД](https://redico.ru/produkciya/sgr/bad-v-poroshke/)
 - [Базовая станция сети радиодоступа](https://redico.ru/produkciya/svyaz/bazovaya-stanciya-seti-radiodostupa/)

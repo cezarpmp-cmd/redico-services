@@ -74,7 +74,7 @@
 - [Миксеры](https://redico.ru/produkciya/elec/miksery/)
 - [Мини-печь](https://redico.ru/produkciya/elec/mini-pech/)
 - [Мини-швейная машина](https://redico.ru/produkciya/elec/mini-shveynaya-mashina/)
-- [/produkciya/elec/mnogofunkcionalnaya-dushevaya-kabina/](https://redico.ru/produkciya/elec/mnogofunkcionalnaya-dushevaya-kabina/)
+- [Сертификация душевой кабины с подогревом и электронным управлением](https://redico.ru/produkciya/elec/mnogofunkcionalnaya-dushevaya-kabina/)
 - [Многослотовое зарядное устройство для аккумуляторов и ТСД](https://redico.ru/produkciya/elec/mnogoslotnoe-zaryadnoe-ustroystvo/)
 - [Многотарифный электросчётчик — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/mnogotarifnyy-elektroschetchik/)
 - [Мобильный кондиционер](https://redico.ru/produkciya/elec/mobilnyy-kondicioner/)

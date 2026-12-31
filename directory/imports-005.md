@@ -30,7 +30,6 @@
 - [Запрос документов таможней: как отвечать](https://redico.ru/enciklopediya-sertifikacii-produkcii/zapros-dokumentov-tamozhney/)
 - [Запчасти для пищевого оборудования: когда нужна декларация и как оформить ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/zapchasti-pishchevogo-oborudovaniya-deklaraciya/)
 - [Запчасти с разборки и восстановленные детали](https://redico.ru/produkciya/auto/zapchasti-bu-i-vosstanovlennye/)
-- [Защита запястья детская — сертификация и оформление](https://redico.ru/produkciya/kids/zaschita-zapyastya-detskaya/)
 - [Защищённый планшет — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/zaschischennyy-planshet/)
 - [Земная станция спутникового вещания — условия ввоза](https://redico.ru/produkciya/svyaz/zemnaya-stanciya-sputnikovogo-veschaniya/)
 - [Земная станция спутниковой связи — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/zemnaya-stanciya-sputnikovoy-svyazi/)
@@ -152,3 +151,4 @@
 - [Карта разрешительных документов до закупки: заказать подбор и расчёт](https://redico.ru/enciklopediya-sertifikacii-produkcii/karta-razreshitelnyh-dokumentov-do-zakupki-zakazat/)
 - [Картины, фоторамки, постеры и холсты: нужны ли документы на ввоз и продажу](https://redico.ru/enciklopediya-sertifikacii-produkcii/kartiny-fotoramki-postery-i-holsty-dokumenty/)
 - [Карточка товара: требования к описанию](https://redico.ru/enciklopediya-sertifikacii-produkcii/karta-tovara-trebovaniya-k-opisaniyu/)
+- [Карточку Wildberries перенесли другому продавцу. Что делать с документами](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-pri-perenose-kartochki-wildberries/)

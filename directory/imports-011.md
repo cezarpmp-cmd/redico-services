@@ -2,9 +2,6 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
-- [Умная кормушка для животных — ввоз и оценка ЭМС](https://redico.ru/produkciya/notif/umnaya-kormushka-dlya-zhivotnyh/)
-- [Умная кормушка с Wi-Fi — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/umnaya-kormushka-s-wi-fi/)
-- [Умная лампа Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-lampa-wi-fi/)
 - [Умная розетка с Wi-Fi](https://redico.ru/produkciya/svyaz/umnaya-rozetka-s-wi-fi/)
 - [Умные колонки — сертификация и оформление](https://redico.ru/produkciya/elec/umnye-kolonki/)
 - [Умные напольные весы — сертификация при ввозе](https://redico.ru/produkciya/notif/umnye-napolnye-vesy/)
@@ -152,3 +149,4 @@
 - [Этикетка для маркетплейса: что должно быть на товаре и упаковке](https://redico.ru/enciklopediya-sertifikacii-produkcii/etiketka-dlya-marketpleysa/)
 - [Эфирные масла: СГР, декларация на косметику или документы на ароматизатор — как определить по коду, сырью и этикетке](https://redico.ru/enciklopediya-sertifikacii-produkcii/efirnye-masla-dokumenty/)
 - [Ядовитые вещества: разрешительный порядок ввоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/yadovitye-veshchestva-vvoz/)
+- [Ячейки роботизированного bin picking: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-bin-picking-robotizirovannye-yacheyki/)

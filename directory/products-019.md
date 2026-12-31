@@ -43,7 +43,7 @@
 - [Электросчётчик с пультом — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/elektroschetchik-s-pultom/)
 - [Электросчётчики](https://redico.ru/produkciya/elec/elektroschetchiki/)
 - [Электрошашлычница](https://redico.ru/produkciya/elec/elektroshashlychnica/)
-- [/produkciya/elec/elektroskovoroda/](https://redico.ru/produkciya/elec/elektroskovoroda/)
+- [Сертификация бытовых электросковород](https://redico.ru/produkciya/elec/elektroskovoroda/)
 - [Электросушилка для рук с бесконтактным включением](https://redico.ru/produkciya/elec/elektrosushilka-dlya-ruk/)
 - [Электровелосипеды — как проверить категорию и требования](https://redico.ru/produkciya/elec/elektrovelosipedy/)
 - [Электровеник для сухой уборки — сертификат и требования к продаже](https://redico.ru/produkciya/elec/elektrovenik/)

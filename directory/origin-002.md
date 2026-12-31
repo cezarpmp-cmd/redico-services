@@ -2,6 +2,9 @@
 
 [Все страницы раздела](origin.md) · [Навигатор](README.md)
 
+- [Сведения о составе попутного нефтяного газа в паспорте партии](https://redico.ru/produkciya/gostr/poputnyy-neftyanoy-gaz/)
+- [Семена кабачков — сертификация для поставки](https://redico.ru/produkciya/agro/semena-kabachkov/)
+- [Семена овощных культур — сертификация для поставки](https://redico.ru/produkciya/agro/semena-ovoschnyh-kultur/)
 - [Сертификат РПО («реестр проверенных организаций») для тендеров: что это и обязателен ли он](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-rpo-reestr-proverennyh-organizaciy/)
 - [Сертификат СТ‑1 для госзакупок — когда его принимают по постановлению № 1875](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-st-1-dlya-goszakupok-1875/)
 - [Сертификат происхождения СТ-1](https://redico.ru/sertifikat-st-1/)
@@ -23,6 +26,7 @@
 - [Сертификация пищевой продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-pishchevoy-produkcii/)
 - [Сертификация полимерных труб](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-trub-pnd/)
 - [Сертификация прицепов и полуприцепов: ОТТС, СБКТС и категории по полной массе](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-pricepov/)
+- [Сертификация промышленного тендерайзера для мяса](https://redico.ru/produkciya/equip/promyshlennyy-tenderayzer-dlya-myasa/)
 - [Сертификация семян и посадочного материала](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-semyan/)
 - [Сертификация сырья для БАД: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-syrya-dlya-bad/)
 - [Сертификация теплоизоляции трубопроводов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-teploizolyacii-truboprovodov/)

@@ -2,9 +2,6 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
-- [Средство криптографической защиты информации — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/sredstvo-kriptograficheskoy-zaschity-informacii/)
-- [Срок действия разовой лицензии на ввоз, если поставка переносится на январь](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-razovoy-licenzii-na-vvoz-postavka-v-yanvare/)
-- [Срок заключения РКН на временный ввоз: как оформить новое вместо продления](https://redico.ru/enciklopediya-sertifikacii-produkcii/prodlenie-zaklyucheniya-rkn/)
 - [Срок нотификации заканчивается до ввоза: что проверить перед отгрузкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-notifikacii-zakanchivaetsya-do-vvoza/)
 - [Срок службы оборудования по ТР ТС 010: кто устанавливает и как указать в документации](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-sluzhby-oborudovaniya-tr-ts-010/)
 - [Сроки выпуска товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/sroki-vypuska-tovarov/)
@@ -152,3 +149,6 @@
 - [Ультразвуковые резаки пищевой продукции: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ultrazvukovye-rezaki-pishchevoy-produkcii/)
 - [Умная колонка с голосовым помощником — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-kolonka-s-golosovym-pomoschnikom/)
 - [Умная колонка — сертификация, условия и оформление](https://redico.ru/produkciya/elec/umnaya-kolonka/)
+- [Умная кормушка для животных — ввоз и оценка ЭМС](https://redico.ru/produkciya/notif/umnaya-kormushka-dlya-zhivotnyh/)
+- [Умная кормушка с Wi-Fi — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/umnaya-kormushka-s-wi-fi/)
+- [Умная лампа Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-lampa-wi-fi/)

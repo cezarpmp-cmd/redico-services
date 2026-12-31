@@ -2,6 +2,7 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Парктроник на 8 датчиков — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik-na-8-datchikov/)
 - [Парктроник с камерой — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik-s-kameroy/)
 - [Парктроник — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik/)
 - [Парктроники — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktroniki/)
@@ -134,6 +135,7 @@
 - [Сертификация детских электронных викторин с автономным блоком](https://redico.ru/produkciya/kids/elektronnye-viktoriny-s-avtonomnym-blokom/)
 - [Сертификация детской электрической железной дороги по ТР ТС 008/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-igrushechnoy-elektricheskoy-zheleznoy-dorogi/)
 - [Сертификация духовых шкафов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-duhovyh-shkafov/)
+- [Сертификация душевой кабины с подогревом и электронным управлением](https://redico.ru/produkciya/elec/mnogofunkcionalnaya-dushevaya-kabina/)
 - [Сертификация замков и скобяных изделий](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-zamkov/)
 - [Сертификация запчастей и аксессуаров для самокатов, роликов и скейтбордов](https://redico.ru/enciklopediya-sertifikacii-produkcii/zapchasti-i-aksessuary-dlya-samokatov-i-rolikov/)
 - [Сертификация зарядных станций для электромобилей](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-zaryadnyh-stanciy-ev/)
@@ -150,5 +152,3 @@
 - [Сертификация масляного радиатора с электронным термостатом](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-maslyanyh-elektroradiatorov/)
 - [Сертификация массажных приборов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-massazhnyh-priborov/)
 - [Сертификация механизированного инструмента по ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-07-instrument-mehanizirovannyy/)
-- [Сертификация насосов и насосного оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-nasosov/)
-- [Сертификация настенных и настольных часов](https://redico.ru/produkciya/home/nastennye-i-nastolnye-chasy/)

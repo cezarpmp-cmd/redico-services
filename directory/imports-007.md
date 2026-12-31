@@ -2,7 +2,6 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
-- [Наушники с шумоподавлением — сертификация, условия и оформление](https://redico.ru/produkciya/elec/naushniki-s-shumopodavleniem/)
 - [Недействительность результатов проверки по 248-ФЗ: грубые нарушения контролёров и как на них сослаться](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedeystvitelnost-rezultatov-proverki-248-fz/)
 - [Недостача и пересортица при ввозе: акт и изменение сведений в декларации](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedostacha-i-peresortica-pri-vvoze-akt-i-izmenenie-dt/)
 - [Недостоверное декларирование](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedostovernoe-deklarirovanie/)
@@ -152,3 +151,4 @@
 - [Планирование документов при импорте: что делать до отгрузки](https://redico.ru/enciklopediya-sertifikacii-produkcii/logistika-i-dokumenty-planirovanie/)
 - [Планшет с клавиатурой — сертификация, условия и оформление](https://redico.ru/produkciya/elec/planshet-s-klaviaturoy/)
 - [Планшет со встроенным LTE-модемом — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/planshet-so-vstroennym-lte-modemom/)
+- [Планшетный компьютер — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/planshetnyy-kompyuter/)
