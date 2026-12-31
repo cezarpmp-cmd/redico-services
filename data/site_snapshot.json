@@ -5,31 +5,31 @@
     "https://redico.ru/": {
       "title": "Сертификация продукции в ЕАЭС — документы и стоимость | REDICO",
       "h1": "Какие документы нужны на ваш товар?",
-      "sha256": "19f86963fc761c35ed618c2d693d839f0bac0b1cccd1c2417fcfe9e5cfbd086b",
-      "content_sha256_v1": "19f86963fc761c35ed618c2d693d839f0bac0b1cccd1c2417fcfe9e5cfbd086b",
+      "sha256": "70bfd21ca988038acb3c03b3a6b8c56ea1e0f9f82aa37925bdbba108cf99bd5c",
+      "content_sha256_v1": "70bfd21ca988038acb3c03b3a6b8c56ea1e0f9f82aa37925bdbba108cf99bd5c",
       "history": {
         "first_observed_on": "2026-12-18",
-        "last_observed_on": "2026-12-30",
-        "revision_count": 8,
-        "content_revision_count": 3,
+        "last_observed_on": "2026-12-31",
+        "revision_count": 9,
+        "content_revision_count": 4,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-18",
-        "last_content_observed_on": "2026-12-30"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/deklaraciya/": {
       "title": "Декларация о соответствии ТР ТС и ТР ЕАЭС — цена и сроки | REDICO",
       "h1": "Оформление декларации о соответствии ТР ТС и ЕАЭС",
-      "sha256": "06c28f5ff9077850507c09afc31abb01f91aab4931b243a9bf7da6acc03f63c9",
-      "content_sha256_v1": "06c28f5ff9077850507c09afc31abb01f91aab4931b243a9bf7da6acc03f63c9",
+      "sha256": "910134301d25cb11f80930506eee1f6c90e213c0a348bb31afb28fb2f0e304d0",
+      "content_sha256_v1": "910134301d25cb11f80930506eee1f6c90e213c0a348bb31afb28fb2f0e304d0",
       "history": {
         "first_observed_on": "2026-12-18",
-        "last_observed_on": "2026-12-30",
-        "revision_count": 5,
-        "content_revision_count": 2,
+        "last_observed_on": "2026-12-31",
+        "revision_count": 6,
+        "content_revision_count": 3,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-26",
-        "last_content_observed_on": "2026-12-30"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/dobrovolnaya-sertifikaciya/": {
@@ -48,16 +48,18 @@
       }
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-ozon/": {
-      "title": "Документы для Ozon: подготовка и загрузка сертификата — REDICO",
+      "title": "Документы для Ozon на разные комплектации одной модели",
       "h1": "Документы для Ozon перед публикацией карточки",
-      "sha256": "39a0257624dd6718a3d20fd0a126ea34c7ca4c99af79491e34eaf58cc2dfa7fa",
-      "content_sha256_v1": "39a0257624dd6718a3d20fd0a126ea34c7ca4c99af79491e34eaf58cc2dfa7fa",
+      "sha256": "10f73eef7a7f1f83fd4714c292fb318216516600c9ee46cb3fd96ee175f51783",
+      "content_sha256_v1": "10f73eef7a7f1f83fd4714c292fb318216516600c9ee46cb3fd96ee175f51783",
       "history": {
         "first_observed_on": "2026-12-20",
-        "last_observed_on": "2026-12-23",
-        "revision_count": 2,
-        "content_revision_count": 0,
-        "last_change_kind": "unclassified"
+        "last_observed_on": "2026-12-31",
+        "revision_count": 3,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-wildberries/": {
@@ -74,18 +76,18 @@
       }
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-detskaya-posuda-i-izdeliya-po-uhodu/": {
-      "title": "СГР на детскую посуду и соски — состав работ и цена — REDICO",
+      "title": "СГР на детскую посуду и документы на комплект для кормления",
       "h1": "Из чего складывается стоимость госрегистрации детской посуды",
-      "sha256": "d09d571ffa26b1b40ea7b37c9ba9e98815dad1a4af8969957df49f8bc0f65fe0",
-      "content_sha256_v1": "d09d571ffa26b1b40ea7b37c9ba9e98815dad1a4af8969957df49f8bc0f65fe0",
+      "sha256": "4c21be0181b377fa5bfb51582c90af11638d6fc1e9b0346774bf1a180296a663",
+      "content_sha256_v1": "4c21be0181b377fa5bfb51582c90af11638d6fc1e9b0346774bf1a180296a663",
       "history": {
         "first_observed_on": "2026-12-20",
-        "last_observed_on": "2026-12-28",
-        "revision_count": 5,
-        "content_revision_count": 1,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-31",
+        "revision_count": 6,
+        "content_revision_count": 2,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-23",
-        "last_content_observed_on": "2026-12-23"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-dieticheskoe-lechebnoe-i-profilakticheskoe-pitanie/": {
@@ -110,42 +112,48 @@
       }
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-lakokrasochnye-materialy/": {
-      "title": "СГР на краски, лаки и эмали — документы и расчёт — REDICO",
+      "title": "СГР на краски и лаки при расхождении в описании основы",
       "h1": "СГР и другие документы на краски, лаки и эмали",
-      "sha256": "37dd1d07d46fa5b7c8c71d081d68609870fbb6dd680bedf65ca14680dc92da83",
-      "content_sha256_v1": "37dd1d07d46fa5b7c8c71d081d68609870fbb6dd680bedf65ca14680dc92da83",
+      "sha256": "9976f0e104febd941875934e85b7be8de6cda2bdb9af98899eb3c02651f2506d",
+      "content_sha256_v1": "9976f0e104febd941875934e85b7be8de6cda2bdb9af98899eb3c02651f2506d",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-22",
-        "revision_count": 1,
-        "content_revision_count": 0,
-        "last_change_kind": "unclassified"
+        "last_observed_on": "2026-12-31",
+        "revision_count": 2,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-materialy-dlya-vodopodgotovki/": {
-      "title": "СГР на материалы для водоподготовки: реагенты и оборудование",
+      "title": "СГР для водоподготовки при поставке фильтра и насоса",
       "h1": "СГР на продукцию для водоподготовки",
-      "sha256": "a6ab530d27c66d8e4821aba0f7198e26648ade42e9b6424647b24859b5730111",
-      "content_sha256_v1": "a6ab530d27c66d8e4821aba0f7198e26648ade42e9b6424647b24859b5730111",
+      "sha256": "bc4b336dcb0adeb09836c21d9ea001c5b1767b0ee417ce36fe9b01a5309ad598",
+      "content_sha256_v1": "bc4b336dcb0adeb09836c21d9ea001c5b1767b0ee417ce36fe9b01a5309ad598",
       "history": {
         "first_observed_on": "2026-12-27",
-        "last_observed_on": "2026-12-27",
-        "revision_count": 1,
-        "content_revision_count": 0,
-        "last_change_kind": "unclassified"
+        "last_observed_on": "2026-12-31",
+        "revision_count": 2,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-mineralnaya-voda-lechebnaya/": {
       "title": "Лечебная минеральная вода: скважина и состав для СГР — REDICO",
       "h1": "Лечебная минеральная вода: какие сведения о скважине и составе нужны для СГР",
-      "sha256": "3cc1fb2d2d33f905387162da9775ce510f5b89a5a0db8fbfd071d5183f1b52ee",
-      "content_sha256_v1": "3cc1fb2d2d33f905387162da9775ce510f5b89a5a0db8fbfd071d5183f1b52ee",
+      "sha256": "6776104fc76ad1f45ebae4ccb289c86a2bb24e9c5933dffefd9d379a9440624d",
+      "content_sha256_v1": "6776104fc76ad1f45ebae4ccb289c86a2bb24e9c5933dffefd9d379a9440624d",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-28",
-        "revision_count": 2,
-        "content_revision_count": 0,
-        "last_change_kind": "unclassified"
+        "last_observed_on": "2026-12-31",
+        "revision_count": 3,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-moyushchie-i-chistyashchie-sredstva/": {
@@ -175,10 +183,19 @@
       }
     },
     "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkty-prikorma-detskoe-pitanie/": {
-      "title": "СГР на прикорм. Каши, пюре и другие продукты — REDICO",
+      "title": "СГР на прикорм и декларация на пюре того же состава",
       "h1": "СГР на продукты прикорма: возраст, состав, испытания и маркировка детского питания",
-      "sha256": "2a570c28225dc01a5257cfcfdf54647936da5450e03aa3fa725ba3d1e2ccdf97",
-      "content_sha256_v1": "2a570c28225dc01a5257cfcfdf54647936da5450e03aa3fa725ba3d1e2ccdf97"
+      "sha256": "b41fdec149b429fe2cf37b9fc40ccef8475b94dfa339514d65b01a7158c72955",
+      "content_sha256_v1": "b41fdec149b429fe2cf37b9fc40ccef8475b94dfa339514d65b01a7158c72955",
+      "history": {
+        "first_observed_on": "2026-12-31",
+        "last_observed_on": "2026-12-31",
+        "revision_count": 1,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
+      }
     },
     "https://redico.ru/kejsy/": {
       "title": "Кейсы REDICO по сертификации и испытаниям продукции",
@@ -256,16 +273,16 @@
     "https://redico.ru/markirovka-pishchevoy-produkcii/": {
       "title": "Маркировка пищевой продукции — проверка этикетки | REDICO",
       "h1": "Разработка и проверка маркировки пищевой продукции по ТР ТС 022/2011",
-      "sha256": "54d35f5349fb42a3b8a8f07d24420a646ad32b1381d5900cd8605ae04d424f1e",
-      "content_sha256_v1": "54d35f5349fb42a3b8a8f07d24420a646ad32b1381d5900cd8605ae04d424f1e",
+      "sha256": "392540bcc5eef48d3167e1de0e6d64a67b7f9eea28b21f9d32091e660ce18a5c",
+      "content_sha256_v1": "392540bcc5eef48d3167e1de0e6d64a67b7f9eea28b21f9d32091e660ce18a5c",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-28",
-        "revision_count": 2,
-        "content_revision_count": 1,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-31",
+        "revision_count": 3,
+        "content_revision_count": 2,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-22",
-        "last_content_observed_on": "2026-12-22"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/metrologiya-registraciya-sredstv-izmereniy/": {
@@ -301,16 +318,16 @@
     "https://redico.ru/oformlenie-sertifikata-proishozhdeniya/": {
       "title": "Сертификат происхождения общей формы в ТПП | REDICO",
       "h1": "Оформление сертификата происхождения общей формы",
-      "sha256": "45d868546e47bdb946da310280cedd59d9dcc47677508b63cc21dde6e098bde6",
-      "content_sha256_v1": "45d868546e47bdb946da310280cedd59d9dcc47677508b63cc21dde6e098bde6",
+      "sha256": "eecd3059bff2f4a74e12d2a645ca4a6bc98c607fb05762f1bd892b76ee3214f6",
+      "content_sha256_v1": "eecd3059bff2f4a74e12d2a645ca4a6bc98c607fb05762f1bd892b76ee3214f6",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-22",
-        "revision_count": 1,
-        "content_revision_count": 1,
+        "last_observed_on": "2026-12-31",
+        "revision_count": 2,
+        "content_revision_count": 2,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-22",
-        "last_content_observed_on": "2026-12-22"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/otkaznoe-pismo/": {
@@ -419,74 +436,91 @@
     "https://redico.ru/produkciya/auto/avtomobilnye-elektricheskie-uzly/": {
       "title": "Электрооборудование автомобиля — сертификат или декларация",
       "h1": "Стартеры, генераторы и вспомогательные электроприводы",
-      "sha256": "78f0dc4fd68eeba9f1c173739a7411ff231b852513bb316509c08fe3cdd15ef8",
-      "content_sha256_v1": "78f0dc4fd68eeba9f1c173739a7411ff231b852513bb316509c08fe3cdd15ef8",
+      "sha256": "d345d07892c2f0b5521cdef8c63841f8daac403df7a83ae4cee250c553a12ff8",
+      "content_sha256_v1": "d345d07892c2f0b5521cdef8c63841f8daac403df7a83ae4cee250c553a12ff8",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-22",
-        "revision_count": 1,
-        "content_revision_count": 1,
+        "last_observed_on": "2026-12-31",
+        "revision_count": 2,
+        "content_revision_count": 2,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-22",
-        "last_content_observed_on": "2026-12-22"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/build/": {
       "title": "Сертификация строительных материалов и испытания | REDICO",
       "h1": "Сертификация строительных материалов",
-      "sha256": "4f96e73b9b7a685f2172a0a22cee2fe27c681e5120fe0c813fe372e7c6a1072f",
-      "content_sha256_v1": "4f96e73b9b7a685f2172a0a22cee2fe27c681e5120fe0c813fe372e7c6a1072f",
+      "sha256": "30425e4b5faf36fc3dbdf07374741cd426a92ebaf592d3a9e756c3050c72dbac",
+      "content_sha256_v1": "30425e4b5faf36fc3dbdf07374741cd426a92ebaf592d3a9e756c3050c72dbac",
       "history": {
         "first_observed_on": "2026-12-25",
-        "last_observed_on": "2026-12-25",
-        "revision_count": 1,
-        "content_revision_count": 0,
-        "last_change_kind": "unclassified"
+        "last_observed_on": "2026-12-31",
+        "revision_count": 2,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/build/asfaltobetonnye-smesi/": {
       "title": "Испытания асфальтобетонных смесей | REDICO",
       "h1": "Асфальтобетонные смеси — сертификация и испытания",
-      "sha256": "e8d6a18dbe975702286fdf9713eeab72b508cc90df6b3cf50378ec601f1c0058",
-      "content_sha256_v1": "e8d6a18dbe975702286fdf9713eeab72b508cc90df6b3cf50378ec601f1c0058",
+      "sha256": "30b2217863e7531c852ddaafb088e56eb5310685e85166c84a933ca7e2183c81",
+      "content_sha256_v1": "30b2217863e7531c852ddaafb088e56eb5310685e85166c84a933ca7e2183c81",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-22",
-        "revision_count": 1,
-        "content_revision_count": 0,
-        "last_change_kind": "unclassified"
+        "last_observed_on": "2026-12-31",
+        "revision_count": 2,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/build/beton-i-zhbi/": {
       "title": "Бетон и ЖБИ — сертификация, декларация и перечни РФ | REDICO",
       "h1": "Бетон и ЖБИ — как проверить необходимость сертификации в России",
-      "sha256": "cf98c41109a673cf5993c62a7d99027e484fd00d96f779d91cce4a3a14ce2fef",
-      "content_sha256_v1": "cf98c41109a673cf5993c62a7d99027e484fd00d96f779d91cce4a3a14ce2fef"
+      "sha256": "360a55cef1e2becd4da293edce450bf3330f17a16b763194a6ef0d63ec7e9044",
+      "content_sha256_v1": "360a55cef1e2becd4da293edce450bf3330f17a16b763194a6ef0d63ec7e9044",
+      "history": {
+        "first_observed_on": "2026-12-31",
+        "last_observed_on": "2026-12-31",
+        "revision_count": 1,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
+      }
     },
     "https://redico.ru/produkciya/build/gidroizolyaciya-i-paroizolyaciya/": {
       "title": "Гидроизоляция и пароизоляция: сертификация и оформление | REDICO",
       "h1": "Гидроизоляция и пароизоляция",
-      "sha256": "edad7522a46d65e216079fde70674b518bee43c8e1628746025deb1c7e2f1e4d",
-      "content_sha256_v1": "edad7522a46d65e216079fde70674b518bee43c8e1628746025deb1c7e2f1e4d",
+      "sha256": "b26d86dd1253ba568ce08b1a59b8580422ae8a35aac66283dc853bad1984a26e",
+      "content_sha256_v1": "b26d86dd1253ba568ce08b1a59b8580422ae8a35aac66283dc853bad1984a26e",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-22",
-        "revision_count": 1,
-        "content_revision_count": 0,
-        "last_change_kind": "unclassified"
+        "last_observed_on": "2026-12-31",
+        "revision_count": 2,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/build/keramogranit-klinker-i-oblicovka/": {
       "title": "Керамогранит, клинкер и облицовка: сертификация и оформление | REDICO",
       "h1": "Керамогранит, клинкер и облицовка",
-      "sha256": "826155abf85ef36b39e51c2b44b63598a348fd296858e2dd113d221fdd687b24",
-      "content_sha256_v1": "826155abf85ef36b39e51c2b44b63598a348fd296858e2dd113d221fdd687b24",
+      "sha256": "dca6505a41bf82e2d5c0ad14bf56277895a9e168291ed4a617d0b5935e3e7317",
+      "content_sha256_v1": "dca6505a41bf82e2d5c0ad14bf56277895a9e168291ed4a617d0b5935e3e7317",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-28",
-        "revision_count": 2,
-        "content_revision_count": 0,
-        "last_change_kind": "unclassified"
+        "last_observed_on": "2026-12-31",
+        "revision_count": 3,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/chem/": {
@@ -505,14 +539,16 @@
     "https://redico.ru/produkciya/chem/udobreniya-i-tehnicheskie-soli/": {
       "title": "Удобрения и технические соли: сертификация и оформление | REDICO",
       "h1": "Удобрения и технические соли",
-      "sha256": "90ca57bf94d5a693ec238869effe3c8368c68305296d52ead35d1bb50d4f0cd2",
-      "content_sha256_v1": "90ca57bf94d5a693ec238869effe3c8368c68305296d52ead35d1bb50d4f0cd2",
+      "sha256": "e6a83c1d75094331cfa3a300bed75ad327a0b2b7146f8c2a8e9b8d9a77f6e6d1",
+      "content_sha256_v1": "e6a83c1d75094331cfa3a300bed75ad327a0b2b7146f8c2a8e9b8d9a77f6e6d1",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-22",
-        "revision_count": 1,
-        "content_revision_count": 0,
-        "last_change_kind": "unclassified"
+        "last_observed_on": "2026-12-31",
+        "revision_count": 2,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/cosm/": {
@@ -569,74 +605,76 @@
     "https://redico.ru/produkciya/elec/": {
       "title": "Сертификация электроники — сертификаты и декларации | REDICO",
       "h1": "Сертификация электротехники, электроники и бытовой техники",
-      "sha256": "1e07b20552c140ac1a4c667e2efabaa7055e0a74bc4dde1cec4ff4b9dffb9a2f",
-      "content_sha256_v1": "1e07b20552c140ac1a4c667e2efabaa7055e0a74bc4dde1cec4ff4b9dffb9a2f",
+      "sha256": "70d222b7db6237e0e1c8511c9db183592eaaf72ae93a44d347dc03d2766c0f37",
+      "content_sha256_v1": "70d222b7db6237e0e1c8511c9db183592eaaf72ae93a44d347dc03d2766c0f37",
       "history": {
         "first_observed_on": "2026-12-20",
-        "last_observed_on": "2026-12-25",
-        "revision_count": 4,
-        "content_revision_count": 1,
+        "last_observed_on": "2026-12-31",
+        "revision_count": 5,
+        "content_revision_count": 2,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-25",
-        "last_content_observed_on": "2026-12-25"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/elec/akkumulyatory/": {
       "title": "Аккумуляторы и пауэрбанки — документы для ввоза и продажи | REDICO",
       "h1": "Какие документы нужны на аккумуляторы и пауэрбанки",
-      "sha256": "ccd5585632a5ea1930cc4f525fb31484ec49164d1b33bc80ed4564445e4f407c",
-      "content_sha256_v1": "ccd5585632a5ea1930cc4f525fb31484ec49164d1b33bc80ed4564445e4f407c",
+      "sha256": "ad8273227ebe476efb2e831355418d917df82e53664c3313b81b98e07a20443c",
+      "content_sha256_v1": "ad8273227ebe476efb2e831355418d917df82e53664c3313b81b98e07a20443c",
       "history": {
         "first_observed_on": "2026-12-23",
-        "last_observed_on": "2026-12-23",
-        "revision_count": 1,
-        "content_revision_count": 0,
-        "last_change_kind": "unclassified"
+        "last_observed_on": "2026-12-31",
+        "revision_count": 2,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/elec/bytovaya-tehnika/": {
       "title": "Бытовая техника — сертификация и испытания | REDICO",
       "h1": "Бытовая техника — сертификация и испытания",
-      "sha256": "f3cb0de3350bba496286cb239de8a22d7e6c23fadbf87f0b585cf68bf99a2977",
-      "content_sha256_v1": "f3cb0de3350bba496286cb239de8a22d7e6c23fadbf87f0b585cf68bf99a2977",
+      "sha256": "4ea0bd2b10757cf91a1fa8c18648a6c64e6300c277981352b0be4d152f090f1c",
+      "content_sha256_v1": "4ea0bd2b10757cf91a1fa8c18648a6c64e6300c277981352b0be4d152f090f1c",
       "history": {
         "first_observed_on": "2026-12-20",
-        "last_observed_on": "2026-12-28",
-        "revision_count": 4,
-        "content_revision_count": 1,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-31",
+        "revision_count": 5,
+        "content_revision_count": 2,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-23",
-        "last_content_observed_on": "2026-12-23"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/elec/kabel-i-provod/": {
       "title": "Кабель и провод — подтверждение соответствия ЕАЭС, испытания и сроки | REDICO",
       "h1": "Кабель и провод — сертификация и испытания",
-      "sha256": "08a0f29d1f728b236b980328df844377fa91b83060303b03b0e93d14e1f9aa30",
-      "content_sha256_v1": "08a0f29d1f728b236b980328df844377fa91b83060303b03b0e93d14e1f9aa30",
+      "sha256": "c8fca09e6395936d780b91b843aa02058a846160550e46ff6030e5dcdea2766a",
+      "content_sha256_v1": "c8fca09e6395936d780b91b843aa02058a846160550e46ff6030e5dcdea2766a",
       "history": {
         "first_observed_on": "2026-12-20",
-        "last_observed_on": "2026-12-22",
-        "revision_count": 2,
-        "content_revision_count": 1,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-31",
+        "revision_count": 3,
+        "content_revision_count": 2,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-20",
-        "last_content_observed_on": "2026-12-20"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/": {
       "title": "Системы накопления энергии и батарейные шкафы — сертификация и испытания",
       "h1": "Системы накопления энергии и батарейные шкафы — сертификация и испытания",
-      "sha256": "6c355d9ffe190db8947f9e523c662efe6206f17815ae5c5d25b984f604bdada1",
-      "content_sha256_v1": "6c355d9ffe190db8947f9e523c662efe6206f17815ae5c5d25b984f604bdada1",
+      "sha256": "75fb17c720c6162dc6704cba8cf5818f6286ba951b885d1550a61c197bad986b",
+      "content_sha256_v1": "75fb17c720c6162dc6704cba8cf5818f6286ba951b885d1550a61c197bad986b",
       "history": {
         "first_observed_on": "2026-12-20",
-        "last_observed_on": "2026-12-28",
-        "revision_count": 3,
-        "content_revision_count": 1,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-31",
+        "revision_count": 4,
+        "content_revision_count": 2,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-20",
-        "last_content_observed_on": "2026-12-20"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/equip/": {
@@ -728,14 +766,16 @@
     "https://redico.ru/produkciya/equip/roboty-i-avtomatizaciya/": {
       "title": "Сертификация промышленных роботов и производственных линий | REDICO",
       "h1": "Промышленные роботы и линии автоматизации",
-      "sha256": "8fafd45039265c463a64700cef72886ad74c4b1dbf5ed441809d86aa826805f0",
-      "content_sha256_v1": "8fafd45039265c463a64700cef72886ad74c4b1dbf5ed441809d86aa826805f0",
+      "sha256": "ee83d9d42329f9d3f25b58e7f74d26c313eed754f02d27e5f0634f8fcf328c13",
+      "content_sha256_v1": "ee83d9d42329f9d3f25b58e7f74d26c313eed754f02d27e5f0634f8fcf328c13",
       "history": {
         "first_observed_on": "2026-12-20",
-        "last_observed_on": "2026-12-28",
-        "revision_count": 3,
-        "content_revision_count": 0,
-        "last_change_kind": "unclassified"
+        "last_observed_on": "2026-12-31",
+        "revision_count": 4,
+        "content_revision_count": 1,
+        "last_change_kind": "content",
+        "first_content_observed_on": "2026-12-31",
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/equip/separatory-i-centrifugi/": {
@@ -782,76 +822,76 @@
     "https://redico.ru/produkciya/food/": {
       "title": "Сертификация пищевой продукции и декларация соответствия | REDICO",
       "h1": "Сертификация и декларирование пищевой продукции",
-      "sha256": "3559fe6888de7e690dfe27d3aa6b4f2af38dc57f804c7568e58072413ff35a95",
-      "content_sha256_v1": "3559fe6888de7e690dfe27d3aa6b4f2af38dc57f804c7568e58072413ff35a95",
+      "sha256": "77d7c40fc7d042aeb98d65c84d4e0b26b0990d5b339472411364f86400e8f852",
+      "content_sha256_v1": "77d7c40fc7d042aeb98d65c84d4e0b26b0990d5b339472411364f86400e8f852",
       "history": {
         "first_observed_on": "2026-12-19",
-        "last_observed_on": "2026-12-30",
-        "revision_count": 4,
-        "content_revision_count": 2,
+        "last_observed_on": "2026-12-31",
+        "revision_count": 5,
+        "content_revision_count": 3,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-19",
-        "last_content_observed_on": "2026-12-30"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/food/bady-i-sportivnoe-pitanie/": {
       "title": "СГР на БАД и спортивное питание — регистрация | REDICO",
       "h1": "СГР на БАД и специализированное спортивное питание",
-      "sha256": "a5c44e0b030764a50f1ebab57176ca38968978e0500945af652111510de25e98",
-      "content_sha256_v1": "a5c44e0b030764a50f1ebab57176ca38968978e0500945af652111510de25e98",
+      "sha256": "e018f07bf855e2b1f535139f509a6148c2e3039fd0fdbd09751659b86fbe5f86",
+      "content_sha256_v1": "e018f07bf855e2b1f535139f509a6148c2e3039fd0fdbd09751659b86fbe5f86",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-30",
-        "revision_count": 3,
-        "content_revision_count": 2,
+        "last_observed_on": "2026-12-31",
+        "revision_count": 4,
+        "content_revision_count": 3,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-22",
-        "last_content_observed_on": "2026-12-30"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/food/hleb-i-vypechka/": {
       "title": "Декларация на хлеб и хлебобулочные изделия | REDICO",
       "h1": "Декларация на хлеб и хлебобулочные изделия",
-      "sha256": "c16863aef9ee73ab2f61089d336c1c0e122865483bb40f356113f130f32be339",
-      "content_sha256_v1": "c16863aef9ee73ab2f61089d336c1c0e122865483bb40f356113f130f32be339",
+      "sha256": "7e36ada865a611305c5f03e5cd4a6efc9c7a410007b135ed4c26fbe7d497bd76",
+      "content_sha256_v1": "7e36ada865a611305c5f03e5cd4a6efc9c7a410007b135ed4c26fbe7d497bd76",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-30",
-        "revision_count": 4,
-        "content_revision_count": 2,
+        "last_observed_on": "2026-12-31",
+        "revision_count": 5,
+        "content_revision_count": 3,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-22",
-        "last_content_observed_on": "2026-12-30"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/food/kofe-i-chay/": {
       "title": "Декларация на чай и кофе: испытания и маркировка | REDICO",
       "h1": "Декларация на кофе и чай",
-      "sha256": "f191c8da9a62403fe9d5153b9355f1894c96a2d711683b3f8c9fc6614c61c24e",
-      "content_sha256_v1": "f191c8da9a62403fe9d5153b9355f1894c96a2d711683b3f8c9fc6614c61c24e",
+      "sha256": "b0b509b762c9502d1f84f394e9587caaa262c4e5337ac02ecc27e06cd0130408",
+      "content_sha256_v1": "b0b509b762c9502d1f84f394e9587caaa262c4e5337ac02ecc27e06cd0130408",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-30",
-        "revision_count": 3,
-        "content_revision_count": 2,
+        "last_observed_on": "2026-12-31",
+        "revision_count": 4,
+        "content_revision_count": 3,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-22",
-        "last_content_observed_on": "2026-12-30"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/food/konfety-i-drazhe/": {
       "title": "Конфеты и драже — декларация и испытания | REDICO",
       "h1": "Декларация на конфеты и драже",
-      "sha256": "20c40dd1596d02489a1dc698018065b4ad1fdf375f9636877d2306548b952f11",
-      "content_sha256_v1": "20c40dd1596d02489a1dc698018065b4ad1fdf375f9636877d2306548b952f11",
+      "sha256": "641468854e33640745e78eb120f2516f25fe1560fc571cbe64acfec96dedcec3",
+      "content_sha256_v1": "641468854e33640745e78eb120f2516f25fe1560fc571cbe64acfec96dedcec3",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-30",
-        "revision_count": 2,
-        "content_revision_count": 1,
+        "last_observed_on": "2026-12-31",
+        "revision_count": 3,
+        "content_revision_count": 2,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-30",
-        "last_content_observed_on": "2026-12-30"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/gostr/": {
@@ -898,16 +938,16 @@
     "https://redico.ru/produkciya/home/posuda-i-kuhonnye-prinadlezhnosti/": {
       "title": "Декларация соответствия на посуду и кухонные принадлежности — REDICO",
       "h1": "Как проверить посуду и кухонные принадлежности по ПП № 2425",
-      "sha256": "95dff7444c8a9dfff7fd8602dd9b06cd66be1cbb2cff72f46d96a6d4d2e95d4a",
-      "content_sha256_v1": "95dff7444c8a9dfff7fd8602dd9b06cd66be1cbb2cff72f46d96a6d4d2e95d4a",
+      "sha256": "0b8e5957afe39f374c45eec1a22cb16dd6d47a5f41df735b5d9795d625c79d6a",
+      "content_sha256_v1": "0b8e5957afe39f374c45eec1a22cb16dd6d47a5f41df735b5d9795d625c79d6a",
       "history": {
         "first_observed_on": "2026-12-21",
-        "last_observed_on": "2026-12-25",
-        "revision_count": 4,
-        "content_revision_count": 1,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-31",
+        "revision_count": 5,
+        "content_revision_count": 2,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-23",
-        "last_content_observed_on": "2026-12-23"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/home/sredstva-dlya-mytya-posudy/": {
@@ -964,16 +1004,16 @@
     "https://redico.ru/produkciya/kids/detskaya-posuda-i-soski/": {
       "title": "Детская посуда и соски — проверка требований к сертификации и испытания | REDICO",
       "h1": "Как проверить требования к детской посуде и соскам",
-      "sha256": "8863c005191a49f5be74450eb08af34de159aee6b25e4a0dbb097e97de1cad40",
-      "content_sha256_v1": "8863c005191a49f5be74450eb08af34de159aee6b25e4a0dbb097e97de1cad40",
+      "sha256": "925e63f90a676966deb05cb8f4036a05e6279fa8fcf343776a640969918709fb",
+      "content_sha256_v1": "925e63f90a676966deb05cb8f4036a05e6279fa8fcf343776a640969918709fb",
       "history": {
         "first_observed_on": "2026-12-21",
-        "last_observed_on": "2026-12-30",
-        "revision_count": 4,
-        "content_revision_count": 2,
+        "last_observed_on": "2026-12-31",
+        "revision_count": 5,
+        "content_revision_count": 3,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-23",
-        "last_content_observed_on": "2026-12-30"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/kids/igrushki/": {
@@ -1024,16 +1064,16 @@
     "https://redico.ru/produkciya/light/": {
       "title": "Сертификация лёгкой промышленности — одежда, обувь и текстиль",
       "h1": "Сертификация лёгкой промышленности — одежда, обувь и текстиль",
-      "sha256": "a3e83b521b680962fa91460309f3800d4690012a4323936b1f9ac4e914d4b853",
-      "content_sha256_v1": "a3e83b521b680962fa91460309f3800d4690012a4323936b1f9ac4e914d4b853",
+      "sha256": "f538239f8d6a1be58fbc466679762794329dd401ad5097de87aedbb647b6d39c",
+      "content_sha256_v1": "f538239f8d6a1be58fbc466679762794329dd401ad5097de87aedbb647b6d39c",
       "history": {
         "first_observed_on": "2026-12-20",
-        "last_observed_on": "2026-12-25",
-        "revision_count": 4,
-        "content_revision_count": 1,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-31",
+        "revision_count": 5,
+        "content_revision_count": 2,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-21",
-        "last_content_observed_on": "2026-12-21"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/produkciya/light/hudi-i-svitshoty/": {
@@ -1631,16 +1671,16 @@
     "https://redico.ru/zaklyuchenie-fstek/": {
       "title": "Идентификационное заключение ФСТЭК — стоимость и сроки | REDICO",
       "h1": "Идентификационное заключение ФСТЭК",
-      "sha256": "114fd7094c3ee46c2d5704df19839742bd8fba2faf9294405acb8861ab3204c0",
-      "content_sha256_v1": "114fd7094c3ee46c2d5704df19839742bd8fba2faf9294405acb8861ab3204c0",
+      "sha256": "4314e12f1f68a2f2a0d7602ca6fe3333c37140ec9650657569eb6cbf5a84b1cc",
+      "content_sha256_v1": "4314e12f1f68a2f2a0d7602ca6fe3333c37140ec9650657569eb6cbf5a84b1cc",
       "history": {
         "first_observed_on": "2026-12-18",
-        "last_observed_on": "2026-12-25",
-        "revision_count": 7,
-        "content_revision_count": 3,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2026-12-31",
+        "revision_count": 8,
+        "content_revision_count": 4,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-19",
-        "last_content_observed_on": "2026-12-23"
+        "last_content_observed_on": "2026-12-31"
       }
     },
     "https://redico.ru/zaklyuchenie-fsvts/": {
@@ -1677,9 +1717,9 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/deklaraciya/",
       "first_observed_on": "2026-12-18",
-      "last_observed_on": "2026-12-30",
-      "revision_count": 5,
-      "content_revision_count": 2,
+      "last_observed_on": "2026-12-31",
+      "revision_count": 6,
+      "content_revision_count": 3,
       "last_change_kind": "content"
     },
     {
@@ -1695,10 +1735,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-ozon/",
       "first_observed_on": "2026-12-20",
-      "last_observed_on": "2026-12-23",
-      "revision_count": 2,
-      "content_revision_count": 0,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 3,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -1713,10 +1753,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-detskaya-posuda-i-izdeliya-po-uhodu/",
       "first_observed_on": "2026-12-20",
-      "last_observed_on": "2026-12-28",
-      "revision_count": 5,
-      "content_revision_count": 1,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 6,
+      "content_revision_count": 2,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -1731,28 +1771,28 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-lakokrasochnye-materialy/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-22",
-      "revision_count": 1,
-      "content_revision_count": 0,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 2,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-materialy-dlya-vodopodgotovki/",
       "first_observed_on": "2026-12-27",
-      "last_observed_on": "2026-12-27",
-      "revision_count": 1,
-      "content_revision_count": 0,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 2,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-mineralnaya-voda-lechebnaya/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-28",
-      "revision_count": 2,
-      "content_revision_count": 0,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 3,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -1771,6 +1811,15 @@
       "revision_count": 1,
       "content_revision_count": 0,
       "last_change_kind": "unclassified"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-produkty-prikorma-detskoe-pitanie/",
+      "first_observed_on": "2026-12-31",
+      "last_observed_on": "2026-12-31",
+      "revision_count": 1,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -1821,10 +1870,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/markirovka-pishchevoy-produkcii/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-28",
-      "revision_count": 2,
-      "content_revision_count": 1,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 3,
+      "content_revision_count": 2,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -1848,9 +1897,9 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/oformlenie-sertifikata-proishozhdeniya/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-22",
-      "revision_count": 1,
-      "content_revision_count": 1,
+      "last_observed_on": "2026-12-31",
+      "revision_count": 2,
+      "content_revision_count": 2,
       "last_change_kind": "content"
     },
     {
@@ -1920,46 +1969,55 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/auto/avtomobilnye-elektricheskie-uzly/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-22",
-      "revision_count": 1,
-      "content_revision_count": 1,
+      "last_observed_on": "2026-12-31",
+      "revision_count": 2,
+      "content_revision_count": 2,
       "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/build/",
       "first_observed_on": "2026-12-25",
-      "last_observed_on": "2026-12-25",
-      "revision_count": 1,
-      "content_revision_count": 0,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 2,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/build/asfaltobetonnye-smesi/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-22",
+      "last_observed_on": "2026-12-31",
+      "revision_count": 2,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
+    },
+    {
+      "kind": "page_content_changed",
+      "source_url": "https://redico.ru/produkciya/build/beton-i-zhbi/",
+      "first_observed_on": "2026-12-31",
+      "last_observed_on": "2026-12-31",
       "revision_count": 1,
-      "content_revision_count": 0,
-      "last_change_kind": "unclassified"
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/build/gidroizolyaciya-i-paroizolyaciya/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-22",
-      "revision_count": 1,
-      "content_revision_count": 0,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 2,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/build/keramogranit-klinker-i-oblicovka/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-28",
-      "revision_count": 2,
-      "content_revision_count": 0,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 3,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -1974,10 +2032,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/chem/udobreniya-i-tehnicheskie-soli/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-22",
-      "revision_count": 1,
-      "content_revision_count": 0,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 2,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -2010,46 +2068,46 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/elec/",
       "first_observed_on": "2026-12-20",
-      "last_observed_on": "2026-12-25",
-      "revision_count": 4,
-      "content_revision_count": 1,
+      "last_observed_on": "2026-12-31",
+      "revision_count": 5,
+      "content_revision_count": 2,
       "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/elec/akkumulyatory/",
       "first_observed_on": "2026-12-23",
-      "last_observed_on": "2026-12-23",
-      "revision_count": 1,
-      "content_revision_count": 0,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 2,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/elec/bytovaya-tehnika/",
       "first_observed_on": "2026-12-20",
-      "last_observed_on": "2026-12-28",
-      "revision_count": 4,
-      "content_revision_count": 1,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 5,
+      "content_revision_count": 2,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/elec/kabel-i-provod/",
       "first_observed_on": "2026-12-20",
-      "last_observed_on": "2026-12-22",
-      "revision_count": 2,
-      "content_revision_count": 1,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 3,
+      "content_revision_count": 2,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/",
       "first_observed_on": "2026-12-20",
-      "last_observed_on": "2026-12-28",
-      "revision_count": 3,
-      "content_revision_count": 1,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 4,
+      "content_revision_count": 2,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -2109,10 +2167,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/equip/roboty-i-avtomatizaciya/",
       "first_observed_on": "2026-12-20",
-      "last_observed_on": "2026-12-28",
-      "revision_count": 3,
-      "content_revision_count": 0,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 4,
+      "content_revision_count": 1,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -2145,45 +2203,45 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/food/",
       "first_observed_on": "2026-12-19",
-      "last_observed_on": "2026-12-30",
-      "revision_count": 4,
-      "content_revision_count": 2,
+      "last_observed_on": "2026-12-31",
+      "revision_count": 5,
+      "content_revision_count": 3,
       "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/food/bady-i-sportivnoe-pitanie/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-30",
-      "revision_count": 3,
-      "content_revision_count": 2,
+      "last_observed_on": "2026-12-31",
+      "revision_count": 4,
+      "content_revision_count": 3,
       "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/food/hleb-i-vypechka/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-30",
-      "revision_count": 4,
-      "content_revision_count": 2,
+      "last_observed_on": "2026-12-31",
+      "revision_count": 5,
+      "content_revision_count": 3,
       "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/food/kofe-i-chay/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-30",
-      "revision_count": 3,
-      "content_revision_count": 2,
+      "last_observed_on": "2026-12-31",
+      "revision_count": 4,
+      "content_revision_count": 3,
       "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/food/konfety-i-drazhe/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-30",
-      "revision_count": 2,
-      "content_revision_count": 1,
+      "last_observed_on": "2026-12-31",
+      "revision_count": 3,
+      "content_revision_count": 2,
       "last_change_kind": "content"
     },
     {
@@ -2217,10 +2275,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/home/posuda-i-kuhonnye-prinadlezhnosti/",
       "first_observed_on": "2026-12-21",
-      "last_observed_on": "2026-12-25",
-      "revision_count": 4,
-      "content_revision_count": 1,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 5,
+      "content_revision_count": 2,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -2253,9 +2311,9 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/kids/detskaya-posuda-i-soski/",
       "first_observed_on": "2026-12-21",
-      "last_observed_on": "2026-12-30",
-      "revision_count": 4,
-      "content_revision_count": 2,
+      "last_observed_on": "2026-12-31",
+      "revision_count": 5,
+      "content_revision_count": 3,
       "last_change_kind": "content"
     },
     {
@@ -2289,10 +2347,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/produkciya/light/",
       "first_observed_on": "2026-12-20",
-      "last_observed_on": "2026-12-25",
-      "revision_count": 4,
-      "content_revision_count": 1,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 5,
+      "content_revision_count": 2,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -2658,10 +2716,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/zaklyuchenie-fstek/",
       "first_observed_on": "2026-12-18",
-      "last_observed_on": "2026-12-25",
-      "revision_count": 7,
-      "content_revision_count": 3,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2026-12-31",
+      "revision_count": 8,
+      "content_revision_count": 4,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
