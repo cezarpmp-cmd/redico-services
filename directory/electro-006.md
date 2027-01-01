@@ -2,6 +2,7 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Установки вакуумной сушки трансформаторов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnaya-sushka-transformatorov/)
 - [Установки диэлектрического нагрева и ВЧ-сушки: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/vchu-dielektricheskiy-nagrev-i-sushka/)
 - [Установки плазменной активации поверхностей: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-plazmennaya-aktivaciya-poverhnostey/)
 - [Установки формирования аккумуляторных ячеек: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-formirovanie-akkumulyatornyh-yacheek/)

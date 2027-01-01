@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Веб-камеры для ПК — декларация и проверка комплектации](https://redico.ru/produkciya/elec/veb-kamery-dlya-pk/)
+- [Векторный анализатор цепей для проверки ВЧ-компонентов](https://redico.ru/produkciya/elec/vektornyy-analizator-cepey/)
+- [Вентиляторы, кондиционеры и обогреватели](https://redico.ru/produkciya/elec/ventilyatory-kondicionery-i-obogrevateli/)
 - [Вентиляторы](https://redico.ru/produkciya/elec/ventilyatory/)
 - [Вертикальный пылесос](https://redico.ru/produkciya/elec/vertikalnyy-pylesos/)
 - [Видеодомофон с датчиком движения — сертификация и оформление](https://redico.ru/produkciya/elec/videodomofon-s-datchikom-dvizheniya/)
@@ -149,6 +152,3 @@
 - [Дробилка-измельчитель — декларация и испытания](https://redico.ru/produkciya/equip/drobilka-izmelchitel/)
 - [Дробилка конусная — сертификация и оформление](https://redico.ru/produkciya/equip/drobilka-konusnaya/)
 - [Дробилка молотковая — декларация и испытания](https://redico.ru/produkciya/equip/drobilka-molotkovaya/)
-- [Дробилка роторная — сертификация и оформление](https://redico.ru/produkciya/equip/drobilka-rotornaya/)
-- [Дробилка щековая — сертификация и оформление](https://redico.ru/produkciya/equip/drobilka-schekovaya/)
-- [Дробилка-шредер — сертификация и оформление](https://redico.ru/produkciya/equip/drobilka-shreder/)

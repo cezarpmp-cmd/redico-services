@@ -2,9 +2,6 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
-- [Саженцы яблони — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-yabloni/)
-- [Сало, шпик и свиной жир: какие документы нужны на продажу и ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/salo-shpik-svinoy-zhir-dokumenty/)
-- [Санкционные ограничения и коды ТН ВЭД: как проверить свой товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/sankcionnye-ogranicheniya-i-kody-tn-ved/)
 - [Саундбар — сертификация, условия и оформление](https://redico.ru/produkciya/elec/saundbar/)
 - [Саше- и стик-упаковочные автоматы: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sashe-stik-upakovochnye-avtomaty/)
 - [Сборный груз и несколько получателей: как оформляется на таможне](https://redico.ru/enciklopediya-sertifikacii-produkcii/sbornyy-gruz-i-neskolko-poluchateley-kak-oformlyaetsya-tamozhnya/)
@@ -152,3 +149,6 @@
 - [Средство криптографической защиты информации — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/sredstvo-kriptograficheskoy-zaschity-informacii/)
 - [Срок действия разовой лицензии на ввоз, если поставка переносится на январь](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-razovoy-licenzii-na-vvoz-postavka-v-yanvare/)
 - [Срок заключения РКН на временный ввоз: как оформить новое вместо продления](https://redico.ru/enciklopediya-sertifikacii-produkcii/prodlenie-zaklyucheniya-rkn/)
+- [Срок нотификации заканчивается до ввоза: что проверить перед отгрузкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-notifikacii-zakanchivaetsya-do-vvoza/)
+- [Срок службы оборудования по ТР ТС 010: кто устанавливает и как указать в документации](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-sluzhby-oborudovaniya-tr-ts-010/)
+- [Сроки выпуска товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/sroki-vypuska-tovarov/)

@@ -2,8 +2,6 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
-- [Квотирование ввоза и вывоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/kvotirovanie-tovarov/)
-- [Керамика и стекло: документы для групп 69 и 70 ТН ВЭД ЕАЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-69-70-chto-sertificiruetsya/)
 - [Керамическая плитка: показатели, испытания и импорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-keramicheskoy-plitki/)
 - [Керамическая, цементно-песчаная, битумная и композитная черепица: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-cherepicy-keramicheskoy-bitumnoy/)
 - [Кипятильник погружной бытовой](https://redico.ru/produkciya/elec/pogruzhnoy-kipyatilnik/)
@@ -77,7 +75,6 @@
 - [Лицензия на ввоз шифровальных средств: когда нужна вместо нотификации и как получить](https://redico.ru/enciklopediya-sertifikacii-produkcii/licenziya-na-vvoz-shifrovalnyh-sredstv/)
 - [Лук-севок — посадочные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/luk-sevok/)
 - [Льготная ставка НДС 10% и код ОКПД 2 или ТН ВЭД: как подтвердить право на ставку](https://redico.ru/enciklopediya-sertifikacii-produkcii/nds-10-procentov-okpd2-tnved/)
-- [Льняная скатерть — декларация и оформление](https://redico.ru/produkciya/light/lnyanaya-skatert/)
 - [Любительская радиосвязь: ввоз трансиверов и разрешения](https://redico.ru/enciklopediya-sertifikacii-produkcii/res-lyubitelskaya-radiosvyaz/)
 - [МФУ с Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/mfu-s-wi-fi/)
 - [Майнеры и ASIC-оборудование для криптовалют: ввоз и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-maynerov/)
@@ -152,3 +149,6 @@
 - [Настольный компьютер — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/nastolnyy-kompyuter/)
 - [Наушники TWS — сертификация, условия и оформление](https://redico.ru/produkciya/elec/naushniki-tws/)
 - [Наушники с шумоподавлением — сертификация, условия и оформление](https://redico.ru/produkciya/elec/naushniki-s-shumopodavleniem/)
+- [Недействительность результатов проверки по 248-ФЗ: грубые нарушения контролёров и как на них сослаться](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedeystvitelnost-rezultatov-proverki-248-fz/)
+- [Недостача и пересортица при ввозе: акт и изменение сведений в декларации](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedostacha-i-peresortica-pri-vvoze-akt-i-izmenenie-dt/)
+- [Недостоверное декларирование](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedostovernoe-deklarirovanie/)

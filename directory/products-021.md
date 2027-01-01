@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Осциллограф — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/oscillograf/)
+- [Островная кухонная вытяжка](https://redico.ru/produkciya/elec/ostrovnaya-kuhonnaya-vytyazhka/)
+- [Осушитель воздуха](https://redico.ru/produkciya/elec/osushitel-vozduha/)
 - [Осушители воздуха](https://redico.ru/produkciya/elec/osushiteli-vozduha/)
 - [Отказное письмо на электронику](https://redico.ru/produkciya/elec/otkaznoe-pismo/)
 - [Отпариватели](https://redico.ru/produkciya/elec/otparivateli/)
@@ -149,6 +152,3 @@
 - [Система управления аккумулятором (BMS) — аккумулятор, преобразователь или кабель](https://redico.ru/produkciya/elec/sistema-upravleniya-akkumulyatorom-bms/)
 - [Сертификация системных блоков — подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/sistemnye-bloki/)
 - [Системы накопления энергии](https://redico.ru/produkciya/elec/sistemy-nakopleniya-energii/)
-- [Сканер штрихкода — сертификация, условия и оформление](https://redico.ru/produkciya/elec/skaner-shtrihkoda/)
-- [Сканеры — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/skanery/)
-- [Складная стиральная машина — сертификация бытовой мини-машины](https://redico.ru/produkciya/elec/skladnaya-stiralnaya-mashina/)

@@ -2,9 +2,6 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
-- [Недействительность результатов проверки по 248-ФЗ: грубые нарушения контролёров и как на них сослаться](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedeystvitelnost-rezultatov-proverki-248-fz/)
-- [Недостача и пересортица при ввозе: акт и изменение сведений в декларации](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedostacha-i-peresortica-pri-vvoze-akt-i-izmenenie-dt/)
-- [Недостоверное декларирование](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedostovernoe-deklarirovanie/)
 - [Нейлер — сертификат и оформление](https://redico.ru/produkciya/tools/neyler/)
 - [Нетарифное регулирование в ЕАЭС: что это и как работает](https://redico.ru/enciklopediya-sertifikacii-produkcii/netarifnoe-regulirovanie-eaes/)
 - [Неуправляемый абонентский коммутатор Ethernet — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/neupravlyaemyy-abonentskiy-kommutator-ethernet/)
@@ -152,3 +149,6 @@
 - [Планшет с клавиатурой — сертификация, условия и оформление](https://redico.ru/produkciya/elec/planshet-s-klaviaturoy/)
 - [Планшет со встроенным LTE-модемом — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/planshet-so-vstroennym-lte-modemom/)
 - [Планшетный компьютер — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/planshetnyy-kompyuter/)
+- [Пломба с RFID-меткой для транспортной упаковки. Как проверить условия ввоза?](https://redico.ru/produkciya/notif/plomba-s-rfid-metkoy/)
+- [Пломбировочная наклейка — сертификация и оформление](https://redico.ru/produkciya/pack/plombirovochnaya-nakleyka/)
+- [Пневмоинструмент — сертификат и оформление](https://redico.ru/produkciya/equip/pnevmoinstrument/)

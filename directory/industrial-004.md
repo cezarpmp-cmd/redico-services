@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Оборудование для газопламенной обработки металлов и металлизации: декларация по ТР ТС 010](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-gazoplamennoe-i-metallizaciya/)
 - [Оборудование для гидропоники и вертикальных ферм: насосы, вентиляторы, обогреватели и автоматика — какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/oborudovanie-dlya-gidroponiki-i-vertikalnyh-ferm-dokumenty/)
 - [Оборудование для груминга — требования к сертификации на оборудование для груминга](https://redico.ru/produkciya/med/oborudovanie-dlya-gruminga/)
 - [Оборудование для животноводства](https://redico.ru/produkciya/agro/oborudovanie-dlya-zhivotnovodstva/)
@@ -151,4 +152,3 @@
 - [Промышленная аспирация и рукавные фильтры — документы на установку](https://redico.ru/enciklopediya-sertifikacii-produkcii/promyshlennaya-aspiraciya-rukavnye-filtry-tr-ts-010/)
 - [Промышленное оборудование](https://redico.ru/produkciya/equip/)
 - [Промышленное холодильное и криогенное оборудование: декларирование по ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-26-oborudovanie-kriogennoe-i-holodilnoe/)
-- [Промышленные УФ-реакторы для воды: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-promyshlennye-uf-reaktory-vody/)

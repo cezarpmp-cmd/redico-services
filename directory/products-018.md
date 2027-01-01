@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Воск для укладки волос — декларация и испытания](https://redico.ru/produkciya/cosm/vosk-dlya-ukladki-volos/)
+- [Воск для усов — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/vosk-dlya-usov/)
+- [Восковые полоски для депиляции — СГР на косметику, подготовка к оформлению и испытания](https://redico.ru/produkciya/cosm/voskovye-poloski-dlya-depilyacii/)
 - [Восстанавливающая маска для волос — декларация и испытания](https://redico.ru/produkciya/cosm/vosstanavlivayuschaya-maska-dlya-volos/)
 - [Восстанавливающий бальзам для волос — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/vosstanavlivayuschiy-balzam-dlya-volos/)
 - [Закрепитель загара — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/zakrepitel-zagara/)
@@ -149,6 +152,3 @@
 - [Электрическая пельменница — сертификат на машинку для лепки пельменей](https://redico.ru/produkciya/elec/elektricheskaya-pelmennica/)
 - [Электрическая пилка для пяток — сертификат на роликовый прибор](https://redico.ru/produkciya/elec/elektricheskaya-pilka-dlya-pyatok/)
 - [Электрическая помпа для питьевой воды — сертификат и санитарные подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-pompa-dlya-vody/)
-- [Электрическая щётка для уборки — сертификат и проверка требований](https://redico.ru/produkciya/elec/elektricheskaya-schetka-dlya-uborki/)
-- [Электрошвабра для влажной уборки — сертификат и подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-shvabra/)
-- [Электрическая сушилка для посуды — сертификат на прибор с нагревом](https://redico.ru/produkciya/elec/elektricheskaya-sushilka-dlya-posudy/)

@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Кофемашина профессиональная — требования к оборудованию для общепита](https://redico.ru/produkciya/elec/kofemashina-professionalnaya/)
+- [Кофемашина рожковая](https://redico.ru/produkciya/elec/kofemashina-rozhkovaya/)
+- [Кофемашина встраиваемая](https://redico.ru/produkciya/elec/kofemashina-vstraivaemaya/)
 - [Сертификат на бытовую кофемашину](https://redico.ru/produkciya/elec/kofemashiny/)
 - [Виды кофемолок](https://redico.ru/produkciya/elec/kofemolki/)
 - [Кофеварка гейзерная — сертификация и оформление](https://redico.ru/produkciya/elec/kofevarka-geyzernaya/)
@@ -149,6 +152,3 @@
 - [Оконный кондиционер](https://redico.ru/produkciya/elec/okonnyy-kondicioner/)
 - [«Онлайн-касса»](https://redico.ru/produkciya/elec/onlayn-kassa/)
 - [Оперативная память — сертификация, условия и оформление](https://redico.ru/produkciya/elec/operativnaya-pamyat/)
-- [Осциллограф — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/oscillograf/)
-- [Островная кухонная вытяжка](https://redico.ru/produkciya/elec/ostrovnaya-kuhonnaya-vytyazhka/)
-- [Осушитель воздуха](https://redico.ru/produkciya/elec/osushitel-vozduha/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Меховые и кожаные изделия по ТР ТС 017/2011: требования и форма оценки](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-meh-i-kozha-izdeliya/)
 - [Мешки и текстильная упаковка — требования к сертификации](https://redico.ru/produkciya/light/meshki-i-tekstilnaya-upakovka/)
 - [Мешок для сменной обуви — декларация и оформление](https://redico.ru/produkciya/kids/meshok-dlya-smennoy-obuvi/)
 - [Многократный изгиб готовой обуви по ГОСТ ISO 24266-2023](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-iso-24266-2023-mnogokratnyy-izgib-gotovoy-obuvi/)
@@ -127,6 +128,7 @@
 - [СГР и сертификат на детские чепчики и летние шапочки](https://redico.ru/enciklopediya-sertifikacii-produkcii/letnii-chepchik-pervyi-sloi-dokumenty/)
 - [СГР на кондиционеры, ополаскиватели и антистатики для белья](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-kondicionery-i-opolaskivateli-dlya-belya/)
 - [СГР на стиральные порошки, гели и кондиционеры для белья: что оформлять](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-stiralnye-poroshki-i-geli/)
+- [Салфетки для стекла — сертификация и испытания](https://redico.ru/produkciya/home/salfetki-dlya-stekla/)
 - [Сандалии и шлёпанцы — декларация на летнюю обувь](https://redico.ru/produkciya/light/sandalii-i-shlepancy/)
 - [Светоотражатели и фликеры для пешеходов и детей: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/svetootrazhateli-flikery-dlya-peshehodov-i-detey/)
 - [Светоотражающий жилет](https://redico.ru/produkciya/sport/svetootrazhayuschiy-zhilet/)
@@ -150,5 +152,3 @@
 - [Сертификация верхней одежды для взрослых и детей](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-verhney-odezhdy/)
 - [Сертификация детских аквашуз, пляжной обуви и обуви для бассейна](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-detskih-akvashuz-i-plyazhnoy-obuvi/)
 - [Сертификация детских диванов и кресел: мягкая мебель, механизмы и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikat-na-detskie-divany-i-kresla/)
-- [Сертификация детских кроваток](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-detskih-krovatok/)
-- [Сертификация детских купальников и плавок по возрасту](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskii-kupalnik-podkladka-i-naznachenie/)

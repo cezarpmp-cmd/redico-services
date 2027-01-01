@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Сканер штрихкода — сертификация, условия и оформление](https://redico.ru/produkciya/elec/skaner-shtrihkoda/)
+- [Сканеры — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/skanery/)
+- [Складная стиральная машина — сертификация бытовой мини-машины](https://redico.ru/produkciya/elec/skladnaya-stiralnaya-mashina/)
 - [Складной электрический чайник — сертификат на бытовую модель](https://redico.ru/produkciya/elec/skladnoy-elektricheskiy-chaynik/)
 - [Смарт-часы с функцией ЭКГ — сертификация](https://redico.ru/produkciya/elec/smart-chasy-s-funkciey-ekg/)
 - [Смарт-часы с GPS — сертификация, условия и оформление](https://redico.ru/produkciya/elec/smart-chasy-s-gps/)
@@ -149,6 +152,3 @@
 - [Варочные панели и электрические плиты](https://redico.ru/produkciya/elec/varochnye-paneli-i-elektricheskie-plity/)
 - [Варочные панели](https://redico.ru/produkciya/elec/varochnye-paneli/)
 - [Ваттметр — подтверждение соответствия ЕАЭС, испытания и сроки](https://redico.ru/produkciya/elec/vattmetr/)
-- [Веб-камеры для ПК — декларация и проверка комплектации](https://redico.ru/produkciya/elec/veb-kamery-dlya-pk/)
-- [Векторный анализатор цепей для проверки ВЧ-компонентов](https://redico.ru/produkciya/elec/vektornyy-analizator-cepey/)
-- [Вентиляторы, кондиционеры и обогреватели](https://redico.ru/produkciya/elec/ventilyatory-kondicionery-i-obogrevateli/)

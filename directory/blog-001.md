@@ -13,6 +13,7 @@
 - [/blog/material/licenziya-minpromtorga-vvoz-organov-tkaney-krovi/](https://redico.ru/blog/material/licenziya-minpromtorga-vvoz-organov-tkaney-krovi/)
 - [Ввоз по контракту в юанях — какой курс взять для графы 11 заявления на лицензию Минпромторга](https://redico.ru/blog/material/licenziya-minpromtorga-vvoz-yuani-kurs-grafa-11/)
 - [Лицензия Минпромторга на ввоз — как указать три разные страны в одном заявлении](https://redico.ru/blog/material/licenziya-na-vvoz-tri-strany-v-zayavlenii/)
+- [Россия распределила лимиты ввоза гидрофторуглеродов по импортёрам на 2027 год](https://redico.ru/blog/material/limity-vvoza-gfu-2027/)
 - [Россия установила лимит ввоза ГХФУ-141b на 2027 год](https://redico.ru/blog/material/limity-vvoza-ghfu-141b-2027/)
 - [Маркировка бритв и лезвий с 1 февраля 2027 года](https://redico.ru/blog/material/markirovka-britv-i-lezviy-1-fevralya-2027/)
 - [Маркировка остатков игрушек до 28 февраля 2027 года](https://redico.ru/blog/material/markirovka-ostatkov-igrushek-28-fevralya-2027/)
@@ -151,4 +152,3 @@
 - [/blog/material/vvoz-kommutatora-blokirovka-shifrovaniya/](https://redico.ru/blog/material/vvoz-kommutatora-blokirovka-shifrovaniya/)
 - [Тарифные квоты на ввоз куриного филе в Россию в 2027 году — что меняет заморозка](https://redico.ru/blog/material/vvoz-kurinogo-file-v-rossiyu-tarifnye-kvoty-2027/)
 - [/blog/material/vvoz-mini-pk-wi-fi-bez-os/](https://redico.ru/blog/material/vvoz-mini-pk-wi-fi-bez-os/)
-- [/blog/material/vvoz-mini-printerov-etiketok-bluetooth-notifikaciya/](https://redico.ru/blog/material/vvoz-mini-printerov-etiketok-bluetooth-notifikaciya/)

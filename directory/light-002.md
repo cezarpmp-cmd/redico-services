@@ -131,6 +131,7 @@
 - [Леггинсы для взрослых — как определить слой одежды](https://redico.ru/produkciya/light/legginsy/)
 - [Легинсы детские — слой и форма подтверждения](https://redico.ru/produkciya/light/leginsy-detskie/)
 - [Линии резиновой крошки из шин: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-linii-rezinovoy-kroshki-iz-shin/)
+- [Льняная скатерть — декларация и оформление](https://redico.ru/produkciya/light/lnyanaya-skatert/)
 - [Льняные ткани — декларация и оформление](https://redico.ru/produkciya/light/lnyanye-tkani/)
 - [Лёгкая промышленность и текстиль](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-legkaya-promyshlennost-i-tekstil/)
 - [Майки](https://redico.ru/produkciya/light/mayki/)
@@ -151,4 +152,3 @@
 - [Механическая и термическая безопасность детской продукции по ТР ТС 007](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-mehanicheskaya-i-termicheskaya-bezopasnost/)
 - [Механические испытания обуви и отбор образцов](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-obuvi/)
 - [Меховая шапка — декларация по ТР ТС 017](https://redico.ru/produkciya/light/mehovaya-shapka/)
-- [Меховые и кожаные изделия по ТР ТС 017/2011: требования и форма оценки](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-meh-i-kozha-izdeliya/)

@@ -99,6 +99,7 @@
 - [Документы, стоимость и сроки](https://redico.ru/produkciya/lift/dokumenty-i-ceny/)
 - [Документы, стоимость и сроки](https://redico.ru/produkciya/notif/dokumenty-i-ceny/)
 - [Домашнее спа: документы на солярий, парогенератор для бани и ИК-кровать](https://redico.ru/enciklopediya-sertifikacii-produkcii/domashnee-spa-solyarii-parogeneratory-dokumenty/)
+- [Домкрат подкатной — оценка по ТР ТС 010/2011](https://redico.ru/produkciya/equip/domkrat-podkatnoy/)
 - [Домкраты и подъёмные столы: сертификация по ТР ТС 010, испытания и удержание груза](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-domkratov-i-podemnyh-stolov/)
 - [Дробеструйные установки и камеры](https://redico.ru/produkciya/equip/drobestruynye-ustanovki/)
 - [Дробильно-размольное оборудование: декларация по ТР ТС 010/2011 и требования безопасности](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-16-oborudovanie-drobilno-razmolnoe/)
@@ -151,4 +152,3 @@
 - [Испытания шлифовальных станков — вибрация на рабочем месте](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-shlifoval-nyh-stankov/)
 - [Испытания электрооборудования машин по ГОСТ Р 51838-2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-r-51838-2012-ispytaniya-elektrooborudovaniya-mashin/)
 - [Испытательное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-ispytatelnoe-oborudovanie/)
-- [КРУ, камеры КСО, измерительные трансформаторы и конденсаторы: декларирование по ПП 2425](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-kru-kamery-transformatory-izmeritelnye/)

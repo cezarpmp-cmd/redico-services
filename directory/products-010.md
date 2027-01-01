@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Подоконник из искусственного камня — сертификация и оформление](https://redico.ru/produkciya/build/podokonnik-iz-iskusstvennogo-kamnya/)
+- [Подоконник из натурального камня — сертификация и оформление](https://redico.ru/produkciya/build/podokonnik-iz-naturalnogo-kamnya/)
+- [Подоконник композитный — сертификация и оформление](https://redico.ru/produkciya/build/podokonnik-kompozitnyy/)
 - [Подоконник ПВХ — сертификация](https://redico.ru/produkciya/build/podokonnik-pvh/)
 - [Подоконник с капиносом — сертификация и оформление](https://redico.ru/produkciya/build/podokonnik-s-kapinosom/)
 - [О продукции](https://redico.ru/produkciya/build/podokonniki/)
@@ -149,6 +152,3 @@
 - [Сухие строительные смеси — как проверить необходимость сертификации в России](https://redico.ru/produkciya/build/suhie-stroitelnye-smesi/)
 - [Сульфатостойкий цемент — сертификат и оформление](https://redico.ru/produkciya/build/sulfatostoykiy-cement/)
 - [Сварочные материалы](https://redico.ru/produkciya/build/svarochnye-materialy/)
-- [Светофор — сертификат для автомобильных дорог](https://redico.ru/produkciya/build/svetofory/)
-- [Тампонажный цемент — сертификат и оформление](https://redico.ru/produkciya/build/tamponazhnyy-cement/)
-- [Теплоизоляционные материалы — какие требования действуют для материала](https://redico.ru/produkciya/build/teploizolyacionnye-materialy/)

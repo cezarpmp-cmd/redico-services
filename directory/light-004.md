@@ -2,6 +2,8 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Сертификация детских кроваток](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-detskih-krovatok/)
+- [Сертификация детских купальников и плавок по возрасту](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskii-kupalnik-podkladka-i-naznachenie/)
 - [Сертификация детских матрасов и спальных принадлежностей](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tovarov-dlya-sna-detey/)
 - [Сертификация детских рейтуз и документы на кальсоны, панталоны, фуфайки и комбинации](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-reytuzy-kalsony-pantalony-fufayki-kombinatsii/)
 - [Сертификация детских слипов для сна и требования к швам](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskii-slip-shvy-i-zastezhka/)
@@ -150,5 +152,3 @@
 - [Шапочка для новорождённых — сертификация и оформление](https://redico.ru/produkciya/kids/shapochka-dlya-novorozhdennyh/)
 - [Школьная форма: как разделить комплект на изделия и выбрать образцы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-shkolnaya-forma/)
 - [Шнуры на детской одежде. Как проверить применимость ГОСТ 35119](https://redico.ru/enciklopediya-sertifikacii-produkcii/shnury-na-detskoi-odezhde-gost-35119/)
-- [Шторка для душа — декларация и проверка состава](https://redico.ru/produkciya/build/shtorka-dlya-dusha/)
-- [Щётки для обуви — сертификация и испытания](https://redico.ru/produkciya/home/schetki-dlya-obuvi/)

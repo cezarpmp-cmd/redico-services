@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Устройства ISM-диапазона](https://redico.ru/enciklopediya-sertifikacii-produkcii/legalizaciya-ism-diapazona/)
 - [Утверждение типа СИ на оборудование](https://redico.ru/produkciya/equip/utverzhdenie-tipa-si/)
 - [Фармацевтические грануляторы: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-farmacevticheskie-granulyatory/)
 - [Фасовочные станции для биг-бэгов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-big-bag-fasovochnye-stancii/)

@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Керамические фасадные элементы — сертификация и испытания](https://redico.ru/produkciya/build/fasadnye-keramicheskie-elementy/)
+- [Фибробетон — декларация и оформление](https://redico.ru/produkciya/build/fibrobeton/)
+- [Фибролитовая плита — сертификация и испытания](https://redico.ru/produkciya/build/fibrolitovaya-plita/)
 - [Фольгированная теплоизоляция — декларация и оформление](https://redico.ru/produkciya/build/folgirovannaya-teploizolyaciya/)
 - [Фотообои — сертификация и испытания](https://redico.ru/produkciya/build/fotooboi/)
 - [Фурнитура оконная — сертификация и испытания](https://redico.ru/produkciya/build/furnitura-okonnaya/)
@@ -149,6 +152,3 @@
 - [Линолеум — сертификация и испытания](https://redico.ru/produkciya/build/linoleum/)
 - [Лист стальной горячекатаный — сертификация и испытания](https://redico.ru/produkciya/build/list-stalnoy-goryachekatanyy/)
 - [Холоднокатаный листовой прокат — сертификация](https://redico.ru/produkciya/build/list-stalnoy-holodnokatanyy/)
-- [Декларация на оцинкованный стальной лист](https://redico.ru/produkciya/build/list-stalnoy-ocinkovannyy/)
-- [Бетонный водоотводный лоток — сертификация и испытания](https://redico.ru/produkciya/build/lotok-vodootvodnyy-betonnyy/)
-- [Пластиковый водоотводный лоток — сертификация и испытания](https://redico.ru/produkciya/build/lotok-vodootvodnyy-plastikovyy/)

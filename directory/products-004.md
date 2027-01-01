@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [О продукции](https://redico.ru/produkciya/auto/fara-avtomobilnaya/)
+- [Фаркоп для микроавтобуса — сертификация и испытания](https://redico.ru/produkciya/auto/farkop-dlya-mikroavtobusa/)
 - [Фаркоп для внедорожника — сертификация и испытания](https://redico.ru/produkciya/auto/farkop-dlya-vnedorozhnika/)
 - [Фаркоп с электрикой — сертификация и испытания](https://redico.ru/produkciya/auto/farkop-s-elektrikoy/)
 - [Фароочистители и моторедукторы очистителей фар](https://redico.ru/produkciya/auto/faroochistiteli-i-motoreduktory/)
@@ -150,5 +152,3 @@
 - [О продукции](https://redico.ru/produkciya/auto/motornoe-maslo/)
 - [Мотошины — сертификат ТР ТС 018/2011 и испытания](https://redico.ru/produkciya/auto/motoshiny/)
 - [Мотошлем детский — сертификация и испытания](https://redico.ru/produkciya/auto/motoshlem-detskiy/)
-- [Мотошлем-интеграл — сертификация и испытания](https://redico.ru/produkciya/auto/motoshlem-integral/)
-- [Мотошлем кроссовый — сертификация и испытания](https://redico.ru/produkciya/auto/motoshlem-krossovyy/)

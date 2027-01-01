@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Профессиональный химический пилинг — СГР и оформление](https://redico.ru/produkciya/cosm/professionalnyy-himicheskiy-piling/)
+- [Пудра для объёма волос — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/pudra-dlya-obema-volos/)
+- [Пудра и румяна — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/pudra-i-rumyana/)
 - [Пудра для лица — декларация или СГР](https://redico.ru/produkciya/cosm/pudry/)
 - [Расчёска для бороды — сертификация и оформление](https://redico.ru/produkciya/cosm/rascheska-dlya-borody/)
 - [Рассыпчатые тени для век — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/rassypchatye-teni-dlya-vek/)
@@ -149,6 +152,3 @@
 - [Декларация на воск для бороды по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/vosk-dlya-borody/)
 - [Воск для бровей — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/vosk-dlya-brovey/)
 - [Воск для депиляции — СГР на косметику, подготовка к оформлению и испытания](https://redico.ru/produkciya/cosm/vosk-dlya-depilyacii/)
-- [Воск для укладки волос — декларация и испытания](https://redico.ru/produkciya/cosm/vosk-dlya-ukladki-volos/)
-- [Воск для усов — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/vosk-dlya-usov/)
-- [Восковые полоски для депиляции — СГР на косметику, подготовка к оформлению и испытания](https://redico.ru/produkciya/cosm/voskovye-poloski-dlya-depilyacii/)

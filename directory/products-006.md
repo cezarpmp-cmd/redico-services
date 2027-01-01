@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Шланг гидроусилителя руля — сертификация и испытания](https://redico.ru/produkciya/auto/shlang-gidrousilitelya-rulya/)
+- [Шлем для электротранспорта — сертификация и испытания](https://redico.ru/produkciya/auto/shlem-dlya-elektrotransporta/)
 - [Шноркель — требования к сертификации](https://redico.ru/produkciya/auto/shnorkel/)
 - [Штампованные колёсные диски — сертификация и испытания](https://redico.ru/produkciya/auto/shtampovannye-kolesnye-diski/)
 - [Штампованный колёсный диск — сертификация и испытания](https://redico.ru/produkciya/auto/shtampovannyy-kolesnyy-disk/)
@@ -121,6 +123,7 @@
 - [Видеорегистратор-зеркало — сертификация электроники и испытания](https://redico.ru/produkciya/auto/videoregistrator-zerkalo/)
 - [Визор для мотошлема — сертификация и испытания](https://redico.ru/produkciya/auto/vizor-dlya-motoshlema/)
 - [Шины с восстановленным протектором для автомобилей и прицепов](https://redico.ru/produkciya/auto/vosstanovlennye-shiny/)
+- [/produkciya/auto/vozduhoochistitel-dvigatelya-v-sbore/](https://redico.ru/produkciya/auto/vozduhoochistitel-dvigatelya-v-sbore/)
 - [Воздушный фильтр цилиндрический — сертификация и испытания](https://redico.ru/produkciya/auto/vozdushnyy-filtr-cilindricheskiy/)
 - [Воздушный фильтр для мототехники — сертификация и испытания](https://redico.ru/produkciya/auto/vozdushnyy-filtr-dlya-mototehniki/)
 - [Воздушный фильтр для спецтехники — сертификация по назначению и комплектности](https://redico.ru/produkciya/auto/vozdushnyy-filtr-dlya-spectehniki/)
@@ -149,6 +152,3 @@
 - [Перегородки для защиты пассажиров от смещения багажа](https://redico.ru/produkciya/auto/zashchitnye-peregorodki-bagazhnika/)
 - [Жгуты автомобильной проводки](https://redico.ru/produkciya/auto/zhguty-avtomobilnoy-provodki/)
 - [Жидкий воск для кузова — сертификация по назначению](https://redico.ru/produkciya/auto/zhidkiy-vosk-dlya-kuzova/)
-- [Жидкость для АКПП — декларация ТР ТС 030/2012](https://redico.ru/produkciya/auto/zhidkost-dlya-akpp/)
-- [Жидкость гидроусилителя руля — декларация ТР ТС 030/2012](https://redico.ru/produkciya/auto/zhidkost-gidrousilitelya-rulya/)
-- [Зимние шины — сертификация и испытания](https://redico.ru/produkciya/auto/zimnie-shiny/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Парктроник на 4 датчика — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik-na-4-datchika/)
 - [Парктроник на 8 датчиков — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik-na-8-datchikov/)
 - [Парктроник с камерой — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik-s-kameroy/)
 - [Парктроник — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik/)
@@ -151,4 +152,3 @@
 - [Сертификация лазерных станков и 3D-принтеров: регламенты, классы лазера и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-3d-oborudovaniya-lazerov/)
 - [Сертификация масляного радиатора с электронным термостатом](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-maslyanyh-elektroradiatorov/)
 - [Сертификация массажных приборов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-massazhnyh-priborov/)
-- [Сертификация механизированного инструмента по ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-07-instrument-mehanizirovannyy/)

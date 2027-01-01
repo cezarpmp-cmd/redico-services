@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Сертификация спортивного инвентаря и оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sportivnogo-inventarya/)
 - [Сертификация спортивного оборудования и инвентаря](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sportivnogo-oborudovaniya/)
 - [Сертификация станка для гибки проволоки](https://redico.ru/produkciya/equip/stanok-dlya-gibki-provoloki/)
 - [Сертификация станка ротационной вытяжки](https://redico.ru/produkciya/equip/stanok-rotacionnoy-vytyazhki/)
@@ -151,4 +152,3 @@
 - [Установки обезжелезивания и аэрации питьевой воды — документы и ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/ustanovki-obezzhelezivaniya-i-aeracii-vody-dokumenty/)
 - [Установки осушки и очистки масел: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ustanovki-osushki-ochistki-masel/)
 - [Установки очистки сухим льдом: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ustanovki-ochistki-suhim-ldom/)
-- [Устройства ISM-диапазона](https://redico.ru/enciklopediya-sertifikacii-produkcii/legalizaciya-ism-diapazona/)

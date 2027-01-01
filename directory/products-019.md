@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Электрическая щётка для уборки — сертификат и проверка требований](https://redico.ru/produkciya/elec/elektricheskaya-schetka-dlya-uborki/)
+- [Электрошвабра для влажной уборки — сертификат и подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-shvabra/)
+- [Электрическая сушилка для посуды — сертификат на прибор с нагревом](https://redico.ru/produkciya/elec/elektricheskaya-sushilka-dlya-posudy/)
 - [Электрическая тёрка](https://redico.ru/produkciya/elec/elektricheskaya-terka/)
 - [Электрическая точилка для ножей — сертификат и подготовка к оформлению](https://redico.ru/produkciya/elec/elektricheskaya-tochilka-dlya-nozhey/)
 - [Электрическая яйцеварка — сертификат, испытания и требования к ввозу](https://redico.ru/produkciya/elec/elektricheskaya-yaytsevarka/)
@@ -149,6 +152,3 @@
 - [Кнопочный телефон — сертификация, условия и оформление](https://redico.ru/produkciya/elec/knopochnyy-telefon/)
 - [Кофемашина автоматическая](https://redico.ru/produkciya/elec/kofemashina-avtomaticheskaya/)
 - [Кофемашина капсульная](https://redico.ru/produkciya/elec/kofemashina-kapsulnaya/)
-- [Кофемашина профессиональная — требования к оборудованию для общепита](https://redico.ru/produkciya/elec/kofemashina-professionalnaya/)
-- [Кофемашина рожковая](https://redico.ru/produkciya/elec/kofemashina-rozhkovaya/)
-- [Кофемашина встраиваемая](https://redico.ru/produkciya/elec/kofemashina-vstraivaemaya/)

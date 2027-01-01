@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Муравьиная кислота техническая — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/muravinaya-kislota-tehnicheskaya/)
+- [Насосная станция магистрального нефтепровода — сертификация и оформление](https://redico.ru/produkciya/chem/nasosnaya-stanciya-magistralnogo-nefteprovoda/)
+- [Нефть обессоленная — условия оформления подтверждения соответствия](https://redico.ru/produkciya/chem/neft-obessolennaya/)
 - [Нефть товарная, подготовленная к транспортированию — условия оформления подтверждения соответствия](https://redico.ru/produkciya/chem/neft-tovarnaya-podgotovlennaya-k-transportirovaniyu/)
 - [Невымываемый антисептик для древесины — сертификация и испытания](https://redico.ru/produkciya/chem/nevymyvaemyy-antiseptik-dlya-drevesiny/)
 - [Нейтрализатор для прачечных — сертификация по назначению](https://redico.ru/produkciya/chem/neytralizator-dlya-prachechnyh/)
@@ -149,6 +152,3 @@
 - [Смазочно-охлаждающая жидкость для шлифования — сертификация и испытания](https://redico.ru/produkciya/chem/smazochno-ohlazhdayuschaya-zhidkost-dlya-shlifovaniya/)
 - [О продукции](https://redico.ru/produkciya/chem/smazochno-ohlazhdayuschaya-zhidkost/)
 - [Смесь газовая сварочная — сертификация по назначению и форме поставки](https://redico.ru/produkciya/chem/smes-gazovaya-svarochnaya/)
-- [Соединительная деталь магистрального трубопровода — требования к трубам, деталям и покрытиям для магистральных трубопроводов](https://redico.ru/produkciya/chem/soedinitelnaya-detal-magistralnogo-truboprovoda/)
-- [Соль химическая реактивная — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/sol-himicheskaya-reaktivnaya/)
-- [Сольвент нефтяной — сертификация и испытания](https://redico.ru/produkciya/chem/solvent-neftyanoy/)

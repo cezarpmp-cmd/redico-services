@@ -2,6 +2,8 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Шторка для душа — декларация и проверка состава](https://redico.ru/produkciya/build/shtorka-dlya-dusha/)
+- [Щётки для обуви — сертификация и испытания](https://redico.ru/produkciya/home/schetki-dlya-obuvi/)
 - [Щётки для одежды — сертификация и испытания](https://redico.ru/produkciya/home/schetki-dlya-odezhdy/)
 - [Электрические полотенцесушители и сушилки для белья: когда ТР ТС 020 не применяется, а когда обязателен](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-na-elektricheskie-polotencesushiteli-i-sushilki-dlya-belya/)
 - [Электрические полотенцесушители и сушилки для белья: сертификат по ТР ТС 004](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-elektrosushilki-dlya-polotenec-i-odezhdy/)

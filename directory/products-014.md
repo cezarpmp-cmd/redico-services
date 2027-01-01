@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Соединительная деталь магистрального трубопровода — требования к трубам, деталям и покрытиям для магистральных трубопроводов](https://redico.ru/produkciya/chem/soedinitelnaya-detal-magistralnogo-truboprovoda/)
+- [Соль химическая реактивная — сертификация, паспорт безопасности и испытания](https://redico.ru/produkciya/chem/sol-himicheskaya-reaktivnaya/)
+- [Сольвент нефтяной — сертификация и испытания](https://redico.ru/produkciya/chem/solvent-neftyanoy/)
 - [Соляная кислота техническая — сертификация и оформление](https://redico.ru/produkciya/chem/solyanaya-kislota-tehnicheskaya/)
 - [Сорбент нефтепродуктов — сертификация и испытания](https://redico.ru/produkciya/chem/sorbent-nefteproduktov/)
 - [Спиртовое дезинфицирующее средство — условия государственной регистрации](https://redico.ru/produkciya/chem/spirtovoe-dezinficiruyuschee-sredstvo/)
@@ -149,6 +152,3 @@
 - [Декоративная косметика — проверка требований к сертификации по назначению косметики](https://redico.ru/produkciya/cosm/dekorativnaya-kosmetika/)
 - [Детская косметика: кремы, масла и присыпки](https://redico.ru/produkciya/cosm/detskaya-kosmetika-kremy-masla-i-prisypki/)
 - [Детская косметика](https://redico.ru/produkciya/cosm/detskaya-kosmetika/)
-- [СГР на детскую пену для ванны по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/detskaya-pena-dlya-vanny/)
-- [Детская присыпка — государственная регистрация и подготовка к оформлению](https://redico.ru/produkciya/cosm/detskaya-prisypka/)
-- [СГР на детскую зубную пасту по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/detskaya-zubnaya-pasta/)

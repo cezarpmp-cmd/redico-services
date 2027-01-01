@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [СГР на детскую пену для ванны по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/detskaya-pena-dlya-vanny/)
+- [Детская присыпка — государственная регистрация и подготовка к оформлению](https://redico.ru/produkciya/cosm/detskaya-prisypka/)
+- [СГР на детскую зубную пасту по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/detskaya-zubnaya-pasta/)
 - [Детские средства гигиены](https://redico.ru/produkciya/cosm/detskie-sredstva-gigieny/)
 - [Детский бальзам от опрелостей — государственная регистрация и подготовка к оформлению](https://redico.ru/produkciya/cosm/detskiy-balzam-ot-oprelostey/)
 - [СГР на детский гель для душа по ТР ТС 009/2011](https://redico.ru/produkciya/cosm/detskiy-gel-dlya-dusha/)
@@ -149,6 +152,3 @@
 - [Масло для ресниц — декларация и испытания](https://redico.ru/produkciya/cosm/maslo-dlya-resnic/)
 - [Масло для СПА-процедур — декларация и испытания](https://redico.ru/produkciya/cosm/maslo-dlya-spa-procedur/)
 - [Масло для тела — декларация и испытания](https://redico.ru/produkciya/cosm/maslo-dlya-tela/)
-- [Масло для ванны — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/maslo-dlya-vanny/)
-- [Масло для загара — сертификация, цена и сроки](https://redico.ru/produkciya/cosm/maslo-dlya-zagara/)
-- [Масло и сыворотка для волос — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/maslo-i-syvorotka-dlya-volos/)

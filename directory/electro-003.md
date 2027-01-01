@@ -46,6 +46,7 @@
 - [Комплект документов на электронику для продавца маркетплейса: из чего он состоит](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-elektroniki-dlya-marketpleysov/)
 - [Комплект парктроника — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/komplekt-parktronika/)
 - [Комплекты солнечных станций для дома и дачи: панели, контроллер, инвертор и АКБ](https://redico.ru/enciklopediya-sertifikacii-produkcii/solnechnye-komplekty-dlya-doma-i-dachi-dokumenty/)
+- [Компонентные динамики — сертификация и испытания](https://redico.ru/produkciya/auto/komponentnye-dinamiki/)
 - [Компрессорное оборудование по ТР ТС 010](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-kompressornoe-oborudovanie/)
 - [Коннекторы MC4: декларация ТР ТС 004 и требования к соединителям](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-konnektorov-mc4/)
 - [Контрагент требует оригинал сертификата с «мокрой» печатью: что ответить](https://redico.ru/enciklopediya-sertifikacii-produkcii/kontragent-trebuet-originalnyy-sertifikat-s-pechatyu/)
@@ -151,4 +152,3 @@
 - [Оформление документов на насосы и насосные агрегаты](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-nasosy/)
 - [Охранная сигнализация и СКУД: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ohrannoy-signalizacii/)
 - [Паллетообмотчик с рампой и фотодатчиком. Что проверить перед поставкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-palletobmotchika-s-rampoy-i-fotodatchikom/)
-- [Парктроник на 4 датчика — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik-na-4-datchika/)

@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Масло для ванны — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/maslo-dlya-vanny/)
+- [Масло для загара — сертификация, цена и сроки](https://redico.ru/produkciya/cosm/maslo-dlya-zagara/)
+- [Масло и сыворотка для волос — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/maslo-i-syvorotka-dlya-volos/)
 - [Масло после депиляции — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/maslo-posle-depilyacii/)
 - [Масляные духи — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/maslyanye-duhi/)
 - [Массажёр антицеллюлитный — сертификация и оформление](https://redico.ru/produkciya/cosm/massazher-anticellyulitnyy/)
@@ -149,6 +152,3 @@
 - [Профессиональная косметика для салонов красоты — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/professionalnaya-kosmetika-dlya-salonov-krasoty/)
 - [Профессиональная косметика](https://redico.ru/produkciya/cosm/professionalnaya-kosmetika-karty/)
 - [Декларация или СГР на профессиональную косметику](https://redico.ru/produkciya/cosm/professionalnaya-kosmetika/)
-- [Профессиональный химический пилинг — СГР и оформление](https://redico.ru/produkciya/cosm/professionalnyy-himicheskiy-piling/)
-- [Пудра для объёма волос — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/pudra-dlya-obema-volos/)
-- [Пудра и румяна — декларация, испытания и сроки](https://redico.ru/produkciya/cosm/pudra-i-rumyana/)

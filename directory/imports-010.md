@@ -2,9 +2,6 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
-- [Срок нотификации заканчивается до ввоза: что проверить перед отгрузкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-notifikacii-zakanchivaetsya-do-vvoza/)
-- [Срок службы оборудования по ТР ТС 010: кто устанавливает и как указать в документации](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-sluzhby-oborudovaniya-tr-ts-010/)
-- [Сроки выпуска товаров](https://redico.ru/enciklopediya-sertifikacii-produkcii/sroki-vypuska-tovarov/)
 - [Срочное оформление документов, если груз уже прибыл](https://redico.ru/enciklopediya-sertifikacii-produkcii/srochno-oformit-sertifikat/)
 - [Станки сварки трением с перемешиванием: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-svarka-treniem-s-peremeshivaniem/)
 - [Станок по лизингу или в аренду: нужны ли документы ТР ТС 010 при ввозе и передаче](https://redico.ru/enciklopediya-sertifikacii-produkcii/oborudovanie-v-lizing-arendu-ili-na-vystavku-tr-ts-010/)
@@ -152,3 +149,6 @@
 - [Умная кормушка для животных — ввоз и оценка ЭМС](https://redico.ru/produkciya/notif/umnaya-kormushka-dlya-zhivotnyh/)
 - [Умная кормушка с Wi-Fi — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/umnaya-kormushka-s-wi-fi/)
 - [Умная лампа Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-lampa-wi-fi/)
+- [Умная розетка с Wi-Fi](https://redico.ru/produkciya/svyaz/umnaya-rozetka-s-wi-fi/)
+- [Умные колонки — сертификация и оформление](https://redico.ru/produkciya/elec/umnye-kolonki/)
+- [Умные напольные весы — сертификация при ввозе](https://redico.ru/produkciya/notif/umnye-napolnye-vesy/)

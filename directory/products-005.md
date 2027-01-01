@@ -2,6 +2,8 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Мотошлем-интеграл — сертификация и испытания](https://redico.ru/produkciya/auto/motoshlem-integral/)
+- [Мотошлем кроссовый — сертификация и испытания](https://redico.ru/produkciya/auto/motoshlem-krossovyy/)
 - [Мотошлем-модуляр — сертификация и испытания](https://redico.ru/produkciya/auto/motoshlem-modulyar/)
 - [Мотошлем открытый — сертификация и испытания](https://redico.ru/produkciya/auto/motoshlem-otkrytyy/)
 - [Мотошлем — сертификация и испытания](https://redico.ru/produkciya/auto/motoshlem/)
@@ -150,5 +152,3 @@
 - [Шипы противоскольжения для зимних шин](https://redico.ru/produkciya/auto/shipy-protivoskolzheniya/)
 - [Шкив генератора — требования к сертификации](https://redico.ru/produkciya/auto/shkiv-generatora/)
 - [Шланг для автомобильного компрессора — сертификация и испытания](https://redico.ru/produkciya/auto/shlang-dlya-avtomobilnogo-kompressora/)
-- [Шланг гидроусилителя руля — сертификация и испытания](https://redico.ru/produkciya/auto/shlang-gidrousilitelya-rulya/)
-- [Шлем для электротранспорта — сертификация и испытания](https://redico.ru/produkciya/auto/shlem-dlya-elektrotransporta/)

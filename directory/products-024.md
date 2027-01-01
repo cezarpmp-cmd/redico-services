@@ -2,6 +2,9 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Дробилка роторная — сертификация и оформление](https://redico.ru/produkciya/equip/drobilka-rotornaya/)
+- [Дробилка щековая — сертификация и оформление](https://redico.ru/produkciya/equip/drobilka-schekovaya/)
+- [Дробилка-шредер — сертификация и оформление](https://redico.ru/produkciya/equip/drobilka-shreder/)
 - [Дробилка валковая — сертификация и оформление](https://redico.ru/produkciya/equip/drobilka-valkovaya/)
 - [Дробильно-сортировочная линия для щебня и песка](https://redico.ru/produkciya/equip/drobilno-sortirovochnaya-liniya/)
 - [Двухшнековый экструдер — сертификация и оформление](https://redico.ru/produkciya/equip/dvuhshnekovyy-ekstruder/)
@@ -149,6 +152,3 @@
 - [Концентрические клапаны — арматура или часть компрессора](https://redico.ru/produkciya/equip/koncentricheskie-klapany/)
 - [Концевые фрезы — декларация и оформление](https://redico.ru/produkciya/equip/koncevye-frezy/)
 - [Конденсационный котёл — сертификация и оформление](https://redico.ru/produkciya/equip/kondensacionnyy-kotel/)
-- [Конденсационный промышленный осушитель — сертификация и оформление](https://redico.ru/produkciya/equip/kondensacionnyy-promyshlennyy-osushitel/)
-- [Холодильный конденсатор: сертификация по ТР ТС 032/2013](https://redico.ru/produkciya/equip/kondensator-holodilnyy/)
-- [Кондитерская холодильная витрина — декларация и оформление](https://redico.ru/produkciya/equip/konditerskaya-holodilnaya-vitrina/)
