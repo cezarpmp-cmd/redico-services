@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-31T00:04:04+00:00",
-  "workflow_run_id": "52867120406",
-  "batch": 5,
-  "batch_with_summary": 5,
-  "total": 9171,
-  "with_summary": 9160,
+  "updated_at": "2027-01-01T18:34:14+00:00",
+  "workflow_run_id": "53181228165",
+  "batch": 10,
+  "batch_with_summary": 10,
+  "total": 9181,
+  "with_summary": 9170,
   "remaining": 0,
   "retry": 0,
   "groups": 23,
-  "target_count": 4232,
+  "target_count": 3714,
   "completed_percent": 100.0,
   "batch_by_category": {
-    "equip": 3,
-    "food": 2
+    "auto": 3,
+    "equip": 7
   },
   "remaining_by_category": {}
 }
