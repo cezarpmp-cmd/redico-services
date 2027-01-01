@@ -3123,7 +3123,7 @@
     "url": "https://redico.ru/produkciya/auto/komponentnye-dinamiki/",
     "title": "Компонентные динамики — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/komponenty-avtosignalizacii/",
@@ -20511,7 +20511,7 @@
     "url": "https://redico.ru/produkciya/equip/diskovye-frezy/",
     "title": "Дисковые фрезы — декларация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/dizel-generator-na-shassi/",
@@ -20571,7 +20571,7 @@
     "url": "https://redico.ru/produkciya/equip/domkrat-podkatnoy/",
     "title": "Домкрат подкатной — сертификат и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/domkraty/",
@@ -26181,7 +26181,7 @@
     "url": "https://redico.ru/produkciya/fire/podshlemnik-pozharnogo/",
     "title": "Подшлемник пожарного — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/fire/podstavka-pod-ognetushitel/",
@@ -37557,7 +37557,7 @@
     "url": "https://redico.ru/produkciya/home/salfetki-dlya-stekla/",
     "title": "Салфетки для стекла — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/home/salfetki-dlya-sushilnoy-mashiny/",
@@ -40893,13 +40893,13 @@
     "url": "https://redico.ru/produkciya/kids/nozhnicy-bezopasnye-detskie/",
     "title": "Ножницы безопасные детские — декларация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/nozhnicy-manikyurnye-detskie/",
     "title": "Ножницы маникюрные детские — сертификация, испытания и сроки",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/obruch-detskiy/",
@@ -44919,7 +44919,7 @@
     "url": "https://redico.ru/produkciya/light/lnyanaya-skatert/",
     "title": "Льняная скатерть — декларация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/light/lnyanoy-fartuk/",
@@ -47577,7 +47577,7 @@
     "url": "https://redico.ru/produkciya/med/ekspress-test-antigennyy/",
     "title": "Экспресс-тест антигенный — сертификация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/med/ekspress-test-kombinirovannyy/",
@@ -55341,7 +55341,7 @@
     "url": "https://redico.ru/produkciya/spec/borona-zubovaya/",
     "title": "Борона зубовая — сертификация ТР ТС 010/2011 и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/spec/bufer-dorozhnyy/",
