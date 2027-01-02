@@ -2,6 +2,7 @@
 
 [Все страницы раздела](blog.md) · [Навигатор](README.md)
 
+- [/blog/material/vvoz-mini-pk-wi-fi-bez-os/](https://redico.ru/blog/material/vvoz-mini-pk-wi-fi-bez-os/)
 - [/blog/material/vvoz-mini-printerov-etiketok-bluetooth-notifikaciya/](https://redico.ru/blog/material/vvoz-mini-printerov-etiketok-bluetooth-notifikaciya/)
 - [/blog/material/vvoz-mrt-23-6-mgc-bez-licenzii-vchu/](https://redico.ru/blog/material/vvoz-mrt-23-6-mgc-bez-licenzii-vchu/)
 - [Ввоз операционной системы на флешке — когда нужны сведения о нотификации ФСБ](https://redico.ru/blog/material/vvoz-operacionnoy-sistemy-na-fleshke/)

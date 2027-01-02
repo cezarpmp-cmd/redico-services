@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Горелки, дымососы и вспомогательное котельное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-kotelnoe-vspomogatelnoe/)
 - [Грабельные решётки для очистки сточных вод — документы на оборудование](https://redico.ru/produkciya/equip/grabelnye-reshetki-dlya-ochistki-stokov/)
 - [Гравировально-фрезерный станок по металлу или дереву](https://redico.ru/produkciya/equip/stanok-gravirovalno-frezernyy/)
 - [Грузовой лифт или подъёмник. Как определить применимый регламент](https://redico.ru/enciklopediya-sertifikacii-produkcii/gruzovoy-lift-ili-podemnik/)
@@ -151,4 +152,3 @@
 - [Испытания фрезерных станков — время остановки шпинделя](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-frezernyh-stankov/)
 - [Испытания шлифовальных станков — вибрация на рабочем месте](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-shlifoval-nyh-stankov/)
 - [Испытания электрооборудования машин по ГОСТ Р 51838-2012](https://redico.ru/enciklopediya-sertifikacii-produkcii/gost-r-51838-2012-ispytaniya-elektrooborudovaniya-mashin/)
-- [Испытательное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-ispytatelnoe-oborudovanie/)

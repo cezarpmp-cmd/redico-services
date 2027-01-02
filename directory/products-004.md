@@ -2,6 +2,7 @@
 
 [Все страницы раздела](products.md) · [Навигатор](README.md)
 
+- [Электровелосипед — сертификация](https://redico.ru/produkciya/auto/elektrovelosiped/)
 - [О продукции](https://redico.ru/produkciya/auto/fara-avtomobilnaya/)
 - [Фаркоп для микроавтобуса — сертификация и испытания](https://redico.ru/produkciya/auto/farkop-dlya-mikroavtobusa/)
 - [Фаркоп для внедорожника — сертификация и испытания](https://redico.ru/produkciya/auto/farkop-dlya-vnedorozhnika/)
@@ -40,6 +41,7 @@
 - [Глушители, домкраты и автоаксессуары](https://redico.ru/produkciya/auto/glushiteli-domkraty-i-avtoaksessuary/)
 - [Глушители — сертификация и испытания](https://redico.ru/produkciya/auto/glushiteli/)
 - [Гофра глушителя — сертификация и испытания](https://redico.ru/produkciya/auto/gofra-glushitelya/)
+- [/produkciya/auto/gruzovoy-farkop/](https://redico.ru/produkciya/auto/gruzovoy-farkop/)
 - [Грузовые шины и двойной индекс нагрузки](https://redico.ru/produkciya/auto/gruzovye-shiny/)
 - [GSM-автосигнализация — сертификация и испытания](https://redico.ru/produkciya/auto/gsm-avtosignalizaciya/)
 - [Гусеничные ленты — сертификация и испытания](https://redico.ru/produkciya/auto/gusenichnye-lenty/)
@@ -129,6 +131,7 @@
 - [Молдинг автомобильного стекла — сертификация по назначению и комплектности](https://redico.ru/produkciya/auto/molding-avtomobilnogo-stekla/)
 - [Молдинг кузовной — требования к сертификации](https://redico.ru/produkciya/auto/molding-kuzovnoy/)
 - [Моноколесо — сертификация по модели и дате выпуска](https://redico.ru/produkciya/auto/monokoleso/)
+- [/produkciya/auto/montazhnaya-plita-ssu/](https://redico.ru/produkciya/auto/montazhnaya-plita-ssu/)
 - [Двухколёсные мопеды и мокики L1](https://redico.ru/produkciya/auto/moped-l1/)
 - [своя карточка](https://redico.ru/produkciya/auto/motoakkumulyatory/)
 - [Мотоботы — сертификация и испытания](https://redico.ru/produkciya/auto/motoboty/)
@@ -149,6 +152,3 @@
 - [Моторное масло минеральное — декларация ТР ТС 030/2012](https://redico.ru/produkciya/auto/motornoe-maslo-mineralnoe/)
 - [Моторное масло полусинтетическое — декларация ТР ТС 030/2012](https://redico.ru/produkciya/auto/motornoe-maslo-polusinteticheskoe/)
 - [Моторное масло синтетическое — декларация ТР ТС 030/2012](https://redico.ru/produkciya/auto/motornoe-maslo-sinteticheskoe/)
-- [О продукции](https://redico.ru/produkciya/auto/motornoe-maslo/)
-- [Мотошины — сертификат ТР ТС 018/2011 и испытания](https://redico.ru/produkciya/auto/motoshiny/)
-- [Мотошлем детский — сертификация и испытания](https://redico.ru/produkciya/auto/motoshlem-detskiy/)

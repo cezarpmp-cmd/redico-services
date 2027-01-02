@@ -80,6 +80,7 @@
 - [Декларация на партию по схеме 4д (ТР ТС 004): нужна ли ГТД](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-4d-tr-ts-004-nuzhna-li-dt/)
 - [Декларация на пастеризованный яичный меланж](https://redico.ru/produkciya/food/yaichnyy-melanzh-pasterizovannyy/)
 - [Декларация на перец: свежий, сушёный и переработанный](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-na-perec-po-vidam/)
+- [Декларация на стационарный бетононасос по ТР ТС 010/2011](https://redico.ru/produkciya/equip/stacionarnyy-betononasos/)
 - [Декларация на табачную продукцию: схемы и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-tabak/)
 - [Декларация на тару и укупорку для алкогольной продукции](https://redico.ru/produkciya/food/tara-i-ukuporochnye-sredstva-dlya-alkogolnoy-produkcii/)
 - [Декларация на топливо по ТР ТС 013/2011: партия или серийный выпуск, паспорт продукции и экологический класс](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklarirovanie-topliva-tr-ts-013-partiya-ili-seriya/)
@@ -151,4 +152,3 @@
 - [Дрель аккумуляторная](https://redico.ru/produkciya/tools/drel-akkumulyatornaya/)
 - [Дрель сетевая →](https://redico.ru/produkciya/tools/drel-setevaya/)
 - [Дробемётные установки упрочнения деталей: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-drobemety-dlya-uprochneniya-detalei/)
-- [Дроны и квадрокоптеры — проверка требований по модели и применению](https://redico.ru/produkciya/elec/drony-i-kvadrokoptery/)

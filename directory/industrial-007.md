@@ -2,8 +2,10 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Установки очистки сухим льдом: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ustanovki-ochistki-suhim-ldom/)
 - [Устройства ISM-диапазона](https://redico.ru/enciklopediya-sertifikacii-produkcii/legalizaciya-ism-diapazona/)
 - [Утверждение типа СИ на оборудование](https://redico.ru/produkciya/equip/utverzhdenie-tipa-si/)
+- [ФНП № 536 продлены до 1 сентября 2027 года: приказ Ростехнадзора № 504](https://redico.ru/blog/material/fnp-536-prodlenie-2027-prikaz-504/)
 - [Фармацевтические грануляторы: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-farmacevticheskie-granulyatory/)
 - [Фасовочные станции для биг-бэгов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-big-bag-fasovochnye-stancii/)
 - [Фильтры, мешки, насадки и щётки к бытовой технике: нужен ли отдельный документ](https://redico.ru/enciklopediya-sertifikacii-produkcii/aksessuary-k-bytovoy-tehnike-filtry-meshki-nasadki-dokumenty/)

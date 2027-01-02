@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Керамика и стекло: документы для групп 69 и 70 ТН ВЭД ЕАЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-69-70-chto-sertificiruetsya/)
 - [Керамическая плитка: показатели, испытания и импорт](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-keramicheskoy-plitki/)
 - [Керамическая, цементно-песчаная, битумная и композитная черепица: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-cherepicy-keramicheskoy-bitumnoy/)
 - [Кипятильник погружной бытовой](https://redico.ru/produkciya/elec/pogruzhnoy-kipyatilnik/)
@@ -151,4 +152,3 @@
 - [Наушники с шумоподавлением — сертификация, условия и оформление](https://redico.ru/produkciya/elec/naushniki-s-shumopodavleniem/)
 - [Недействительность результатов проверки по 248-ФЗ: грубые нарушения контролёров и как на них сослаться](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedeystvitelnost-rezultatov-proverki-248-fz/)
 - [Недостача и пересортица при ввозе: акт и изменение сведений в декларации](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedostacha-i-peresortica-pri-vvoze-akt-i-izmenenie-dt/)
-- [Недостоверное декларирование](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedostovernoe-deklarirovanie/)

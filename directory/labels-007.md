@@ -2,7 +2,6 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
-- [Набор для оригами — схемы и комплект бумаги](https://redico.ru/produkciya/kids/nabor-dlya-origami/)
 - [Наборы кухонных ножей с подставкой](https://redico.ru/produkciya/home/nabory-kuhonnyh-nozhey-s-podstavkoy/)
 - [Наборы столовых приборов из нержавеющей стали](https://redico.ru/produkciya/home/nabory-stolovyh-priborov-iz-nerzhaveyuschey-stali/)
 - [Нагрудник детский — сертификация по ТР ТС 007/2011](https://redico.ru/produkciya/kids/nagrudnik-detskiy/)
@@ -152,3 +151,4 @@
 - [Постановление Правительства РФ № 688 от 03.06.2026: национальный технический регламент о безопасности химической продукции](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-688-tehnicheskiy-reglament-himicheskoy-produkcii/)
 - [Постельное бельё в детскую кроватку](https://redico.ru/produkciya/kids/komplekt-postelnogo-belya-v-detskuyu-krovatku/)
 - [Практические вопросы по сертификации, испытаниям и ввозу](https://redico.ru/enciklopediya-sertifikacii-produkcii/prakticheskie-otvety-redico-deklaracii-ispytaniya-vvoz/)
+- [Предметные стёкла: назначение, свойства и сертификация](https://redico.ru/produkciya/med/stekla-predmetnye/)

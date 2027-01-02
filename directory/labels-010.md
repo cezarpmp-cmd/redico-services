@@ -2,6 +2,7 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
+- [Телевизор с сетевым адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/televizor-s-setevym-adapterom/)
 - [Телефон-раскладушка — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/telefon-raskladushka/)
 - [Терминал сбора данных для маркировки](https://redico.ru/produkciya/pack/terminal-sbora-dannyh-dlya-markirovki/)
 - [Термос детский — сертификация по возрасту](https://redico.ru/produkciya/kids/termos-detskiy/)

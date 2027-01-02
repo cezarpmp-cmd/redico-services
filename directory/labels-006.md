@@ -2,7 +2,6 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
-- [Макаронные изделия фигурные — формы и варианты рецептуры](https://redico.ru/produkciya/food/makaronnye-izdeliya-figurnye/)
 - [Макаронные изделия цельнозерновые — мука и подтверждение состава](https://redico.ru/produkciya/food/makaronnye-izdeliya-celnozernovye/)
 - [Макаронные изделия яичные — яичный компонент и аллергены](https://redico.ru/produkciya/food/makaronnye-izdeliya-yaichnye/)
 - [Мало места на шильдике: заказать проверку обязательной маркировки](https://redico.ru/enciklopediya-sertifikacii-produkcii/malo-mesta-na-shildike-obyazatelnaya-markirovka/)
@@ -152,3 +151,4 @@
 - [Набор для бисероплетения — бусины и способ плетения](https://redico.ru/produkciya/kids/nabor-dlya-biseropleteniya/)
 - [Набор для депиляции](https://redico.ru/produkciya/cosm/nabor-dlya-depilyacii/)
 - [Набор для загара в солярии](https://redico.ru/produkciya/cosm/nabor-dlya-zagara-v-solyarii/)
+- [Набор для оригами — схемы и комплект бумаги](https://redico.ru/produkciya/kids/nabor-dlya-origami/)

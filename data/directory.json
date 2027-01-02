@@ -2623,7 +2623,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/auto/dnevnye-hodovye-ogni/",
-    "title": null,
+    "title": "Сертификация дневных ходовых огней как отдельного прибора",
     "section": "products",
     "in_library": true
   },
@@ -2641,7 +2641,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/auto/dopolnitelnyy-stop-signal/",
-    "title": null,
+    "title": "Сертификация дополнительного стоп-сигнала автомобиля",
     "section": "products",
     "in_library": true
   },
@@ -2672,6 +2672,12 @@
   {
     "url": "https://redico.ru/produkciya/auto/dvuhporshnevoy-avtomobilnyy-kompressor/",
     "title": "Двухпоршневой автомобильный компрессор — сертификация, программа испытаний и сроки",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/dyshlo-pricepa/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -2924,6 +2930,12 @@
   {
     "url": "https://redico.ru/produkciya/auto/gofra-glushitelya/",
     "title": "Гофра глушителя — сертификация и испытания",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/gruzovoy-farkop/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -3462,6 +3474,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/montazhnaya-plita-ssu/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/moped-l1/",
     "title": "Двухколёсные мопеды и мокики L1",
     "section": "products",
@@ -3824,6 +3842,12 @@
   {
     "url": "https://redico.ru/produkciya/auto/perenosnoy-svetilnik/",
     "title": "Переносной светильник — сертификация электроники и испытания",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/petlya-dyshla-pricepa/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -4338,6 +4362,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/auto/scepnaya-golovka-dlya-pricepa/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/schetka-smetka-dlya-snega/",
     "title": "Щётка-сметка для снега — сертификация изделия",
     "section": "products",
@@ -4352,6 +4382,12 @@
   {
     "url": "https://redico.ru/produkciya/auto/schetki-generatora/",
     "title": "Щётки генератора — сертификация изделия",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/sedelno-scepnoe-ustroystvo-tyagacha/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -4490,6 +4526,12 @@
   {
     "url": "https://redico.ru/produkciya/auto/shkiv-generatora/",
     "title": "Шкив генератора — требования к сертификации",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/shkvoren-polupricepa/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -5112,6 +5154,18 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/auto/tyagovyy-brus-farkopa/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/auto/tyagovyy-kryuk-gruzovika/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/auto/ukazateli-povorota/",
     "title": "Указатели и повторители поворота",
     "section": "products",
@@ -5227,7 +5281,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/auto/vozduhoochistitel-dvigatelya-v-sbore/",
-    "title": null,
+    "title": "Сертификация воздухоочистителя двигателя в сборе",
     "section": "products",
     "in_library": false
   },
@@ -15474,6 +15528,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/elec/akkumulyator-dlya-noutbuka/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/elec/akkumulyatornaya-mashinka-dlya-strizhki-volos/",
     "title": "Аккумуляторная машинка для стрижки волос",
     "section": "products",
@@ -15490,6 +15550,12 @@
     "title": "Аккумуляторный стеклоочиститель для окон — сертификат и подготовка к оформлению",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/elec/akkumulyatory-18650-i-21700/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/elec/akkumulyatory-dlya-ibp/",
@@ -22267,7 +22333,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/membrannyy-nasos/",
-    "title": null,
+    "title": "Декларация на мембранный насос с пневмоприводом",
     "section": "products",
     "in_library": true
   },
@@ -22327,7 +22393,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/mnogostupenchatyy-nasos/",
-    "title": null,
+    "title": "Декларация на многоступенчатый центробежный насос",
     "section": "products",
     "in_library": true
   },
@@ -22939,7 +23005,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/plunzhernyy-nasos/",
-    "title": null,
+    "title": "Декларация на плунжерный насос высокого давления",
     "section": "products",
     "in_library": true
   },
@@ -23640,6 +23706,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/equip/ruchnoy-opressovochnyy-nasos/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/equip/ruchnoy-shtabeler/",
     "title": "Ручной штабелёр — сертификация и испытания",
     "section": "products",
@@ -23821,7 +23893,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/shlamovyy-nasos/",
-    "title": null,
+    "title": "Декларация на шламовый насос для перекачки пульпы",
     "section": "products",
     "in_library": true
   },
@@ -24001,7 +24073,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/stacionarnyy-betononasos/",
-    "title": null,
+    "title": "Декларация на стационарный бетононасос по ТР ТС 010/2011",
     "section": "products",
     "in_library": false
   },
@@ -25207,7 +25279,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/vzryvozaschischennaya-klemmnaya-korobka/",
-    "title": null,
+    "title": "Сертификация взрывозащищённой клеммной коробки",
     "section": "products",
     "in_library": true
   },
@@ -25231,7 +25303,7 @@
   },
   {
     "url": "https://redico.ru/produkciya/equip/vzryvozaschischennyy-post-upravleniya/",
-    "title": null,
+    "title": "Сертификация взрывозащищённого кнопочного поста управления",
     "section": "products",
     "in_library": true
   },
@@ -35868,6 +35940,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/home/keramicheskaya-forma-dlya-zapekaniya/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/home/kislorodnye-otbelivateli-dlya-stirki/",
     "title": "Кислородные отбеливатели для белья — СГР и подготовка к оформлению",
     "section": "products",
@@ -36648,8 +36726,20 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/home/miski-iz-nerzhaveyuschey-stali/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/home/miski-na-podstavke/",
     "title": "Миски на подставке — требования к сертификации",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/home/mnogorazovaya-posuda-iz-polipropilena/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -36998,6 +37088,12 @@
   {
     "url": "https://redico.ru/produkciya/home/odnorazovye-konteynery-iz-bagassy/",
     "title": "Одноразовые контейнеры из багассы — сертификация и испытания",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/home/odnorazovye-plastikovye-stakanchiki/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -39078,6 +39174,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/kids/chashka-dlya-obucheniya-pityu/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/chasy-obuchayuschie/",
     "title": "Часы обучающие — оформление и испытания",
     "section": "products",
@@ -40410,6 +40512,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/kids/lozhka-dlya-prikorma-iz-nerzhaveyuschey-stali/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/lozhki-i-vilki-detskie/",
     "title": "Ложки и вилки детские — сертификация по возрасту",
     "section": "products",
@@ -41694,6 +41802,12 @@
     "in_library": true
   },
   {
+    "url": "https://redico.ru/produkciya/kids/sekcionnaya-tarelka-dlya-prikorma/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/kids/semeynaya-nastolnaya-igra/",
     "title": "Семейная настольная игра — сертификат и оформление",
     "section": "products",
@@ -41920,6 +42034,12 @@
     "title": "Спальный мешок детский — сертификат и оформление",
     "section": "products",
     "in_library": true
+  },
+  {
+    "url": "https://redico.ru/produkciya/kids/steklyannaya-butylochka-dlya-kormleniya/",
+    "title": null,
+    "section": "products",
+    "in_library": false
   },
   {
     "url": "https://redico.ru/produkciya/kids/steklyannaya-posuda-detskaya/",
@@ -45144,6 +45264,12 @@
     "in_library": false
   },
   {
+    "url": "https://redico.ru/produkciya/light/navolochki-dlya-sna/",
+    "title": null,
+    "section": "products",
+    "in_library": false
+  },
+  {
     "url": "https://redico.ru/produkciya/light/nepromokaemyy-namatrasnik/",
     "title": "Непромокаемый наматрасник — декларация и оформление",
     "section": "products",
@@ -45734,6 +45860,12 @@
   {
     "url": "https://redico.ru/produkciya/light/prihvatki/",
     "title": "Прихватки — сертификат или декларация",
+    "section": "products",
+    "in_library": false
+  },
+  {
+    "url": "https://redico.ru/produkciya/light/prostyni/",
+    "title": null,
     "section": "products",
     "in_library": false
   },
@@ -63206,6 +63338,12 @@
   {
     "url": "https://redico.ru/blog/material/ex-i-gost-31610-11-2025-reshenie-eek-160/",
     "title": "Для оборудования Ex i обновлены стандарты по ТР ТС 012/2011",
+    "section": "blog",
+    "in_library": true
+  },
+  {
+    "url": "https://redico.ru/blog/material/fnp-536-prodlenie-2027-prikaz-504/",
+    "title": "ФНП № 536 продлены до 1 сентября 2027 года: приказ Ростехнадзора № 504",
     "section": "blog",
     "in_library": true
   },

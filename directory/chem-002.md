@@ -2,7 +2,6 @@
 
 [Все страницы раздела](chem.md) · [Навигатор](README.md)
 
-- [Растворитель технический — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-tehnicheskiy/)
 - [Растворитель чистый для анализа — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-chistyy-dlya-analiza/)
 - [Реагент для бассейнов — сертификация по назначению](https://redico.ru/produkciya/chem/reagent-dlya-basseynov/)
 - [Реагенты для анализаторов — регистрация и сертификация](https://redico.ru/produkciya/med/reagenty-dlya-analizatorov/)

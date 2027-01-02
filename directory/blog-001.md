@@ -7,6 +7,7 @@
 - [Экосбор за упаковку с 1 января 2027 года — как считать массу](https://redico.ru/blog/material/ekosbor-upakovka-rop-1-yanvarya-2027/)
 - [Ёлочные украшения и наборы для творчества: сертификат ТР ТС 008](https://redico.ru/blog/material/elochnye-ukrasheniya-nabory-dlya-tvorchestva-sertifikaciya/)
 - [Для оборудования Ex i обновлены стандарты по ТР ТС 012/2011](https://redico.ru/blog/material/ex-i-gost-31610-11-2025-reshenie-eek-160/)
+- [ФНП № 536 продлены до 1 сентября 2027 года: приказ Ростехнадзора № 504](https://redico.ru/blog/material/fnp-536-prodlenie-2027-prikaz-504/)
 - [Импорт через агента — какие договоры указать в заявлении на лицензию Минпромторга](https://redico.ru/blog/material/import-cherez-agenta-licenziya-minpromtorga-grafa-17/)
 - [Импорт серверов — можно ли оформить одну нотификацию ФСБ на версии с шифрованием дисков и без него](https://redico.ru/blog/material/import-serverov-notifikaciya-shifrovanie-diskov/)
 - [Ввоз говядины по квотам 2027 года — Минпромторг примет решение по лицензии за пять рабочих дней](https://redico.ru/blog/material/licenzii-na-vvoz-govyadiny-kvoty-2027/)
@@ -151,4 +152,3 @@
 - [/blog/material/vvoz-kartriderov-oplata-proezda-notifikaciya/](https://redico.ru/blog/material/vvoz-kartriderov-oplata-proezda-notifikaciya/)
 - [/blog/material/vvoz-kommutatora-blokirovka-shifrovaniya/](https://redico.ru/blog/material/vvoz-kommutatora-blokirovka-shifrovaniya/)
 - [Тарифные квоты на ввоз куриного филе в Россию в 2027 году — что меняет заморозка](https://redico.ru/blog/material/vvoz-kurinogo-file-v-rossiyu-tarifnye-kvoty-2027/)
-- [/blog/material/vvoz-mini-pk-wi-fi-bez-os/](https://redico.ru/blog/material/vvoz-mini-pk-wi-fi-bez-os/)

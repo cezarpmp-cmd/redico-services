@@ -150,5 +150,5 @@
 - [Гибкий неон и светодиодный дюралайт: документы на ленты, шнуры и блоки питания](https://redico.ru/enciklopediya-sertifikacii-produkcii/gibkiy-neon-i-svetodiodnyy-dyuralayt-dokumenty/)
 - [Гидравлические испытания оборудования и трубопроводов: протоколы и акты](https://redico.ru/enciklopediya-sertifikacii-produkcii/gidravlicheskie-ispytaniya-oborudovaniya/)
 - [Гидравлические сервостенды: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-gidravlicheskie-servostendy/)
+- [Гидравлические тележки — оценка по ТР ТС 010/2011](https://redico.ru/produkciya/equip/gidravlicheskie-telezhki/)
 - [Гидромолот — сертификация](https://redico.ru/produkciya/equip/gidromolot/)
-- [Горелки, дымососы и вспомогательное котельное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-kotelnoe-vspomogatelnoe/)

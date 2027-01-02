@@ -2,7 +2,6 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
-- [Предметные стёкла: назначение, свойства и сертификация](https://redico.ru/produkciya/med/stekla-predmetnye/)
 - [Презервативы — регистрация медицинского изделия в России](https://redico.ru/produkciya/med/prezervativy/)
 - [Препарат железа: порядок оформления и СГР ТР ТС 021/2011](https://redico.ru/produkciya/sgr/preparat-zheleza/)
 - [Приборы с беспроводными модулями](https://redico.ru/produkciya/svyaz/pribory-s-besprovodnymi-modulyami/)
@@ -151,4 +150,5 @@
 - [Сертификация автохимии и автокосметики](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-avtohimii/)
 - [Сертификация бытовых электросковород](https://redico.ru/produkciya/elec/elektroskovoroda/)
 - [Сертификация в Армении: ЕАЭС, национальная система, язык](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-v-armenii/)
+- [Сертификация взрывозащищённого кнопочного поста управления](https://redico.ru/produkciya/equip/vzryvozaschischennyy-post-upravleniya/)
 - [Сертификация взрывозащищённого оборудования по ТР ТС 012](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vzryvozashchishchennogo-oborudovaniya/)

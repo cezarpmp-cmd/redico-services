@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Испытательное оборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/razdel-ispytatelnoe-oborudovanie/)
 - [КРУ, камеры КСО, измерительные трансформаторы и конденсаторы: декларирование по ПП 2425](https://redico.ru/enciklopediya-sertifikacii-produkcii/pp-2425-kru-kamery-transformatory-izmeritelnye/)
 - [Казань](https://redico.ru/geografiya-raboty/kazan/)
 - [Как ввезти МФУ для дома — какую дальность связи сверить с порогом 400 метров](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-mfu-dlya-doma-dalnost-svyazi-pri-lichnom-vvoze/)
@@ -151,4 +152,3 @@
 - [Оборудование для SMT-монтажа и пайки плат: печи оплавления, волновая пайка, ремонтные станции](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-oborudovaniya-dlya-smt-montazha-i-payki-plat/)
 - [Оборудование для аквариумов и садовых водоёмов: сертификация по ТР ТС 004/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-004-91-14-akvariumy/)
 - [Оборудование для выработки химических волокон, стекловолокна и асбестовых нитей](https://redico.ru/produkciya/equip/oborudovanie-dlya-vyrabotki-volokon/)
-- [Оборудование для газопламенной обработки металлов и металлизации](https://redico.ru/produkciya/equip/gazoplamennoe-oborudovanie/)

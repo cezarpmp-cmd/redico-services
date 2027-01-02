@@ -70,7 +70,6 @@
 - [Комбикорм для рыб — декларация на корм, подготовка к оформлению и образцы](https://redico.ru/produkciya/agro/korma-dlya-ryb/)
 - [Комбикорм для свиней — декларация, испытания и ветеринарные требования](https://redico.ru/produkciya/agro/kombikorm-dlya-sviney/)
 - [Комбикорм для свиноматок — декларация, испытания и ветеринарные требования](https://redico.ru/produkciya/agro/kombikorm-dlya-svinomatok/)
-- [Комбикорм для телят — декларация, испытания и ветеринарные требования](https://redico.ru/produkciya/agro/kombikorm-dlya-telyat/)
 - [Комбикорм для форели — декларация на корм, подготовка к оформлению и образцы](https://redico.ru/produkciya/agro/kombikorm-dlya-foreli/)
 - [Комбикорм для хряков — декларация, испытания и ветеринарные требования](https://redico.ru/produkciya/agro/kombikorm-dlya-hryakov/)
 - [Комбикорм-концентрат для КРС — декларация, испытания и ветеринарные требования](https://redico.ru/produkciya/agro/kombikorm-koncentrat-dlya-krs/)
@@ -152,3 +151,4 @@
 - [Майонез и соусы на масляной основе — декларация, образцы и маркировка](https://redico.ru/produkciya/food/mayonez-i-sousy-na-maslyanoy-osnove/)
 - [Макаронные изделия быстрого приготовления — лапша и пакетики в комплекте](https://redico.ru/produkciya/food/makaronnye-izdeliya-bystrogo-prigotovleniya/)
 - [Макаронные изделия из твёрдых сортов пшеницы — пшеничное сырьё и маркировка](https://redico.ru/produkciya/food/makaronnye-izdeliya-iz-tverdyh-sortov-pshenicy/)
+- [Макаронные изделия фигурные — формы и варианты рецептуры](https://redico.ru/produkciya/food/makaronnye-izdeliya-figurnye/)

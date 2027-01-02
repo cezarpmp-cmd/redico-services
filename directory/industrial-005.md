@@ -2,6 +2,7 @@
 
 [Все страницы раздела](industrial.md) · [Навигатор](README.md)
 
+- [Промышленное холодильное и криогенное оборудование: декларирование по ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-26-oborudovanie-kriogennoe-i-holodilnoe/)
 - [Промышленные УФ-реакторы для воды: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-promyshlennye-uf-reaktory-vody/)
 - [Промышленные печи: документы о соответствии и ввоз индукционных установок](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-promyshlennyh-pechey/)
 - [Промышленные светильники и прожекторы: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-promyshlennyh-svetilnikov/)
@@ -151,4 +152,3 @@
 - [Сертификация сельскохозяйственных машин по ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-04-mashiny-selskohozyaystvennye/)
 - [Сертификация сельхозтехники: тракторы по ТР ТС 031, навесное оборудование и паспорт машины](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-selhoztehniki/)
 - [Сертификация серверного оборудования и систем хранения данных](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-servernogo-oborudovaniya/)
-- [Сертификация систем безопасности: охрана, доступ, пожарная сигнализация](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sistem-bezopasnosti/)

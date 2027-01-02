@@ -9,6 +9,7 @@
 - [Сертификация детского теста для лепки](https://redico.ru/produkciya/kids/testo-dlya-lepki/)
 - [Сертификация детской бытовой химии](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-detskoy-bytovoy-himii/)
 - [Сертификация для самозанятых: что можно, а что нельзя](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-dlya-samozanyatyh/)
+- [Сертификация дневных ходовых огней как отдельного прибора](https://redico.ru/produkciya/auto/dnevnye-hodovye-ogni/)
 - [Сертификация закрытого мотошлема-интеграла](https://redico.ru/produkciya/auto/motoshlem-integral/)
 - [Сертификация зимних шипованных шин и проверка шипов](https://redico.ru/produkciya/auto/shina-zimnyaya-shipovannaya/)
 - [Сертификация и СГР на клей для обоев](https://redico.ru/produkciya/build/kley-dlya-oboev/)
@@ -151,4 +152,3 @@
 - [Творог детский — СГР, образцы и маркировка](https://redico.ru/produkciya/food/tvorog-detskiy/)
 - [Творог, сырки и мороженое: требования и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-033-tvorog-i-morozhenoe/)
 - [Твёрдые шампуни](https://redico.ru/produkciya/cosm/tverdye-shampuni/)
-- [Телевизор с сетевым адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/televizor-s-setevym-adapterom/)

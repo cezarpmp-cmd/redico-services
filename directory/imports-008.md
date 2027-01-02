@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Пневмоинструмент — сертификат и оформление](https://redico.ru/produkciya/equip/pnevmoinstrument/)
 - [Подали декларацию на товары без сертификата или декларации о соответствии: когда отзывать и как подать заново](https://redico.ru/enciklopediya-sertifikacii-produkcii/otozvat-deklaraciyu-na-tovary-bez-sertifikata/)
 - [Подготовка заявления на предварительное решение по ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/klassifikacionnoe-reshenie-tn-ved/)
 - [Подтверждение российского производства: заключение и реестр](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-sdelano-v-rossii/)
@@ -127,6 +128,7 @@
 - [Роботизированные клеенаносящие системы: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-robotizirovannye-kleenanosyashchie-sistemy/)
 - [Роботизированные упаковщики в короба: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-robotizirovannye-upakovshchiki-v-koroba/)
 - [Росаккредитация запросила документы по декларации: какие материалы собрать и как ответить](https://redico.ru/enciklopediya-sertifikacii-produkcii/rosakkreditaciya-zaprosila-dokazatelnye-materialy/)
+- [Россия распределила лимиты ввоза гидрофторуглеродов по импортёрам на 2027 год](https://redico.ru/blog/material/limity-vvoza-gfu-2027/)
 - [Россия установила лимит ввоза ГХФУ-141b на 2027 год](https://redico.ru/blog/material/limity-vvoza-ghfu-141b-2027/)
 - [Роутер для малого офиса — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/router-dlya-malogo-ofisa/)
 - [Роутер с поддержкой Wi-Fi 6 — сертификация и оформление](https://redico.ru/produkciya/svyaz/router-s-podderzhkoy-wi-fi-6/)
@@ -150,5 +152,3 @@
 - [Саженцы сливы — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-slivy/)
 - [Саженцы смородины — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-smorodiny/)
 - [Саженцы яблони — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-yabloni/)
-- [Сало, шпик и свиной жир: какие документы нужны на продажу и ввоз](https://redico.ru/enciklopediya-sertifikacii-produkcii/salo-shpik-svinoy-zhir-dokumenty/)
-- [Санкционные ограничения и коды ТН ВЭД: как проверить свой товар](https://redico.ru/enciklopediya-sertifikacii-produkcii/sankcionnye-ogranicheniya-i-kody-tn-ved/)

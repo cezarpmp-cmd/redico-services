@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Недостоверное декларирование](https://redico.ru/enciklopediya-sertifikacii-produkcii/nedostovernoe-deklarirovanie/)
 - [Нейлер — сертификат и оформление](https://redico.ru/produkciya/tools/neyler/)
 - [Нетарифное регулирование в ЕАЭС: что это и как работает](https://redico.ru/enciklopediya-sertifikacii-produkcii/netarifnoe-regulirovanie-eaes/)
 - [Неуправляемый абонентский коммутатор Ethernet — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/neupravlyaemyy-abonentskiy-kommutator-ethernet/)
@@ -151,4 +152,3 @@
 - [Планшетный компьютер — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/planshetnyy-kompyuter/)
 - [Пломба с RFID-меткой для транспортной упаковки. Как проверить условия ввоза?](https://redico.ru/produkciya/notif/plomba-s-rfid-metkoy/)
 - [Пломбировочная наклейка — сертификация и оформление](https://redico.ru/produkciya/pack/plombirovochnaya-nakleyka/)
-- [Пневмоинструмент — сертификат и оформление](https://redico.ru/produkciya/equip/pnevmoinstrument/)

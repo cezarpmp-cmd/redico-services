@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Дроны и квадрокоптеры — проверка требований по модели и применению](https://redico.ru/produkciya/elec/drony-i-kvadrokoptery/)
 - [Дропшиппинг и фулфилмент: чьи документы нужны на товар и кто отвечает](https://redico.ru/enciklopediya-sertifikacii-produkcii/dropshipping-i-fulfilment-dokumenty/)
 - [Дымоходы, сэндвич-трубы и печные трубы: сертификат и пожарные требования](https://redico.ru/enciklopediya-sertifikacii-produkcii/dymohody-i-pechnye-truby-dokumenty/)
 - [ЕАЭС обновляет перечень веществ, для ввоза которых нужна лицензия](https://redico.ru/blog/material/eek-158-licenziya-na-vvoz-2027/)
@@ -151,4 +152,3 @@
 - [Карточка товара: требования к описанию](https://redico.ru/enciklopediya-sertifikacii-produkcii/karta-tovara-trebovaniya-k-opisaniyu/)
 - [Карточку Wildberries перенесли другому продавцу. Что делать с документами](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-pri-perenose-kartochki-wildberries/)
 - [Квотирование ввоза и вывоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/kvotirovanie-tovarov/)
-- [Керамика и стекло: документы для групп 69 и 70 ТН ВЭД ЕАЭС](https://redico.ru/enciklopediya-sertifikacii-produkcii/tn-ved-gruppy-69-70-chto-sertificiruetsya/)

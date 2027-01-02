@@ -2,6 +2,11 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Умная кормушка с Wi-Fi — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/umnaya-kormushka-s-wi-fi/)
+- [Умная лампа Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-lampa-wi-fi/)
+- [Умная розетка с Wi-Fi](https://redico.ru/produkciya/svyaz/umnaya-rozetka-s-wi-fi/)
+- [Умные колонки — сертификация и оформление](https://redico.ru/produkciya/elec/umnye-kolonki/)
+- [Умные напольные весы — сертификация при ввозе](https://redico.ru/produkciya/notif/umnye-napolnye-vesy/)
 - [Умные часы с сотовым модулем — декларация и оформление](https://redico.ru/produkciya/svyaz/umnye-chasy-s-sotovym-modulem/)
 - [Умный карниз с Wi-Fi — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/umnyy-karniz-s-wi-fi/)
 - [Умный счётчик воды — проверка нотификации ФСБ](https://redico.ru/produkciya/notif/umnyy-schetchik-vody/)

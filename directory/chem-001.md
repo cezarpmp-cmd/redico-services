@@ -9,7 +9,6 @@
 - [Антигололёдный реагент — сертификация и испытания](https://redico.ru/produkciya/chem/antigololednye-reagenty/)
 - [Антимикробная добавка для полимеров — санитарные и технические требования к химическому составу](https://redico.ru/produkciya/sgr/antimikrobnaya-dobavka-dlya-polimerov/)
 - [Антиплесень, ловушки для ос, мышеловки, защита стволов и противогололёдные реагенты: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/dacha-zashchita-ot-vrediteley-i-gololeda/)
-- [Антисиликоновый обезжириватель — сертификация и испытания](https://redico.ru/produkciya/chem/antisilikonovyy-obezzhirivatel/)
 - [Антискалант для обратного осмоса — ТН ВЭД, СГР и документы на реагент](https://redico.ru/enciklopediya-sertifikacii-produkcii/antiskalant-dlya-obratnogo-osmosa-sgr-i-tn-ved/)
 - [Батарейки и элементы питания: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-batareek/)
 - [Безаммиачная краска для волос](https://redico.ru/produkciya/cosm/bezammiachnaya-kraska-dlya-volos/)
@@ -152,3 +151,4 @@
 - [Разбавитель для лакокрасочных материалов — сертификация и испытания](https://redico.ru/produkciya/chem/razbavitel-dlya-lakokrasochnyh-materialov/)
 - [Растворитель 646 — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-646/)
 - [Растворитель 647 — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-647/)
+- [Растворитель технический — сертификация и испытания](https://redico.ru/produkciya/chem/rastvoritel-tehnicheskiy/)
