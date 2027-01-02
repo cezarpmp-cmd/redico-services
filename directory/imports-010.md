@@ -2,6 +2,9 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Средства по уходу за обувью, кожей и мебелью: нужен ли СГР, или иной документ](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-sredstva-uhoda-za-obuvyu-i-kozhey/)
+- [Средство защиты информации от несанкционированного доступа — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/sredstvo-zaschity-informacii-ot-nesankcionirovannogo-dostupa/)
+- [Средство криптографической защиты информации — нотификация и требования к ввозу](https://redico.ru/produkciya/notif/sredstvo-kriptograficheskoy-zaschity-informacii/)
 - [Срок действия разовой лицензии на ввоз, если поставка переносится на январь](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-razovoy-licenzii-na-vvoz-postavka-v-yanvare/)
 - [Срок заключения РКН на временный ввоз: как оформить новое вместо продления](https://redico.ru/enciklopediya-sertifikacii-produkcii/prodlenie-zaklyucheniya-rkn/)
 - [Срок нотификации заканчивается до ввоза: что проверить перед отгрузкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-notifikacii-zakanchivaetsya-do-vvoza/)
@@ -149,6 +152,3 @@
 - [Укупорочные машины для винтовых крышек: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ukuporochnye-mashiny-dlya-vintovyh-kryshek/)
 - [Ультразвуковая мойка автомобильных форсунок](https://redico.ru/produkciya/equip/ultrazvukovaya-moyka-forsunok/)
 - [Ультразвуковые резаки пищевой продукции: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ultrazvukovye-rezaki-pishchevoy-produkcii/)
-- [Умная колонка с голосовым помощником — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-kolonka-s-golosovym-pomoschnikom/)
-- [Умная колонка — сертификация, условия и оформление](https://redico.ru/produkciya/elec/umnaya-kolonka/)
-- [Умная кормушка для животных — ввоз и оценка ЭМС](https://redico.ru/produkciya/notif/umnaya-kormushka-dlya-zhivotnyh/)

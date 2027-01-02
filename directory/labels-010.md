@@ -2,6 +2,12 @@
 
 [Все страницы раздела](labels.md) · [Навигатор](README.md)
 
+- [Тапочки, сандалии и шлёпанцы: декларация, сертификат и маркировка](https://redico.ru/enciklopediya-sertifikacii-produkcii/tapochki-sandalii-i-shlepancy-dokumenty/)
+- [Тара для опасных грузов](https://redico.ru/produkciya/pack/tara-dlya-opasnyh-gruzov/)
+- [Тара для опасных грузов: почему не ТР ТС 005, а правила перевозки и ГОСТ 26319, и как не ошибиться с одной и той же бочкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/tara-dlya-opasnyh-gruzov-i-tr-ts-005-razgranichenie/)
+- [Творог детский — СГР, образцы и маркировка](https://redico.ru/produkciya/food/tvorog-detskiy/)
+- [Творог, сырки и мороженое: требования и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-033-tvorog-i-morozhenoe/)
+- [Твёрдые шампуни](https://redico.ru/produkciya/cosm/tverdye-shampuni/)
 - [Телевизор с сетевым адаптером — сертификация средств связи и оборудования](https://redico.ru/produkciya/svyaz/televizor-s-setevym-adapterom/)
 - [Телефон-раскладушка — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/telefon-raskladushka/)
 - [Терминал сбора данных для маркировки](https://redico.ru/produkciya/pack/terminal-sbora-dannyh-dlya-markirovki/)

@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Сертификат на детские заколки для волос](https://redico.ru/produkciya/kids/zakolki-dlya-volos-detskie/)
 - [Сертификат на детские манежи](https://redico.ru/produkciya/kids/detskie-manezhi/)
 - [Сертификат на детские матрасы по ТР ТС 025/2012](https://redico.ru/produkciya/home/detskie-matrasy/)
 - [Сертификат на детские щётки для волос из пластмассы](https://redico.ru/produkciya/kids/shchetki-dlya-volos-detskie-plastmassovye/)
@@ -151,4 +152,3 @@
 - [Слаймы, лизуны и пластичные массы для игры: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/slaymy-i-plastichnye-massy-dlya-igry/)
 - [Слинги, эрго-рюкзаки и переноски для детей: какие документы нужны и когда их не требуют](https://redico.ru/enciklopediya-sertifikacii-produkcii/slingi-ergorukzaki-i-perenoski-dlya-detey-dokumenty/)
 - [Слингобусы — назначение и крепление бусин](https://redico.ru/produkciya/kids/slingobusy/)
-- [Смеси молочные начальные для детского питания — СГР, образцы и маркировка](https://redico.ru/produkciya/food/smesi-molochnye-nachalnye-dlya-detskogo-pitaniya/)

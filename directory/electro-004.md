@@ -2,6 +2,8 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Охранная сигнализация и СКУД: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ohrannoy-signalizacii/)
+- [Паллетообмотчик с рампой и фотодатчиком. Что проверить перед поставкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-palletobmotchika-s-rampoy-i-fotodatchikom/)
 - [Парктроник на 4 датчика — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik-na-4-datchika/)
 - [Парктроник на 8 датчиков — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik-na-8-datchikov/)
 - [Парктроник с камерой — сертификация, испытания и требования к комплектации](https://redico.ru/produkciya/auto/parktronik-s-kameroy/)
@@ -150,5 +152,3 @@
 - [Сертификация комбинированной газоэлектрической плиты — подготовка к оформлению и испытания](https://redico.ru/produkciya/elec/plita-kombinirovannaya-gazoelektricheskaya/)
 - [Сертификация кукол и транспортных игрушек](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-kukly-i-transportnye-igrushki/)
 - [Сертификация лазерных станков и 3D-принтеров: регламенты, классы лазера и документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-3d-oborudovaniya-lazerov/)
-- [Сертификация масляного радиатора с электронным термостатом](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-maslyanyh-elektroradiatorov/)
-- [Сертификация массажных приборов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-massazhnyh-priborov/)

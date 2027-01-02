@@ -94,6 +94,7 @@
 - [СГР ТР ЕАЭС 044/2017 на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/sgr-tr-eaes-044-2017/)
 - [СГР ТР ТС 021/2011 на продукцию, подлежащую госрегистрации](https://redico.ru/produkciya/sgr/sgr-tr-ts-021-2011/)
 - [СГР другой страны ЕАЭС: как проверить применимость к поставке](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-v-eaes-priznanie-i-edinyy-reestr/)
+- [СГР и декларация на детскую чашку для обучения питью](https://redico.ru/produkciya/kids/chashka-dlya-obucheniya-pityu/)
 - [СГР на БАД для детей: как проверить состав, возраст и маркировку](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-detskie-bad/)
 - [СГР на БАД при изменении суточной порции: как сверить этикетку и досье](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-bad-pri-smene-sutochnoy-porcii/)
 - [СГР на БАД с глицинатом или бисглицинатом магния](https://redico.ru/produkciya/sgr/magniya-glicinat/)
@@ -151,4 +152,3 @@
 - [Сертификация бытовых электросковород](https://redico.ru/produkciya/elec/elektroskovoroda/)
 - [Сертификация в Армении: ЕАЭС, национальная система, язык](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-v-armenii/)
 - [Сертификация взрывозащищённого кнопочного поста управления](https://redico.ru/produkciya/equip/vzryvozaschischennyy-post-upravleniya/)
-- [Сертификация взрывозащищённого оборудования по ТР ТС 012](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vzryvozashchishchennogo-oborudovaniya/)

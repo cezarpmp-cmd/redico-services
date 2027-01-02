@@ -2,6 +2,8 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Испытания электрических зубных щёток — комплект зарядки в ванной](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-elektricheskih-zubnyh-shchetok/)
+- [Испытания электрических котлов — ступени мощности](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-elektricheskih-kotlov/)
 - [Испытания электрических машинок для чистки обуви — доступ к вращающимся щёткам](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-elektricheskih-mashinok-dlya-chistki-obuvi/)
 - [Испытания электрических плинтусных обогревателей — нагрев стены на стыках](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-elektricheskih-plintusnyh-obogrevateley/)
 - [Испытания электрических полотенцесушителей — влагозащита узла подключения](https://redico.ru/enciklopediya-sertifikacii-produkcii/ispytaniya-elektricheskih-polotencesushiteley/)
@@ -150,5 +152,3 @@
 - [Оформить документы на кабель и провод: комплект и испытания](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-kabel/)
 - [Оформить сертификат на электронику и электрооборудование](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-sertifikat-na-elektroniku/)
 - [Оформление документов на насосы и насосные агрегаты](https://redico.ru/enciklopediya-sertifikacii-produkcii/oformit-dokumenty-na-nasosy/)
-- [Охранная сигнализация и СКУД: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-ohrannoy-signalizacii/)
-- [Паллетообмотчик с рампой и фотодатчиком. Что проверить перед поставкой](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-palletobmotchika-s-rampoy-i-fotodatchikom/)

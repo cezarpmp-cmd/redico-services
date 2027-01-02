@@ -2,6 +2,7 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Пломбировочная наклейка — сертификация и оформление](https://redico.ru/produkciya/pack/plombirovochnaya-nakleyka/)
 - [Пневмоинструмент — сертификат и оформление](https://redico.ru/produkciya/equip/pnevmoinstrument/)
 - [Подали декларацию на товары без сертификата или декларации о соответствии: когда отзывать и как подать заново](https://redico.ru/enciklopediya-sertifikacii-produkcii/otozvat-deklaraciyu-na-tovary-bez-sertifikata/)
 - [Подготовка заявления на предварительное решение по ТН ВЭД](https://redico.ru/enciklopediya-sertifikacii-produkcii/klassifikacionnoe-reshenie-tn-ved/)
@@ -151,4 +152,3 @@
 - [Саженцы плодовых культур — посадочные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-plodovyh-kultur/)
 - [Саженцы сливы — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-slivy/)
 - [Саженцы смородины — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-smorodiny/)
-- [Саженцы яблони — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/sazhency-yabloni/)

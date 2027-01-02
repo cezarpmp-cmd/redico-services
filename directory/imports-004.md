@@ -76,6 +76,7 @@
 - [Декларация на готовый кладочный раствор М100 и М150](https://redico.ru/produkciya/build/gotovyy-kladochnyy-rastvor/)
 - [Декларация на декоративные подушки по ТР ТС 017/2011](https://redico.ru/produkciya/light/dekorativnye-podushki/)
 - [Декларация на косметички и несессеры: документы для продажи и ввоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-kosmetichek/)
+- [Декларация на литий-ионные аккумуляторы 18650 и 21700](https://redico.ru/produkciya/elec/akkumulyatory-18650-i-21700/)
 - [Декларация на меламиновую посуду, испытания и ограничения](https://redico.ru/produkciya/home/melaminovaya-posuda/)
 - [Декларация на партию по схеме 4д (ТР ТС 004): нужна ли ГТД](https://redico.ru/enciklopediya-sertifikacii-produkcii/deklaraciya-4d-tr-ts-004-nuzhna-li-dt/)
 - [Декларация на пастеризованный яичный меланж](https://redico.ru/produkciya/food/yaichnyy-melanzh-pasterizovannyy/)
@@ -151,4 +152,3 @@
 - [Драгоценные камни: ввоз, вывоз и разрешительный порядок](https://redico.ru/enciklopediya-sertifikacii-produkcii/dragocennye-kamni-vvoz-i-vyvoz/)
 - [Дрель аккумуляторная](https://redico.ru/produkciya/tools/drel-akkumulyatornaya/)
 - [Дрель сетевая →](https://redico.ru/produkciya/tools/drel-setevaya/)
-- [Дробемётные установки упрочнения деталей: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-drobemety-dlya-uprochneniya-detalei/)

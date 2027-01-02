@@ -2,6 +2,7 @@
 
 [Все страницы раздела](kids.md) · [Навигатор](README.md)
 
+- [Смеси молочные начальные для детского питания — СГР, образцы и маркировка](https://redico.ru/produkciya/food/smesi-molochnye-nachalnye-dlya-detskogo-pitaniya/)
 - [Снегозащитная манжета утеплённых детских ботинок](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-uteplennye-botinki-vkhod-snega/)
 - [Снежколеп детский — назначение и документы](https://redico.ru/produkciya/kids/snezhkolep-detskiy/)
 - [Сноуборд детский — сертификат и оформление](https://redico.ru/produkciya/sport/snoubord-detskiy/)

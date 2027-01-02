@@ -2,6 +2,7 @@
 
 [Все страницы раздела](light.md) · [Навигатор](README.md)
 
+- [Шнуры на детской одежде. Как проверить применимость ГОСТ 35119](https://redico.ru/enciklopediya-sertifikacii-produkcii/shnury-na-detskoi-odezhde-gost-35119/)
 - [Шторка для душа — декларация и проверка состава](https://redico.ru/produkciya/build/shtorka-dlya-dusha/)
 - [Щётки для обуви — сертификация и испытания](https://redico.ru/produkciya/home/schetki-dlya-obuvi/)
 - [Щётки для одежды — сертификация и испытания](https://redico.ru/produkciya/home/schetki-dlya-odezhdy/)

@@ -103,6 +103,7 @@
 - [Ряженка детская — СГР, образцы и маркировка](https://redico.ru/produkciya/food/ryazhenka-detskaya/)
 - [СГР и декларация на детские ватные палочки](https://redico.ru/produkciya/kids/vatnye-palochki-detskie/)
 - [СГР и декларация на детские ручные зубные щётки](https://redico.ru/produkciya/kids/detskie-ruchnye-zubnye-shchetki/)
+- [СГР и декларация на детскую чашку для обучения питью](https://redico.ru/produkciya/kids/chashka-dlya-obucheniya-pityu/)
 - [СГР и декларация на зубные щётки для детей до 3 лет](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-i-deklaraciya-na-zubnye-shchetki-do-treh-let/)
 - [СГР и сертификат на детские чепчики и летние шапочки](https://redico.ru/enciklopediya-sertifikacii-produkcii/letnii-chepchik-pervyi-sloi-dokumenty/)
 - [СГР и сертификат на детскую посуду из полипропилена](https://redico.ru/produkciya/kids/posuda-iz-polipropilena-detskaya/)
@@ -151,4 +152,3 @@
 - [Сертификат на алмазную мозаику и картины по номерам: документы для продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-almaznoy-mozaiki/)
 - [Сертификат на беговел: какой документ нужен и как его оформить](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-begovelov/)
 - [Сертификат на детские аквашузы и обувь для бассейна](https://redico.ru/produkciya/kids/akvashuzy-i-obuv-dlya-basseyna-detskie/)
-- [Сертификат на детские заколки для волос](https://redico.ru/produkciya/kids/zakolki-dlya-volos-detskie/)

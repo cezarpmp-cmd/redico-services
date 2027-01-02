@@ -26,6 +26,7 @@
 - [Сертификация купальных изделий по ТР ТС 017: купальники, плавки, пляжная одежда](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-017-kupalnye-izdeliya/)
 - [Сертификация матрасов: бытовые и детские](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-matrasov/)
 - [Сертификация мягконабивных игрушек по ТР ТС 008](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-008-myagkonabivnye-igrushki/)
+- [Сертификация наволочек для сна и подбор кода ТН ВЭД](https://redico.ru/produkciya/light/navolochki-dlya-sna/)
 - [Сертификация нижнего белья](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-nizhnego-belya/)
 - [Сертификация обуви для взрослых и детей](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-obuvi/)
 - [Сертификация обувного оборудования: декларация, прессы, затяжные машины и вентиляция](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-oborudovanie-obuvnoe-i-kozhevennoe/)
@@ -151,4 +152,3 @@
 - [Что сверить при импорте детской обуви с запасными стельками](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskaya-obuv-import-komplekt-korobka-obrazec/)
 - [Шапочка для новорождённых — сертификация и оформление](https://redico.ru/produkciya/kids/shapochka-dlya-novorozhdennyh/)
 - [Школьная форма: как разделить комплект на изделия и выбрать образцы](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-007-shkolnaya-forma/)
-- [Шнуры на детской одежде. Как проверить применимость ГОСТ 35119](https://redico.ru/enciklopediya-sertifikacii-produkcii/shnury-na-detskoi-odezhde-gost-35119/)

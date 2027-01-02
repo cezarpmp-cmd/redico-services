@@ -2,6 +2,9 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [СГР на кисломолочную смесь для детского питания](https://redico.ru/produkciya/sgr/kislomolochnaya-detskaya-smes/)
+- [СГР на коллаген, пробиотики и спортпит: что регистрировать, а что декларировать](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-kollagen-probiotiki-sportpit/)
+- [СГР на кондиционеры, ополаскиватели и антистатики для белья](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-kondicionery-i-opolaskivateli-dlya-belya/)
 - [СГР на концентрат бытовой химии с дозатором: документы и область регистрации](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-koncentrat-bytovoy-himii-s-dozatorom/)
 - [СГР на корпуса фильтров для питьевой воды](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-na-korpusa-filtrov-dlya-pitevoy-vody/)
 - [СГР на краски для волос и обесцвечивающие средства](https://redico.ru/enciklopediya-sertifikacii-produkcii/sgr-kraski-dlya-volos/)
@@ -71,6 +74,7 @@
 - [Санитарный герметик — сертификация и испытания](https://redico.ru/produkciya/chem/sanitarnyy-germetik/)
 - [Свидетельство о государственной регистрации (СГР)](https://redico.ru/sgr/)
 - [Свидетельство о государственной регистрации продукции (СГР): когда требуется](https://redico.ru/enciklopediya-sertifikacii-produkcii/svidetelstvo-o-gosudarstvennoy-registracii-sgr/)
+- [Секционная тарелка для прикорма из пластмассы](https://redico.ru/produkciya/kids/sekcionnaya-tarelka-dlya-prikorma/)
 - [Сельдь мороженая — ветсанэкспертиза, сертификация и испытания](https://redico.ru/produkciya/food/seld-morozhenaya/)
 - [Семена зерновых культур — посевные качества и сертификация при ввозе](https://redico.ru/produkciya/agro/semena-zernovyh-kultur/)
 - [Семена кабачков — сертификация для поставки](https://redico.ru/produkciya/agro/semena-kabachkov/)
@@ -148,7 +152,3 @@
 - [Сертификация тары и поддонов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-tary-i-poddonov/)
 - [Сертификация товаров для маркетплейсов: сертификаты, декларации и другие документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/dokumenty-dlya-marketpleysov/)
 - [Сертификация трикотажных изделий](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-trikotazha/)
-- [Сертификация фильтров для воды, воздуха, масла и топлива](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-filtrov-obshchiy-poryadok/)
-- [Сертификация функционального питания: категории продуктов, СГР и заявления](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-funkcionalnogo-pitaniya/)
-- [Сертификация штукатурки: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shtukaturki/)
-- [Силиконовые прорезыватели](https://redico.ru/produkciya/kids/prorezyvatel-silikonovyy/)

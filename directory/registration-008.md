@@ -2,6 +2,10 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [Что нужно для регистрации БАД с витамином K2](https://redico.ru/produkciya/sgr/vitamin-k2/)
+- [Что нужно для регистрации детской омега-3](https://redico.ru/produkciya/sgr/omega-3-dlya-detey/)
+- [Что оформить на детские товары для ухода, прогулки, кормления и школы](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-tovary-uhod-posuda-transport-shkola-po-007/)
+- [Что проверить в БАД с кальцием и витамином D3](https://redico.ru/produkciya/sgr/kalciy-s-vitaminom-d3/)
 - [Что проверить в БАД с экстрактом боярышника](https://redico.ru/produkciya/sgr/ekstrakt-boyaryshnika/)
 - [Что проверить в составе БАД с гуараной перед СГР](https://redico.ru/produkciya/sgr/ekstrakt-guarany/)
 - [Что проверить в экстракте зелёного чая для СГР](https://redico.ru/produkciya/sgr/ekstrakt-zelenogo-chaya/)

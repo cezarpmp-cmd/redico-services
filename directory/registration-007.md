@@ -2,6 +2,10 @@
 
 [Все страницы раздела](registration.md) · [Навигатор](README.md)
 
+- [Сертификация фильтров для воды, воздуха, масла и топлива](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-filtrov-obshchiy-poryadok/)
+- [Сертификация функционального питания: категории продуктов, СГР и заявления](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-funkcionalnogo-pitaniya/)
+- [Сертификация штукатурки: какие документы нужны](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-shtukaturki/)
+- [Силиконовые прорезыватели](https://redico.ru/produkciya/kids/prorezyvatel-silikonovyy/)
 - [Скатерти, клеёнки и сервировочные коврики: какие документы нужны на ввоз и продажу](https://redico.ru/enciklopediya-sertifikacii-produkcii/skaterti-kleenki-i-servirovochnye-kovriki-dokumenty/)
 - [Сковороды, кастрюли и сотейники: какая декларация нужна и что проверяют в посуде с покрытием](https://redico.ru/enciklopediya-sertifikacii-produkcii/skovorody-i-kastryuli-dokumenty/)
 - [Сколько действует СГР на косметику, выданное до 24 декабря 2025 года](https://redico.ru/enciklopediya-sertifikacii-produkcii/srok-starogo-sgr-na-kosmetiku/)
@@ -148,7 +152,3 @@
 - [Что нужно для СГР на комплекс глюкозамина и хондроитина](https://redico.ru/produkciya/sgr/glyukozamin-s-hondroitinom/)
 - [Что нужно для госрегистрации детской смеси на соевой основе](https://redico.ru/produkciya/sgr/soevaya-detskaya-smes/)
 - [Что нужно для оформления СГР на БАД с селеном](https://redico.ru/produkciya/sgr/selen/)
-- [Что нужно для регистрации БАД с витамином K2](https://redico.ru/produkciya/sgr/vitamin-k2/)
-- [Что нужно для регистрации детской омега-3](https://redico.ru/produkciya/sgr/omega-3-dlya-detey/)
-- [Что оформить на детские товары для ухода, прогулки, кормления и школы](https://redico.ru/enciklopediya-sertifikacii-produkcii/detskie-tovary-uhod-posuda-transport-shkola-po-007/)
-- [Что проверить в БАД с кальцием и витамином D3](https://redico.ru/produkciya/sgr/kalciy-s-vitaminom-d3/)

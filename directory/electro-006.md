@@ -2,6 +2,8 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Умный чайник с Wi-Fi — сертификация прибора и проверка радиофункций](https://redico.ru/produkciya/svyaz/umnyy-chaynik-s-wi-fi/)
+- [Усилители и сабвуферы — сертификация электроники и испытания](https://redico.ru/produkciya/auto/usiliteli-i-sabvufery/)
 - [Установки вакуумной сушки трансформаторов: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-vakuumnaya-sushka-transformatorov/)
 - [Установки диэлектрического нагрева и ВЧ-сушки: документы](https://redico.ru/enciklopediya-sertifikacii-produkcii/vchu-dielektricheskiy-nagrev-i-sushka/)
 - [Установки плазменной активации поверхностей: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-plazmennaya-aktivaciya-poverhnostey/)

@@ -2,6 +2,8 @@
 
 [Все страницы раздела](electro.md) · [Навигатор](README.md)
 
+- [Сертификация масляного радиатора с электронным термостатом](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-maslyanyh-elektroradiatorov/)
+- [Сертификация массажных приборов](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-massazhnyh-priborov/)
 - [Сертификация механизированного инструмента по ТР ТС 010/2011](https://redico.ru/enciklopediya-sertifikacii-produkcii/tr-ts-010-07-instrument-mehanizirovannyy/)
 - [Сертификация насосов и насосного оборудования](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-nasosov/)
 - [Сертификация настенных и настольных часов](https://redico.ru/produkciya/home/nastennye-i-nastolnye-chasy/)
@@ -150,5 +152,3 @@
 - [Умные розетки, Wi-Fi-реле и выключатели: ТР ТС 004 и 020, радиомодуль и нотификация](https://redico.ru/enciklopediya-sertifikacii-produkcii/umnye-rozetki-i-wi-fi-vyklyuchateli-dokumenty/)
 - [Умный термостат — сертификация прибора и проверка радиофункций](https://redico.ru/produkciya/svyaz/umnyy-termostat/)
 - [Умный унитаз и электронная крышка-биде: документы и граница с сантехникой](https://redico.ru/enciklopediya-sertifikacii-produkcii/umnye-unitazy-i-elektronnye-bide-dokumenty/)
-- [Умный чайник с Wi-Fi — сертификация прибора и проверка радиофункций](https://redico.ru/produkciya/svyaz/umnyy-chaynik-s-wi-fi/)
-- [Усилители и сабвуферы — сертификация электроники и испытания](https://redico.ru/produkciya/auto/usiliteli-i-sabvufery/)

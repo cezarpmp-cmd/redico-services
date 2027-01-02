@@ -2,6 +2,9 @@
 
 [Все страницы раздела](imports.md) · [Навигатор](README.md)
 
+- [Умная колонка с голосовым помощником — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-kolonka-s-golosovym-pomoschnikom/)
+- [Умная колонка — сертификация, условия и оформление](https://redico.ru/produkciya/elec/umnaya-kolonka/)
+- [Умная кормушка для животных — ввоз и оценка ЭМС](https://redico.ru/produkciya/notif/umnaya-kormushka-dlya-zhivotnyh/)
 - [Умная кормушка с Wi-Fi — требования к связи и ввозу](https://redico.ru/produkciya/svyaz/umnaya-kormushka-s-wi-fi/)
 - [Умная лампа Wi-Fi — сертификация при ввозе](https://redico.ru/produkciya/notif/umnaya-lampa-wi-fi/)
 - [Умная розетка с Wi-Fi](https://redico.ru/produkciya/svyaz/umnaya-rozetka-s-wi-fi/)
@@ -149,6 +152,3 @@
 - [Эскалатор — сертификация и оформление](https://redico.ru/produkciya/lift/eskalator/)
 - [Этикетировщик со сменной головкой. Как подтвердить комплектацию при ввозе](https://redico.ru/enciklopediya-sertifikacii-produkcii/vvoz-etiketirovshchika-s-pedalyu-i-izmenennoy-golovkoy/)
 - [Этикетка для маркетплейса: что должно быть на товаре и упаковке](https://redico.ru/enciklopediya-sertifikacii-produkcii/etiketka-dlya-marketpleysa/)
-- [Эфирные масла: СГР, декларация на косметику или документы на ароматизатор — как определить по коду, сырью и этикетке](https://redico.ru/enciklopediya-sertifikacii-produkcii/efirnye-masla-dokumenty/)
-- [Ядовитые вещества: разрешительный порядок ввоза](https://redico.ru/enciklopediya-sertifikacii-produkcii/yadovitye-veshchestva-vvoz/)
-- [Ячейки роботизированного bin picking: оформить документы для ввоза и продажи](https://redico.ru/enciklopediya-sertifikacii-produkcii/sertifikaciya-bin-picking-robotizirovannye-yacheyki/)
