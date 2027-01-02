@@ -116,6 +116,18 @@
     ]
   },
   {
+    "title": "ФНП № 536 продлены до 1 сентября 2027 года: приказ Ростехнадзора № 504",
+    "url": "https://redico.ru/blog/material/fnp-536-prodlenie-2027-prikaz-504/",
+    "summary": "ФНП № 536 по промышленной безопасности оборудования под избыточным давлением не прекратили действие 1 января 2027 года. Приказом Ростехнадзора от 29 декабря 2026 года № 504 срок их действия продлён до 1 сентября 2027 года. Изменение вступило в силу 31 декабря 2026 года. Сам приказ № 504 не меняет порядок испытаний, технического освидетельствования, требования к эксплуатации или схемы подтверждения соответствия по ТР ТС 032/2013. Актуальность правовой информации: 2 января 2027 года. Материал подготовлен редакцией REDICO.",
+    "section": "blog",
+    "published_on": "2027-01-02",
+    "official_source_urls": [
+      "https://publication.pravo.gov.ru/document/0001202612300082"
+    ],
+    "summary_source_url": "https://redico.ru/blog/material/fnp-536-prodlenie-2027-prikaz-504/",
+    "summary_source_kind": "page_excerpt"
+  },
+  {
     "title": "Импорт через агента — какие договоры указать в заявлении на лицензию Минпромторга",
     "url": "https://redico.ru/blog/material/import-cherez-agenta-licenziya-minpromtorga-grafa-17/",
     "summary": "Завод поручил агенту купить за рубежом оборудование, для ввоза которого нужна разовая лицензия Минпромторга. У сторон два договора — с иностранным продавцом и между агентом и заводом. Если заявителем выступает агент-посредник, реквизиты этих договоров попадут в разные графы. Возьмём условный пример. Завод заключил с агентом договор № 15 от 10.02.2026. Агент от своего имени подписал внешний контракт № 48 от 18.02.2026. Допустим, для этой продукции агент вправе получить лицензию и сам обращается за ней. В форме 2 распределите сведения так.",
@@ -190,6 +202,19 @@
       "https://eec.eaeunion.org/upload/medialibrary/065/ke5n8zofh11nvpvthmwgdif2ngbwyk90/Instruktsiya_litsenziy_125.pdf#page=4",
       "https://eec.eaeunion.org/upload/medialibrary/065/ke5n8zofh11nvpvthmwgdif2ngbwyk90/Instruktsiya_litsenziy_125.pdf#page=6"
     ]
+  },
+  {
+    "title": "Россия распределила лимиты ввоза гидрофторуглеродов по импортёрам на 2027 год",
+    "url": "https://redico.ru/blog/material/limity-vvoza-gfu-2027/",
+    "summary": "С 1 января по 31 декабря 2027 года российские компании и ИП, которые ввозят гидрофторуглероды (ГФУ) из списка F в чистом виде или в смесях, должны учитывать объём, выделенный конкретному импортёру. В список входят, например, хладагенты R32 и R134a. Правительство РФ утвердило распоряжением от 30.12.2026 № 4267-р общий объём ввоза на год — 30 348 567 тонн эквивалента CO₂. Распоряжение вступило в силу 30 декабря и официально опубликовано 31 декабря 2026 года.",
+    "section": "blog",
+    "published_on": "2027-01-01",
+    "official_source_urls": [
+      "https://eec.eaeunion.org/upload/files/catr/EP.pdf/2.1_137.pdf#page=2",
+      "https://eec.eaeunion.org/upload/medialibrary/479/hz4d1fyldinl0rpngn5cg8um2529sa4s/Pr20.pdf#page=3"
+    ],
+    "summary_source_url": "https://redico.ru/blog/material/limity-vvoza-gfu-2027/",
+    "summary_source_kind": "page_excerpt"
   },
   {
     "title": "Россия установила лимит ввоза ГХФУ-141b на 2027 год",
@@ -49287,6 +49312,15 @@
     "summary_source_kind": "page_metadata"
   },
   {
+    "title": "Комбикорм для телят — декларация, испытания и ветеринарные требования",
+    "url": "https://redico.ru/produkciya/agro/kombikorm-dlya-telyat/",
+    "summary": "Декларация РФ при включении в перечень № 2425. Ветеринарные документы по поставке.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/agro/kombikorm-dlya-telyat/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2027-01-02"
+  },
+  {
     "title": "Комбикорма для КРС и свиней",
     "url": "https://redico.ru/produkciya/agro/kombikorma-dlya-krs-i-sviney/",
     "summary": "Комбикорм из применимой позиции раздела 56 перечня ПП РФ № 2425 декларируют. Для идентификации учитывают вид и возраст животных, назначение рациона и категорию корма.",
@@ -50588,6 +50622,15 @@
     "summary_source_kind": "page_metadata"
   },
   {
+    "title": "Сертификация дневных ходовых огней как отдельного прибора",
+    "url": "https://redico.ru/produkciya/auto/dnevnye-hodovye-ogni/",
+    "summary": "Как проверить сертификат на отдельные ДХО для автомобиля, разобрать маркировку RL и подготовить образцы. Что запросить у завода до ввоза партии.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/dnevnye-hodovye-ogni/",
+    "summary_source_kind": "product_snapshot",
+    "summary_observed_on": "2027-01-01"
+  },
+  {
     "title": "Документы, стоимость и сроки",
     "url": "https://redico.ru/produkciya/auto/dokumenty-i-ceny/",
     "summary": "Оформление материалов для заявки на автозапчасти и комплектующие. Проверка ТР ТС 018/2011 для шин, дисков, колодок, стёкол, фар и аксессуаров.",
@@ -50603,6 +50646,15 @@
     "summary_source_url": "https://redico.ru/produkciya/auto/domkraty/",
     "summary_source_kind": "product_snapshot",
     "summary_observed_on": "2026-12-16"
+  },
+  {
+    "title": "Сертификация дополнительного стоп-сигнала автомобиля",
+    "url": "https://redico.ru/produkciya/auto/dopolnitelnyy-stop-signal/",
+    "summary": "Как проверить сертификат на третий стоп-сигнал S3 или S4, сверить код ТН ВЭД и подобрать образцы для фонаря в спойлере или за задним стеклом.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/dopolnitelnyy-stop-signal/",
+    "summary_source_kind": "product_snapshot",
+    "summary_observed_on": "2027-01-01"
   },
   {
     "title": "Дорожные квадрициклы L7",
@@ -52413,6 +52465,15 @@
     "summary_source_url": "https://redico.ru/produkciya/auto/sportivnyy-kolesnyy-disk/",
     "summary_source_kind": "reviewed_product",
     "summary_observed_on": "2026-12-27"
+  },
+  {
+    "title": "Спойлеры — сертификация и испытания",
+    "url": "https://redico.ru/produkciya/auto/spoylery/",
+    "summary": "Декоративный кузовной элемент, бампер с защитной функцией, устройство защиты и брызгозащитный элемент сопоставляют с конкретными позициями и критериями.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/auto/spoylery/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2027-01-02"
   },
   {
     "title": "Стабилизатор поперечной устойчивости — сертификация по ТР ТС 018",
@@ -55493,6 +55554,15 @@
     "summary_observed_on": "2026-12-17"
   },
   {
+    "title": "Сульфатостойкий цемент — сертификат и оформление",
+    "url": "https://redico.ru/produkciya/build/sulfatostoykiy-cement/",
+    "summary": "Сульфатостойкий цемент: для выпуска в обращение оформляется сертификат ГОСТ Р (ПП РФ 2425).",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/build/sulfatostoykiy-cement/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2027-01-02"
+  },
+  {
     "title": "Сварочные материалы",
     "url": "https://redico.ru/produkciya/build/svarochnye-materialy/",
     "summary": "Проверим требования к сварочным материалам по виду, составу и назначению. Для расчёта пришлите маркировку, паспорт и перечень позиций.",
@@ -55854,6 +55924,15 @@
     "summary_source_url": "https://redico.ru/produkciya/chem/ammiachnaya-voda/",
     "summary_source_kind": "product_snapshot",
     "summary_observed_on": "2026-12-16"
+  },
+  {
+    "title": "Антисиликоновый обезжириватель — сертификация и испытания",
+    "url": "https://redico.ru/produkciya/chem/antisilikonovyy-obezzhirivatel/",
+    "summary": "Антисиликоновый обезжириватель. Документы на технический состав определяют по фактическому назначению, статусу сырья или готового продукта, составу и коду.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/chem/antisilikonovyy-obezzhirivatel/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2027-01-02"
   },
   {
     "title": "Антистрессовый стимулятор роста растений",
@@ -61363,6 +61442,15 @@
     "section": "produkciya"
   },
   {
+    "title": "Аксессуары для игровых консолей — подтверждение соответствия ЕАЭС, испытания и сроки",
+    "url": "https://redico.ru/produkciya/elec/aksessuary-dlya-igrovyh-konsoley/",
+    "summary": "Документы ЕАЭС по назначению, питанию и виду оборудования. Форму определяют по назначению, режиму питания и функциям в товарном исполнении.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/elec/aksessuary-dlya-igrovyh-konsoley/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2027-01-02"
+  },
+  {
     "title": "Активный переходник HDMI–VGA для подключения дисплея",
     "url": "https://redico.ru/produkciya/elec/aktivnyy-adapter-hdmi-vga/",
     "summary": "Декларация на активный конвертер HDMI в VGA. Как описать направление видеосигнала, дополнительное питание USB и аудиовыход для проверки ЭМС.",
@@ -66741,6 +66829,15 @@
     "summary_observed_on": "2026-12-30"
   },
   {
+    "title": "Бетоносмеситель принудительный — оценка по ТР ТС 010/2011",
+    "url": "https://redico.ru/produkciya/equip/betonosmesitel-prinuditelnyy/",
+    "summary": "Бетоносмеситель принудительный. Важна ли стадия применения строительной машины? Опишите материал на входе, рабочую операцию и результат.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/betonosmesitel-prinuditelnyy/",
+    "summary_source_kind": "page_schema",
+    "summary_observed_on": "2027-01-02"
+  },
+  {
     "title": "Сертификация безмасляных компрессоров",
     "url": "https://redico.ru/produkciya/equip/bezmaslyanye-kompressory/",
     "summary": "Декларация на безмасляный компрессор: назначение, технология сжатия, чистота воздуха и ресивер. Декларация ТР ТС 010/2011 и условия тарифа для серии.",
@@ -67736,6 +67833,15 @@
     "summary_observed_on": "2026-12-20"
   },
   {
+    "title": "Гидравлические тележки — оценка по ТР ТС 010/2011",
+    "url": "https://redico.ru/produkciya/equip/gidravlicheskie-telezhki/",
+    "summary": "Гидравлические тележки: для выпуска в обращение в ЕАЭС оформляется декларация по ТР ТС 010/2011 «О безопасности машин и оборудования».",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/gidravlicheskie-telezhki/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2027-01-02"
+  },
+  {
     "title": "Гидромолот — сертификация",
     "url": "https://redico.ru/produkciya/equip/gidromolot/",
     "summary": "Гидромолот. Для навесного гидромолота проверяют, выходит ли узел на рынок как отдельное оборудование, сменная оснастка или часть машины. Материалы для заявки, образцы и расчёт стоимости.",
@@ -68637,6 +68743,24 @@
     "summary_observed_on": "2026-12-20"
   },
   {
+    "title": "Льдогенераторы, печи и коптильни — оценка по ТР ТС 010/2011",
+    "url": "https://redico.ru/produkciya/equip/ldogeneratory-pechi-i-koptilni/",
+    "summary": "Если изделие входит в область ТР ТС 010/2011, вид документа определяют по перечням к регламенту.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/ldogeneratory-pechi-i-koptilni/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2027-01-02"
+  },
+  {
+    "title": "Лебёдки — оценка по ТР ТС 010/2011",
+    "url": "https://redico.ru/produkciya/equip/lebedki/",
+    "summary": "Лебёдки. Достаточно ли декларации на таль для поставки крана? Сверьте режим работы, грузоподъёмность, высоту подъёма и тип тормоза.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/lebedki/",
+    "summary_source_kind": "page_schema",
+    "summary_observed_on": "2027-01-02"
+  },
+  {
     "title": "Ледогенераторы — сертификация и оформление",
     "url": "https://redico.ru/produkciya/equip/ledogeneratory/",
     "summary": "Для ледогенератора общепита проверяют декларацию по приложению 3 ТР ТС 010/2011. Укажите производительность и хладагент. Отметьте, встроен ли холодильный контур или нужна центральная система. Эти сведения и схема управления задают состав испытаний конкретной модели.",
@@ -69004,6 +69128,15 @@
     "summary_source_kind": "page_metadata"
   },
   {
+    "title": "Декларация на мембранный насос с пневмоприводом",
+    "url": "https://redico.ru/produkciya/equip/membrannyy-nasos/",
+    "summary": "Когда для пневматического мембранного насоса нужна декларация по ТР ТС 010/2011. Как проверить исполнение, материалы мембран, давление и протокол испытаний.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/membrannyy-nasos/",
+    "summary_source_kind": "product_snapshot",
+    "summary_observed_on": "2027-01-01"
+  },
+  {
     "title": "Сертификация мерильно-браковочной машины",
     "url": "https://redico.ru/produkciya/equip/merilno-brakovochnaya-mashina/",
     "summary": "Нужна ли декларация для мерильно-браковочной машины? Проверка по ТР ТС 010/2011, ширина полотна и масса рулона. Схема, список для поставщика и расчёт REDICO.",
@@ -69046,6 +69179,15 @@
     "summary_source_url": "https://redico.ru/produkciya/equip/mikrocentrifuga/",
     "summary_source_kind": "reviewed_product",
     "summary_observed_on": "2026-12-20"
+  },
+  {
+    "title": "Декларация на многоступенчатый центробежный насос",
+    "url": "https://redico.ru/produkciya/equip/mnogostupenchatyy-nasos/",
+    "summary": "Как оформить декларацию на многоступенчатый насос, проверить число ступеней, напор и давление на входе. Пример сверки модификаций с заводским протоколом.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/mnogostupenchatyy-nasos/",
+    "summary_source_kind": "product_snapshot",
+    "summary_observed_on": "2027-01-01"
   },
   {
     "title": "Мобильный промышленный осушитель воздуха",
@@ -69770,6 +69912,15 @@
     "summary_source_url": "https://redico.ru/produkciya/equip/ploskoshlifovalnyy-stanok/",
     "summary_source_kind": "product_snapshot",
     "summary_observed_on": "2026-12-30"
+  },
+  {
+    "title": "Декларация на плунжерный насос высокого давления",
+    "url": "https://redico.ru/produkciya/equip/plunzhernyy-nasos/",
+    "summary": "Как оформить декларацию на плунжерный насос с механическим приводом. Какие данные нужны по валу, защите от превышения давления и испытаниям насосного агрегата.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/plunzhernyy-nasos/",
+    "summary_source_kind": "product_snapshot",
+    "summary_observed_on": "2027-01-01"
   },
   {
     "title": "Сертификация плющилки зерна",
@@ -70773,6 +70924,15 @@
     "summary_source_url": "https://redico.ru/produkciya/equip/shkurosemnaya-mashina-dlya-ryby/",
     "summary_source_kind": "product_snapshot",
     "summary_observed_on": "2026-12-30"
+  },
+  {
+    "title": "Декларация на шламовый насос для перекачки пульпы",
+    "url": "https://redico.ru/produkciya/equip/shlamovyy-nasos/",
+    "summary": "Нужна ли декларация для шламового насоса, как описать пульпу и проверить испытания на воде. Разбираем поставку агрегата, сменной футеровки и рабочего колеса.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/shlamovyy-nasos/",
+    "summary_source_kind": "product_snapshot",
+    "summary_observed_on": "2027-01-01"
   },
   {
     "title": "Сертификация шлифовальных станков по дереву",
@@ -71829,6 +71989,15 @@
     "summary_observed_on": "2026-12-20"
   },
   {
+    "title": "Ультразвуковой концентратор — оценка по ТР ТС 010/2011",
+    "url": "https://redico.ru/produkciya/equip/ultrazvukovoy-koncentrator/",
+    "summary": "Ультразвуковой концентратор. В каком случае нужен анализ всей ультразвуковой системы? Покажите, как блоки соединяются между собой, и укажите частоту и мощность.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/ultrazvukovoy-koncentrator/",
+    "summary_source_kind": "page_schema",
+    "summary_observed_on": "2027-01-02"
+  },
+  {
     "title": "Ультразвуковой запайщик пластиковых туб. Как определить требования к поставке?",
     "url": "https://redico.ru/produkciya/equip/ultrazvukovoy-zapayshchik-plastikovyh-tub/",
     "summary": "Ультразвуковой запайщик пластиковых туб в самостоятельной поставке или линии. Проверим комплектацию и требования. Запросите расчёт.",
@@ -72232,6 +72401,15 @@
     "summary_observed_on": "2026-12-30"
   },
   {
+    "title": "Сертификация взрывозащищённой клеммной коробки",
+    "url": "https://redico.ru/produkciya/equip/vzryvozaschischennaya-klemmnaya-korobka/",
+    "summary": "Как проверить соединительную коробку Ex в сборе. Учитываем клеммы, токи, вводы, заглушки и отличия от пустой оболочки. Что приложить к заявке на серию или партию.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/vzryvozaschischennaya-klemmnaya-korobka/",
+    "summary_source_kind": "product_snapshot",
+    "summary_observed_on": "2027-01-01"
+  },
+  {
     "title": "О продукции",
     "url": "https://redico.ru/produkciya/equip/vzryvozaschischennoe-oborudovanie/",
     "summary": "Взрывозащищённое оборудование. Можно ли распространить материалы для заявки обычного исполнения на версию Ex? Приложите полную фотографию маркировки Ex и описание условий применения.",
@@ -72256,6 +72434,15 @@
     "summary_source_url": "https://redico.ru/produkciya/equip/vzryvozaschischennye-kabelnye-vvody/",
     "summary_source_kind": "product_snapshot",
     "summary_observed_on": "2026-12-17"
+  },
+  {
+    "title": "Сертификация взрывозащищённого кнопочного поста управления",
+    "url": "https://redico.ru/produkciya/equip/vzryvozaschischennyy-post-upravleniya/",
+    "summary": "Как проверить кнопочный пост Ex, его маркировку и схему контактов. Что меняют подсветка, переключатель, состав блоков и поставка вместе с машиной.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/equip/vzryvozaschischennyy-post-upravleniya/",
+    "summary_source_kind": "product_snapshot",
+    "summary_observed_on": "2027-01-01"
   },
   {
     "title": "Взрывозащищённый промышленный вентилятор — сертификация и испытания",
@@ -86822,6 +87009,15 @@
     "summary_source_kind": "page_metadata"
   },
   {
+    "title": "Прихватки — требования к сертификации",
+    "url": "https://redico.ru/produkciya/home/prihvatki/",
+    "summary": "Документ по материалу и позиции ТР ТС 017/2011 при применимости. Фактическую функцию устанавливают по изделию в сборе.",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/home/prihvatki/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2027-01-02"
+  },
+  {
     "title": "Противни",
     "url": "https://redico.ru/produkciya/home/protivni/",
     "summary": "Противни. Проверьте, какие требования к сертификации распространяются на изделие по материалу, назначению и позиции ПП РФ № 2425. Данные изготовителя, образцы, испытания, стоимость и сроки оформления.",
@@ -91532,6 +91728,15 @@
     "section": "produkciya",
     "summary_source_url": "https://redico.ru/produkciya/kids/soski-i-pustyshki/",
     "summary_source_kind": "page_metadata"
+  },
+  {
+    "title": "Спальный мешок детский — сертификат и оформление",
+    "url": "https://redico.ru/produkciya/kids/spalnyy-meshok-detskiy/",
+    "summary": "Спальный мешок детский: для выпуска в обращение в ЕАЭС оформляется сертификат по ТР ТС 007/2011 «О безопасности продукции, предназначенной для детей и подростков».",
+    "section": "produkciya",
+    "summary_source_url": "https://redico.ru/produkciya/kids/spalnyy-meshok-detskiy/",
+    "summary_source_kind": "page_excerpt",
+    "summary_observed_on": "2027-01-02"
   },
   {
     "title": "«Детская стеклянная посуда»",

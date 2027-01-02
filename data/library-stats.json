@@ -1,14 +1,14 @@
 {
-  "total": 13710,
-  "summaries": 13707,
+  "total": 13732,
+  "summaries": 13729,
   "missing_summaries": 3,
   "coverage_percent": 99.98,
   "sections": {
-    "blog": 38,
+    "blog": 40,
     "enciklopediya-sertifikacii-produkcii": 6780,
     "forms": 9,
     "guides": 62,
-    "produkciya": 6791,
+    "produkciya": 6811,
     "regions": 14,
     "resources": 10,
     "tests": 5,
@@ -16,8 +16,8 @@
   },
   "summary_coverage_by_section": {
     "blog": {
-      "total": 38,
-      "summaries": 38,
+      "total": 40,
+      "summaries": 40,
       "missing_summaries": 0,
       "coverage_percent": 100.0
     },
@@ -40,8 +40,8 @@
       "coverage_percent": 100.0
     },
     "produkciya": {
-      "total": 6791,
-      "summaries": 6791,
+      "total": 6811,
+      "summaries": 6811,
       "missing_summaries": 0,
       "coverage_percent": 100.0
     },
@@ -71,35 +71,35 @@
     }
   },
   "summary_sources": {
-    "page_excerpt": 120,
+    "page_excerpt": 131,
     "page_metadata": 1376,
-    "page_schema": 106,
+    "page_schema": 109,
     "previous": 3217,
-    "product_snapshot": 3330,
+    "product_snapshot": 3338,
     "public_feed": 3615,
     "reviewed_page": 1,
     "reviewed_product": 1942
   },
   "source": "https://redico.ru/llms-full.txt",
   "product_coverage": {
-    "catalog": 10495,
-    "in_library": 6791,
-    "coverage_percent": 64.71,
-    "missing": 3704,
+    "catalog": 10505,
+    "in_library": 6811,
+    "coverage_percent": 64.84,
+    "missing": 3694,
     "library_outside_catalog": 0,
-    "snapshots": 9171,
-    "snapshots_in_catalog": 9150,
+    "snapshots": 9181,
+    "snapshots_in_catalog": 9160,
     "snapshots_outside_catalog": 21,
     "llms_full_in_catalog": 0,
-    "priority": 4681,
-    "priority_missing": 1002,
+    "priority": 4688,
+    "priority_missing": 995,
     "pending_by_reason": {
-      "duplicate": 1290,
+      "duplicate": 1285,
       "empty": 11,
       "incomplete": 14,
       "price": 73,
-      "quality": 1,
-      "template": 2315
+      "quality": 3,
+      "template": 2308
     }
   },
   "llms_full": {

@@ -513,7 +513,7 @@
     "url": "https://redico.ru/produkciya/agro/kombikorm-dlya-telyat/",
     "title": "Комбикорм для телят — декларация, испытания и ветеринарные требования",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/agro/kombikorm-koncentrat-dlya-krs/",
@@ -2625,7 +2625,7 @@
     "url": "https://redico.ru/produkciya/auto/dnevnye-hodovye-ogni/",
     "title": null,
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/dokumenty-i-ceny/",
@@ -2643,7 +2643,7 @@
     "url": "https://redico.ru/produkciya/auto/dopolnitelnyy-stop-signal/",
     "title": null,
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/dorozhnyy-kvadricikl-l7/",
@@ -4581,7 +4581,7 @@
     "url": "https://redico.ru/produkciya/auto/spoylery/",
     "title": "Спойлеры — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/auto/sredstva-individualnoy-mobilnosti/",
@@ -8991,7 +8991,7 @@
     "url": "https://redico.ru/produkciya/build/sulfatostoykiy-cement/",
     "title": "Сульфатостойкий цемент — сертификат и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/build/svarochnye-materialy/",
@@ -9537,7 +9537,7 @@
     "url": "https://redico.ru/produkciya/chem/antisilikonovyy-obezzhirivatel/",
     "title": "Антисиликоновый обезжириватель — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/chem/antistaticheskaya-prisadka-k-toplivu/",
@@ -15525,7 +15525,7 @@
     "url": "https://redico.ru/produkciya/elec/aksessuary-dlya-igrovyh-konsoley/",
     "title": "Аксессуары для игровых консолей — подтверждение соответствия ЕАЭС, испытания и сроки",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/elec/aksessuary-dlya-shveynyh-mashin/",
@@ -20259,7 +20259,7 @@
     "url": "https://redico.ru/produkciya/equip/betonosmesitel-prinuditelnyy/",
     "title": "Бетоносмеситель принудительный — декларация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/betonosmesitel-s-samozagruzkoy/",
@@ -21129,7 +21129,7 @@
     "url": "https://redico.ru/produkciya/equip/gidravlicheskie-telezhki/",
     "title": "Гидравлические тележки — декларация и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/gidromolot/",
@@ -21927,7 +21927,7 @@
     "url": "https://redico.ru/produkciya/equip/ldogeneratory-pechi-i-koptilni/",
     "title": "Льдогенераторы, печи и коптильни",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/ldogeneratory/",
@@ -21939,7 +21939,7 @@
     "url": "https://redico.ru/produkciya/equip/lebedki/",
     "title": "Лебёдки — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/ledogeneratory/",
@@ -22269,7 +22269,7 @@
     "url": "https://redico.ru/produkciya/equip/membrannyy-nasos/",
     "title": null,
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/merilno-brakovochnaya-mashina/",
@@ -22329,7 +22329,7 @@
     "url": "https://redico.ru/produkciya/equip/mnogostupenchatyy-nasos/",
     "title": null,
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/mobilnyy-promyshlennyy-osushitel/",
@@ -22941,7 +22941,7 @@
     "url": "https://redico.ru/produkciya/equip/plunzhernyy-nasos/",
     "title": null,
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/plyuschilka-zerna/",
@@ -23823,7 +23823,7 @@
     "url": "https://redico.ru/produkciya/equip/shlamovyy-nasos/",
     "title": null,
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/shlang-vysokogo-davleniya/",
@@ -24783,7 +24783,7 @@
     "url": "https://redico.ru/produkciya/equip/ultrazvukovoy-koncentrator/",
     "title": "Ультразвуковой концентратор — сертификация и испытания",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/ultrazvukovoy-preobrazovatel/",
@@ -25209,7 +25209,7 @@
     "url": "https://redico.ru/produkciya/equip/vzryvozaschischennaya-klemmnaya-korobka/",
     "title": null,
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/vzryvozaschischennoe-oborudovanie/",
@@ -25233,7 +25233,7 @@
     "url": "https://redico.ru/produkciya/equip/vzryvozaschischennyy-post-upravleniya/",
     "title": null,
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/equip/vzryvozaschischennyy-promyshlennyy-ventilyator/",
@@ -37359,7 +37359,7 @@
     "url": "https://redico.ru/produkciya/home/prihvatki/",
     "title": "Прихватки — требования к сертификации",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/home/prischepki-belevye/",
@@ -41919,7 +41919,7 @@
     "url": "https://redico.ru/produkciya/kids/spalnyy-meshok-detskiy/",
     "title": "Спальный мешок детский — сертификат и оформление",
     "section": "products",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/produkciya/kids/steklyannaya-posuda-detskaya/",
@@ -63249,7 +63249,7 @@
     "url": "https://redico.ru/blog/material/limity-vvoza-gfu-2027/",
     "title": "Россия распределила лимиты ввоза гидрофторуглеродов по импортёрам на 2027 год",
     "section": "blog",
-    "in_library": false
+    "in_library": true
   },
   {
     "url": "https://redico.ru/blog/material/limity-vvoza-ghfu-141b-2027/",
