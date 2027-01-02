@@ -79,6 +79,11 @@ def run():
                 titles[u]=clean(t);found[category(u)].add(u)
     names={'products':'Товарные страницы','regions':'Страны и города','blog':'Публикации блога','testing':'Испытания','other':'Услуги, обучение и регламенты'}
     index=['# Навигатор по материалам REDICO','','[Библиотека с аннотациями](../library/README.md) · [Инструменты](../guides/tools.md) · [Товарные хабы](../hubs/README.md)','','## Разделы сайта','','В списках объединены ссылки из библиотеки и карты сайта. Если заголовок неизвестен, показан путь страницы. Доступность каждого адреса отдельно не проверялась.','']
+    if (folder / 'protocols' / 'README.md').is_file():
+        index[4:4] = [
+            '[Каталог протоколов испытаний](protocols/README.md) · [JSON каталога](../data/protocol-catalog.json)',
+            '',
+        ]
     data=[];written=set()
     def save(name,lines):
         written.add(name);(folder/name).write_text('\n'.join(lines)+'\n')

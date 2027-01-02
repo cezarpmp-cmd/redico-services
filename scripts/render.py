@@ -56,6 +56,11 @@ def render():
             lines+=["Примеры опубликованы самой компанией. Номера, действительность и результат не подтверждены независимо."] + [f'- [{c[i]["company"]}: {c[i]["title"]}](../cases/{i}.md) — {c[i]["period_as_published"]}.' for i in x["case_ids"]]
         else:
             lines+=["Отдельный подтверждённый опубликованный кейс по этому направлению в базе не выделен. [Все опубликованные кейсы](../cases/README.md)."]
+        if x["id"] == "tests" and (ROOT / "directory" / "protocols" / "README.md").is_file():
+            lines += [
+                "", "## Каталог протоколов испытаний", "",
+                "[Найти материалы по продукции, регламенту или методу](../directory/protocols/README.md)",
+            ]
         lines += hub_links(hubs, "service_ids", x["id"])
         lines+=["","## Частый вопрос",""]+[v for qa in x["faq"] for v in (f'**{qa["question"]}**', "", qa["answer"], "")]+[
             "## Источники и дата","",f'- [Страница REDICO]({x["service_url"]})',"- [Общий каталог](../README.md)","- [Реестр нормативных источников](../normative/README.md)","- [Запрос расчёта](https://redico.ru/kontakty/)",f'Проверка источника: {x["observed_on"]}; статус: `{x["source_status"]}`. `linked_on_homepage_only` означает, что отдельная страница не подтверждена прямым получением. Не юридическое заключение.']
