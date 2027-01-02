@@ -1,18 +1,22 @@
 {
-  "updated_at": "2027-01-01T18:34:14+00:00",
-  "workflow_run_id": "53181228165",
-  "batch": 10,
-  "batch_with_summary": 10,
-  "total": 9181,
-  "with_summary": 9170,
+  "updated_at": "2027-01-02T14:51:00+00:00",
+  "workflow_run_id": "53313054794",
+  "batch": 22,
+  "batch_with_summary": 22,
+  "total": 9203,
+  "with_summary": 9192,
   "remaining": 0,
   "retry": 0,
   "groups": 23,
-  "target_count": 3714,
+  "target_count": 3716,
   "completed_percent": 100.0,
   "batch_by_category": {
-    "auto": 3,
-    "equip": 7
+    "auto": 9,
+    "elec": 2,
+    "equip": 1,
+    "home": 4,
+    "kids": 4,
+    "light": 2
   },
   "remaining_by_category": {}
 }
