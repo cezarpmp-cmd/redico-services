@@ -234,16 +234,16 @@
     "https://redico.ru/licenziya-minpromtorg/": {
       "title": "Лицензия Минпромторга на импорт и экспорт — виды и сроки | REDICO",
       "h1": "Оформление лицензии Минпромторга на импорт и экспорт",
-      "sha256": "84b4144882e569fa9b80ea68a22ebad9c6f6edcfdfe88d0fb02275eb01a70e0c",
-      "content_sha256_v1": "84b4144882e569fa9b80ea68a22ebad9c6f6edcfdfe88d0fb02275eb01a70e0c",
+      "sha256": "b579bf4b2dd90dd9bb6c5820228507539ba66fa6ba46cb44223d674e7816d35a",
+      "content_sha256_v1": "b579bf4b2dd90dd9bb6c5820228507539ba66fa6ba46cb44223d674e7816d35a",
       "history": {
         "first_observed_on": "2026-12-22",
-        "last_observed_on": "2026-12-27",
-        "revision_count": 3,
-        "content_revision_count": 2,
-        "last_change_kind": "unclassified",
+        "last_observed_on": "2027-01-02",
+        "revision_count": 4,
+        "content_revision_count": 3,
+        "last_change_kind": "content",
         "first_content_observed_on": "2026-12-22",
-        "last_content_observed_on": "2026-12-23"
+        "last_content_observed_on": "2027-01-02"
       }
     },
     "https://redico.ru/licenziya-orv/": {
@@ -1563,16 +1563,16 @@
     "https://redico.ru/sertifikat-st-1/": {
       "title": "Сертификат СТ-1 в ТПП — оформление, цена и сроки | REDICO",
       "h1": "Оформление сертификата происхождения товара СТ-1",
-      "sha256": "d1af74db4349b63d9a5c5891905dd9d7521838f383f93e6ded5fdc2b10d1b835",
-      "content_sha256_v1": "d1af74db4349b63d9a5c5891905dd9d7521838f383f93e6ded5fdc2b10d1b835",
+      "sha256": "f707b1b3eb1bdbdb42dd3ed4433d3b04c998e5e6d3413823124a4688d07d812f",
+      "content_sha256_v1": "f707b1b3eb1bdbdb42dd3ed4433d3b04c998e5e6d3413823124a4688d07d812f",
       "history": {
         "first_observed_on": "2026-12-20",
-        "last_observed_on": "2026-12-27",
-        "revision_count": 3,
-        "content_revision_count": 2,
+        "last_observed_on": "2027-01-02",
+        "revision_count": 4,
+        "content_revision_count": 3,
         "last_change_kind": "content",
         "first_content_observed_on": "2026-12-22",
-        "last_content_observed_on": "2026-12-27"
+        "last_content_observed_on": "2027-01-02"
       }
     },
     "https://redico.ru/sertifikat-tr-ts/": {
@@ -1855,10 +1855,10 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/licenziya-minpromtorg/",
       "first_observed_on": "2026-12-22",
-      "last_observed_on": "2026-12-27",
-      "revision_count": 3,
-      "content_revision_count": 2,
-      "last_change_kind": "unclassified"
+      "last_observed_on": "2027-01-02",
+      "revision_count": 4,
+      "content_revision_count": 3,
+      "last_change_kind": "content"
     },
     {
       "kind": "page_content_changed",
@@ -2656,9 +2656,9 @@
       "kind": "page_content_changed",
       "source_url": "https://redico.ru/sertifikat-st-1/",
       "first_observed_on": "2026-12-20",
-      "last_observed_on": "2026-12-27",
-      "revision_count": 3,
-      "content_revision_count": 2,
+      "last_observed_on": "2027-01-02",
+      "revision_count": 4,
+      "content_revision_count": 3,
       "last_change_kind": "content"
     },
     {
